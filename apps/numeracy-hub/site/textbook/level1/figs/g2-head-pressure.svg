@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380"><title>Flooded condenser head pressure control with a holdback valve and bypass</title><rect width="720" height="380" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Head pressure control by flooding the condenser</text>
+<rect x="60" y="70" width="220" height="150" rx="6" fill="#F8EDE6" stroke="#C25A2C" stroke-width="2"/>
+<text x="170" y="94" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">condenser</text>
+<rect x="62" y="150" width="216" height="68" rx="0" fill="#FFEBB2" stroke="none" stroke-width="2"/>
+<text x="170" y="192" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">backed up liquid</text>
+<rect x="480" y="250" width="160" height="60" rx="24" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="560" y="286" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">receiver</text>
+<path d="M 170 220 L 170 280 L 330 280" stroke="#C25A2C" stroke-width="4" fill="none" stroke-dasharray="14 6"/>
+<rect x="330" y="266" width="60" height="28" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="360" y="324" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">holdback valve</text>
+<path d="M 390 280 L 480 280" stroke="#C25A2C" stroke-width="4" fill="none" stroke-dasharray="14 6"/>
+<path d="M 40 140 L 40 40 L 420 40 L 420 220 L 360 220 L 360 266" stroke="#C25A2C" stroke-width="3" fill="none"/>
+<rect x="395" y="120" width="50" height="26" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="470" y="138" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">bypass</text>
+<text x="40" y="58" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#C25A2C">hot gas from compressor</text>
+<text x="40" y="300" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">In cold weather the valve</text>
+<text x="40" y="317" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">backs liquid up into the condenser to cut its</text>
+<text x="40" y="334" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">surface, and hot gas bypasses to keep receiver pressure up.</text>
+</svg>

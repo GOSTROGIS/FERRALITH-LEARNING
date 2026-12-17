@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Gate, globe, ball and swing check valves in section</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker></defs><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Inside four common valves</text>
+<rect x="20" y="50" width="160" height="330" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="100" y="74" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">Gate</text>
+<rect x="30" y="200" width="140" height="60" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<line x1="34" y1="300" x2="80" y2="300" stroke="#16338C" stroke-width="2" marker-end="url(#arr16338C)"/>
+<rect x="195" y="50" width="160" height="330" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="275" y="74" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">Globe</text>
+<rect x="205" y="200" width="140" height="60" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<line x1="209" y1="300" x2="255" y2="300" stroke="#16338C" stroke-width="2" marker-end="url(#arr16338C)"/>
+<rect x="370" y="50" width="160" height="330" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="450" y="74" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">Ball</text>
+<rect x="380" y="200" width="140" height="60" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<line x1="384" y1="300" x2="430" y2="300" stroke="#16338C" stroke-width="2" marker-end="url(#arr16338C)"/>
+<rect x="545" y="50" width="160" height="330" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="625" y="74" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">Swing check</text>
+<rect x="555" y="200" width="140" height="60" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<line x1="559" y1="300" x2="605" y2="300" stroke="#16338C" stroke-width="2" marker-end="url(#arr16338C)"/>
+<rect x="90" y="150" width="20" height="90" rx="1" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="150" stroke="#1A1512" stroke-width="4"/>
+<text x="100" y="340" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">full flow or shut, not</text>
+<text x="100" y="356" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">for throttling</text>
+<path d="M 205 230 L 255 230 L 255 215 L 295 215 L 295 230 L 345 230" stroke="#1A1512" stroke-width="3" fill="none"/>
+<rect x="261" y="196" width="28" height="16" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<line x1="275" y1="100" x2="275" y2="196" stroke="#1A1512" stroke-width="4"/>
+<text x="275" y="340" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">throttles well, flow</text>
+<text x="275" y="356" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">turns under the seat</text>
+<circle cx="450" cy="230" r="26" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<rect x="428" y="222" width="44" height="16" rx="0" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<line x1="450" y1="100" x2="450" y2="204" stroke="#1A1512" stroke-width="4"/>
+<text x="450" y="340" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">quarter turn,</text>
+<text x="450" y="356" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">low pressure drop</text>
+<line x1="615" y1="206" x2="637" y2="250" stroke="#1A1512" stroke-width="5"/>
+<circle cx="615" cy="206" r="4" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<text x="625" y="340" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">flow one way only,</text>
+<text x="625" y="356" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">arrow on the body</text>
+</svg>

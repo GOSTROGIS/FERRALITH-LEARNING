@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.20.8.4 Support of Beams and Columns">
+<title>BCBC 2024 · 9.20.8.4 Support of Beams and Columns</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.20 MASONRY AND INSULATING CONCRETE FORM WALLS NOT IN CONTACT WITH THE GROUND</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.20.8.4</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Support of Beams and Columns</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="226.3,520.9 238.6,528.0 238.6,323.9 226.3,316.8" fill="#BFB8AA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="414.5,426.5 238.6,528.0 238.6,323.9 414.5,222.4" fill="#A9A193" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="402.2,215.3 414.5,222.4 238.6,323.9 226.3,316.8" fill="#D6D0C4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="226.3,316.8 238.6,323.9 238.6,304.6 226.3,297.5" fill="#EC9EA8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="414.5,222.4 238.6,323.9 238.6,304.6 414.5,203.1" fill="#DE7E8B" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="402.2,196.0 414.5,203.1 238.6,304.6 226.3,297.5" fill="#F6C4CA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="313.8,484.6 322.6,489.7 322.6,285.6 313.8,280.5" fill="#BFB8AA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="348.1,475.0 322.6,489.7 322.6,285.6 348.1,270.9" fill="#A9A193" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="339.3,265.8 348.1,270.9 322.6,285.6 313.8,280.5" fill="#D6D0C4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="313.8,280.5 322.6,285.6 322.6,266.3 313.8,261.2" fill="#EC9EA8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="348.1,270.9 322.6,285.6 322.6,266.3 348.1,251.6" fill="#DE7E8B" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="339.3,246.5 348.1,251.6 322.6,266.3 313.8,261.2" fill="#F6C4CA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="305.0,252.1 405.2,310.0 405.2,279.5 305.0,221.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="423.7,299.3 405.2,310.0 405.2,279.5 423.7,268.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="323.5,211.0 423.7,268.8 405.2,279.5 305.0,221.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<line x1="313.8" y1="484.6" x2="313.8" y2="508.6" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="322.6" y1="489.7" x2="322.6" y2="513.6" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="313.8" y1="504.9" x2="322.6" y2="510.0" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="308.8" y1="509.9" x2="318.8" y2="499.9" stroke="#1A1512" stroke-width="2"/>
+<line x1="317.6" y1="515.0" x2="327.6" y2="505.0" stroke="#1A1512" stroke-width="2"/>
+<text x="312.2" y="527.4" font-size="13" font-weight="500" fill="#1A1512" text-anchor="end" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≥ 100</tspan></text>
+<line x1="348.1" y1="475.0" x2="348.1" y2="498.9" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="322.6" y1="489.7" x2="322.6" y2="513.6" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="348.1" y1="495.3" x2="322.6" y2="510.0" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="343.1" y1="500.3" x2="353.1" y2="490.3" stroke="#1A1512" stroke-width="2"/>
+<line x1="317.6" y1="515.0" x2="327.6" y2="505.0" stroke="#1A1512" stroke-width="2"/>
+<text x="343.3" y="522.6" font-size="13" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≥ 290</tspan></text>
+<line x1="322.6" y1="285.6" x2="296.6" y2="300.6" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="322.6" y1="266.3" x2="296.6" y2="281.3" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="299.7" y1="298.8" x2="299.7" y2="279.5" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="294.7" y1="303.8" x2="304.7" y2="293.8" stroke="#1A1512" stroke-width="2"/>
+<line x1="294.7" y1="284.5" x2="304.7" y2="274.5" stroke="#1A1512" stroke-width="2"/>
+<text x="293.7" y="281.2" font-size="12" font-weight="500" fill="#1A1512" text-anchor="end" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≥ 190 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="9.84"> (7½″)</tspan></text>
+<circle cx="388.1" cy="258.9" r="3.2" fill="#1A1512"/>
+<path d="M388.1 258.9 L640.0 258.9" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="258.9" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="259.4" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="660.0" y="263.9" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Beam on a masonry wall less than</text>
+<text x="660.0" y="280.4" font-size="11.61" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">190 mm thick: on a pilaster, (1)</text>
+<circle cx="330.2" cy="271.5" r="3.2" fill="#1A1512"/>
+<path d="M330.2 271.5 L640.0 315.9" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="315.9" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="316.4" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="660.0" y="320.9" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Not less than 190 mm of solid masonry</text>
+<text x="660.0" y="337.4" font-size="11.61" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">or concrete under the beam, (2)</text>
+<circle cx="335.3" cy="390.9" r="3.2" fill="#1A1512"/>
+<path d="M335.3 390.9 L640.0 390.9" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="390.9" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="391.4" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="660.0" y="395.9" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Unit masonry pilaster not less than</text>
+<text x="660.0" y="412.4" font-size="11.61" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">100 mm by 290 mm, bonded or tied to</text>
+<text x="660.0" y="428.9" font-size="11.61" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">the wall, (3) and (5)</text><rect x="42" y="152" width="954" height="384" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="84" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Unit masonry pilaster</text><polygon points="228.3,916.9 240.6,924.0 240.6,719.9 228.3,712.8" fill="#BFB8AA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="416.4,822.5 240.6,924.0 240.6,719.9 416.4,618.4" fill="#A9A193" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="404.1,611.3 416.4,618.4 240.6,719.9 228.3,712.8" fill="#D6D0C4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="228.3,712.8 240.6,719.9 240.6,700.6 228.3,693.5" fill="#EC9EA8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="416.4,618.4 240.6,719.9 240.6,700.6 416.4,599.1" fill="#DE7E8B" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="404.1,592.0 416.4,599.1 240.6,700.6 228.3,693.5" fill="#F6C4CA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="315.3,880.9 319.7,883.4 319.7,679.3 315.3,676.8" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="346.1,868.2 319.7,883.4 319.7,679.3 346.1,664.1" fill="#ADA79F" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="341.7,661.5 346.1,664.1 319.7,679.3 315.3,676.8" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="315.3,676.8 319.7,679.3 319.7,660.0 315.3,657.5" fill="#EC9EA8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="346.1,664.1 319.7,679.3 319.7,660.0 346.1,644.8" fill="#DE7E8B" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="341.7,642.3 346.1,644.8 319.7,660.0 315.3,657.5" fill="#F6C4CA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="306.5,648.3 402.4,703.7 402.4,673.2 306.5,617.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="421.7,692.5 402.4,703.7 402.4,673.2 421.7,662.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="325.9,606.7 421.7,662.1 402.4,673.2 306.5,617.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<line x1="315.3" y1="880.9" x2="315.3" y2="904.8" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="319.7" y1="883.4" x2="319.7" y2="907.3" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="315.3" y1="901.2" x2="319.7" y2="903.7" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="310.3" y1="906.2" x2="320.3" y2="896.2" stroke="#1A1512" stroke-width="2"/>
+<line x1="314.7" y1="908.7" x2="324.7" y2="898.7" stroke="#1A1512" stroke-width="2"/>
+<text x="311.5" y="922.4" font-size="13" font-weight="500" fill="#1A1512" text-anchor="end" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≥ 50</tspan></text>
+<line x1="346.1" y1="868.2" x2="346.1" y2="892.1" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="319.7" y1="883.4" x2="319.7" y2="907.3" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="346.1" y1="888.5" x2="319.7" y2="903.7" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="341.1" y1="893.5" x2="351.1" y2="883.5" stroke="#1A1512" stroke-width="2"/>
+<line x1="314.7" y1="908.7" x2="324.7" y2="898.7" stroke="#1A1512" stroke-width="2"/>
+<text x="340.9" y="916.1" font-size="13" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≥ 300</tspan></text>
+<line x1="319.7" y1="679.3" x2="293.7" y2="694.3" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="319.7" y1="660.0" x2="293.7" y2="675.1" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="296.9" y1="692.5" x2="296.9" y2="673.2" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="291.9" y1="697.5" x2="301.9" y2="687.5" stroke="#1A1512" stroke-width="2"/>
+<line x1="291.9" y1="678.2" x2="301.9" y2="668.2" stroke="#1A1512" stroke-width="2"/>
+<text x="290.9" y="674.9" font-size="12" font-weight="500" fill="#1A1512" text-anchor="end" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≥ 190 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="9.84"> (7½″)</tspan></text>
+<circle cx="385.7" cy="652.4" r="3.2" fill="#1A1512"/>
+<path d="M385.7 652.4 L640.0 652.4" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="652.4" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="652.9" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="660.0" y="657.4" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Beam on a masonry wall less than</text>
+<text x="660.0" y="673.9" font-size="11.61" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">190 mm thick: on a pilaster, (1)</text>
+<circle cx="327.6" cy="665.1" r="3.2" fill="#1A1512"/>
+<path d="M327.6 665.1 L640.0 709.3" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="709.3" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="709.8" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="660.0" y="714.3" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Not less than 190 mm of solid masonry</text>
+<text x="660.0" y="730.8" font-size="11.61" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">or concrete under the beam, (2)</text>
+<circle cx="332.9" cy="784.4" r="3.2" fill="#1A1512"/>
+<path d="M332.9 784.4 L640.0 784.4" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="784.4" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="784.9" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="660.0" y="789.4" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Concrete pilaster not less than 50 mm</text>
+<text x="660.0" y="805.9" font-size="11.61" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">by 300 mm, bonded or tied to the wall,</text>
+<text x="660.0" y="822.3" font-size="11.61" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(3) and (4)</text><rect x="42" y="548" width="954" height="384" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="568.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="568.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="84" y="573" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Concrete pilaster</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Beams and columns supported on masonry walls</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">are supported on pilasters where the masonry</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">wall or wythe is less than 190 mm (7½″) thick.</text>
+<text x="1092" y="297.2" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.20.8.4.(1)</text>
+<circle cx="1068" cy="333.55" r="13" fill="#B4552D"/>
+<text x="1068" y="334.05" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="339.55" font-size="18" font-weight="600" fill="#1A1512" class="fb">Not less than 190 mm depth of solid masonry or</text>
+<text x="1092" y="362.95" font-size="18" font-weight="600" fill="#1A1512" class="fb">concrete is provided under the beam or column.</text>
+<text x="1092" y="387.35" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.20.8.4.(2)</text>
+<circle cx="1068" cy="423.7" r="13" fill="#B4552D"/>
+<text x="1068" y="424.2" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="429.7" font-size="18" font-weight="600" fill="#1A1512" class="fb">The pilasters are bonded or tied to the</text>
+<text x="1092" y="453.1" font-size="18" font-weight="600" fill="#1A1512" class="fb">masonry walls.</text>
+<text x="1092" y="477.5" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.20.8.4.(3)</text>
+<circle cx="1068" cy="513.85" r="13" fill="#B4552D"/>
+<text x="1068" y="514.35" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="519.85" font-size="18" font-weight="600" fill="#1A1512" class="fb">Concrete pilasters are not less than 50 mm by</text>
+<text x="1092" y="543.25" font-size="18" font-weight="600" fill="#1A1512" class="fb">300 mm (1 15/16″ by 11 13/16″).</text>
+<text x="1092" y="567.65" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.20.8.4.(4)</text>
+<circle cx="1068" cy="604" r="13" fill="#B4552D"/>
+<text x="1068" y="604.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="610" font-size="18" font-weight="600" fill="#1A1512" class="fb">Unit masonry pilasters are not less than 100</text>
+<text x="1092" y="633.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">mm by 290 mm (3 15/16″ by 11 7/16″).</text>
+<text x="1092" y="657.8" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.20.8.4.(5)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: the smaller size as the projection from the wall, the larger as the width. Solid zone tinted pink, beam cut back.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.20.8.4. (page 9-144)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.26.5.2 Materials">
+<title>BCBC 2024 · 9.26.5.2 Materials</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.26 ROOFING</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.26.5.2</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Materials</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="60.0,363.7 60.0,362.6 193.3,439.6 193.3,440.7" fill="#D2B177" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="60.0,362.6 186.7,216.3 320.0,293.3 193.3,439.6" fill="#E7CB92" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="320.0,294.4 193.3,440.7 193.3,439.6 320.0,293.3" fill="#BE9C62" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="80.0,374.2 80.0,374.0 193.3,439.4 193.3,439.6" fill="#4A4C50" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="80.0,374.0 140.9,303.6 254.3,369.1 193.3,439.4" fill="#55575B" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="254.3,369.2 193.3,439.6 193.3,439.4 254.3,369.1" fill="#3F4145" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="125.6,350.2 125.6,350.0 222.3,405.8 222.3,406.0" fill="#5E6064" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="125.6,350.0 186.5,279.7 283.2,335.5 222.3,405.8" fill="#6A6C70" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="283.2,335.6 222.3,406.0 222.3,405.8 283.2,335.5" fill="#525458" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="157.6" y1="313.0" x2="254.3" y2="368.8" stroke="#1E1E1E" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="8 5"/>
+<polygon points="132.5,405.4 132.5,405.1 192.5,439.8 192.5,440.0" fill="#6A6D74" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="132.5,405.1 153.3,381.1 213.3,415.8 192.5,439.8" fill="#7C7F86" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="213.3,416.0 192.5,440.0 192.5,439.8 213.3,415.8" fill="#585B61" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<circle cx="167.6" cy="318.8" r="3.2" fill="#1A1512"/>
+<path d="M167.6 318.8 L340.0 210.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="340.0" cy="210.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="340.0" y="210.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="360.0" y="215.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Lap cemented</text>
+<circle cx="166.7" cy="342.9" r="3.2" fill="#1A1512"/>
+<path d="M166.7 342.9 L340.0 268.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="340.0" cy="268.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="340.0" y="268.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="360.0" y="273.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Two plies of No. 15</text>
+<text x="360.0" y="287.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">felt, lapped 480 mm</text>
+<circle cx="173.3" cy="410.0" r="3.2" fill="#1A1512"/>
+<path d="M173.3 410.0 L340.0 326.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="340.0" cy="326.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="340.0" y="326.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="360.0" y="331.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Starter strip on top</text>
+<text x="60.0" y="488.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">No. 15 asphalt-saturated felt, two plies</text>
+<text x="60.0" y="503.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">lapped 480 mm and cemented, (a)</text><rect x="42" y="152" width="466" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Felt, two plies</text><polygon points="540.0,363.7 540.0,362.6 673.3,439.6 673.3,440.7" fill="#D2B177" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="540.0,362.6 666.7,216.3 800.0,293.3 673.3,439.6" fill="#E7CB92" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="800.0,294.4 673.3,440.7 673.3,439.6 800.0,293.3" fill="#BE9C62" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="560.0,374.2 560.0,374.0 620.0,408.6 620.0,408.8" fill="#6E6A63" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="560.0,374.0 620.9,303.6 680.9,338.3 620.0,408.6" fill="#7E7A72" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="680.9,338.4 620.0,408.8 620.0,408.6 680.9,338.3" fill="#5E5A54" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="613.3,404.8 613.3,404.6 673.3,439.2 673.3,439.4" fill="#6E6A63" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="613.3,404.6 674.3,334.2 734.3,368.9 673.3,439.2" fill="#7E7A72" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="734.3,369.1 673.3,439.4 673.3,439.2 734.3,368.9" fill="#5E5A54" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="627.6,319.0 627.6,318.8 680.9,349.6 680.9,349.8" fill="#6E6A63" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="627.6,318.8 688.5,248.5 741.9,279.3 680.9,349.6" fill="#7E7A72" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="741.9,279.4 680.9,349.8 680.9,349.6 741.9,279.3" fill="#5E5A54" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="674.3,345.8 674.3,345.6 727.6,376.4 727.6,376.6" fill="#6E6A63" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="674.3,345.6 735.2,275.2 788.5,306.0 727.6,376.4" fill="#7E7A72" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="788.5,306.2 727.6,376.6 727.6,376.4 788.5,306.0" fill="#5E5A54" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="612.5,405.4 612.5,405.1 672.5,439.8 672.5,440.0" fill="#6A6D74" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="612.5,405.1 633.3,381.1 693.3,415.8 672.5,439.8" fill="#7C7F86" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="693.3,416.0 672.5,440.0 672.5,439.8 693.3,415.8" fill="#585B61" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<circle cx="650.9" cy="326.6" r="3.2" fill="#1A1512"/>
+<path d="M650.9 326.6 L820.0 210.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="820.0" cy="210.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="820.0" y="210.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="840.0" y="215.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Head lap 100 mm</text>
+<text x="840.0" y="229.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">or more, cemented</text>
+<circle cx="650.0" cy="368.1" r="3.2" fill="#1A1512"/>
+<path d="M650.0 368.1 L820.0 268.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="820.0" cy="268.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="820.0" y="268.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="840.0" y="273.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">End lap 100 mm</text>
+<text x="840.0" y="287.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">or more, cemented</text>
+<circle cx="653.3" cy="410.0" r="3.2" fill="#1A1512"/>
+<path d="M653.3 410.0 L820.0 326.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="820.0" cy="326.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="820.0" y="326.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="840.0" y="331.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Starter strip on top</text>
+<text x="540.0" y="488.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Type M or S roll roofing, head and end laps</text>
+<text x="540.0" y="503.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">not less than 100 mm, cemented, (b)</text><rect x="522" y="152" width="466" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="562" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Roll roofing</text><polygon points="60.0,752.7 60.0,751.6 193.3,828.6 193.3,829.7" fill="#D2B177" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="60.0,751.6 186.7,605.3 320.0,682.3 193.3,828.6" fill="#E7CB92" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="320.0,683.4 193.3,829.7 193.3,828.6 320.0,682.3" fill="#BE9C62" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="80.0,763.2 80.0,763.0 193.3,828.4 193.3,828.6" fill="#60666E" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="80.0,763.0 180.0,647.5 293.3,712.9 193.3,828.4" fill="#6C727A" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="293.3,713.1 193.3,828.6 193.3,828.4 293.3,712.9" fill="#545A62" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="132.5,794.7 132.5,794.4 192.5,829.1 192.5,829.3" fill="#6A6D74" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="132.5,794.4 153.3,770.4 213.3,805.1 192.5,829.1" fill="#7C7F86" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="213.3,805.3 192.5,829.3 192.5,829.1 213.3,805.1" fill="#585B61" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<circle cx="173.3" cy="724.5" r="3.2" fill="#1A1512"/>
+<path d="M173.3 724.5 L340.0 599.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="340.0" cy="599.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="340.0" y="599.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="360.0" y="604.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Coated base sheet</text>
+<circle cx="173.3" cy="799.3" r="3.2" fill="#1A1512"/>
+<path d="M173.3 799.3 L340.0 657.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="340.0" cy="657.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="340.0" y="657.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="360.0" y="662.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Starter strip on top</text>
+<text x="60.0" y="877.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Glass fibre or polyester fibre coated base</text>
+<text x="60.0" y="892.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">sheets, (c)</text><rect x="42" y="541" width="466" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="561.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="561.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="82" y="566" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Coated base sheet</text><polygon points="540.0,752.7 540.0,751.6 673.3,828.6 673.3,829.7" fill="#D2B177" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="540.0,751.6 666.7,605.3 800.0,682.3 673.3,828.6" fill="#E7CB92" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="800.0,683.4 673.3,829.7 673.3,828.6 800.0,682.3" fill="#BE9C62" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="560.0,763.2 560.0,762.9 673.3,828.4 673.3,828.6" fill="#45494F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="560.0,762.9 660.0,647.5 773.3,712.9 673.3,828.4" fill="#55595F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="773.3,713.1 673.3,828.6 673.3,828.4 773.3,712.9" fill="#383B40" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="640.0,670.6 640.0,670.5 673.3,689.8 673.3,689.8" fill="#E4E8EC" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="640.0,670.5 660.0,647.4 693.3,666.7 673.3,689.8" fill="#F4F6F8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="693.3,666.7 673.3,689.8 673.3,689.8 693.3,666.7" fill="#D3D9DE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="693.3,666.7 673.3,689.8 690.7,682.1 710.7,659.0" fill="#F4F6F8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="612.5,794.7 612.5,794.4 672.5,829.0 672.5,829.3" fill="#6A6D74" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="612.5,794.4 633.3,770.4 693.3,805.0 672.5,829.0" fill="#7C7F86" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="693.3,805.3 672.5,829.3 672.5,829.0 693.3,805.0" fill="#585B61" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<circle cx="675.3" cy="664.4" r="3.2" fill="#1A1512"/>
+<path d="M675.3 664.4 L820.0 599.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="820.0" cy="599.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="820.0" y="599.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="840.0" y="604.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Release film</text>
+<circle cx="653.3" cy="724.4" r="3.2" fill="#1A1512"/>
+<path d="M653.3 724.4 L820.0 657.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="820.0" cy="657.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="820.0" y="657.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="840.0" y="662.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Modified bituminous</text>
+<text x="840.0" y="676.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">membrane</text>
+<circle cx="653.3" cy="799.3" r="3.2" fill="#1A1512"/>
+<path d="M653.3 799.3 L820.0 715.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="820.0" cy="715.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="820.0" y="715.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="840.0" y="720.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Starter strip on top</text>
+<text x="540.0" y="877.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Self-sealing composite membranes of modified</text>
+<text x="540.0" y="892.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">bituminous coated material, (d)</text><rect x="522" y="541" width="466" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="561.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="561.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">D</text>
+<text x="562" y="566" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Self-sealing membrane</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Eave protection is laid beneath the starter</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">strip and consists of</text>
+<text x="1092" y="272.8" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) No. 15 asphalt-saturated felt laid in two</text>
+<text x="1092" y="295.92" font-size="17" font-weight="400" fill="#5C554E" class="fb">plies lapped 480 mm (18⅞″) and cemented together</text>
+<text x="1092" y="319.04" font-size="17" font-weight="400" fill="#5C554E" class="fb">with lap cement, (b) Type M or S roll roofing</text>
+<text x="1092" y="342.16" font-size="17" font-weight="400" fill="#5C554E" class="fb">laid with not less than 100 mm (3 15/16″) head</text>
+<text x="1092" y="365.28" font-size="17" font-weight="400" fill="#5C554E" class="fb">and end laps cemented together with lap cement,</text>
+<text x="1092" y="388.4" font-size="17" font-weight="400" fill="#5C554E" class="fb">(c) glass fibre or polyester fibre coated base</text>
+<text x="1092" y="411.52" font-size="17" font-weight="400" fill="#5C554E" class="fb">sheets, or (d) self-sealing composite membranes</text>
+<text x="1092" y="434.64" font-size="17" font-weight="400" fill="#5C554E" class="fb">consisting of modified bituminous coated</text>
+<text x="1092" y="457.76" font-size="17" font-weight="400" fill="#5C554E" class="fb">material.</text>
+<text x="1092" y="481.88" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.26.5.2.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: each option on a roof deck at the eave, cut back from the left, the starter strip on top at the right. Sheet widths and film are illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.26.5.2. (page 9-245)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

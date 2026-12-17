@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Cylinder contents and the acetylene draw limit</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="26" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Oxygen contents and acetylene draw limit</text>
+<line x1="70" y1="300" x2="310" y2="300" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="70" y1="300" x2="70" y2="100" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="70" y1="300" x2="310" y2="100" stroke="#16338C" stroke-width="3"/>
+<line x1="190.0" y1="300" x2="190.0" y2="200.0" stroke="#C25A2C" stroke-width="1"/>
+<line x1="70" y1="200.0" x2="190.0" y2="200.0" stroke="#C25A2C" stroke-width="1"/>
+<circle cx="190.0" cy="200.0" r="5" fill="#C25A2C" stroke="#C25A2C" stroke-width="2"/>
+<text x="190.0" y="318" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#C25A2C">1100</text>
+<text x="310" y="318" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">2200 psi</text>
+<text x="64" y="204.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="bold" fill="#C25A2C">122</text>
+<text x="64" y="104" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1A1512">244 ft³</text>
+<text x="190.0" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Oxygen: contents follow the gauge</text>
+<text x="190.0" y="340" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#16338C">244 x 1100 ÷ 2200 = 122 ft³ (read at 70 °F)</text>
+<line x1="380" y1="60" x2="380" y2="370" stroke="#625D58" stroke-width="1"/>
+<text x="545" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Acetylene: 1/7 of contents per hour</text>
+<rect x="428" y="130" width="44" height="130" rx="12" fill="#F8EDE6" stroke="#1A1512" stroke-width="2"/>
+<rect x="442" y="116" width="16" height="16" rx="3" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<text x="450" y="280" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">1 cylinder</text>
+<text x="450" y="300" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">limit 42.9 ft³/h</text>
+<text x="450" y="318" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#C25A2C">tip wants 60: too much</text>
+<rect x="568" y="130" width="44" height="130" rx="12" fill="#FFF8E6" stroke="#1A1512" stroke-width="2"/>
+<rect x="582" y="116" width="16" height="16" rx="3" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<text x="590" y="280" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512"></text>
+<rect x="628" y="130" width="44" height="130" rx="12" fill="#FFF8E6" stroke="#1A1512" stroke-width="2"/>
+<rect x="642" y="116" width="16" height="16" rx="3" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<text x="650" y="280" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512"></text>
+<line x1="590" y1="116" x2="650" y2="116" stroke="#1A1512" stroke-width="3"/>
+<text x="620" y="280" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">2 cylinders on a manifold</text>
+<text x="620" y="300" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">30 ft³/h each</text>
+<text x="620" y="318" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#16338C">inside the limit</text>
+<text x="545" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#16338C">300 ÷ 7 = 42.9 ft³/h per cylinder</text>
+<text x="360" y="394" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">After the Millwright Level 2 Oxyacetylene module. Acetylene cylinder and tip sizes illustrative.</text>
+</svg>

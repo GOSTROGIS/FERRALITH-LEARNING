@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Square key, Woodruff key and gib head key</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="26" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Keys</text>
+<circle cx="140" cy="190" r="100" fill="#CFC8C1" stroke="#1A1512" stroke-width="1.5"/>
+<circle cx="140" cy="190" r="60" fill="#9FB4C8" stroke="#1A1512" stroke-width="1.5"/>
+<rect x="125" y="115" width="30" height="30" rx="0" fill="#C25A2C" stroke="#1A1512" stroke-width="2"/>
+<text x="140" y="195" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">shaft</text>
+<text x="140" y="270" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">hub</text>
+<line x1="155" y1="122" x2="200" y2="72" stroke="#625D58" stroke-width="1"/>
+<text x="202" y="70" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">keyway in the hub</text>
+<line x1="125" y1="140" x2="100" y2="74" stroke="#625D58" stroke-width="1"/>
+<text x="110" y="68" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1A1512">keyseat (shaft)</text>
+<text x="140" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">square key, width about 1/4</text>
+<text x="140" y="346" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">of the shaft diameter</text>
+<rect x="260" y="170" width="220" height="60" rx="2" fill="#9FB4C8" stroke="#1A1512" stroke-width="2"/>
+<path d="M 320 156 L 420 156 A 50 50 0 0 1 320 156 Z" stroke="#1A1512" stroke-width="2" fill="#C25A2C"/>
+<text x="370" y="260" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">No. 1022 Woodruff key</text>
+<text x="370" y="278" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">10 x 1/32 = 5/16 in wide</text>
+<text x="370" y="296" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">22 x 1/8 = 2 3/4 in diameter</text>
+<rect x="560" y="170" width="130" height="60" rx="2" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<polygon points="530,164 690,168 690,180 530,180" fill="#C25A2C" stroke="#1A1512" stroke-width="2"/>
+<rect x="520" y="130" width="22" height="50" rx="2" fill="#C25A2C" stroke="#1A1512" stroke-width="2"/>
+<line x1="542" y1="188" x2="560" y2="188" stroke="#16338C" stroke-width="1.5"/>
+<text x="551" y="200" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#16338C">gap</text>
+<text x="620" y="260" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">gib head key</text>
+<text x="620" y="278" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">taper 1/8 in in 12 in</text>
+<text x="620" y="296" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#C25A2C">never in a cast iron hub</text>
+<text x="360" y="392" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">After the Millwright Level 1 Non-threaded Fasteners and Locking Devices module. Not to scale.</text>
+</svg>

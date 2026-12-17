@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360"><title>Inside a Bourdon tube pressure gauge</title><rect width="720" height="360" fill="#FFFFFF"/>
+<text x="360" y="32" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">The Bourdon tube gauge</text>
+<circle cx="230" cy="200" r="140" fill="#FFFFFF" stroke="#1A1512" stroke-width="3"/>
+<path d="M 230 330 L 230 300 C 120 290 110 140 220 120 C 300 110 330 180 300 230" stroke="#C47A3C" stroke-width="10" fill="none"/>
+<circle cx="230" cy="200" r="8" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<line x1="300" y1="230" x2="245" y2="205" stroke="#625D58" stroke-width="3"/>
+<line x1="230" y1="200" x2="300" y2="110" stroke="#C25A2C" stroke-width="3"/>
+<line x1="140" y1="180" x2="420" y2="116" stroke="#625D58" stroke-width="1.2"/>
+<circle cx="140" cy="180" r="2.5" fill="#625D58" stroke="#625D58" stroke-width="1"/>
+<text x="424" y="120" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">curved, flattened tube</text>
+<line x1="300" y1="230" x2="420" y2="186" stroke="#625D58" stroke-width="1.2"/>
+<circle cx="300" cy="230" r="2.5" fill="#625D58" stroke="#625D58" stroke-width="1"/>
+<text x="424" y="190" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">free end moves as pressure rises</text>
+<line x1="270" y1="216" x2="420" y2="246" stroke="#625D58" stroke-width="1.2"/>
+<circle cx="270" cy="216" r="2.5" fill="#625D58" stroke="#625D58" stroke-width="1"/>
+<text x="424" y="250" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">linkage and gear turn the pointer</text>
+<line x1="230" y1="320" x2="420" y2="306" stroke="#625D58" stroke-width="1.2"/>
+<circle cx="230" cy="320" r="2.5" fill="#625D58" stroke="#625D58" stroke-width="1"/>
+<text x="424" y="310" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">pressure enters at the fixed end</text>
+<text x="420" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Pressure tries to straighten the tube.</text>
+</svg>

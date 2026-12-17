@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.32.4.2 Carbon Monoxide Alarms">
+<title>BCBC 2024 · 9.32.4.2 Carbon Monoxide Alarms</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.32 VENTILATION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.32.4.2</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Carbon Monoxide Alarms</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="466" height="228" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Alarms near bedrooms, (4), computed</text>
+<rect x="60.0" y="192.0" width="230.0" height="161.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="0"/>
+<rect x="60.0" y="261.0" width="230.0" height="23.0" fill="#F4F1EC" stroke="#1A1512" stroke-width="0"/>
+<rect x="60" y="192" width="230" height="161" fill="none" stroke="#1A1512" stroke-width="3"/>
+<line x1="60" y1="261" x2="290" y2="261" stroke="#1A1512" stroke-width="2"/>
+<line x1="60" y1="284" x2="290" y2="284" stroke="#1A1512" stroke-width="2"/>
+<line x1="140.5" y1="192" x2="140.5" y2="261" stroke="#1A1512" stroke-width="2"/>
+<line x1="221" y1="192" x2="221" y2="261" stroke="#1A1512" stroke-width="2"/>
+<line x1="140.5" y1="284" x2="140.5" y2="353" stroke="#1A1512" stroke-width="2"/>
+<rect x="108.3" y="258" width="18.4" height="6" fill="#F4F1EC"/>
+<rect x="142.8" y="258" width="18.4" height="6" fill="#F4F1EC"/>
+<rect x="267" y="258" width="18.4" height="6" fill="#F4F1EC"/>
+<rect x="73.8" y="281" width="18.4" height="6" fill="#F4F1EC"/>
+<text x="100.25" y="226.5" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Bedroom 1</text>
+<text x="180.75" y="226.5" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Bedroom 2</text>
+<text x="255.5" y="226.5" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Bedroom 4</text>
+<text x="100.25" y="320.8" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Bedroom 3</text>
+<text x="198" y="320.8" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Living area</text>
+<rect x="257.8" y="327.7" width="32.2" height="25.3" fill="#E9E6E0" stroke="#1A1512" stroke-width="1.2"/>
+<text x="273.9" y="343.34" font-size="8" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">Furnace</text>
+<polyline points="129.0,272.5 117.5,272.5 117.5,261.0" fill="none" stroke="#5C554E" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="117.5" y="254.1" font-size="10" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">1.0 m</text>
+<polyline points="129.0,272.5 152.0,272.5 152.0,261.0" fill="none" stroke="#5C554E" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="152" y="254.1" font-size="10" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">1.5 m</text>
+<polyline points="129.0,272.5 276.2,272.5 276.2,261.0" fill="none" stroke="#B4552D" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="276.2" y="254.1" font-size="10" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">6.9 m</text>
+<polyline points="129.0,272.5 83.0,272.5 83.0,284.0" fill="none" stroke="#5C554E" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="83" y="297.8" font-size="10" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">2.5 m</text>
+<circle cx="129.0" cy="272.5" r="9" fill="#FFFFFF" stroke="#B4552D" stroke-width="1.8"/>
+<text x="129" y="275.5" font-size="7.5" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">CO</text>
+<circle cx="255.5" cy="244.9" r="9" fill="#FFFFFF" stroke="#B4552D" stroke-width="1.8" stroke-dasharray="3 2"/>
+<text x="255.5" y="247.9" font-size="7.5" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">CO</text>
+<circle cx="328.0" cy="202.0" r="9" fill="#FFFFFF" stroke="#B4552D" stroke-width="1.8"/>
+<text x="328" y="205" font-size="7.5" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">CO</text>
+<text x="342" y="206" font-size="10.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">CO alarm, ceiling</text>
+<text x="320" y="230" font-size="10.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Bedrooms 1 to 3: each door is</text>
+<text x="320" y="243.65" font-size="10.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">within 5 m (16′-4⅞″) of the</text>
+<text x="320" y="257.3" font-size="10.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">alarm, following the corridor</text>
+<text x="320" y="270.95" font-size="10.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">(b).</text>
+<text x="320" y="290.6" font-size="10.5" font-weight="700" fill="#B4552D" text-anchor="start" class="fb">Bedroom 4: 6.9 m (22′-7⅝″) is</text>
+<text x="320" y="304.25" font-size="10.5" font-weight="700" fill="#B4552D" text-anchor="start" class="fb">over 5 m. Add an alarm inside it</text>
+<text x="320" y="317.9" font-size="10.5" font-weight="700" fill="#B4552D" text-anchor="start" class="fb">(a), or within 5 m of its door</text>
+<text x="320" y="331.55" font-size="10.5" font-weight="700" fill="#B4552D" text-anchor="start" class="fb">(b). Dashed: one option.</text>
+<text x="56" y="368" font-size="10.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Computed, example rooms. Paths follow the corridor centre line (interpretation)</text>
+<rect x="522" y="152" width="466" height="228" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="562" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Storage garage, (6)</text>
+<polygon points="534.0,276.0 664.0,244.0 664.0,276.0" fill="#F6F2EA" stroke="#1A1512" stroke-width="1.4"/>
+<rect x="544.0" y="276.0" width="120.0" height="66.0" fill="#F1EEE8" stroke="#1A1512" stroke-width="1.6"/>
+<text x="552" y="292" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Storage garage</text>
+<rect x="566" y="316" width="72" height="20" rx="6" fill="#C9CED3" stroke="#1A1512" stroke-width="1.2"/>
+<polygon points="580.0,316.0 588.0,304.0 616.0,304.0 626.0,316.0" fill="#DCE1E5" stroke="#1A1512" stroke-width="1.2"/>
+<circle cx="582" cy="336" r="6" fill="#3A3F44"/>
+<circle cx="622" cy="336" r="6" fill="#3A3F44"/>
+<rect x="664.0" y="284.0" width="150.0" height="58.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.6"/>
+<rect x="664.0" y="226.0" width="150.0" height="58.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.6"/>
+<polygon points="656.0,226.0 739.0,202.0 824.0,226.0" fill="#EFEBE4" stroke="#1A1512" stroke-width="1.4"/>
+<line x1="744" y1="342" x2="744" y2="284" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="734" y1="284" x2="734" y2="226" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="524" y1="342" x2="834" y2="342" stroke="#1A1512" stroke-width="2"/>
+<text x="750" y="334" font-size="10" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Bedroom</text>
+<text x="740" y="276" font-size="10" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Bedroom</text>
+<text x="670" y="334" font-size="10" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Suite</text>
+<circle cx="780.0" cy="299.0" r="9" fill="#FFFFFF" stroke="#B4552D" stroke-width="1.8"/>
+<text x="780" y="302" font-size="7.5" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">CO</text>
+<circle cx="774.0" cy="241.0" r="9" fill="#FFFFFF" stroke="#B4552D" stroke-width="1.8"/>
+<text x="774" y="244" font-size="7.5" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">CO</text>
+<line x1="634" y1="266" x2="826" y2="234.6" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="634.0" cy="266.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="830" y="200" font-size="11" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Or adjacent to an attic</text>
+<text x="830" y="214.3" font-size="10.12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">or crawl space the garage</text>
+<text x="830" y="228.6" font-size="10.12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">is also adjacent to</text>
+<line x1="664" y1="308" x2="826" y2="284.6" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="664.0" cy="308.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="830" y="250" font-size="11" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">The suite shares a wall</text>
+<text x="830" y="264.3" font-size="10.12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">or floor/ceiling assembly</text>
+<text x="830" y="278.6" font-size="10.12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">with the garage</text>
+<line x1="780" y1="308" x2="826" y2="334.6" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="780.0" cy="308.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="830" y="300" font-size="11" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Alarm inside each bedroom</text>
+<text x="830" y="314.3" font-size="10.12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">(a), or outside within 5 m</text>
+<text x="830" y="328.6" font-size="10.12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">(16′-4⅞″) of each door (b)</text>
+<text x="536" y="368" font-size="10.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Schematic, example layout. The garage attic shows the second case</text>
+<rect x="42" y="392" width="306" height="148" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="412.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="412.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="82" y="417" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Service room outside suites, (5)</text>
+<rect x="56.0" y="476.0" width="72.0" height="36.0" fill="#F4F1EC" stroke="#1A1512" stroke-width="1.6"/>
+<rect x="128.0" y="476.0" width="72.0" height="36.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.6"/>
+<rect x="56.0" y="440.0" width="72.0" height="36.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.6"/>
+<rect x="128.0" y="440.0" width="72.0" height="36.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="44" y1="512" x2="212" y2="512" stroke="#1A1512" stroke-width="2"/>
+<text x="59" y="508" font-size="8.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Service room</text>
+<text x="132" y="508" font-size="8.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Storage</text>
+<text x="59" y="472" font-size="8.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Suite 1</text>
+<text x="132" y="472" font-size="8.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Suite 2</text>
+<rect x="102.0" y="478.0" width="18.0" height="22.0" fill="#D9D6D0" stroke="#1A1512" stroke-width="1.2"/>
+<circle cx="111.0" cy="491.6" r="9.0" fill="#FFFFFF" stroke="#5C554E" stroke-width="1.6"/>
+<path d="M111.0 491.6 Q106.4 485.0 111.0 484.4" fill="none" stroke="#5C554E" stroke-width="1.6"/>
+<path d="M111.0 491.6 Q107.5 498.9 104.8 495.2" fill="none" stroke="#5C554E" stroke-width="1.6"/>
+<path d="M111.0 491.6 Q119.1 491.0 117.2 495.2" fill="none" stroke="#5C554E" stroke-width="1.6"/>
+<circle cx="72.0" cy="488.0" r="9" fill="#FFFFFF" stroke="#B4552D" stroke-width="1.8"/>
+<text x="72" y="491" font-size="7.5" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">CO</text>
+<circle cx="92.0" cy="452.0" r="9" fill="#FFFFFF" stroke="#B4552D" stroke-width="1.8"/>
+<text x="92" y="455" font-size="7.5" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">CO</text>
+<text x="214" y="440" font-size="10" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Suite 1 shares the</text>
+<text x="214" y="452.5" font-size="10" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">floor/ceiling: (5)(a).</text>
+<text x="214" y="469" font-size="10" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Service room: (5)(b).</text>
+<text x="214" y="485.5" font-size="10" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Suite 2 shares no wall</text>
+<text x="214" y="498" font-size="10" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">or floor/ceiling with</text>
+<text x="214" y="510.5" font-size="10" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">it.</text>
+<text x="56" y="528" font-size="10.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Section, schematic. Layout is an example</text>
+<rect x="362" y="392" width="306" height="148" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="382.0" cy="412.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="382.0" y="412.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">D</text>
+<text x="402" y="417" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Solid-fuel-burning appliance, (3)</text>
+<rect x="374.0" y="436.0" width="290.0" height="8.0" fill="#F1EFEB" stroke="#1A1512" stroke-width="1"/>
+<line x1="374" y1="514" x2="664" y2="514" stroke="#1A1512" stroke-width="2"/>
+<rect x="390.0" y="474.0" width="56.0" height="32.0" fill="#3A3F44" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="396" y1="506" x2="396" y2="514" stroke="#1A1512" stroke-width="2"/>
+<line x1="440" y1="506" x2="440" y2="514" stroke="#1A1512" stroke-width="2"/>
+<rect x="412.0" y="444.0" width="12.0" height="30.0" fill="#5E656C" stroke="#1A1512" stroke-width="1"/>
+<circle cx="510.0" cy="454.0" r="9" fill="#FFFFFF" stroke="#B4552D" stroke-width="1.8"/>
+<text x="510" y="457" font-size="7.5" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">CO</text>
+<line x1="503" y1="438" x2="503" y2="446" stroke="#1A1512" stroke-width="1.4"/>
+<line x1="517" y1="438" x2="517" y2="446" stroke="#1A1512" stroke-width="1.4"/>
+<line x1="460" y1="464" x2="501" y2="456" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="501.0" cy="456.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="460" y="476" font-size="10" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Mechanically fixed: on or near</text>
+<text x="460" y="489" font-size="9.2" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">the ceiling (3)(b), or as the</text>
+<text x="460" y="502" font-size="9.2" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">manufacturer recommends (3)(a)</text>
+<text x="376" y="528" font-size="10.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Section, schematic. Wood stove is an example</text>
+<rect x="682" y="392" width="306" height="148" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="702.0" cy="412.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="702.0" y="412.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">E</text>
+<text x="722" y="417" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Wiring and interconnection, (2), (7)</text>
+<rect x="696.0" y="434.0" width="160.0" height="82.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="696" y1="476" x2="856" y2="476" stroke="#1A1512" stroke-width="1.4"/>
+<line x1="776" y1="434" x2="776" y2="476" stroke="#1A1512" stroke-width="1.4"/>
+<text x="701" y="448" font-size="9.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Unit A</text>
+<text x="781" y="448" font-size="9.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Unit B</text>
+<text x="701" y="510" font-size="9.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Common space</text>
+<polyline points="732.0,458.0 812.0,458.0 792.0,496.0 732.0,458.0" fill="none" stroke="#B4552D" stroke-width="1.4" stroke-dasharray="4 3"/>
+<circle cx="732.0" cy="458.0" r="9" fill="#FFFFFF" stroke="#B4552D" stroke-width="1.8"/>
+<text x="732" y="461" font-size="7.5" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">CO</text>
+<path d="M740.4 449.6 A12 12 0 0 1 740.4 466.4" fill="none" stroke="#B4552D" stroke-width="1"/>
+<path d="M743.2 446.8 A16 16 0 0 1 743.2 469.2" fill="none" stroke="#B4552D" stroke-width="1"/>
+<circle cx="812.0" cy="458.0" r="9" fill="#FFFFFF" stroke="#B4552D" stroke-width="1.8"/>
+<text x="812" y="461" font-size="7.5" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">CO</text>
+<path d="M820.4 449.6 A12 12 0 0 1 820.4 466.4" fill="none" stroke="#B4552D" stroke-width="1"/>
+<path d="M823.2 446.8 A16 16 0 0 1 823.2 469.2" fill="none" stroke="#B4552D" stroke-width="1"/>
+<circle cx="792.0" cy="496.0" r="9" fill="#FFFFFF" stroke="#B4552D" stroke-width="1.8"/>
+<text x="792" y="499" font-size="7.5" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">CO</text>
+<path d="M800.4 487.6 A12 12 0 0 1 800.4 504.4" fill="none" stroke="#B4552D" stroke-width="1"/>
+<path d="M803.2 484.8 A16 16 0 0 1 803.2 507.2" fill="none" stroke="#B4552D" stroke-width="1"/>
+<rect x="866.0" y="480.0" width="20.0" height="28.0" fill="#D9D6D0" stroke="#1A1512" stroke-width="1.2"/>
+<text x="876" y="519" font-size="9" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Panel</text>
+<line x1="866" y1="496" x2="801" y2="496" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="838" y1="489" x2="850" y2="503" stroke="#B4552D" stroke-width="2.2"/>
+<line x1="838" y1="503" x2="850" y2="489" stroke="#B4552D" stroke-width="2.2"/>
+<text x="894" y="440" font-size="10" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">(7) Any one alarm</text>
+<text x="894" y="452.5" font-size="10" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">sounds all of</text>
+<text x="894" y="465" font-size="10" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">them.</text>
+<text x="894" y="482" font-size="10" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">(2)(c) No</text>
+<text x="894" y="494.5" font-size="10" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">disconnect switch</text>
+<text x="894" y="507" font-size="10" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">on the circuit.</text>
+<text x="696" y="528" font-size="10.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Schematic. Dashed: interconnection</text>
+<rect x="42" y="550" width="474" height="378" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="572" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">CLAUSES OF (1) TO (6), REFERRED TO IN THE PANEL</text>
+<text x="64" y="602" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(1): (a) is served by or contains a fuel-burning appliance, or (b) contains a storage</text>
+<text x="64" y="615.775" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">garage.</text>
+<text x="64" y="641.55" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(2): (a) conform to CSA 6.19, "Residential carbon monoxide alarming devices" (b) are</text>
+<text x="64" y="655.325" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">equipped with an integral alarm that satisfies the audibility requirements of CSA</text>
+<text x="64" y="669.1" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">6.19, "Residential carbon monoxide alarming devices" (c) have no disconnect switch</text>
+<text x="64" y="682.875" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">between the overcurrent device and the CO alarm, where the CO alarm is powered by the</text>
+<text x="64" y="696.65" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">dwelling unit's electrical system, and (d) are installed as recommended by the</text>
+<text x="64" y="710.425" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">manufacturer.</text>
+<text x="64" y="736.2" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(3): (a) installed as recommended by the manufacturer where these instructions</text>
+<text x="64" y="749.975" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">specifically mention solid-fuel-burning appliances, or (b) in the absence of specific</text>
+<text x="64" y="763.75" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">instructions related to solid-fuel-burning appliances, on or near the ceiling.</text>
+<text x="64" y="789.525" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(4): (a) inside each bedroom, or (b) outside each bedroom, within 5 m (16′-4⅞″) of</text>
+<text x="64" y="803.3" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">each bedroom door, measured following corridors and doorways.</text>
+<text x="64" y="829.075" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(5): (a) either inside each bedroom, or if outside, within 5 m (16′-4⅞″) of each</text>
+<text x="64" y="842.85" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">bedroom door, measured following corridors and doorways, in every suite of</text>
+<text x="64" y="856.625" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">residential occupancy that shares a wall or floor/ceiling assembly with the service</text>
+<text x="64" y="870.4" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">room, and (b) in the service room.</text>
+<text x="64" y="896.175" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(6): (a) inside each bedroom, or (b) outside each bedroom, within 5 m (16′-4⅞″) of</text>
+<text x="64" y="909.95" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">each bedroom door, measured following corridors and doorways.</text>
+<rect x="524" y="550" width="474" height="378" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="538" y="572" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">SENTENCES (8) TO (10), REFERRED TO IN THE PANEL</text>
+<text x="546" y="602" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(8) CO alarms installed in a business and personal services occupancy, or a</text>
+<text x="546" y="615.775" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">mercantile occupancy as required by this Article conform to (a) CAN/CSA-6.19,</text>
+<text x="546" y="629.55" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">“Residential carbon monoxide alarming devices,” notwithstanding the scope of that</text>
+<text x="546" y="643.325" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">standard, (b) UL 2034, “Standard for Single and Multiple Station Carbon Monoxide</text>
+<text x="546" y="657.1" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Alarms,” notwithstanding the scope of that standard, or (c) good engineering</text>
+<text x="546" y="670.875" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">practice. (See Note A-6.9.3.1.(6).)</text>
+<text x="546" y="696.65" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(9) Where a fuel-burning appliance serves a business and personal services occupancy,</text>
+<text x="546" y="710.425" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">or mercantile occupancy, a CO alarm is, (a) where the fuel-burning appliance is part</text>
+<text x="546" y="724.2" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">of a system that could circulate or distribute CO to a suite of business and personal</text>
+<text x="546" y="737.975" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">services occupancy or mercantile occupancy, installed on each storey of each suite</text>
+<text x="546" y="751.75" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">that may be exposed, and (b) installed in the room or space in which the fuel-burning</text>
+<text x="546" y="765.525" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">appliance is located. (See Note A-6.9.3.1.(7).)</text>
+<text x="546" y="791.3" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(10) For each suite of business and personal services occupancy or mercantile</text>
+<text x="546" y="805.075" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">occupancy that shares a wall or floor/ceiling assembly with either a storage garage,</text>
+<text x="546" y="818.85" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">or a service room containing a fuel-burning appliance, or that is adjacent to an</text>
+<text x="546" y="832.625" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">attic or crawl space to which either a storage garage, or a service room containing a</text>
+<text x="546" y="846.4" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">fuel-burning appliance is also adjacent, a CO alarm is installed (a) on each storey</text>
+<text x="546" y="860.175" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">of the adjacent suite, and (b) in each service room containing a fuel-burning</text>
+<text x="546" y="873.95" font-size="9.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">appliance. (See Note A-6.9.3.1.(8).)</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">This Article applies to every building that contains a residential</text>
+<text x="1092" y="240.95" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">occupancy , a business and personal services occupancy, or a mercantile</text>
+<text x="1092" y="255.9" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">occupancy and that</text>
+<text x="1092" y="270.85" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(a) and (b): see the box below the drawings.</text>
+<text x="1092" y="286.13" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.4.2.(1)</text>
+<circle cx="1068" cy="305.905" r="13" fill="#B4552D"/>
+<text x="1068" y="306.405" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="311.905" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Carbon monoxide (CO) alarms installed in a residential occupancy required</text>
+<text x="1092" y="326.855" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">by this Article</text>
+<text x="1092" y="341.805" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(a) to (d): see the box below the drawings.</text>
+<text x="1092" y="357.085" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.4.2.(2)</text>
+<circle cx="1068" cy="376.86" r="13" fill="#B4552D"/>
+<text x="1068" y="377.36" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="382.86" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Where a room in a residential occupancy contains a solid-fuel-burning</text>
+<text x="1092" y="397.81" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">appliance, a CO alarm conforming to CSA 6.19, "Residential carbon</text>
+<text x="1092" y="412.76" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">monoxide alarming devices" is mechanically fixed</text>
+<text x="1092" y="427.71" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(a) and (b): see the box below the drawings.</text>
+<text x="1092" y="442.99" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.4.2.(3)</text>
+<circle cx="1068" cy="462.765" r="13" fill="#B4552D"/>
+<text x="1068" y="463.265" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="468.765" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Where a fuel-burning appliance is installed in a suite of residential</text>
+<text x="1092" y="483.715" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">occupancy, a CO alarm is installed</text>
+<text x="1092" y="498.665" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(a) and (b): see the box below the drawings.</text>
+<text x="1092" y="513.945" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.4.2.(4)</text>
+<circle cx="1068" cy="533.72" r="13" fill="#B4552D"/>
+<text x="1068" y="534.22" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="539.72" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Where a fuel-burning appliance serves a residential occupancy and is</text>
+<text x="1092" y="554.67" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">installed in a service room that is not in a suite of residential</text>
+<text x="1092" y="569.62" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">occupancy, a CO alarm is installed</text>
+<text x="1092" y="584.57" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(a) and (b): see the box below the drawings.</text>
+<text x="1092" y="599.85" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.4.2.(5)</text>
+<circle cx="1068" cy="619.625" r="13" fill="#B4552D"/>
+<text x="1068" y="620.125" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">6</text>
+<text x="1092" y="625.625" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">For each suite of residential occupancy that shares a wall or</text>
+<text x="1092" y="640.575" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">floor/ceiling assembly with a storage garage or that is adjacent to an</text>
+<text x="1092" y="655.525" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">attic or crawl space to which the storage garage is also adjacent, a CO</text>
+<text x="1092" y="670.475" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">alarm is installed</text>
+<text x="1092" y="685.425" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(a) and (b): see the box below the drawings.</text>
+<text x="1092" y="700.705" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.4.2.(6)</text>
+<circle cx="1068" cy="720.48" r="13" fill="#B4552D"/>
+<text x="1068" y="720.98" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">7</text>
+<text x="1092" y="726.48" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Where CO alarms are installed in a house with a secondary suite including</text>
+<text x="1092" y="741.43" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">their common spaces, the CO alarms are interconnected so that the</text>
+<text x="1092" y="756.38" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">activation of any one CO alarm causes all CO alarms within the house with</text>
+<text x="1092" y="771.33" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">a secondary suite including their common spaces to sound.</text>
+<text x="1092" y="787.28" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.4.2.(7)</text>
+<circle cx="1068" cy="807.055" r="13" fill="#B4552D"/>
+<text x="1068" y="807.555" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">8</text>
+<text x="1092" y="813.055" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Sentence (8): see the box below the drawings.</text>
+<text x="1092" y="829.005" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.4.2.(8)</text>
+<circle cx="1068" cy="848.78" r="13" fill="#B4552D"/>
+<text x="1068" y="849.28" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">9</text>
+<text x="1092" y="854.78" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Sentence (9): see the box below the drawings.</text>
+<text x="1092" y="870.73" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.4.2.(9)</text>
+<circle cx="1068" cy="890.505" r="13" fill="#B4552D"/>
+<text x="1068" y="891.005" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">10</text>
+<text x="1092" y="896.505" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Sentence (10): see the box below the drawings.</text>
+<text x="1092" y="912.455" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.4.2.(10)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">The Article heading carries "(See Note A-9.32.4.2.)". Text as printed, including the spacing in (1), the quotes in (2) and (3), and (3) itself. A computed.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.32.4.2. (page 9-295)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.26.8.3 Securing of Tabs">
+<title>BCBC 2024 · 9.26.8.3 Securing of Tabs</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.26 ROOFING</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.26.8.3</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Securing of Tabs</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="946" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Cement under the tabs, one tab cut away</text>
+<rect x="90.0" y="265.8" width="600.0" height="202.2" fill="#6A6D74" stroke="#1A1512" stroke-width="1"/>
+<rect x="287.4" y="408.0" width="4.8" height="60.0" fill="#4A4D53" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="487.8" y="408.0" width="4.8" height="60.0" fill="#4A4D53" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="90.0" y="205.8" width="600.0" height="202.2" fill="#7C7F86" stroke="#1A1512" stroke-width="1"/>
+<rect x="287.4" y="330.0" width="4.8" height="78.0" fill="#6A6D74" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="487.8" y="330.0" width="4.8" height="78.0" fill="#6A6D74" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="292.2" y="330.0" width="195.6" height="78.0" fill="#6A6D74" stroke="none" stroke-width="0"/>
+<rect x="304.2" y="339.0" width="171.6" height="60.0" fill="#141414" stroke="#141414" stroke-width="0.5"/>
+<rect x="292.2" y="330.0" width="195.6" height="78.0" fill="none" stroke="#B4552D" stroke-width="2" stroke-dasharray="7 4"/>
+<rect x="102.0" y="339.0" width="175.8" height="60.0" fill="none" stroke="#E8EAEC" stroke-width="1.3" stroke-dasharray="6 4"/>
+<rect x="502.2" y="339.0" width="175.8" height="60.0" fill="none" stroke="#E8EAEC" stroke-width="1.3" stroke-dasharray="6 4"/>
+<line x1="426" y1="330" x2="730" y2="237.25" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="426.0" cy="330.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="734" y="215" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Tab cut away</text>
+<text x="734" y="231.25" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">to show the cement</text>
+<line x1="390" y1="369" x2="730" y2="276" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="390.0" cy="369.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="734" y="270" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Cemented area under the tab (1)</text>
+<line x1="600" y1="339" x2="730" y2="337.25" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="600.0" cy="339.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="734" y="315" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Dashed: cement under the</text>
+<text x="734" y="331.25" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">other tabs, hidden</text>
+<line x1="630" y1="408" x2="730" y2="381" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="630.0" cy="408.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="734" y="375" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Butt of the overlying course</text>
+<text x="60" y="488" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Two courses seen from above at a 100 mm exposure</text>
+<rect x="42" y="541" width="466" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="561.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="561.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="82" y="566" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Section through a tab</text>
+<rect x="80.0" y="801.0" width="391.0" height="12.0" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="361" y1="829" x2="457" y2="829" stroke="#5C554E" stroke-width="1.2"/>
+<polygon points="467.0,829.0 455.0,824.0 455.0,834.0" fill="#5C554E"/>
+<text x="355" y="833" font-size="12" font-weight="700" fill="#5C554E" text-anchor="end" class="fb">Up the slope</text>
+<polygon points="97.0,801.0 383.4,801.0 383.4,788.0 97.0,788.0" fill="#6A6D74" stroke="#1A1512" stroke-width="0.8"/>
+<polygon points="194.8,788.0 279.8,788.0 279.8,782.0 194.8,782.0" fill="#141414" stroke="#1A1512" stroke-width="0.8"/>
+<polygon points="182.0,788.0 194.8,788.0 194.8,782.0 279.8,782.0 279.8,788.0 383.4,788.0 383.4,801.0 471.0,801.0 471.0,788.0 383.4,788.0 383.4,775.0 279.8,775.0 279.8,769.0 194.8,769.0 194.8,775.0 182.0,775.0" fill="#7C7F86" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="233" y1="775.5" x2="267" y2="667" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="233.0" cy="775.5" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="271" y="661" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Tab of the overlying course</text>
+<line x1="267" y1="785" x2="309.5" y2="712" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="267.0" cy="785.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="313.5" y="706" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Cement under the tab (1)</text>
+<line x1="131" y1="794.5" x2="87" y2="712" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="131.0" cy="794.5" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="91" y="706" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Course below</text>
+<text x="60" y="877" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Section drawn level, thicknesses exaggerated</text>
+<rect x="522" y="541" width="472" height="387" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="536" y="563" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">RATE OF APPLICATION, OF CEMENTED AREA</text>
+<text x="544" y="593" font-size="15" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Cold application cement</text>
+<text x="544" y="615.4" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Not less than 0.5 L/m² (1.23 US gal per 100 ft²)</text>
+<text x="544" y="647.7" font-size="15" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Hot application asphalt</text>
+<text x="544" y="670.1" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">1 kg/m² (20.5 lb per 100 ft²)</text>
+<text x="544" y="702.4" font-size="15" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Imperial, converted</text>
+<text x="544" y="724.8" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">1 L/m² = 2.454 US gal per 100 ft², 1 kg/m² = 20.48 lb per</text>
+<text x="544" y="745.1" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">100 ft²</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Shingle tabs are secured with cold application</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">cement applied at the rate of not less than</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">0.5 L/m² (1.23 US gal per 100 ft²) of cemented</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">area, or hot application asphalt applied at</text>
+<text x="1092" y="319.6" font-size="18" font-weight="600" fill="#1A1512" class="fb">the rate of 1 kg/m² (20.5 lb per 100 ft²) of</text>
+<text x="1092" y="343" font-size="18" font-weight="600" fill="#1A1512" class="fb">cemented area.</text>
+<text x="1092" y="367.4" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.26.8.3.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: 337 mm shingles at a 100 mm exposure. The shape and size of the cemented area are illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.26.8.3. (page 9-247)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

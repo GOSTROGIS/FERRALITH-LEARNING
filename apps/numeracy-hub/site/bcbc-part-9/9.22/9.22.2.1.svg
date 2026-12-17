@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.22.2.1 Brick or Steel Liners">
+<title>BCBC 2024 · 9.22.2.1 Brick or Steel Liners</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.22 FIREPLACES</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.22.2.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Brick or Steel Liners</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="60.0,489.9 202.4,572.1 202.4,568.6 60.0,486.4" fill="#CFC6B9" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="257.6,540.3 202.4,572.1 202.4,568.6 257.6,536.7" fill="#B9AF9F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="115.2,454.5 257.6,536.7 202.4,568.6 60.0,486.4" fill="#E4DDD3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="172.9,426.2 312.8,507.0 312.8,432.6 172.9,351.8" fill="#C4744A" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="330.0,497.0 312.8,507.0 312.8,432.6 330.0,422.6" fill="#AD6038" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="190.1,341.9 330.0,422.6 312.8,432.6 172.9,351.8" fill="#D98A5F" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="116.5,458.8 133.6,468.7 133.6,394.3 116.5,384.4" fill="#C4744A" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="190.1,436.1 133.6,468.7 133.6,394.3 190.1,361.7" fill="#AD6038" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="172.9,351.8 190.1,361.7 133.6,394.3 116.5,384.4" fill="#D98A5F" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="184.0,439.6 289.5,500.6 289.5,426.2 184.0,365.2" fill="#E3C680" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="295.6,497.0 289.5,500.6 289.5,426.2 295.6,422.6" fill="#D2B266" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="190.1,361.7 295.6,422.6 289.5,426.2 184.0,365.2" fill="#F0D9A0" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="133.6,468.7 139.8,472.2 139.8,397.8 133.6,394.3" fill="#E3C680" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="190.1,443.2 139.8,472.2 139.8,397.8 190.1,368.8" fill="#D2B266" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="184.0,365.2 190.1,368.8 139.8,397.8 133.6,394.3" fill="#F0D9A0" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="133.6,468.7 239.2,529.6 239.2,526.1 133.6,465.1" fill="#E3C680" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="295.6,497.0 239.2,529.6 239.2,526.1 295.6,493.5" fill="#D2B266" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="190.1,432.6 295.6,493.5 239.2,526.1 133.6,465.1" fill="#F0D9A0" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="233.0,526.1 239.2,529.6 239.2,455.2 233.0,451.7" fill="#E3C680" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="289.5,500.6 239.2,529.6 239.2,455.2 289.5,426.2" fill="#D2B266" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="283.4,422.6 289.5,426.2 239.2,455.2 233.0,451.7" fill="#F0D9A0" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="239.2,529.6 256.4,539.5 256.4,465.1 239.2,455.2" fill="#C4744A" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="312.8,507.0 256.4,539.5 256.4,465.1 312.8,432.6" fill="#AD6038" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="295.6,422.6 312.8,432.6 256.4,465.1 239.2,455.2" fill="#D98A5F" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="96.5" cy="374.4" r="15" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M89.7 374.4 l4.5 5.2 l8.2 -10.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68.0" y="735.0" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Firebrick liner, (1)</text><rect x="42" y="152" width="306" height="628" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Firebrick liner</text><polygon points="380.0,489.9 522.4,572.1 522.4,568.6 380.0,486.4" fill="#CFC6B9" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="577.6,540.3 522.4,572.1 522.4,568.6 577.6,536.7" fill="#B9AF9F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="435.2,454.5 577.6,536.7 522.4,568.6 380.0,486.4" fill="#E4DDD3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="487.8,429.2 627.7,509.9 627.7,435.5 487.8,354.8" fill="#C4744A" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="650.0,497.0 627.7,509.9 627.7,435.5 650.0,422.6" fill="#AD6038" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="510.1,341.9 650.0,422.6 627.7,435.5 487.8,354.8" fill="#D98A5F" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="436.5,458.8 458.8,471.7 458.8,397.3 436.5,384.4" fill="#C4744A" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="510.1,442.0 458.8,471.7 458.8,397.3 510.1,367.6" fill="#AD6038" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="487.8,354.8 510.1,367.6 458.8,397.3 436.5,384.4" fill="#D98A5F" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="509.1,442.6 604.3,497.6 604.3,423.2 509.1,368.2" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="605.3,497.0 604.3,497.6 604.3,423.2 605.3,422.6" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="510.1,367.6 605.3,422.6 604.3,423.2 509.1,368.2" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="458.8,471.7 459.8,472.2 459.8,397.8 458.8,397.3" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="510.1,443.2 459.8,472.2 459.8,397.8 510.1,368.8" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="509.1,368.2 510.1,368.8 459.8,397.8 458.8,397.3" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="458.8,471.7 554.0,526.7 554.0,523.1 458.8,468.1" fill="#CFC6B9" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="605.3,497.0 554.0,526.7 554.0,523.1 605.3,493.5" fill="#B9AF9F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="510.1,438.5 605.3,493.5 554.0,523.1 458.8,468.1" fill="#E4DDD3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="553.0,526.1 554.0,526.7 554.0,452.3 553.0,451.7" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="604.3,497.6 554.0,526.7 554.0,452.3 604.3,423.2" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="603.4,422.6 604.3,423.2 554.0,452.3 553.0,451.7" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="554.0,526.7 576.4,539.5 576.4,465.1 554.0,452.3" fill="#C4744A" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="627.7,509.9 576.4,539.5 576.4,465.1 627.7,435.5" fill="#AD6038" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="605.3,422.6 627.7,435.5 576.4,465.1 554.0,452.3" fill="#D98A5F" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="416.5" cy="374.4" r="15" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M409.7 374.4 l4.5 5.2 l8.2 -10.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="388.0" y="735.0" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Steel liner: the exception, (1)</text><rect x="362" y="152" width="306" height="628" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="382.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="382.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="402" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Steel liner</text><polygon points="700.0,489.9 842.4,572.1 842.4,568.6 700.0,486.4" fill="#CFC6B9" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="897.6,540.3 842.4,572.1 842.4,568.6 897.6,536.7" fill="#B9AF9F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="755.2,454.5 897.6,536.7 842.4,568.6 700.0,486.4" fill="#E4DDD3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="806.8,429.7 946.7,510.5 946.7,436.1 806.8,355.3" fill="#C4744A" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="970.0,497.0 946.7,510.5 946.7,436.1 970.0,422.6" fill="#AD6038" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="830.1,341.9 970.0,422.6 946.7,436.1 806.8,355.3" fill="#D98A5F" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="756.5,458.8 779.8,472.2 779.8,397.8 756.5,384.4" fill="#C4744A" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="830.1,443.2 779.8,472.2 779.8,397.8 830.1,368.8" fill="#AD6038" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="806.8,355.3 830.1,368.8 779.8,397.8 756.5,384.4" fill="#D98A5F" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="756.5,458.8 896.4,539.5 896.4,536.0 756.5,455.2" fill="#CFC6B9" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="970.0,497.0 896.4,539.5 896.4,536.0 970.0,493.5" fill="#B9AF9F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="830.1,412.7 970.0,493.5 896.4,536.0 756.5,455.2" fill="#E4DDD3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="873.0,526.1 896.4,539.5 896.4,465.1 873.0,451.7" fill="#C4744A" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="946.7,510.5 896.4,539.5 896.4,465.1 946.7,436.1" fill="#AD6038" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="923.4,422.6 946.7,436.1 896.4,465.1 873.0,451.7" fill="#D98A5F" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="736.5" cy="374.4" r="15" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<path d="M730.5 368.4 L742.5 380.4 M742.5 368.4 L730.5 380.4" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="708.0" y="735.0" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">No liner: bare masonry</text><rect x="682" y="152" width="306" height="628" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="702.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="702.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="722" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">No liner</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Except where a fireplace is equipped with a</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">steel liner, every fireplace has a firebrick</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">liner.</text>
+<text x="1092" y="297.2" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.22.2.1.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: fire chambers cut through level and seen from above, lining thickness illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.22.2.1. (page 9-162)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

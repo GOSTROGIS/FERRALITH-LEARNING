@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.22.8.1 Conformance to Standard">
+<title>BCBC 2024 · 9.22.8.1 Conformance to Standard</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.22 FIREPLACES</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.22.8.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Conformance to Standard</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="100.7,637.1 348.2,780.0 348.2,772.9 100.7,629.9" fill="#D2B177" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="549.3,663.9 348.2,780.0 348.2,772.9 549.3,656.7" fill="#BE9C62" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="301.8,513.8 549.3,656.7 348.2,772.9 100.7,629.9" fill="#E7CB92" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="201.2,625.5 355.9,714.8 355.9,554.0 201.2,464.7" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="456.5,656.7 355.9,714.8 355.9,554.0 456.5,496.0" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="301.8,406.6 456.5,496.0 355.9,554.0 201.2,464.7" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="224.4,617.4 332.7,680.0 332.7,579.9 224.4,517.4" fill="#3B3631" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="224.4,510.2 332.7,572.8 332.7,558.5 224.4,496.0" fill="#4A453F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="357.3,480.3 356.9,483.2 355.6,485.9 353.5,488.5 350.7,490.9 347.2,492.9 343.1,494.5 338.6,495.8 333.8,496.5 328.9,496.7 323.9,496.5 319.1,495.8 314.6,494.5 310.6,492.9 307.1,490.9 304.2,488.5 302.1,485.9 300.9,483.2 300.4,480.3 300.4,212.4 300.9,215.2 302.1,218.0 304.2,220.6 307.1,222.9 310.6,224.9 314.6,226.6 319.1,227.8 323.9,228.5 328.9,228.8 333.8,228.5 338.6,227.8 343.1,226.6 347.2,224.9 350.7,222.9 353.5,220.6 355.6,218.0 356.9,215.2 357.3,212.4" fill="#AEB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="349.0,224.0 345.2,225.8 340.9,227.2 336.2,228.2 331.3,228.7 326.4,228.7 321.5,228.2 316.8,227.2 312.6,225.8 308.8,224.0 305.6,221.8 303.1,219.3 301.4,216.6 300.5,213.8 300.5,210.9 301.4,208.1 303.1,205.4 305.6,202.9 308.8,200.7 312.6,198.9 316.8,197.5 321.5,196.5 326.4,196.0 331.3,196.0 336.2,196.5 340.9,197.5 345.2,198.9 349.0,200.7 352.2,202.9 354.6,205.4 356.3,208.1 357.2,210.9 357.2,213.8 356.3,216.6 354.6,219.3 352.2,221.8" fill="#D3D8DD" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="332.7" cy="626.4" r="3.2" fill="#1A1512"/>
+<path d="M332.7 626.4 L640.0 230.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="230.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="230.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="660.0" y="235.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Factory-built fireplace: conforms to</text>
+<text x="660.0" y="252.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">CAN/ULC-S610, (1)</text>
+<circle cx="379.1" cy="701.4" r="3.2" fill="#1A1512"/>
+<path d="M379.1 701.4 L640.0 330.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="330.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="330.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="660.0" y="335.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Its installation: conforms to</text>
+<text x="660.0" y="352.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">CAN/ULC-S610, (1)</text><rect x="42" y="152" width="954" height="636" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="84" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Factory-built fireplace</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Factory-built fireplaces and their</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">installation conform to CAN/ULC-S610,</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">"Standard for Factory-Built Fireplace</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">Systems."</text>
+<text x="1092" y="320.6" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.22.8.1.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: a generic unit and its pipe, no make or model. The installation details are in the standard, not shown here.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.22.8.1. (page 9-163)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

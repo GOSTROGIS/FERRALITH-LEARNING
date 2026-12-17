@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430"><title>Series and parallel resistive circuits with voltage and current values</title><rect width="720" height="430" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Series and parallel circuits on 120 V</text>
+<rect x="20" y="50" width="330" height="360" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="185" y="76" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#1A1512">Series</text>
+<circle cx="60" cy="230" r="22" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="60" y="235" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">120 V</text>
+<path d="M 60 208 L 60 120 L 110 120" stroke="#1A1512" stroke-width="2" fill="none"/>
+<path d="M 110.0 120.0 L 114.2 112.0 L 122.5 128.0 L 130.8 112.0 L 139.2 128.0 L 147.5 112.0 L 155.8 128.0 L 160.0 120.0" stroke="#1A1512" stroke-width="2" fill="none"/>
+<text x="135.0" y="104" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">10 Ω</text>
+<line x1="160" y1="120" x2="200" y2="120" stroke="#1A1512" stroke-width="2"/>
+<path d="M 200.0 120.0 L 204.2 112.0 L 212.5 128.0 L 220.8 112.0 L 229.2 128.0 L 237.5 112.0 L 245.8 128.0 L 250.0 120.0" stroke="#1A1512" stroke-width="2" fill="none"/>
+<text x="225.0" y="104" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">20 Ω</text>
+<path d="M 250 120 L 300 120 L 300 200" stroke="#1A1512" stroke-width="2" fill="none"/>
+<path d="M 300 200 L 300 200" stroke="#1A1512" stroke-width="2" fill="none"/>
+<path d="M 300.0 200.0 L 300.0 192.0 L 300.0 208.0 L 300.0 192.0 L 300.0 208.0 L 300.0 192.0 L 300.0 208.0 L 300.0 200.0" stroke="#1A1512" stroke-width="2" fill="none"/>
+<path d="M 300 200 L 300 230" stroke="#1A1512" stroke-width="2" fill="none"/>
+<path d="M 300 230 L 292 238 L 308 246 L 292 254 L 308 262 L 292 270 L 300 278" stroke="#1A1512" stroke-width="2" fill="none"/>
+<text x="316" y="258" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">30 Ω</text>
+<path d="M 300 278 L 300 340 L 60 340 L 60 252" stroke="#1A1512" stroke-width="2" fill="none"/>
+<text x="40" y="370" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">R total = 60 Ω, I = 2 A everywhere</text>
+<text x="40" y="388" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">drops: 20 V + 40 V + 60 V = 120 V</text>
+<rect x="370" y="50" width="330" height="360" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="535" y="76" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#1A1512">Parallel</text>
+<circle cx="410" cy="230" r="22" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="410" y="235" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">120 V</text>
+<path d="M 410 208 L 410 120 L 660 120" stroke="#1A1512" stroke-width="2" fill="none"/>
+<path d="M 410 252 L 410 340 L 660 340" stroke="#1A1512" stroke-width="2" fill="none"/>
+<line x1="500" y1="120" x2="500" y2="200" stroke="#1A1512" stroke-width="2"/>
+<path d="M 500 200 L 492 208 L 508 216 L 492 224 L 508 232 L 492 240 L 500 248" stroke="#1A1512" stroke-width="2" fill="none"/>
+<line x1="500" y1="248" x2="500" y2="340" stroke="#1A1512" stroke-width="2"/>
+<text x="488" y="230" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#1A1512">20 Ω</text>
+<text x="506" y="290" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#C25A2C">6 A</text>
+<line x1="580" y1="120" x2="580" y2="200" stroke="#1A1512" stroke-width="2"/>
+<path d="M 580 200 L 572 208 L 588 216 L 572 224 L 588 232 L 572 240 L 580 248" stroke="#1A1512" stroke-width="2" fill="none"/>
+<line x1="580" y1="248" x2="580" y2="340" stroke="#1A1512" stroke-width="2"/>
+<text x="568" y="230" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#1A1512">30 Ω</text>
+<text x="586" y="290" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#C25A2C">4 A</text>
+<line x1="660" y1="120" x2="660" y2="200" stroke="#1A1512" stroke-width="2"/>
+<path d="M 660 200 L 652 208 L 668 216 L 652 224 L 668 232 L 652 240 L 660 248" stroke="#1A1512" stroke-width="2" fill="none"/>
+<line x1="660" y1="248" x2="660" y2="340" stroke="#1A1512" stroke-width="2"/>
+<text x="648" y="230" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#1A1512">60 Ω</text>
+<text x="666" y="290" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#C25A2C">2 A</text>
+<text x="390" y="370" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">R total = 10 Ω, I total = 12 A</text>
+<text x="390" y="388" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">each branch has the full 120 V</text>
+</svg>

@@ -1,0 +1,86 @@
+/* HVAC/R Lab. Blue = low pressure, red = high pressure. */
+:root{--lo:#16338C;--hi:var(--red)}
+.key-lohi{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:8px 0 4px;font-weight:600}
+.key-lohi .sw{display:inline-block;width:28px;height:12px;border-radius:3px;vertical-align:middle;margin-right:6px}
+.key-lohi .sw.lo{background:var(--lo)}.key-lohi .sw.hi{background:var(--hi)}
+.key-lohi .sw.ramp{width:90px;background:linear-gradient(90deg,var(--lo),var(--hi))}
+.picker{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.picker button{font:600 14px var(--font-body);padding:8px 12px;border:2px solid var(--line-strong);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer}
+.picker button[aria-pressed="true"]{border-color:var(--red);background:var(--red);color:#fff}
+.stage{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:1024px){.stage{grid-template-columns:minmax(0,560px) minmax(0,1fr)}}
+.lab-fig{max-width:560px}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0}
+.ctrl input[type=range]{flex:1 1 180px}
+.ctrl button,.ctrl select{font:600 14px var(--font-body);padding:6px 12px;border:2px solid var(--ink);border-radius:var(--radius);background:var(--surface);color:var(--ink);cursor:pointer}
+.readout{display:flex;flex-direction:column;gap:4px;margin:8px 0;padding:10px 12px;border-left:4px solid var(--gold);background:var(--gold-tint);border-radius:var(--radius);font-weight:600}
+.steps-list{margin:8px 0 8px 20px;padding:0}
+.steps-list li{margin:6px 0}
+.where{color:var(--muted);margin:4px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{display:inline-block;padding:6px 10px;border-radius:999px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);font-weight:600;text-decoration:none}
+.chip:hover,.chip:focus{border-color:var(--red);color:var(--red-text)}
+.diagram .lab-pipe{fill:none;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+.diagram .lab-flow{fill:none;stroke:#fff;stroke-width:2;stroke-dasharray:6 10;opacity:0}
+.diagram .lab-flow.on{opacity:.9;animation:labflow .8s linear infinite}
+@keyframes labflow{to{stroke-dashoffset:-16}}
+@media (prefers-reduced-motion:reduce){.diagram .lab-flow.on{animation:none}}
+.diagram .reed{stroke:var(--gold);stroke-width:5;stroke-linecap:round}
+.diagram .part{fill:#D9DCDF;stroke:var(--ink);stroke-width:2}
+.diagram .case{fill:var(--surface);stroke:var(--ink);stroke-width:2}
+.diagram .web{fill:#B8BDC2;stroke:var(--ink);stroke-width:1.5}
+.diagram .rod{stroke:var(--slate);stroke-width:10;stroke-linecap:round}
+.diagram .pinpt{fill:var(--ink)}
+.diagram .plate{fill:var(--slate)}
+.diagram .vane{fill:var(--gold);stroke:var(--ink);stroke-width:1.5}
+.diagram .vaneline{stroke:var(--gold);stroke-width:6;stroke-linecap:round}
+.diagram .scroll{fill:none;stroke-width:5;stroke-linecap:round}
+.diagram .scroll.fixed{stroke:var(--slate)}
+.diagram .scroll.orb{stroke:var(--gold)}
+.diagram .pocket{stroke:#fff;stroke-width:1.5}
+.diagram .port{fill:var(--hi);stroke:var(--ink);stroke-width:2}
+.diagram .lobe{stroke:var(--surface);stroke-width:7;stroke-linecap:round;opacity:.9}
+.diagram .blade{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round}
+.diagram .eye{stroke:var(--ink);stroke-width:2}
+.diagram .gear{fill:#D9DCDF;stroke:var(--ink);stroke-width:2}
+.levels{width:100%;border-collapse:collapse;margin:10px 0}
+.levels th,.levels td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.levels th{background:var(--gold-tint)}
+.levels td:first-child{font-weight:700;white-space:nowrap}
+@media (max-width:640px){.levels th,.levels td{display:block;width:100%}.levels tr{display:block;margin-bottom:12px}.levels thead{display:none}}
+.ck-fig{max-width:700px}
+.diagram .ck-w{fill:none;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.diagram .ck-w.hot1,.diagram .ck-w.hot2{stroke:var(--hi)}
+.diagram .ck-w.lvr,.diagram .ck-w.lvc{stroke:var(--gold)}
+.diagram .ck-w.lvc{stroke-dasharray:8 5}
+.diagram .ck-w.hot2{stroke-dasharray:8 5}
+.diagram .ck-w.dead{stroke:#B8BDC2}
+.diagram .ck-w.jump{stroke:var(--ink);stroke-width:2}
+.diagram .ck-sw{stroke:var(--ink);stroke-width:4;stroke-linecap:round}
+.diagram .ck-dot{fill:var(--ink)}
+.diagram .ck-box{fill:var(--surface);stroke:var(--ink);stroke-width:2}
+.diagram .ck-dash{fill:none;stroke:var(--slate);stroke-width:1.5;stroke-dasharray:5 4}
+.diagram .ck-fuse{fill:var(--surface);stroke:var(--ink);stroke-width:2}
+.diagram .ck-fuse.open,.diagram .ck-load.open{fill:var(--no-bg,#F8EDE6);stroke:var(--red);stroke-dasharray:3 3}
+.diagram .ck-load{fill:var(--surface);stroke:var(--ink);stroke-width:2}
+.diagram .ck-load.run{fill:var(--gold-tint);stroke:var(--red);stroke-width:3}
+.diagram .ck-break{stroke:var(--red);stroke-width:4}
+.diagram .t.tiny{font-size:10px}
+.diagram .t.b{font-weight:700}
+.diagram .ck-tp{cursor:pointer}
+.diagram .ck-tp circle{fill:var(--surface);stroke:var(--ink);stroke-width:2}
+.diagram .ck-tp:hover circle,.diagram .ck-tp:focus circle{stroke:var(--red);stroke-width:3}
+.diagram .ck-tp.red circle{fill:var(--red)}
+.diagram .ck-tp.black circle{fill:var(--ink)}
+.ck-status{list-style:none;padding:0;margin:6px 0}
+.ck-log{font-family:var(--font-mono,monospace);font-size:14px;margin:6px 0 6px 20px;padding:0}
+.ck-fb{font-weight:600}
+.ck-fb.ok{color:#1D5E2C}.ck-fb.no{color:var(--red-text)}
+.ctrl label{font-weight:600}
+@media (min-width:1024px){.stage.wide{grid-template-columns:minmax(0,700px) minmax(0,1fr)}}
+
+.lab3d{margin:0 0 6px;aspect-ratio:5/4}
+.lab3d[hidden]{display:none}
+.lab-flip{font:600 13px var(--font-body);padding:5px 10px;border:1px solid var(--line-strong);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer;margin:4px 0}
+.lab-flip[hidden]{display:none}
+.ck3d{aspect-ratio:16/11}

@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.20.17.5 Framing Supported on Flat Insulating Concrete Form Walls">
+<title>BCBC 2024 · 9.20.17.5 Framing Supported on Flat Insulating Concrete Form Walls</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.20 MASONRY AND INSULATING CONCRETE FORM WALLS NOT IN CONTACT WITH THE GROUND</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.20.17.5</text>
+<text x="297.84" y="100" font-size="34" font-weight="700" fill="#1A1512" class="fd">Framing Supported on Flat Insulating Concrete Form Walls</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="60.0,525.1 73.7,533.1 73.7,386.7 60.0,378.7" fill="#E8E3D2" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="369.6,362.3 73.7,533.1 73.7,386.7 369.6,215.8" fill="#D9D3BF" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="355.9,207.9 369.6,215.8 73.7,386.7 60.0,378.7" fill="#F6F3E8" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="73.7,533.1 103.3,550.2 103.3,403.7 73.7,386.7" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="399.2,379.3 103.3,550.2 103.3,403.7 399.2,232.9" fill="#ADA79F" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="369.6,215.8 399.2,232.9 103.3,403.7 73.7,386.7" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="103.3,550.2 117.1,558.1 117.1,411.7 103.3,403.7" fill="#E8E3D2" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="412.9,387.3 117.1,558.1 117.1,411.7 412.9,240.9" fill="#D9D3BF" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="399.2,232.9 412.9,240.9 117.1,411.7 103.3,403.7" fill="#F6F3E8" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="117.1,499.5 125.1,504.2 125.1,446.8 117.1,442.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="420.9,333.3 125.1,504.2 125.1,446.8 420.9,276.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="412.9,271.4 420.9,276.0 125.1,446.8 117.1,442.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="392.2,311.9 386.3,315.3 386.3,308.5 392.2,305.0" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="333.0,371.7 327.1,375.1 327.1,368.2 333.0,364.8" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="273.9,380.2 267.9,383.6 267.9,376.8 273.9,373.4" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="214.7,440.0 208.8,443.4 208.8,436.6 214.7,433.1" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="155.5,448.5 149.6,451.9 149.6,445.1 155.5,441.7" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="125.1" y1="474.9" x2="82.2" y2="450.1" stroke="#B4552D" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polygon points="391.8,350.2 582.0,460.0 582.0,402.6 391.8,292.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="590.0,455.4 582.0,460.0 582.0,402.6 590.0,398.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="399.8,288.2 590.0,398.0 582.0,402.6 391.8,292.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="391.1,351.3 405.9,359.8 405.9,320.8 391.1,312.2" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="307.2,399.0 497.4,508.8 497.4,451.4 307.2,341.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="505.5,504.2 497.4,508.8 497.4,451.4 505.5,446.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="315.3,337.0 505.5,446.8 497.4,451.4 307.2,341.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="306.6,400.1 321.4,408.6 321.4,369.6 306.6,361.0" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="222.7,447.8 412.9,557.6 412.9,500.2 222.7,390.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="420.9,553.0 412.9,557.6 412.9,500.2 420.9,495.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="230.7,385.8 420.9,495.6 412.9,500.2 222.7,390.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="222.1,448.9 236.9,457.4 236.9,418.4 222.1,409.8" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="117.1" y1="442.2" x2="117.1" y2="384.6" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="125.1" y1="446.8" x2="125.1" y2="389.2" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="117.1" y1="393.4" x2="125.1" y2="398.0" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="112.1" y1="398.4" x2="122.1" y2="388.4" stroke="#1A1512" stroke-width="2"/>
+<line x1="120.1" y1="403.0" x2="130.1" y2="393.0" stroke="#1A1512" stroke-width="2"/>
+<text x="129.1" y="387.7" font-size="12.5" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≥ 38 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="10.25"> (1½″)</tspan></text>
+<line x1="82.2" y1="450.1" x2="82.2" y2="532.1" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="103.3" y1="462.3" x2="103.3" y2="544.3" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="82.2" y1="523.3" x2="103.3" y2="535.5" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="77.2" y1="528.3" x2="87.2" y2="518.3" stroke="#1A1512" stroke-width="2"/>
+<line x1="98.3" y1="540.5" x2="108.3" y2="530.5" stroke="#1A1512" stroke-width="2"/>
+<text x="100.8" y="539.4" font-size="12.5" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≥ 100 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="10.25"> (3 15/16″)</tspan></text>
+<circle cx="211.7" cy="438.3" r="3.2" fill="#1A1512"/>
+<path d="M211.7 438.3 L640.0 190.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="190.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="190.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="660.0" y="195.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Anchor bolts, staggered: spacing to</text>
+<text x="660.0" y="212.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">Table 9.20.17.5., (3)(b)</text>
+<circle cx="121.3" cy="494.6" r="3.2" fill="#1A1512"/>
+<path d="M121.3 494.6 L640.0 270.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="270.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="270.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="660.0" y="275.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Wood ledger: not less than 38 mm thick</text>
+<text x="660.0" y="292.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">and the depth of the joists, (2)</text>
+<circle cx="314.4" cy="394.1" r="3.2" fill="#1A1512"/>
+<path d="M314.4 394.1 L640.0 350.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="350.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="350.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="660.0" y="355.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Joist hangers secured to the ledger, (1)</text>
+<circle cx="92.8" cy="456.2" r="3.2" fill="#1A1512"/>
+<path d="M92.8 456.2 L640.0 410.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="410.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="410.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="660.0" y="415.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Bolt embedded not less than 100 mm, (3)(a)</text><rect x="42" y="152" width="954" height="426" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="84" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Floor joists on the side of a flat ICF wall</text><rect x="42" y="588" width="952" height="340" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="610" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">TABLE 9.20.17.5. MAXIMUM ANCHOR BOLT SPACING, FLOOR LEDGERS</text>
+<text x="66" y="634" font-size="13" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Maximum clear floor span</text>
+<text x="286" y="634" font-size="13" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Staggered 12.7 mm (½″) bolts</text>
+<text x="536" y="634" font-size="13" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Staggered 16 mm (⅝″) bolts</text>
+<line x1="66" y1="646" x2="970" y2="646" stroke="#1A1512" stroke-width="1.3"/>
+<text x="66" y="674" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">2.44 m (8′-0⅛″)</text>
+<text x="286" y="674" font-size="14" font-weight="700" fill="#B4552D" text-anchor="start" class="fm">450 mm</text>
+<text x="352" y="674" font-size="12" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(17 11/16″)</text>
+<text x="536" y="674" font-size="14" font-weight="700" fill="#B4552D" text-anchor="start" class="fm">500 mm</text>
+<text x="602" y="674" font-size="12" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(19 11/16″)</text>
+<line x1="66" y1="685" x2="970" y2="685" stroke="#E4DED8" stroke-width="1"/>
+<text x="66" y="706" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">3.0 m (9′-10⅛″)</text>
+<text x="286" y="706" font-size="14" font-weight="700" fill="#B4552D" text-anchor="start" class="fm">400 mm</text>
+<text x="352" y="706" font-size="12" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(15¾″)</text>
+<text x="536" y="706" font-size="14" font-weight="700" fill="#B4552D" text-anchor="start" class="fm">450 mm</text>
+<text x="602" y="706" font-size="12" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(17 11/16″)</text>
+<line x1="66" y1="717" x2="970" y2="717" stroke="#E4DED8" stroke-width="1"/>
+<text x="66" y="738" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">4.0 m (13′-1½″)</text>
+<text x="286" y="738" font-size="14" font-weight="700" fill="#B4552D" text-anchor="start" class="fm">300 mm</text>
+<text x="352" y="738" font-size="12" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(11 13/16″)</text>
+<text x="536" y="738" font-size="14" font-weight="700" fill="#B4552D" text-anchor="start" class="fm">400 mm</text>
+<text x="602" y="738" font-size="12" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(15¾″)</text>
+<line x1="66" y1="749" x2="970" y2="749" stroke="#E4DED8" stroke-width="1"/>
+<text x="66" y="770" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">5.0 m (16′-4⅞″)</text>
+<text x="286" y="770" font-size="14" font-weight="700" fill="#B4552D" text-anchor="start" class="fm">275 mm</text>
+<text x="352" y="770" font-size="12" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(10 13/16″)</text>
+<text x="536" y="770" font-size="14" font-weight="700" fill="#B4552D" text-anchor="start" class="fm">325 mm</text>
+<text x="602" y="770" font-size="12" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(12 13/16″)</text>
+<line x1="66" y1="781" x2="970" y2="781" stroke="#E4DED8" stroke-width="1"/>
+<text x="66" y="820" font-size="12.5" font-weight="800" fill="#5C554E" text-anchor="start" class="fb">Example, illustration only</text>
+<text x="66" y="846" font-size="14" font-weight="700" fill="#B4552D" text-anchor="start" class="fb">Clear floor span 4.0 m, staggered 12.7 mm anchor bolts: bolts not more than 300 mm (11 13/16″) apart.</text>
+<text x="66" y="874" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Joists and building frames on top of the wall instead: anchored to Article 9.23.6.1., Sentence (4).</text>
+<text x="66" y="898" font-size="12" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Spacing in the drawing is illustration only. Spans and spacings are from the Table, as printed.</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Floor joists supported on the side of flat ICF</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">walls are supported with joist hangers secured</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">to wood ledger boards.</text>
+<text x="1092" y="297.2" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.20.17.5.(1)</text>
+<circle cx="1068" cy="333.55" r="13" fill="#B4552D"/>
+<text x="1068" y="334.05" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="339.55" font-size="18" font-weight="600" fill="#1A1512" class="fb">The ledger boards are not less than</text>
+<text x="1092" y="362.95" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) 38 mm (1½″) thick, and (b) the depth of the</text>
+<text x="1092" y="386.07" font-size="17" font-weight="400" fill="#5C554E" class="fb">floor joists.</text>
+<text x="1092" y="410.19" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.20.17.5.(2)</text>
+<circle cx="1068" cy="446.54" r="13" fill="#B4552D"/>
+<text x="1068" y="447.04" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="452.54" font-size="18" font-weight="600" fill="#1A1512" class="fb">Anchor bolts secure the ledger boards to the</text>
+<text x="1092" y="475.94" font-size="18" font-weight="600" fill="#1A1512" class="fb">wall and are</text>
+<text x="1092" y="499.34" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) embedded in the wall to a depth not less than</text>
+<text x="1092" y="522.46" font-size="17" font-weight="400" fill="#5C554E" class="fb">100 mm (3 15/16″), and (b) spaced in accordance</text>
+<text x="1092" y="545.58" font-size="17" font-weight="400" fill="#5C554E" class="fb">with Table 9.20.17.5.</text>
+<text x="1092" y="569.7" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.20.17.5.(3)</text>
+<circle cx="1068" cy="606.05" r="13" fill="#B4552D"/>
+<text x="1068" y="606.55" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="612.05" font-size="18" font-weight="600" fill="#1A1512" class="fb">Floor joists and building frames supported on</text>
+<text x="1092" y="635.45" font-size="18" font-weight="600" fill="#1A1512" class="fb">the top of flat ICF walls are anchored in</text>
+<text x="1092" y="658.85" font-size="18" font-weight="600" fill="#1A1512" class="fb">conformance with Article 9.23.6.1.</text>
+<text x="1092" y="683.25" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.20.17.5.(4)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: wall cut through, bolt red and dashed where hidden, embedment drawn into the concrete, subfloor not shown. Sizes are illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.20.17.5. (page 9-154)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Scissor lift and boom lift with base, elevating and platform sections</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="32" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Aerial work platforms</text>
+<rect x="60" y="320" width="200" height="40" rx="6" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<circle cx="90" cy="366" r="14" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<circle cx="230" cy="366" r="14" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<line x1="70" y1="320" x2="250" y2="260" stroke="#1A1512" stroke-width="4"/>
+<line x1="250" y1="320" x2="70" y2="260" stroke="#1A1512" stroke-width="4"/>
+<line x1="70" y1="260" x2="250" y2="200" stroke="#1A1512" stroke-width="4"/>
+<line x1="250" y1="260" x2="70" y2="200" stroke="#1A1512" stroke-width="4"/>
+<line x1="70" y1="200" x2="250" y2="140" stroke="#1A1512" stroke-width="4"/>
+<line x1="250" y1="200" x2="70" y2="140" stroke="#1A1512" stroke-width="4"/>
+<rect x="50" y="140" width="220" height="20" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<line x1="50" y1="100" x2="270" y2="100" stroke="#1A1512" stroke-width="3"/>
+<line x1="50" y1="100" x2="50" y2="140" stroke="#1A1512" stroke-width="3"/>
+<line x1="270" y1="100" x2="270" y2="140" stroke="#1A1512" stroke-width="3"/>
+<text x="160" y="394" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Scissor lift: straight up</text>
+<rect x="400" y="320" width="200" height="40" rx="6" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<circle cx="430" cy="366" r="14" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<circle cx="570" cy="366" r="14" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<rect x="470" y="290" width="60" height="30" rx="6" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<line x1="500" y1="300" x2="430" y2="200" stroke="#1A1512" stroke-width="10"/>
+<line x1="430" y1="200" x2="600" y2="110" stroke="#1A1512" stroke-width="8"/>
+<rect x="590" y="80" width="70" height="40" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="500" y="394" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Articulated boom: up and over</text>
+<line x1="160" y1="340" x2="300" y2="296" stroke="#625D58" stroke-width="1.2"/>
+<circle cx="160" cy="340" r="2.5" fill="#625D58" stroke="#625D58" stroke-width="1"/>
+<text x="304" y="300" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">base section</text>
+<line x1="200" y1="230" x2="300" y2="246" stroke="#625D58" stroke-width="1.2"/>
+<circle cx="200" cy="230" r="2.5" fill="#625D58" stroke="#625D58" stroke-width="1"/>
+<text x="304" y="250" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">elevating section</text>
+<line x1="625" y1="100" x2="640" y2="156" stroke="#625D58" stroke-width="1.2"/>
+<circle cx="625" cy="100" r="2.5" fill="#625D58" stroke="#625D58" stroke-width="1"/>
+<text x="644" y="160" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">platform</text>
+<line x1="430" y1="200" x2="320" y2="116" stroke="#625D58" stroke-width="1.2"/>
+<circle cx="430" cy="200" r="2.5" fill="#625D58" stroke="#625D58" stroke-width="1"/>
+<text x="324" y="120" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">fulcrum point</text>
+</svg>

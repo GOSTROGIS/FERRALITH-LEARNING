@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.31.6.1 Hot Water Supply">
+<title>BCBC 2024 · 9.31.6.1 Hot Water Supply</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.31 PLUMBING FACILITIES</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.31.6.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Hot Water Supply</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="60.0,625.9 271.3,747.9 271.3,738.5 60.0,616.5" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="450.0,644.7 271.3,747.9 271.3,738.5 450.0,635.3" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="238.8,513.3 450.0,635.3 271.3,738.5 60.0,616.5" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="222.5,522.7 433.8,644.7 433.8,419.5 222.5,297.5" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="450.0,635.3 433.8,644.7 433.8,419.5 450.0,410.1" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="238.8,288.1 450.0,410.1 433.8,419.5 222.5,297.5" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="60.0,616.5 76.2,625.9 76.2,400.7 60.0,391.3" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="238.8,532.1 76.2,625.9 76.2,400.7 238.8,306.9" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="222.5,297.5 238.8,306.9 76.2,400.7 60.0,391.3" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="279.0,593.1 278.6,596.3 277.1,599.4 274.7,602.3 271.5,605.0 267.6,607.3 263.0,609.1 257.9,610.5 252.5,611.3 246.9,611.6 241.3,611.3 235.9,610.5 230.8,609.1 226.2,607.3 222.2,605.0 219.0,602.3 216.6,599.4 215.2,596.3 214.7,593.1 214.7,452.3 215.2,455.6 216.6,458.7 219.0,461.6 222.2,464.3 226.2,466.6 230.8,468.4 235.9,469.8 241.3,470.6 246.9,470.9 252.5,470.6 257.9,469.8 263.0,468.4 267.6,466.6 271.5,464.3 274.7,461.6 277.1,458.7 278.6,455.6 279.0,452.3" fill="#B9B9B9" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="269.6,465.5 265.3,467.5 260.5,469.2 255.2,470.3 249.7,470.8 244.1,470.8 238.5,470.3 233.3,469.2 228.4,467.5 224.1,465.5 220.5,463.0 217.7,460.2 215.8,457.1 214.8,453.9 214.8,450.7 215.8,447.5 217.7,444.5 220.5,441.7 224.1,439.2 228.4,437.1 233.3,435.5 238.5,434.4 244.1,433.8 249.7,433.8 255.2,434.4 260.5,435.5 265.3,437.1 269.6,439.2 273.2,441.7 276.0,444.5 278.0,447.5 278.9,450.7 278.9,453.9 278.0,457.1 276.0,460.2 273.2,463.0" fill="#EDEDED" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<line x1="240.4" y1="448.6" x2="240.4" y2="392.3" stroke="#2471A3" stroke-width="3" stroke-linecap="round"/>
+<line x1="253.4" y1="456.1" x2="253.4" y2="399.8" stroke="#C0392B" stroke-width="3" stroke-linecap="round"/>
+<line x1="253.4" y1="399.8" x2="360.6" y2="461.7" stroke="#C0392B" stroke-width="3" stroke-linecap="round"/>
+<line x1="240.4" y1="392.3" x2="134.8" y2="453.3" stroke="#2471A3" stroke-width="3" stroke-linecap="round"/>
+<circle cx="295.6" cy="424.2" r="3.2" fill="#1A1512"/>
+<path d="M295.6 424.2 L450.0 240.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="450.0" cy="240.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="450.0" y="240.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="470.0" y="245.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Adequate supply of</text>
+<text x="470.0" y="260.2" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">hot water (a)</text>
+<circle cx="259.1" cy="543.8" r="3.2" fill="#1A1512"/>
+<path d="M259.1 543.8 L450.0 370.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="450.0" cy="370.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="450.0" y="370.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="470.0" y="375.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Equipment installed</text>
+<text x="470.0" y="390.2" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">in conformance with</text>
+<text x="470.0" y="405.5" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">Part 7 (b)</text>
+<text x="62.0" y="877.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Where hot water is required by Article</text>
+<text x="62.0" y="892.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">9.31.4.2., (1)</text><rect x="42" y="152" width="586" height="766" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Service water heating equipment</text><rect x="652" y="152" width="342" height="776" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="666" y="174" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">APPLIES TO</text>
+<text x="674" y="204" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Where</text>
+<text x="674" y="224.8" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Hot water is required to be supplied in</text>
+<text x="674" y="243.65" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">accordance with Article 9.31.4.2., (1).</text>
+<text x="674" y="274.5" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Equipment</text>
+<text x="674" y="295.3" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(a) provides an adequate supply of hot</text>
+<text x="674" y="314.15" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">water, and (b) is installed in conformance</text>
+<text x="674" y="333" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">with Part 7.</text>
+<text x="674" y="363.85" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Adequate</text>
+<text x="674" y="384.65" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">The Article does not give a quantity.</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Where hot water is required to be supplied in</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">accordance with Article 9.31.4.2., equipment</text>
+<text x="1092" y="272.8" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) provides an adequate supply of hot water, and</text>
+<text x="1092" y="295.92" font-size="17" font-weight="400" fill="#5C554E" class="fb">(b) is installed in conformance with Part 7.</text>
+<text x="1092" y="320.04" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.31.6.1.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">The water heater, its location and pipe routes are a pictogram.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.31.6.1. (page 9-286)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.3.2.1 Grade Marking">
+<title>BCBC 2024 · 9.3.2.1 Grade Marking</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.3 MATERIALS, SYSTEMS AND EQUIPMENT</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.3.2.1</text>
+<text x="246.32" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Grade Marking</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><path d="M370.0 499.9 L850.0 777.0 L670.0 880.9 L190.0 603.8 Z" fill="#EEE8DC" fill-rule="evenodd" stroke="#D5CCBC" stroke-width="1"/>
+<polygon points="320.0,644.2 360.0,667.3 360.0,658.1 320.0,635.0" fill="#D1A86F" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="480.0,598.0 360.0,667.3 360.0,658.1 480.0,588.8" fill="#BE955C" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="440.0,565.7 480.0,588.8 360.0,658.1 320.0,635.0" fill="#E2BC86" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="560.0,782.8 600.0,805.9 600.0,796.6 560.0,773.5" fill="#D1A86F" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="720.0,736.6 600.0,805.9 600.0,796.6 720.0,727.3" fill="#BE955C" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="680.0,704.2 720.0,727.3 600.0,796.6 560.0,773.5" fill="#E2BC86" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="382.4,552.7 742.4,760.6 742.4,706.3 382.4,498.5" fill="#DDB683" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="750.0,756.2 742.4,760.6 742.4,706.3 750.0,701.9" fill="#C99E68" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="390.0,494.1 750.0,701.9 742.4,706.3 382.4,498.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="342.4,575.8 702.4,783.7 702.4,729.4 342.4,521.6" fill="#DDB683" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="710.0,779.3 702.4,783.7 702.4,729.4 710.0,725.0" fill="#C99E68" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="350.0,517.2 710.0,725.0 702.4,729.4 342.4,521.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<g transform="matrix(0.20000 0.11547 0.00000 0.23094 342.4 521.6)"><rect x="650" y="30" width="560" height="175" rx="10" fill="#FFFFFF" fill-opacity=".35" stroke="#2B4A8A" stroke-width="7"/></g>
+<path d="M528.4 629.0 L480.0 408.0" stroke="#5C554E" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="150" y="168" width="660" height="240" rx="12" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<rect x="180" y="208" width="600" height="160" rx="14" fill="none" stroke="#2B4A8A" stroke-width="4"/>
+<circle cx="270" cy="288" r="52" fill="none" stroke="#2B4A8A" stroke-width="4"/>
+<text x="270" y="284" font-size="17" font-weight="600" fill="#2B4A8A" text-anchor="middle" class="fb">agency</text><text x="270" y="304" font-size="17" font-weight="600" fill="#2B4A8A" text-anchor="middle" class="fb">symbol</text>
+<text x="355" y="276" font-size="46" font-weight="700" fill="#2B4A8A" text-anchor="start" class="fd">S-P-F</text><text x="355" y="340" font-size="46" font-weight="700" fill="#2B4A8A" text-anchor="start" class="fd">No. 2</text>
+<text x="570" y="276" font-size="42" font-weight="700" fill="#2B4A8A" text-anchor="start" class="fd">S-DRY</text><text x="570" y="338" font-size="34" font-weight="600" fill="#2B4A8A" text-anchor="start" class="fb">mill no.</text>
+<circle cx="210.0" cy="232.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="210.0" y="232.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<circle cx="510.0" cy="244.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="510.0" y="244.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<circle cx="510.0" cy="328.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="510.0" y="328.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<circle cx="750.0" cy="244.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="750.0" y="244.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<circle cx="750.0" cy="328.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="750.0" y="328.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="162" y="192" font-size="12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">TYPICAL LAYOUT, MAGNIFIED</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<text x="1092" y="226" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Lumber for joists, rafters, trusses and beams, and for the</text>
+<text x="1092" y="243.55" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">uses in Table 9.3.2.1., is identified by a grade stamp showing</text>
+<text x="1092" y="261.1" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">its grade under NLGA 2017, “Standard Grading Rules for</text>
+<text x="1092" y="278.65" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Canadian Lumber.”</text>
+<text x="1092" y="297.2" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.3.2.1.(1)</text>
+<text x="1092" y="328.075" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">What a CLS accredited grade mark shows</text>
+<text x="1092" y="346.625" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">Note A-9.3.2.1.(1)</text>
+<circle cx="1068" cy="371.5" r="13" fill="#B4552D"/>
+<text x="1068" y="372" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="377.5" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Assigned grade</text>
+<circle cx="1068" cy="403.425" r="13" fill="#B4552D"/>
+<text x="1068" y="403.925" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="409.425" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Species or species combination</text>
+<text x="1092" y="426.975" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">S-P-F: Spruce-Pine-Fir.</text>
+<circle cx="1068" cy="452.35" r="13" fill="#B4552D"/>
+<text x="1068" y="452.85" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="458.35" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Moisture condition at the time of surfacing</text>
+<circle cx="1068" cy="484.275" r="13" fill="#B4552D"/>
+<text x="1068" y="484.775" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="490.275" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Responsible grader or mill of origin</text>
+<circle cx="1068" cy="516.2" r="13" fill="#B4552D"/>
+<text x="1068" y="516.7" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="522.2" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">CLS accredited agency that supervised the grading</text>
+<text x="1092" y="554.125" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Moisture marks</text>
+<text x="1092" y="571.675" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">S-DRY: surfaced at 19% or less. MC 15: 15% or less. S-GRN: surfaced</text>
+<text x="1092" y="588.675" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">above 19%, at a size that allows for shrinkage.</text>
+<text x="1092" y="606.675" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">Note A-9.3.2.1.(1)</text>
+<text x="1092" y="637.55" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Table 9.3.2.1., minimum grades, framing (all species)</text>
+<text x="1092" y="655.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">Loadbearing studs: Stud, Standard, No. 2. Non-loadbearing studs:</text>
+<text x="1092" y="672.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">Stud, Utility, No. 3. Plank frame, loadbearing: No. 2;</text>
+<text x="1092" y="689.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">non-loadbearing: Economy, No. 3. Posts and beams under 114 mm</text>
+<text x="1092" y="706.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">thick: Standard, No. 2; 114 mm or more: Standard.</text>
+<text x="1092" y="724.1" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">Table 9.3.2.1.</text>
+<text x="1092" y="754.975" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Table 9.3.2.1., boards (NLGA Para 113, 114, 118)</text>
+<text x="1092" y="772.525" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">Roof sheathing: No. 3 Common, Standard, No. 4 Common. Subflooring:</text>
+<text x="1092" y="789.525" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">No. 3 Common, Standard, No. 3 Common. Wall sheathing as a nailing</text>
+<text x="1092" y="806.525" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">base: No. 4 Common, Utility, No. 4 Common; not a nailing base: No.</text>
+<text x="1092" y="823.525" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">5 Common, Economy, No. 5 Common. Plank frame boards: No. 3 Common</text>
+<text x="1092" y="840.525" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(loadbearing) or No. 5 Common (non-loadbearing) under Para 113 and</text>
+<text x="1092" y="857.525" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">118.</text>
+<text x="1092" y="875.525" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">Table 9.3.2.1. · Note A-Table 9.3.2.1.</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: a 38 × 235 joist with a typical stamp layout. The fields follow Note A-9.3.2.1.(1). Agency marks are registered symbols and are not reproduced.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.3.2.1. (page 9-11), with Note A-9.3.2.1.(1)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

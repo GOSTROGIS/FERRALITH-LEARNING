@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.13.2.1 Required Dampproofing">
+<title>BCBC 2024 · 9.13.2.1 Required Dampproofing</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.13 DAMPPROOFING, WATERPROOFING AND SOIL GAS CONTROL</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.13.2.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Required Dampproofing</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="501.7,466.0 501.7,436.0 387.4,502.0 387.4,532.0" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="501.7,436.0 262.6,298.0 148.3,364.0 387.4,502.0" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="148.3,394.0 387.4,532.0 387.4,502.0 148.3,364.0" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="387.4,370.0 387.4,358.0 273.0,424.0 273.0,436.0" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="387.4,358.0 356.2,340.0 241.9,406.0 273.0,424.0" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="241.9,418.0 273.0,436.0 273.0,424.0 241.9,406.0" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="356.2,352.0 356.2,337.0 241.9,403.0 241.9,418.0" fill="#9A948A" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="356.2,337.0 262.6,283.0 148.3,349.0 241.9,403.0" fill="#C6C1B8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="148.3,364.0 241.9,418.0 241.9,403.0 148.3,349.0" fill="#B0AAA0" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="366.6,346.0 366.6,343.0 252.3,409.0 252.3,412.0" fill="#9A948A" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="366.6,343.0 356.2,337.0 241.9,403.0 252.3,409.0" fill="#C6C1B8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="241.9,406.0 252.3,412.0 252.3,409.0 241.9,403.0" fill="#B0AAA0" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="366.6,343.0 366.6,342.3 252.3,408.3 252.3,409.0" fill="#9FC3DE" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="366.6,342.3 262.6,282.3 148.3,348.3 252.3,408.3" fill="#CFE3F1" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="148.3,349.0 252.3,409.0 252.3,408.3 148.3,348.3" fill="#B7D3E8" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="366.6,342.3 366.6,336.3 252.3,402.3 252.3,408.3" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="366.6,336.3 262.6,276.3 148.3,342.3 252.3,402.3" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="148.3,348.3 252.3,408.3 252.3,402.3 148.3,342.3" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="377.0,352.0 377.0,202.0 262.6,268.0 262.6,418.0" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="377.0,202.0 366.6,196.0 252.3,262.0 262.6,268.0" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="252.3,412.0 262.6,418.0 262.6,268.0 252.3,262.0" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="377.7,352.4 377.7,220.4 263.4,286.4 263.4,418.4" fill="#1D1F22" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="377.7,220.4 377.0,220.0 262.6,286.0 263.4,286.4" fill="#3B3F45" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="262.6,418.0 263.4,418.4 263.4,286.4 262.6,286.0" fill="#2A2D31" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="501.7,436.0 501.7,292.0 434.1,331.0 434.1,475.0" fill="#A28F72" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="501.7,292.0 377.7,220.4 310.2,259.4 434.1,331.0" fill="#CDBB9F" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="319.8,409.0 434.1,475.0 434.1,331.0 310.2,259.4 310.2,391.4 319.8,397.0" fill="#B8A486" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<line x1="252.3" y1="280.0" x2="148.3" y2="220.0" stroke="#5C554E" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="150.9" y="215.5" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb h">Exterior ground level</text>
+<circle cx="387.4" cy="292.0" r="3.2" fill="#1A1512"/>
+<path d="M387.4 292.0 L640.0 220.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="220.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="220.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="660.0" y="225.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Exterior finished ground higher than the</text>
+<text x="660.0" y="242.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">ground level inside the foundation walls</text>
+<circle cx="284.2" cy="346.4" r="3.2" fill="#1A1512"/>
+<path d="M284.2 346.4 L640.0 300.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="300.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="300.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="660.0" y="305.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Exterior surfaces below ground level</text>
+<text x="660.0" y="322.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">dampproofed</text>
+<circle cx="200.3" cy="378.6" r="3.2" fill="#1A1512"/>
+<path d="M200.3 378.6 L640.0 390.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="390.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="390.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="660.0" y="395.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Floor-on-ground dampproofed, here</text>
+<text x="660.0" y="412.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">polyethylene under the slab</text><rect x="42" y="152" width="954" height="388" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="84" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Foundation walls and floors-on-ground, Sentences (1) and (2)</text><polygon points="60.0,722.5 166.0,783.7 166.0,770.1 60.0,708.9" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="217.0,754.3 166.0,783.7 166.0,770.1 217.0,740.7" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="111.0,679.5 217.0,740.7 166.0,770.1 60.0,708.9" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="246.5,762.2 352.5,823.4 352.5,809.8 246.5,748.6" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="403.5,793.9 352.5,823.4 352.5,809.8 403.5,780.3" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="297.5,719.1 403.5,780.3 352.5,809.8 246.5,748.6" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="433.0,801.9 539.0,863.1 539.0,850.6 433.0,789.4" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="590.0,833.6 539.0,863.1 539.0,850.6 590.0,821.1" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="484.0,759.9 590.0,821.1 539.0,850.6 433.0,789.4" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="60.0,708.9 166.0,770.1 166.0,767.9 60.0,706.7" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="217.0,740.7 166.0,770.1 166.0,767.9 217.0,738.4" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="111.0,677.2 217.0,738.4 166.0,767.9 60.0,706.7" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="79.6,705.5 164.0,754.3 164.0,737.3 79.6,688.5" fill="#C9D0D6" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="199.4,733.9 164.0,754.3 164.0,737.3 199.4,716.9" fill="#B1BAC2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="115.0,668.1 199.4,716.9 164.0,737.3 79.6,688.5" fill="#E1E6EA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="102.2,698.2 145.4,723.1 145.4,710.6 102.2,685.7" fill="#C5E2EE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="174.8,706.1 145.4,723.1 145.4,710.6 174.8,693.6" fill="#AFD3E3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="131.6,668.7 174.8,693.6 145.4,710.6 102.2,685.7" fill="#DCEFF6" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="246.5,748.6 352.5,809.8 352.5,807.5 246.5,746.3" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="403.5,780.3 352.5,809.8 352.5,807.5 403.5,778.1" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="297.5,716.9 403.5,778.1 352.5,807.5 246.5,746.3" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="299.1,722.8 301.4,724.1 301.4,672.0 299.1,670.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="303.8,722.8 301.4,724.1 301.4,672.0 303.8,670.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="301.4,669.3 303.8,670.6 301.4,672.0 299.1,670.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="395.3,778.3 397.6,779.7 397.6,727.5 395.3,726.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="400.0,778.3 397.6,779.7 397.6,727.5 400.0,726.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="397.6,724.8 400.0,726.2 397.6,727.5 395.3,726.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="253.9,748.8 256.3,750.2 256.3,698.1 253.9,696.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="258.7,748.8 256.3,750.2 256.3,698.1 258.7,696.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="256.3,695.3 258.7,696.7 256.3,698.1 253.9,696.7" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="350.1,804.4 352.5,805.7 352.5,753.6 350.1,752.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="354.8,804.4 352.5,805.7 352.5,753.6 354.8,752.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="352.5,750.9 354.8,752.2 352.5,753.6 350.1,752.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="240.6,695.3 350.5,758.8 350.5,755.4 240.6,691.9" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="409.4,724.8 350.5,758.8 350.5,755.4 409.4,721.4" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="299.5,657.9 409.4,721.4 350.5,755.4 240.6,691.9" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="433.0,789.4 539.0,850.6 539.0,848.3 433.0,787.1" fill="#B0AAA0" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="590.0,821.1 539.0,850.6 539.0,848.3 590.0,818.9" fill="#9A948A" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="484.0,757.7 590.0,818.9 539.0,848.3 433.0,787.1" fill="#C6C1B8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="437.7,791.7 437.7,790.3 437.7,790.3 437.7,791.7" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="437.7,790.3 434.9,788.7 434.9,788.7 437.7,790.3" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="434.9,790.1 437.7,791.7 437.7,790.3 434.9,788.7" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="443.6,795.1 443.6,793.7 443.6,793.7 443.6,795.1" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="443.6,793.7 440.8,792.1 440.8,792.1 443.6,793.7" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="440.8,793.5 443.6,795.1 443.6,793.7 440.8,792.1" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="449.5,798.5 449.5,797.1 449.5,797.1 449.5,798.5" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="449.5,797.1 446.7,795.5 446.7,795.5 449.5,797.1" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="446.7,796.9 449.5,798.5 449.5,797.1 446.7,795.5" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="455.4,801.9 455.4,800.5 455.3,800.5 455.3,801.9" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="455.4,800.5 452.6,798.9 452.6,798.9 455.3,800.5" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="452.6,800.3 455.3,801.9 455.3,800.5 452.6,798.9" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="461.2,805.3 461.2,803.9 461.2,803.9 461.2,805.3" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="461.2,803.9 458.5,802.3 458.5,802.3 461.2,803.9" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="458.5,803.7 461.2,805.3 461.2,803.9 458.5,802.3" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="467.1,808.7 467.1,807.3 467.1,807.3 467.1,808.7" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="467.1,807.3 464.4,805.7 464.4,805.7 467.1,807.3" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="464.4,807.1 467.1,808.7 467.1,807.3 464.4,805.7" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="473.0,812.1 473.0,810.7 473.0,810.7 473.0,812.1" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="473.0,810.7 470.3,809.1 470.3,809.1 473.0,810.7" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="470.3,810.5 473.0,812.1 473.0,810.7 470.3,809.1" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="478.9,815.5 478.9,814.1 478.9,814.1 478.9,815.5" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="478.9,814.1 476.2,812.5 476.1,812.5 478.9,814.1" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="476.1,813.9 478.9,815.5 478.9,814.1 476.1,812.5" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="484.8,818.9 484.8,817.5 484.8,817.5 484.8,818.9" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="484.8,817.5 482.1,815.9 482.0,815.9 484.8,817.5" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="482.0,817.3 484.8,818.9 484.8,817.5 482.0,815.9" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="490.7,822.3 490.7,820.9 490.7,820.9 490.7,822.3" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="490.7,820.9 487.9,819.3 487.9,819.3 490.7,820.9" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="487.9,820.7 490.7,822.3 490.7,820.9 487.9,819.3" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="496.6,825.7 496.6,824.3 496.6,824.3 496.6,825.7" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="496.6,824.3 493.8,822.7 493.8,822.7 496.6,824.3" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="493.8,824.1 496.6,825.7 496.6,824.3 493.8,822.7" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="502.5,829.1 502.5,827.7 502.5,827.7 502.5,829.1" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="502.5,827.7 499.7,826.1 499.7,826.1 502.5,827.7" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="499.7,827.5 502.5,829.1 502.5,827.7 499.7,826.1" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="508.4,832.5 508.4,831.1 508.3,831.1 508.3,832.5" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="508.4,831.1 505.6,829.5 505.6,829.5 508.3,831.1" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="505.6,830.9 508.3,832.5 508.3,831.1 505.6,829.5" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="514.2,835.9 514.2,834.5 514.2,834.5 514.2,835.9" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="514.2,834.5 511.5,832.9 511.5,832.9 514.2,834.5" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="511.5,834.3 514.2,835.9 514.2,834.5 511.5,832.9" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="520.1,839.3 520.1,837.9 520.1,837.9 520.1,839.3" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="520.1,837.9 517.4,836.3 517.4,836.3 520.1,837.9" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="517.4,837.7 520.1,839.3 520.1,837.9 517.4,836.3" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="526.0,842.7 526.0,841.3 526.0,841.3 526.0,842.7" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="526.0,841.3 523.3,839.7 523.3,839.7 526.0,841.3" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="523.3,841.1 526.0,842.7 526.0,841.3 523.3,839.7" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="531.9,846.1 531.9,844.7 531.9,844.7 531.9,846.1" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="531.9,844.7 529.2,843.1 529.1,843.1 531.9,844.7" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="529.1,844.5 531.9,846.1 531.9,844.7 529.1,843.1" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="537.8,849.5 537.8,848.1 537.8,848.1 537.8,849.5" fill="#7C776E" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="537.8,848.1 535.1,846.5 535.0,846.5 537.8,848.1" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="535.0,847.9 537.8,849.5 537.8,848.1 535.0,846.5" fill="#8F8A80" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="433.0,787.1 539.0,848.3 539.0,846.1 433.0,784.9" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="590.0,818.9 539.0,848.3 539.0,846.1 590.0,816.6" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="484.0,755.4 590.0,816.6 539.0,846.1 433.0,784.9" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<line x1="539.0" y1="850.6" x2="551.4" y2="857.8" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="539.0" y1="848.3" x2="551.4" y2="855.5" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="550.7" y1="857.4" x2="550.7" y2="855.1" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="545.7" y1="862.4" x2="555.7" y2="852.4" stroke="#1A1512" stroke-width="2"/>
+<line x1="545.7" y1="860.1" x2="555.7" y2="850.1" stroke="#1A1512" stroke-width="2"/>
+<text x="555.7" y="861.3" font-size="11" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">100 mm</tspan></text>
+<circle cx="60.0" cy="708.9" r="3.2" fill="#1A1512"/>
+<path d="M60.0 708.9 L42.0 724.9" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="42.0" cy="724.9" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="42.0" y="725.4" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">a</text>
+<circle cx="660.0" cy="642.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="660.0" y="642.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">a</text>
+<text x="680.0" y="647.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Floor in a garage</text>
+<circle cx="246.5" cy="748.6" r="3.2" fill="#1A1512"/>
+<path d="M246.5 748.6 L228.5 764.6" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="228.5" cy="764.6" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="228.5" y="765.1" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">b</text>
+<circle cx="660.0" cy="692.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="660.0" y="692.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">b</text>
+<text x="680.0" y="697.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Floor in an unenclosed portion of a building</text>
+<circle cx="433.0" cy="789.4" r="3.2" fill="#1A1512"/>
+<path d="M433.0 789.4 L415.0 805.4" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="415.0" cy="805.4" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="415.0" y="805.9" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">c</text>
+<circle cx="660.0" cy="742.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="660.0" y="742.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">c</text>
+<text x="680.0" y="747.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Floor over not less than 100 mm (3 15/16″) of</text>
+<text x="680.0" y="764.5" font-size="12.6" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">coarse clean granular material, not more</text>
+<text x="680.0" y="782.0" font-size="12.6" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">than 10% passing a 4 mm sieve</text><rect x="42" y="552" width="954" height="381" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="572.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="572.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="84" y="577" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Floors that need not be dampproofed, Sentence (3)</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Except as in Article 9.13.3.1., where the</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">exterior finished ground level is higher than</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">the ground level inside the foundation walls,</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">exterior surfaces of foundation walls below</text>
+<text x="1092" y="319.6" font-size="18" font-weight="600" fill="#1A1512" class="fb">ground level are dampproofed</text>
+<text x="1092" y="344" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.13.2.1.(1)</text>
+<circle cx="1068" cy="380.35" r="13" fill="#B4552D"/>
+<text x="1068" y="380.85" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="386.35" font-size="18" font-weight="600" fill="#1A1512" class="fb">Except as in Sentence (3) and Article</text>
+<text x="1092" y="409.75" font-size="18" font-weight="600" fill="#1A1512" class="fb">9.13.3.1., floors-on-ground are dampproofed</text>
+<text x="1092" y="434.15" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.13.2.1.(2)</text>
+<circle cx="1068" cy="470.5" r="13" fill="#B4552D"/>
+<text x="1068" y="471" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="476.5" font-size="18" font-weight="600" fill="#1A1512" class="fb">That floor dampproofing need not be provided</text>
+<text x="1092" y="499.9" font-size="18" font-weight="600" fill="#1A1512" class="fb">for</text>
+<text x="1092" y="523.3" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) floors in garages, (b) floors in unenclosed</text>
+<text x="1092" y="546.42" font-size="17" font-weight="400" fill="#5C554E" class="fb">portions of buildings, or (c) floors installed</text>
+<text x="1092" y="569.54" font-size="17" font-weight="400" fill="#5C554E" class="fb">over not less than 100 mm (3 15/16″) of coarse</text>
+<text x="1092" y="592.66" font-size="17" font-weight="400" fill="#5C554E" class="fb">clean granular material containing not more than</text>
+<text x="1092" y="615.78" font-size="17" font-weight="400" fill="#5C554E" class="fb">10% of material that will pass a 4 mm sieve.</text>
+<text x="1092" y="639.9" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.13.2.1.(3)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: A cut through a basement wall. Article 9.13.3.1. covers waterproofing instead. Sizes are illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.13.2.1. (page 9-109)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

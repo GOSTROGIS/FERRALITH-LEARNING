@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Common pipe hangers and supports</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Hangers and supports</text>
+<rect x="20" y="50" width="160" height="330" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="100" y="74" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Clevis hanger</text>
+<rect x="195" y="50" width="160" height="330" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="275" y="74" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Split ring</text>
+<rect x="370" y="50" width="160" height="330" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="450" y="74" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Strut and cushion clamp</text>
+<rect x="545" y="50" width="160" height="330" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="625" y="74" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Riser clamp</text>
+<line x1="100" y1="90" x2="100" y2="210" stroke="#1A1512" stroke-width="4"/>
+<path d="M 65 210 L 65 250 Q 100 300 135 250 L 135 210 Z" stroke="#1A1512" stroke-width="2" fill="#FFFFFF"/>
+<circle cx="100" cy="255" r="22" fill="#E9A66B" stroke="#1A1512" stroke-width="2"/>
+<text x="100" y="330" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">threaded rod above</text>
+<line x1="275" y1="90" x2="275" y2="210" stroke="#1A1512" stroke-width="4"/>
+<circle cx="275" cy="250" r="34" fill="none" stroke="#1A1512" stroke-width="5"/>
+<circle cx="275" cy="250" r="28" fill="#E9A66B" stroke="#1A1512" stroke-width="2"/>
+<text x="275" y="330" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">hinged ring, rod coupled</text>
+<rect x="390" y="180" width="120" height="26" rx="0" fill="#C9C9C9" stroke="#1A1512" stroke-width="2"/>
+<circle cx="420" cy="160" r="18" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<circle cx="420" cy="160" r="13" fill="#E9A66B" stroke="#1A1512" stroke-width="2"/>
+<circle cx="480" cy="160" r="18" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<circle cx="480" cy="160" r="13" fill="#E9A66B" stroke="#1A1512" stroke-width="2"/>
+<line x1="400" y1="90" x2="400" y2="180" stroke="#1A1512" stroke-width="4"/>
+<line x1="500" y1="90" x2="500" y2="180" stroke="#1A1512" stroke-width="4"/>
+<text x="450" y="236" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">rubber cushion isolates</text>
+<text x="450" y="252" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">copper from steel and</text>
+<text x="450" y="268" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">damps vibration</text>
+<rect x="611" y="90" width="28" height="200" rx="0" fill="#E9A66B" stroke="#1A1512" stroke-width="2"/>
+<rect x="565" y="210" width="120" height="16" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="555" y="226" width="30" height="10" rx="0" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<rect x="665" y="226" width="30" height="10" rx="0" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<text x="625" y="320" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">rests on the floor</text>
+<text x="625" y="336" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">at each level</text>
+</svg>

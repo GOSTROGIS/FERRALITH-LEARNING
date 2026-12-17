@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.23.3.5 Fasteners for Sheathing or Subflooring">
+<title>BCBC 2024 · 9.23.3.5 Fasteners for Sheathing or Subflooring</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.23 WOOD-FRAME CONSTRUCTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.23.3.5</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Fasteners for Sheathing or Subflooring</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="193.1,196.0 244.4,225.6 218.7,240.5 167.4,210.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="145.6,292.6 231.2,342.0 231.2,253.1 145.6,203.7" fill="#D2B177" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="235.9,339.3 231.2,342.0 231.2,253.1 235.9,250.3" fill="#BE9C62" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="150.3,200.9 235.9,250.3 231.2,253.1 145.6,203.7" fill="#E7CB92" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="179.2" y1="312.2" x2="179.2" y2="223.3" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="196.3" y1="322.1" x2="196.3" y2="233.2" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polygon points="186.4,297.2 187.5,297.8 187.5,293.1 186.4,292.5" fill="#2A2D31" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="188.2,297.4 187.5,297.8 187.5,293.1 188.2,292.7" fill="#1D1F22" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="187.1,292.1 188.2,292.7 187.5,293.1 186.4,292.5" fill="#3B3F45" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="186.4,257.6 187.5,258.3 187.5,253.6 186.4,252.9" fill="#2A2D31" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="188.2,257.9 187.5,258.3 187.5,253.6 188.2,253.2" fill="#1D1F22" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="187.1,252.6 188.2,253.2 187.5,253.6 186.4,252.9" fill="#3B3F45" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<line x1="187.9" y1="257.8" x2="229.0" y2="281.5" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="187.9" y1="253.1" x2="229.0" y2="276.8" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="213.6" y1="272.6" x2="213.6" y2="267.9" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="208.6" y1="277.6" x2="218.6" y2="267.6" stroke="#1A1512" stroke-width="2"/>
+<line x1="208.6" y1="272.9" x2="218.6" y2="262.9" stroke="#1A1512" stroke-width="2"/>
+<text x="221.6" y="267.9" font-size="11" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≥ 9.5 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="9.02"> (⅜″)</tspan></text>
+<text x="60.0" y="359.0" font-size="11.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Crown parallel to framing, wire not</text>
+<text x="60.0" y="373.4" font-size="10.35" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">less than 1.6 mm, (5)</text><rect x="42" y="152" width="306" height="238" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Staples</text><polygon points="513.1,196.0 577.3,233.0 545.2,251.6 481.1,214.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="452.7,280.3 559.6,342.0 559.6,267.9 452.7,206.2" fill="#C7B693" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="566.6,338.0 559.6,342.0 559.6,267.9 566.6,263.9" fill="#B4A27E" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="459.7,202.2 566.6,263.9 559.6,267.9 452.7,206.2" fill="#D9CBB0" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="508.3,275.7 508.1,274.0 507.2,272.3 506.0,271.0 504.7,270.2 503.5,270.2 502.7,270.9 502.4,272.2 502.7,273.9 503.5,275.5 504.7,276.9 506.0,277.7 507.2,277.7 508.1,277.0" fill="#9AA2AA" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="506.2,274.5 506.1,274.0 505.9,273.5 505.5,273.1 505.1,272.9 504.8,272.9 504.6,273.1 504.5,273.5 504.6,274.0 504.8,274.4 505.1,274.8 505.5,275.0 505.9,275.0 506.1,274.8" fill="#5A5F66" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<line x1="502.7" y1="268.4" x2="502.7" y2="221.4" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="508.6" y1="271.8" x2="508.6" y2="224.9" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="502.7" y1="243.7" x2="508.6" y2="247.1" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="497.7" y1="248.7" x2="507.7" y2="238.7" stroke="#1A1512" stroke-width="2"/>
+<line x1="503.6" y1="252.1" x2="513.6" y2="242.1" stroke="#1A1512" stroke-width="2"/>
+<text x="516.6" y="245.1" font-size="11" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≥ 11.1 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="9.02"> (7/16″)</tspan></text>
+<text x="380.0" y="359.0" font-size="11.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Roofing nail for fibreboard or gypsum</text>
+<text x="380.0" y="373.4" font-size="10.35" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">sheathing: 3.2 mm min. shank, (6)</text><rect x="362" y="152" width="306" height="238" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="382.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="382.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="402" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Roofing nails</text><polygon points="786.2,332.3 803.1,342.0 803.1,280.5 786.2,270.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="882.9,295.9 803.1,342.0 803.1,280.5 882.9,234.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="866.1,224.7 882.9,234.4 803.1,280.5 786.2,270.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="750.7,250.3 839.4,301.5 839.4,293.3 750.7,242.1" fill="#D2B177" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="919.3,255.4 839.4,301.5 839.4,293.3 919.3,247.2" fill="#BE9C62" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="830.6,196.0 919.3,247.2 839.4,293.3 750.7,242.1" fill="#E7CB92" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="858.6,232.4 857.6,232.8 856.4,232.9 855.3,232.6 854.5,232.2 854.1,231.5 854.3,230.8 854.9,230.3 855.9,229.9 857.0,229.8 858.1,230.1 859.0,230.5 859.4,231.2 859.2,231.8" fill="#9AA2AA" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<line x1="855.4" y1="230.5" x2="858.1" y2="232.1" stroke="#1A1512" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="858.1" y1="230.5" x2="855.4" y2="232.1" stroke="#1A1512" stroke-width="0.8" stroke-linecap="round"/>
+<polygon points="818.7,255.5 817.7,255.8 816.5,255.9 815.4,255.7 814.6,255.2 814.2,254.6 814.3,253.9 814.9,253.3 815.9,253.0 817.1,252.9 818.2,253.1 819.0,253.6 819.4,254.2 819.3,254.9" fill="#9AA2AA" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<line x1="815.5" y1="253.6" x2="818.1" y2="255.1" stroke="#1A1512" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="818.1" y1="253.6" x2="815.5" y2="255.1" stroke="#1A1512" stroke-width="0.8" stroke-linecap="round"/>
+<text x="700.0" y="359.0" font-size="11.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Flooring screws: not less than</text>
+<text x="700.0" y="373.4" font-size="10.35" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">3.2 mm in diameter, (7)</text><rect x="682" y="152" width="306" height="238" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="702.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="702.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="722" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Flooring screws</text><rect x="42" y="404" width="952" height="198" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="426" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">WHICH TABLE APPLIES</text>
+<text x="60" y="456" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Subflooring, wall sheathing not in a required braced wall panel, and roof sheathing where the HWP is</text>
+<text x="976" y="456" font-size="12.5" font-weight="800" fill="#B4552D" text-anchor="end" class="fb">Table 9.23.3.5.-A, (1)</text>
+<text x="60" y="473" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">not more than 0.6 kPa and Smax for Site Class C is not more than 0.47</text>
+<text x="60" y="503" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Roof sheathing where 0.6 kPa &lt; HWP ≤ 1.2 kPa, or where Smax for Site Class C &gt; 0.47 and Smax ≤ 2.6</text>
+<text x="976" y="503" font-size="12.5" font-weight="800" fill="#B4552D" text-anchor="end" class="fb">Table 9.23.3.5.-B, (2)</text>
+<text x="60" y="533" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Wall sheathing in required braced wall panels: reference framing types</text>
+<text x="976" y="533" font-size="12.5" font-weight="800" fill="#B4552D" text-anchor="end" class="fb">Table 9.23.3.5.-C, (3)</text>
+<text x="60" y="563" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">HWP &gt; 1.2 kPa, Smax &gt; 2.6, or Smax for Site Class C &gt; 0.47 for 3-storey buildings of heavy weight</text>
+<text x="976" y="563" font-size="12.5" font-weight="800" fill="#B4552D" text-anchor="end" class="fb">Part 4, (4)</text>
+<text x="60" y="580" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">construction or clad at full height with masonry or stone veneer</text>
+<rect x="42" y="610" width="952" height="318" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="632" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">TABLE 9.23.3.5.-A</text>
+<text x="60" y="650" font-size="13" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Fasteners for Subflooring and for Sheathing where the 1-in-50 HWP &lt; 0.8 kPa and Sa(0.2) ≤ 0.70</text>
+<text x="388" y="672" font-size="10" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Minimum Length of Fasteners, mm</text>
+<text x="58" y="688" font-size="10" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Element</text>
+<text x="423" y="688" font-size="10" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Common or</text>
+<text x="423" y="700.5" font-size="10" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Spiral Nails</text>
+<text x="512" y="688" font-size="10" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Ring Thread</text>
+<text x="512" y="700.5" font-size="10" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Nails or Screws</text>
+<text x="596" y="688" font-size="10" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Roofing</text>
+<text x="596" y="700.5" font-size="10" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Nails</text>
+<text x="665" y="688" font-size="10" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Staples</text>
+<text x="704" y="688" font-size="10" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Minimum Number or Maximum Spacing of Fasteners (1)</text>
+<line x1="52" y1="722" x2="984" y2="722" stroke="#1A1512" stroke-width="1.2"/>
+<text x="58" y="736" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Board lumber 184 mm or less wide</text>
+<text x="423" y="736" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">51</text>
+<text x="512" y="736" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">45</text>
+<text x="596" y="736" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">n/a</text>
+<text x="665" y="736" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">51</text>
+<text x="704" y="736" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">2 per support</text>
+<line x1="52" y1="741.4" x2="984" y2="741.4" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="58" y="755.4" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Board lumber more than 184 mm wide</text>
+<text x="423" y="755.4" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">51</text>
+<text x="512" y="755.4" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">45</text>
+<text x="596" y="755.4" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">n/a</text>
+<text x="665" y="755.4" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">51</text>
+<text x="704" y="755.4" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3 per support</text>
+<line x1="52" y1="760.8" x2="984" y2="760.8" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="58" y="774.8" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Fibreboard sheathing up to 13 mm thick</text>
+<text x="423" y="774.8" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">n/a</text>
+<text x="512" y="774.8" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">n/a</text>
+<text x="596" y="774.8" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">44</text>
+<text x="665" y="774.8" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">28</text>
+<line x1="52" y1="780.2" x2="698" y2="780.2" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="58" y="794.2" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Gypsum sheathing up to 13 mm thick</text>
+<text x="423" y="794.2" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">n/a</text>
+<text x="512" y="794.2" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">n/a</text>
+<text x="596" y="794.2" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">44</text>
+<text x="665" y="794.2" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">n/a</text>
+<line x1="52" y1="799.6" x2="698" y2="799.6" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="58" y="813.6" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Plywood, OSB or waferboard up to 10 mm thick</text>
+<text x="423" y="813.6" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">51</text>
+<text x="512" y="813.6" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">45</text>
+<text x="596" y="813.6" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">n/a</text>
+<text x="665" y="813.6" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">38</text>
+<line x1="52" y1="819" x2="698" y2="819" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="58" y="833" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Plywood, OSB or waferboard over 10 mm and up to 20 mm</text>
+<text x="58" y="846.4" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">thick</text>
+<text x="423" y="833" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">51</text>
+<text x="512" y="833" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">45</text>
+<text x="596" y="833" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">n/a</text>
+<text x="665" y="833" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">51</text>
+<line x1="52" y1="851.8" x2="698" y2="851.8" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="58" y="865.8" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Plywood, OSB or waferboard over 20 mm and up to 25 mm</text>
+<text x="58" y="879.2" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">thick</text>
+<text x="423" y="865.8" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">57</text>
+<text x="512" y="865.8" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">51</text>
+<text x="596" y="865.8" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">n/a</text>
+<text x="665" y="865.8" font-size="11" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">n/a</text>
+<line x1="52" y1="884.6" x2="698" y2="884.6" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="704" y="819.3" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">150 mm o.c. along edges and 300 mm o.c. along</text>
+<text x="704" y="832.7" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">intermediate supports</text>
+<line x1="698" y1="884.6" x2="984" y2="884.6" stroke="#D9D2C7" stroke-width="0.8"/>
+<line x1="698" y1="760.8" x2="698" y2="884.6" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="58" y="900.6" font-size="10" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Notes to Table 9.23.3.5.-A: (1) See Note A-9.23.3.1.(2).</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="15" font-weight="600" fill="#1A1512" class="fb">Fastening of (a) subflooring, (b) wall sheathing not in</text>
+<text x="1092" y="245.5" font-size="15" font-weight="600" fill="#1A1512" class="fb">a required braced wall panel, and (c) roof sheathing</text>
+<text x="1092" y="265" font-size="15" font-weight="600" fill="#1A1512" class="fb">where the 1-in-50-year HWP is not greater than 0.6 kPa</text>
+<text x="1092" y="284.5" font-size="15" font-weight="600" fill="#1A1512" class="fb">and Smax for Site Class C is not greater than 0.47,</text>
+<text x="1092" y="304" font-size="15" font-weight="600" fill="#1A1512" class="fb">conforms to Table 9.23.3.5.-A.</text>
+<text x="1092" y="324.5" font-size="12.04" font-weight="600" fill="#7F3A1E" class="fm">9.23.3.5.(1)</text>
+<circle cx="1068" cy="353.2" r="13" fill="#B4552D"/>
+<text x="1068" y="353.7" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="359.2" font-size="15" font-weight="600" fill="#1A1512" class="fb">Except as in Sentence (4), roof sheathing is fastened to</text>
+<text x="1092" y="378.7" font-size="15" font-weight="600" fill="#1A1512" class="fb">Table 9.23.3.5.-B where the HWP is over 0.6 kPa but not</text>
+<text x="1092" y="398.2" font-size="15" font-weight="600" fill="#1A1512" class="fb">over 1.2 kPa, or Smax for Site Class C is over 0.47 but</text>
+<text x="1092" y="417.7" font-size="15" font-weight="600" fill="#1A1512" class="fb">Smax is not over 2.6.</text>
+<text x="1092" y="438.2" font-size="12.04" font-weight="600" fill="#7F3A1E" class="fm">9.23.3.5.(2)</text>
+<circle cx="1068" cy="466.9" r="13" fill="#B4552D"/>
+<text x="1068" y="467.4" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="472.9" font-size="15" font-weight="600" fill="#1A1512" class="fb">Except as in Sentence (4), wall sheathing in required</text>
+<text x="1092" y="492.4" font-size="15" font-weight="600" fill="#1A1512" class="fb">braced wall panels is fastened to the reference framing</text>
+<text x="1092" y="511.9" font-size="15" font-weight="600" fill="#1A1512" class="fb">types in Table 9.23.3.5.-C.</text>
+<text x="1092" y="532.4" font-size="12.04" font-weight="600" fill="#7F3A1E" class="fm">9.23.3.5.(3)</text>
+<circle cx="1068" cy="561.1" r="13" fill="#B4552D"/>
+<text x="1068" y="561.6" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="567.1" font-size="15" font-weight="600" fill="#1A1512" class="fb">These conform to Part 4 where the HWP is over 1.2 kPa,</text>
+<text x="1092" y="586.6" font-size="15" font-weight="600" fill="#1A1512" class="fb">Smax is over 2.6, or Smax for Site Class C is over 0.47</text>
+<text x="1092" y="606.1" font-size="15" font-weight="600" fill="#1A1512" class="fb">for 3-storey buildings of heavy weight construction or</text>
+<text x="1092" y="625.6" font-size="15" font-weight="600" fill="#1A1512" class="fb">clad at full height with masonry or stone veneer.</text>
+<text x="1092" y="646.1" font-size="12.04" font-weight="600" fill="#7F3A1E" class="fm">9.23.3.5.(4)</text>
+<circle cx="1068" cy="674.8" r="13" fill="#B4552D"/>
+<text x="1068" y="675.3" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="680.8" font-size="15" font-weight="600" fill="#1A1512" class="fb">Staples are not less than 1.6 mm in diameter or</text>
+<text x="1092" y="700.3" font-size="15" font-weight="600" fill="#1A1512" class="fb">thickness, with a crown not less than 9.5 mm, driven</text>
+<text x="1092" y="719.8" font-size="15" font-weight="600" fill="#1A1512" class="fb">with the crown parallel to framing.</text>
+<text x="1092" y="740.3" font-size="12.04" font-weight="600" fill="#7F3A1E" class="fm">9.23.3.5.(5)</text>
+<circle cx="1068" cy="769" r="13" fill="#B4552D"/>
+<text x="1068" y="769.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">6</text>
+<text x="1092" y="775" font-size="15" font-weight="600" fill="#1A1512" class="fb">Roofing nails for fibreboard or gypsum sheathing are not</text>
+<text x="1092" y="794.5" font-size="15" font-weight="600" fill="#1A1512" class="fb">less than 3.2 mm in diameter, with a head not less than</text>
+<text x="1092" y="814" font-size="15" font-weight="600" fill="#1A1512" class="fb">11.1 mm.</text>
+<text x="1092" y="834.5" font-size="12.04" font-weight="600" fill="#7F3A1E" class="fm">9.23.3.5.(6)</text>
+<circle cx="1068" cy="863.2" r="13" fill="#B4552D"/>
+<text x="1068" y="863.7" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">7</text>
+<text x="1092" y="869.2" font-size="15" font-weight="600" fill="#1A1512" class="fb">Flooring screws are not less than 3.2 mm in diameter.</text>
+<text x="1092" y="889.7" font-size="12.04" font-weight="600" fill="#7F3A1E" class="fm">9.23.3.5.(7)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Table title as printed: its limits differ from Sentence (1). Tables -B and -C are in the Code. Fastener details drawn close up.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.23.3.5. (page 9-169)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

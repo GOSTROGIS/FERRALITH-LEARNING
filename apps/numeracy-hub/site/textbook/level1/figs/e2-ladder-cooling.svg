@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480"><title>Ladder diagram of a simple condensing unit with a contactor, pressure switches and a thermostat</title><rect width="720" height="480" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Ladder diagram: condensing unit</text>
+<line x1="60" y1="70" x2="60" y2="220" stroke="#C25A2C" stroke-width="4"/>
+<line x1="660" y1="70" x2="660" y2="220" stroke="#16338C" stroke-width="4"/>
+<text x="60" y="60" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#C25A2C">L1</text>
+<text x="660" y="60" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#16338C">L2</text>
+<line x1="60" y1="110" x2="400" y2="110" stroke="#1A1512" stroke-width="2"/>
+<line x1="400" y1="110" x2="410" y2="110" stroke="#1A1512" stroke-width="2"/>
+<line x1="410" y1="98" x2="410" y2="122" stroke="#1A1512" stroke-width="2"/>
+<line x1="430" y1="98" x2="430" y2="122" stroke="#1A1512" stroke-width="2"/>
+<line x1="430" y1="110" x2="440" y2="110" stroke="#1A1512" stroke-width="2"/>
+<text x="420.0" y="92" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">C</text>
+<line x1="440" y1="110" x2="590" y2="110" stroke="#1A1512" stroke-width="2"/>
+<circle cx="610" cy="110" r="17" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="610" y="115" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">COMP</text>
+<line x1="627" y1="110" x2="660" y2="110" stroke="#1A1512" stroke-width="2"/>
+<line x1="60" y1="170" x2="400" y2="170" stroke="#1A1512" stroke-width="2"/>
+<line x1="400" y1="170" x2="410" y2="170" stroke="#1A1512" stroke-width="2"/>
+<line x1="410" y1="158" x2="410" y2="182" stroke="#1A1512" stroke-width="2"/>
+<line x1="430" y1="158" x2="430" y2="182" stroke="#1A1512" stroke-width="2"/>
+<line x1="430" y1="170" x2="440" y2="170" stroke="#1A1512" stroke-width="2"/>
+<text x="420.0" y="152" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">C</text>
+<line x1="440" y1="170" x2="590" y2="170" stroke="#1A1512" stroke-width="2"/>
+<circle cx="610" cy="170" r="17" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="610" y="175" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">CFM</text>
+<line x1="627" y1="170" x2="660" y2="170" stroke="#1A1512" stroke-width="2"/>
+<text x="690" y="114" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#625D58">1</text>
+<text x="690" y="174" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#625D58">2</text>
+<text x="360" y="212" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#625D58">Line voltage, 240 V</text>
+<path d="M 120 250 a 8 8 0 0 1 0 16" stroke="#C25A2C" stroke-width="2" fill="none"/>
+<path d="M 150 250 a 8 8 0 0 0 0 16" stroke="#16338C" stroke-width="2" fill="none"/>
+<path d="M 120 266 a 8 8 0 0 1 0 16" stroke="#C25A2C" stroke-width="2" fill="none"/>
+<path d="M 150 266 a 8 8 0 0 0 0 16" stroke="#16338C" stroke-width="2" fill="none"/>
+<path d="M 120 282 a 8 8 0 0 1 0 16" stroke="#C25A2C" stroke-width="2" fill="none"/>
+<path d="M 150 282 a 8 8 0 0 0 0 16" stroke="#16338C" stroke-width="2" fill="none"/>
+<text x="135" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">TR</text>
+<line x1="60" y1="350" x2="60" y2="440" stroke="#C25A2C" stroke-width="4"/>
+<line x1="660" y1="350" x2="660" y2="440" stroke="#16338C" stroke-width="4"/>
+<text x="60" y="340" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#C25A2C">R</text>
+<text x="660" y="340" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#16338C">C</text>
+<line x1="60" y1="400" x2="110" y2="400" stroke="#1A1512" stroke-width="2"/>
+<circle cx="116" cy="400" r="3" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<circle cx="148" cy="400" r="3" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<line x1="116" y1="400" x2="146" y2="386" stroke="#1A1512" stroke-width="2"/>
+<text x="132.0" y="378" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">T-stat Y</text>
+<line x1="154" y1="400" x2="220" y2="400" stroke="#1A1512" stroke-width="2"/>
+<line x1="220" y1="400" x2="230" y2="400" stroke="#1A1512" stroke-width="2"/>
+<line x1="230" y1="388" x2="230" y2="412" stroke="#1A1512" stroke-width="2"/>
+<line x1="246" y1="388" x2="246" y2="412" stroke="#1A1512" stroke-width="2"/>
+<line x1="246" y1="400" x2="256" y2="400" stroke="#1A1512" stroke-width="2"/>
+<line x1="226" y1="414" x2="250" y2="386" stroke="#1A1512" stroke-width="2"/>
+<text x="238.0" y="382" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">HPS</text>
+<line x1="256" y1="400" x2="330" y2="400" stroke="#1A1512" stroke-width="2"/>
+<line x1="330" y1="400" x2="340" y2="400" stroke="#1A1512" stroke-width="2"/>
+<line x1="340" y1="388" x2="340" y2="412" stroke="#1A1512" stroke-width="2"/>
+<line x1="356" y1="388" x2="356" y2="412" stroke="#1A1512" stroke-width="2"/>
+<line x1="356" y1="400" x2="366" y2="400" stroke="#1A1512" stroke-width="2"/>
+<text x="348.0" y="382" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">LPS</text>
+<line x1="366" y1="400" x2="590" y2="400" stroke="#1A1512" stroke-width="2"/>
+<circle cx="610" cy="400" r="17" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="610" y="405" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">C</text>
+<line x1="627" y1="400" x2="660" y2="400" stroke="#1A1512" stroke-width="2"/>
+<text x="690" y="404" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#625D58">3</text>
+<text x="360" y="466" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">Control voltage, 24 V. Rung 3 energizes contactor C, which closes the contacts in rungs 1 and 2.</text>
+</svg>

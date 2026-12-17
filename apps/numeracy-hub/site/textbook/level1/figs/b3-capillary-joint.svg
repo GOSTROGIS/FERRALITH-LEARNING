@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360"><title>Capillary action draws filler metal into the gap of a socket joint</title><defs><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C25A2C"/></marker><marker id="arrFFBC00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#FFBC00"/></marker></defs><rect width="720" height="360" fill="#FFFFFF"/>
+<text x="360" y="32" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">How a brazed socket joint works</text>
+<rect x="120" y="130" width="380" height="22" rx="0" fill="#E9A66B" stroke="#1A1512" stroke-width="2"/>
+<rect x="120" y="208" width="380" height="22" rx="0" fill="#E9A66B" stroke="#1A1512" stroke-width="2"/>
+<rect x="300" y="116" width="380" height="14" rx="0" fill="#C47A3C" stroke="#1A1512" stroke-width="2"/>
+<rect x="300" y="230" width="380" height="14" rx="0" fill="#C47A3C" stroke="#1A1512" stroke-width="2"/>
+<rect x="300" y="152" width="200" height="4" rx="0" fill="#FFBC00" stroke="#FFBC00" stroke-width="0"/>
+<rect x="300" y="204" width="200" height="4" rx="0" fill="#FFBC00" stroke="#FFBC00" stroke-width="0"/>
+<text x="150" y="186" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">tube</text>
+<text x="600" y="186" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">fitting</text>
+<line x1="300" y1="96" x2="300" y2="112" stroke="#C25A2C" stroke-width="2" marker-end="url(#arrD2181F)"/>
+<text x="290" y="104" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#C25A2C">filler fed here</text>
+<line x1="320" y1="154" x2="480" y2="154" stroke="#FFBC00" stroke-width="2" marker-end="url(#arrFFBC00)"/>
+<line x1="420" y1="206" x2="150" y2="286" stroke="#625D58" stroke-width="1.2"/>
+<circle cx="420" cy="206" r="2.5" fill="#625D58" stroke="#625D58" stroke-width="1"/>
+<text x="154" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">clearance gap: about 0.025 to 0.13 mm (0.001 to 0.005 in)</text>
+<line x1="500" y1="244" x2="150" y2="316" stroke="#625D58" stroke-width="1.2"/>
+<circle cx="500" cy="244" r="2.5" fill="#625D58" stroke="#625D58" stroke-width="1"/>
+<text x="154" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">socket depth: the length of the bond</text>
+<text x="60" y="58" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Heat the fitting and tube evenly. The alloy melts on contact and capillary</text>
+<text x="60" y="76" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">action pulls it through the whole gap, even uphill.</text>
+</svg>

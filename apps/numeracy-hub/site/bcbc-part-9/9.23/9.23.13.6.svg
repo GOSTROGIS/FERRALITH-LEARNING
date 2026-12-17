@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.23.13.6 Materials in Braced Wall Panels">
+<title>BCBC 2024 · 9.23.13.6 Materials in Braced Wall Panels</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.23 WOOD-FRAME CONSTRUCTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.23.13.6</text>
+<text x="297.84" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Materials in Braced Wall Panels</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="128.7,377.9 250.1,448.0 250.1,266.8 128.7,196.7" fill="#E2DED6" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="251.3,447.2 250.1,448.0 250.1,266.8 251.3,266.1" fill="#D0CBC1" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="129.9,196.0 251.3,266.1 250.1,266.8 128.7,196.7" fill="#F3F1EC" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="119.9,382.9 241.3,453.0 241.3,448.7 119.9,378.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="250.1,448.0 241.3,453.0 241.3,448.7 250.1,443.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="128.7,373.6 250.1,443.7 241.3,448.7 119.9,378.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="119.9,378.6 123.7,380.8 123.7,208.2 119.9,206.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="132.4,375.7 123.7,380.8 123.7,208.2 132.4,203.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="128.7,201.0 132.4,203.2 123.7,208.2 119.9,206.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="159.2,401.3 162.9,403.4 162.9,230.9 159.2,228.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="171.6,398.4 162.9,403.4 162.9,230.9 171.6,225.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="167.9,223.7 171.6,225.8 162.9,230.9 159.2,228.7" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="198.4,423.9 202.1,426.1 202.1,253.5 198.4,251.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="210.8,421.0 202.1,426.1 202.1,253.5 210.8,248.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="207.1,246.3 210.8,248.5 202.1,253.5 198.4,251.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="237.6,446.5 241.3,448.7 241.3,276.2 237.6,274.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="250.1,443.7 241.3,448.7 241.3,276.2 250.1,271.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="246.3,269.0 250.1,271.1 241.3,276.2 237.6,274.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="119.9,206.1 241.3,276.2 241.3,271.9 119.9,201.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="250.1,271.1 241.3,276.2 241.3,271.9 250.1,266.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="128.7,196.7 250.1,266.8 241.3,271.9 119.9,201.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="118.7,383.7 196.9,428.8 196.9,247.7 118.7,202.5" fill="#D2B177" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="198.2,428.1 196.9,428.8 196.9,247.7 198.2,246.9" fill="#BE9C62" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="119.9,201.8 198.2,246.9 196.9,247.7 118.7,202.5" fill="#E7CB92" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="177.3" cy="305.2" r="3.2" fill="#1A1512"/>
+<path d="M177.3 305.2 L330.0 240.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="330.0" cy="240.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="330.0" y="240.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="350.0" y="245.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Exterior: plywood, OSB,</text>
+<text x="350.0" y="259.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">waferboard or diagonal</text>
+<text x="350.0" y="274.3" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">lumber, 9.23.17.</text>
+<circle cx="230.4" cy="373.2" r="3.2" fill="#1A1512"/>
+<path d="M230.4 373.2 L330.0 320.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="330.0" cy="320.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="330.0" y="320.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="350.0" y="325.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Interior: gypsum board,</text>
+<text x="350.0" y="339.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">9.29.5.</text>
+<text x="64.0" y="478.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Wood-based sheathing outside, gypsum board</text>
+<text x="64.0" y="493.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">finish inside, (1)(a)</text><rect x="42" y="152" width="466" height="373" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Wood-sheathed panel</text><polygon points="600.4,382.7 722.1,453.0 722.1,448.7 600.4,378.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="730.9,447.9 722.1,453.0 722.1,448.7 730.9,443.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="609.1,373.4 730.9,443.6 722.1,448.7 600.4,378.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="600.4,378.4 604.1,380.6 604.1,207.5 600.4,205.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="612.9,375.5 604.1,380.6 604.1,207.5 612.9,202.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="609.1,200.3 612.9,202.5 604.1,207.5 600.4,205.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="639.7,401.1 643.5,403.3 643.5,230.2 639.7,228.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="652.2,398.2 643.5,403.3 643.5,230.2 652.2,225.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="648.5,223.0 652.2,225.2 643.5,230.2 639.7,228.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="679.1,423.8 682.8,426.0 682.8,252.9 679.1,250.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="691.5,420.9 682.8,426.0 682.8,252.9 691.5,247.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="687.8,245.7 691.5,247.9 682.8,252.9 679.1,250.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="718.4,446.5 722.1,448.7 722.1,275.6 718.4,273.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="730.9,443.6 722.1,448.7 722.1,275.6 730.9,270.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="727.1,268.4 730.9,270.6 722.1,275.6 718.4,273.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="600.4,205.4 722.1,275.6 722.1,271.3 600.4,201.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="730.9,270.6 722.1,275.6 722.1,271.3 730.9,266.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="609.1,196.0 730.9,266.3 722.1,271.3 600.4,201.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="599.1,383.5 677.6,428.8 677.6,247.1 599.1,201.8" fill="#E2DED6" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="678.9,428.0 677.6,428.8 677.6,247.1 678.9,246.4" fill="#D0CBC1" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="600.4,201.1 678.9,246.4 677.6,247.1 599.1,201.8" fill="#F3F1EC" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="657.9" cy="304.8" r="3.2" fill="#1A1512"/>
+<path d="M657.9 304.8 L810.0 240.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="810.0" cy="240.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="810.0" y="240.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="830.0" y="245.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Gypsum board, 9.29.5., on</text>
+<text x="830.0" y="259.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">the interior or exterior side</text>
+<text x="544.0" y="478.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Gypsum board sheathing, fastened to</text>
+<text x="544.0" y="493.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">Sentence 9.23.3.5.(3), (1)(b)</text><rect x="522" y="152" width="466" height="373" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="562" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Gypsum-sheathed panel</text><polygon points="166.6,753.3 221.6,785.1 221.6,777.1 166.6,745.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="258.3,763.9 221.6,785.1 221.6,777.1 258.3,755.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="203.3,724.1 258.3,755.9 221.6,777.1 166.6,745.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="166.6,745.3 221.6,777.1 221.6,713.5 166.6,681.7" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="258.3,755.9 221.6,777.1 221.6,713.5 258.3,692.3" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="203.3,660.5 258.3,692.3 221.6,713.5 166.6,681.7" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="166.1,745.6 221.2,777.4 221.2,713.8 166.1,682.0" fill="#D2B177" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="221.6,777.1 221.2,777.4 221.2,713.8 221.6,713.5" fill="#BE9C62" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="166.6,681.7 221.6,713.5 221.2,713.8 166.1,682.0" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="166.6,681.7 221.6,713.5 221.6,705.6 166.6,673.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="258.3,692.3 221.6,713.5 221.6,705.6 258.3,684.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="203.3,652.6 258.3,684.4 221.6,705.6 166.6,673.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="166.6,673.8 221.6,705.6 221.6,642.0 166.6,610.2" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="258.3,684.4 221.6,705.6 221.6,642.0 258.3,620.8" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="203.3,589.0 258.3,620.8 221.6,642.0 166.6,610.2" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="166.1,674.0 221.2,705.8 221.2,642.3 166.1,610.5" fill="#E2DED6" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="221.6,705.6 221.2,705.8 221.2,642.3 221.6,642.0" fill="#D0CBC1" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="166.6,610.2 221.6,642.0 221.2,642.3 166.1,610.5" fill="#F3F1EC" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<circle cx="235.6" cy="632.0" r="15" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M228.9 632.0 l4.5 5.2 l8.2 -10.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="193.6" y="729.7" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb h">Wood</text>
+<text x="193.6" y="658.2" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb h">Gypsum</text>
+<polygon points="272.1,814.2 327.2,846.0 327.2,838.1 272.1,806.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="363.9,824.8 327.2,846.0 327.2,838.1 363.9,816.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="308.8,785.1 363.9,816.9 327.2,838.1 272.1,806.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="272.1,806.3 327.2,838.1 327.2,774.5 272.1,742.7" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="363.9,816.9 327.2,838.1 327.2,774.5 363.9,753.3" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="308.8,721.5 363.9,753.3 327.2,774.5 272.1,742.7" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="271.7,806.5 326.7,838.3 326.7,774.7 271.7,742.9" fill="#E2DED6" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="327.2,838.1 326.7,838.3 326.7,774.7 327.2,774.5" fill="#D0CBC1" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="272.1,742.7 327.2,774.5 326.7,774.7 271.7,742.9" fill="#F3F1EC" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="272.1,742.7 327.2,774.5 327.2,766.5 272.1,734.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="363.9,753.3 327.2,774.5 327.2,766.5 363.9,745.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="308.8,713.5 363.9,745.3 327.2,766.5 272.1,734.7" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="272.1,734.7 327.2,766.5 327.2,702.9 272.1,671.1" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="363.9,745.3 327.2,766.5 327.2,702.9 363.9,681.7" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="308.8,649.9 363.9,681.7 327.2,702.9 272.1,671.1" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="271.7,735.0 326.7,766.8 326.7,703.2 271.7,671.4" fill="#D2B177" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="327.2,766.5 326.7,766.8 326.7,703.2 327.2,702.9" fill="#BE9C62" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="272.1,671.1 327.2,702.9 326.7,703.2 271.7,671.4" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<circle cx="341.2" cy="692.9" r="15" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<path d="M335.2 686.9 L347.2 698.9 M347.2 686.9 L335.2 698.9" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="299.2" y="790.6" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb h">Gypsum</text>
+<text x="299.2" y="719.1" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb h">Wood</text>
+<text x="64.0" y="871.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Stacked bands: wood-sheathed panels not above</text>
+<text x="64.0" y="886.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">gypsum or diagonal-lumber panels, (4)</text><rect x="42" y="545" width="466" height="373" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="565.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="565.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="82" y="570" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Stacked braced wall bands</text><polygon points="540.0,694.6 786.9,837.2 786.9,835.7 540.0,693.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="790.0,835.4 786.9,837.2 786.9,835.7 790.0,833.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="543.1,691.4 790.0,833.9 786.9,835.7 540.0,693.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="540.0,693.1 541.3,693.9 541.3,603.3 540.0,602.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="544.4,692.1 541.3,693.9 541.3,603.3 544.4,601.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="543.1,600.8 544.4,601.6 541.3,603.3 540.0,602.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="553.7,701.0 555.0,701.8 555.0,611.3 553.7,610.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="558.1,700.0 555.0,701.8 555.0,611.3 558.1,609.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="556.8,608.7 558.1,609.5 555.0,611.3 553.7,610.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="567.4,709.0 568.7,709.7 568.7,619.2 567.4,618.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="571.8,707.9 568.7,709.7 568.7,619.2 571.8,617.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="570.5,616.7 571.8,617.4 568.7,619.2 567.4,618.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="581.2,716.9 582.5,717.6 582.5,627.1 581.2,626.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="585.5,715.9 582.5,717.6 582.5,627.1 585.5,625.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="584.2,624.6 585.5,625.3 582.5,627.1 581.2,626.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="594.9,724.8 596.2,725.5 596.2,635.0 594.9,634.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="599.2,723.8 596.2,725.5 596.2,635.0 599.2,633.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="597.9,632.5 599.2,633.3 596.2,635.0 594.9,634.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="608.6,732.7 609.9,733.5 609.9,642.9 608.6,642.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="613.0,731.7 609.9,733.5 609.9,642.9 613.0,641.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="611.6,640.4 613.0,641.2 609.9,642.9 608.6,642.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="622.3,740.6 623.6,741.4 623.6,650.9 622.3,650.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="626.7,739.6 623.6,741.4 623.6,650.9 626.7,649.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="625.4,648.3 626.7,649.1 623.6,650.9 622.3,650.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="636.0,748.6 637.3,749.3 637.3,658.8 636.0,658.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="640.4,747.5 637.3,749.3 637.3,658.8 640.4,657.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="639.1,656.3 640.4,657.0 637.3,658.8 636.0,658.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="649.8,756.5 651.1,757.2 651.1,666.7 649.8,665.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="654.1,755.5 651.1,757.2 651.1,666.7 654.1,664.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="652.8,664.2 654.1,664.9 651.1,666.7 649.8,665.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="663.5,764.4 664.8,765.2 664.8,674.6 663.5,673.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="667.8,763.4 664.8,765.2 664.8,674.6 667.8,672.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="666.5,672.1 667.8,672.9 664.8,674.6 663.5,673.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="677.2,772.3 678.5,773.1 678.5,682.5 677.2,681.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="681.5,771.3 678.5,773.1 678.5,682.5 681.5,680.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="680.2,680.0 681.5,680.8 678.5,682.5 677.2,681.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="690.9,780.2 692.2,781.0 692.2,690.5 690.9,689.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="695.3,779.2 692.2,781.0 692.2,690.5 695.3,688.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="694.0,687.9 695.3,688.7 692.2,690.5 690.9,689.7" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="704.6,788.2 705.9,788.9 705.9,698.4 704.6,697.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="709.0,787.2 705.9,788.9 705.9,698.4 709.0,696.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="707.7,695.9 709.0,696.6 705.9,698.4 704.6,697.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="718.4,796.1 719.7,796.8 719.7,706.3 718.4,705.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="722.7,795.1 719.7,796.8 719.7,706.3 722.7,704.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="721.4,703.8 722.7,704.5 719.7,706.3 718.4,705.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="732.1,804.0 733.4,804.8 733.4,714.2 732.1,713.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="736.4,803.0 733.4,804.8 733.4,714.2 736.4,712.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="735.1,711.7 736.4,712.5 733.4,714.2 732.1,713.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="745.8,811.9 747.1,812.7 747.1,722.1 745.8,721.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="750.1,810.9 747.1,812.7 747.1,722.1 750.1,720.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="748.8,719.6 750.1,720.4 747.1,722.1 745.8,721.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="759.5,819.8 760.8,820.6 760.8,730.1 759.5,729.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="763.9,818.8 760.8,820.6 760.8,730.1 763.9,728.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="762.6,727.5 763.9,728.3 760.8,730.1 759.5,729.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="773.2,827.8 774.5,828.5 774.5,738.0 773.2,737.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="777.6,826.8 774.5,828.5 774.5,738.0 777.6,736.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="776.3,735.5 777.6,736.2 774.5,738.0 773.2,737.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="785.6,834.9 786.9,835.7 786.9,745.2 785.6,744.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="790.0,833.9 786.9,835.7 786.9,745.2 790.0,743.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="788.7,742.6 790.0,743.4 786.9,745.2 785.6,744.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="540.0,602.6 786.9,745.2 786.9,743.6 540.0,601.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="790.0,743.4 786.9,745.2 786.9,743.6 790.0,741.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="543.1,599.3 790.0,741.9 786.9,743.6 540.0,601.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="540.0,601.1 786.9,743.6 786.9,742.1 540.0,599.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="790.0,741.9 786.9,743.6 786.9,742.1 790.0,740.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="543.1,597.8 790.0,740.4 786.9,742.1 540.0,599.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="549.8,700.8 591.0,724.6 591.0,629.5 549.8,605.8" fill="#E2DED6" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="591.4,724.3 591.0,724.6 591.0,629.5 591.4,629.3" fill="#D0CBC1" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="550.3,605.5 591.4,629.3 591.0,629.5 549.8,605.8" fill="#F3F1EC" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="632.1,748.4 673.3,772.1 673.3,677.1 632.1,653.3" fill="#E2DED6" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="673.8,771.8 673.3,772.1 673.3,677.1 673.8,676.8" fill="#D0CBC1" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="632.6,653.0 673.8,676.8 673.3,677.1 632.1,653.3" fill="#F3F1EC" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="714.4,795.9 755.6,819.6 755.6,724.6 714.4,700.8" fill="#D2B177" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="756.1,819.4 755.6,819.6 755.6,724.6 756.1,724.3" fill="#BE9C62" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="714.9,700.6 756.1,724.3 755.6,724.6 714.4,700.8" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<circle cx="652.7" cy="712.7" r="3.2" fill="#1A1512"/>
+<path d="M652.7 712.7 L810.0 623.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="810.0" cy="623.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="810.0" y="623.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="830.0" y="628.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">GWB panels</text>
+<circle cx="735.0" cy="760.2" r="3.2" fill="#1A1512"/>
+<path d="M735.0 760.2 L810.0 703.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="810.0" cy="703.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="810.0" y="703.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="830.0" y="708.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">WSP-A or WSP-B panel</text>
+<text x="830.0" y="722.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">in place of a GWB panel</text>
+<text x="544.0" y="871.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Total length based on the GWB framing</text>
+<text x="544.0" y="886.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">type, (5)(a)</text><rect x="522" y="545" width="466" height="373" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="565.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="565.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">D</text>
+<text x="562" y="570" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Mixed along one band</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Required braced wall panels are</text>
+<text x="1092" y="243.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(a) sheathed on the exterior side with plywood, OSB, waferboard or</text>
+<text x="1092" y="260.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">diagonal lumber complying with Subsection 9.23.17. fastened in</text>
+<text x="1092" y="277.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">accordance with Sentence 9.23.3.5.(3) and finished on the interior</text>
+<text x="1092" y="294.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">side with gypsum board complying with Subsection 9.29.5., or (b)</text>
+<text x="1092" y="311.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">sheathed on the interior side or exterior side with gypsum board</text>
+<text x="1092" y="328.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">complying with Subsection 9.29.5. and fastened in accordance with</text>
+<text x="1092" y="345.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">Sentence 9.23.3.5.(3). (See Note A-9.23.13.6.(1).)</text>
+<text x="1092" y="363.55" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.23.13.6.(1)</text>
+<circle cx="1068" cy="388.425" r="13" fill="#B4552D"/>
+<text x="1068" y="388.925" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="394.425" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Except as provided in Sentences (4) and (5), braced wall bands</text>
+<text x="1092" y="411.975" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">are constructed of braced wall panels of the same sheathing</text>
+<text x="1092" y="429.525" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">material.</text>
+<text x="1092" y="448.075" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.23.13.6.(2)</text>
+<circle cx="1068" cy="472.95" r="13" fill="#B4552D"/>
+<text x="1068" y="473.45" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="478.95" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Braced wall panels in basements and crawl spaces are sheathed</text>
+<text x="1092" y="496.5" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">with OSB, plywood, waferboard or diagonal lumber</text>
+<text x="1092" y="514.05" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(a) at braced wall band spacing intervals of not more than 15 m,</text>
+<text x="1092" y="531.05" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">and (b) under all interior braced wall bands containing</text>
+<text x="1092" y="548.05" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">wood-sheathed braced wall panels. (See Note A-9.23.13.6.(3).)</text>
+<text x="1092" y="566.05" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.23.13.6.(3)</text>
+<circle cx="1068" cy="590.925" r="13" fill="#B4552D"/>
+<text x="1068" y="591.425" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="596.925" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Mixing of braced wall panel framing types is permitted in</text>
+<text x="1092" y="614.475" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">stacked braced wall bands, provided that wood-sheathed braced</text>
+<text x="1092" y="632.025" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">wall panels are not above any braced wall bands containing</text>
+<text x="1092" y="649.575" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(a) gypsum-sheathed braced wall panels, or (b)</text>
+<text x="1092" y="666.575" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">diagonal-lumber-sheathed braced wall panels.</text>
+<text x="1092" y="684.575" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.23.13.6.(4)</text>
+<circle cx="1068" cy="709.45" r="13" fill="#B4552D"/>
+<text x="1068" y="709.95" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="715.45" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Mixing of braced wall panel framing types is permitted along a</text>
+<text x="1092" y="733" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">braced wall band within the same storey, provided that</text>
+<text x="1092" y="750.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(a) panels of WSP-A or WSP-B framing type are substituted for</text>
+<text x="1092" y="767.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">panels of a GWB framing type and the total length of all of the</text>
+<text x="1092" y="784.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">braced wall panels is determined based on the GWB framing type, or</text>
+<text x="1092" y="801.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(b) the lengths of the braced wall panels of mixed framing types</text>
+<text x="1092" y="818.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">are based on accepted engineering principles. (See Note</text>
+<text x="1092" y="835.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">A-9.23.13.6.(5).)</text>
+<text x="1092" y="853.55" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.23.13.6.(5)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: wood-based sheathing in tan, gypsum board in white. In A and B the face is cut back to show the studs. Sizes are illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.23.13.6. (page 9-191)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

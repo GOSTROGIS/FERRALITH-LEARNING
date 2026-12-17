@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Refrigerant safety classification: toxicity letter and flammability number</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="30" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1A1512">Refrigerant safety groups (ASHRAE 34, used by CSA B52)</text>
+<text x="330" y="62" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1D5E2C">Lower toxicity: A</text>
+<text x="570" y="62" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#C25A2C">Higher toxicity: B</text>
+<text x="30" y="114" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="start" font-weight="bold" fill="#1A1512">3</text>
+<text x="72" y="114" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Higher flammability</text>
+<rect x="215" y="80" width="230" height="56" rx="6" fill="#F8EDE6" stroke="#CFC8C1" stroke-width="2"/>
+<text x="330" y="114" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">A3: R-290, R-600a</text>
+<rect x="455" y="80" width="230" height="56" rx="6" fill="#F8EDE6" stroke="#CFC8C1" stroke-width="2"/>
+<text x="570" y="114" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">B3</text>
+<text x="30" y="178" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="start" font-weight="bold" fill="#1A1512">2</text>
+<text x="72" y="178" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Flammable</text>
+<rect x="215" y="144" width="230" height="56" rx="6" fill="#FDEBD9" stroke="#CFC8C1" stroke-width="2"/>
+<text x="330" y="178" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">A2: R-152a</text>
+<rect x="455" y="144" width="230" height="56" rx="6" fill="#FDEBD9" stroke="#CFC8C1" stroke-width="2"/>
+<text x="570" y="178" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">B2</text>
+<text x="30" y="242" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="start" font-weight="bold" fill="#1A1512">2L</text>
+<text x="72" y="242" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Lower flammability</text>
+<rect x="215" y="208" width="230" height="56" rx="6" fill="#FFF8E6" stroke="#CFC8C1" stroke-width="2"/>
+<text x="330" y="242" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">A2L: R-32, R-1234yf</text>
+<rect x="455" y="208" width="230" height="56" rx="6" fill="#FFF8E6" stroke="#CFC8C1" stroke-width="2"/>
+<text x="570" y="242" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">B2L: R-717 ammonia</text>
+<text x="30" y="306" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="start" font-weight="bold" fill="#1A1512">1</text>
+<text x="72" y="306" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">No flame spread</text>
+<rect x="215" y="272" width="230" height="56" rx="6" fill="#E8F3EA" stroke="#CFC8C1" stroke-width="2"/>
+<text x="330" y="306" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">A1: R-134a, R-410A, R-744</text>
+<rect x="455" y="272" width="230" height="56" rx="6" fill="#E8F3EA" stroke="#CFC8C1" stroke-width="2"/>
+<text x="570" y="306" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">B1: R-123</text>
+<text x="360" y="370" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#625D58">Flammability rises toward the top. Toxicity rises to the right.</text>
+<text x="360" y="390" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">Older code editions grouped these as Group 1 (A1), Group 2 and Group 3 (highly flammable).</text>
+</svg>

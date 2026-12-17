@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.21.3.1 Lining Materials">
+<title>BCBC 2024 · 9.21.3.1 Lining Materials</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.21 MASONRY AND CONCRETE CHIMNEYS AND FLUES</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.21.3.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Lining Materials</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="60.0,388.0 155.0,442.8 155.0,344.9 60.0,290.0" fill="#C4744A" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="250.0,388.0 155.0,442.8 155.0,344.9 250.0,290.0" fill="#AD6038" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="155.0,235.2 250.0,290.0 155.0,344.9 60.0,290.0" fill="#D98A5F" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="108.2,290.0 155.0,317.1 155.0,293.6 108.2,266.5" fill="#DDB48D" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="201.8,290.0 155.0,317.1 155.0,293.6 201.8,266.5" fill="#CB9C74" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="155.0,239.5 201.8,266.5 155.0,293.6 108.2,266.5" fill="#EBCBA9" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="155.0,243.0 195.7,266.5 155.0,290.0 114.3,266.5" fill="#3B3631" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/><rect x="42" y="152" width="226" height="368" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Clay</text><polygon points="300.0,388.0 395.0,442.8 395.0,344.9 300.0,290.0" fill="#C4744A" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="490.0,388.0 395.0,442.8 395.0,344.9 490.0,290.0" fill="#AD6038" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="395.0,235.2 490.0,290.0 395.0,344.9 300.0,290.0" fill="#D98A5F" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="342.4,290.0 395.0,320.4 395.0,296.9 342.4,266.5" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="447.6,290.0 395.0,320.4 395.0,296.9 447.6,266.5" fill="#ADA79F" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="395.0,236.2 447.6,266.5 395.0,296.9 342.4,266.5" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="395.0,243.0 435.7,266.5 395.0,290.0 354.3,266.5" fill="#3B3631" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/><rect x="282" y="152" width="226" height="368" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="302.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="302.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="322" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Concrete</text><polygon points="540.0,388.5 635.0,443.3 635.0,345.4 540.0,290.5" fill="#C4744A" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="730.0,388.5 635.0,443.3 635.0,345.4 730.0,290.5" fill="#AD6038" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="635.0,235.7 730.0,290.5 635.0,345.4 540.0,290.5" fill="#D98A5F" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="577.3,290.5 635.0,323.8 635.0,301.3 577.3,268.0" fill="#E3C680" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="692.7,290.5 635.0,323.8 635.0,301.3 692.7,268.0" fill="#D2B266" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="635.0,234.7 692.7,268.0 635.0,301.3 577.3,268.0" fill="#F0D9A0" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="635.0,245.5 674.0,268.0 635.0,290.5 596.0,268.0" fill="#3B3631" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="577.3" y1="290.5" x2="577.3" y2="268.0" stroke="#CBC4B7" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="692.7" y1="290.5" x2="692.7" y2="268.0" stroke="#CBC4B7" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="596.5" y1="301.6" x2="596.5" y2="279.1" stroke="#CBC4B7" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="673.5" y1="301.6" x2="673.5" y2="279.1" stroke="#CBC4B7" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="615.8" y1="312.8" x2="615.8" y2="290.2" stroke="#CBC4B7" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="654.2" y1="312.8" x2="654.2" y2="290.2" stroke="#CBC4B7" stroke-width="1.6" stroke-linecap="round"/><rect x="522" y="152" width="226" height="368" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="562" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Firebrick</text><polygon points="780.0,388.0 875.0,442.8 875.0,344.9 780.0,290.0" fill="#C4744A" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="970.0,388.0 875.0,442.8 875.0,344.9 970.0,290.0" fill="#AD6038" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="875.0,235.2 970.0,290.0 875.0,344.9 780.0,290.0" fill="#D98A5F" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="897.8,290.0 897.4,292.3 896.4,294.5 894.7,296.6 892.5,298.5 889.7,300.1 886.4,301.4 882.8,302.4 879.0,303.0 875.0,303.2 871.0,303.0 867.2,302.4 863.6,301.4 860.3,300.1 857.5,298.5 855.3,296.6 853.6,294.5 852.6,292.3 852.2,290.0 852.2,266.5 852.6,268.8 853.6,271.0 855.3,273.1 857.5,275.0 860.3,276.6 863.6,277.9 867.2,278.9 871.0,279.5 875.0,279.7 879.0,279.5 882.8,278.9 886.4,277.9 889.7,276.6 892.5,275.0 894.7,273.1 896.4,271.0 897.4,268.8 897.8,266.5" fill="#C7CED5" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="891.1,275.8 888.1,277.3 884.6,278.4 880.9,279.2 877.0,279.6 873.0,279.6 869.1,279.2 865.4,278.4 861.9,277.3 858.9,275.8 856.3,274.1 854.3,272.1 853.0,269.9 852.3,267.7 852.3,265.4 853.0,263.1 854.3,261.0 856.3,259.0 858.9,257.2 861.9,255.7 865.4,254.6 869.1,253.8 873.0,253.4 877.0,253.4 880.9,253.8 884.6,254.6 888.1,255.7 891.1,257.2 893.7,259.0 895.7,261.0 897.0,263.1 897.7,265.4 897.7,267.7 897.0,269.9 895.7,272.1 893.7,274.1" fill="#E3E7EB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="888.9,274.6 886.3,275.8 883.3,276.8 880.1,277.5 876.7,277.8 873.3,277.8 869.9,277.5 866.7,276.8 863.7,275.8 861.1,274.6 858.9,273.0 857.2,271.3 856.0,269.5 855.4,267.5 855.4,265.5 856.0,263.6 857.2,261.7 858.9,260.0 861.1,258.5 863.7,257.2 866.7,256.2 869.9,255.6 873.3,255.2 876.7,255.2 880.1,255.6 883.3,256.2 886.3,257.2 888.9,258.5 891.1,260.0 892.8,261.7 894.0,263.6 894.6,265.5 894.6,267.5 894.0,269.5 892.8,271.3 891.1,273.0" fill="#3B3631" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/><rect x="762" y="152" width="226" height="368" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="782.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="782.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">D</text>
+<text x="802" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Metal</text><rect x="42" y="540" width="952" height="388" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="562" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">WHERE EACH LINING MATERIAL IS SET OUT</text>
+<text x="66" y="596" font-size="15" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Clay</text>
+<text x="210" y="596" font-size="14" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Article 9.21.3.3.: CAN/CSA-A324-M, not less than 15.9 mm thick, resists 1 100°C</text>
+<text x="66" y="658" font-size="15" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Firebrick</text>
+<text x="210" y="658" font-size="14" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Article 9.21.3.4.: ASTM C27, laid with CAN/CGSB-10.3 refractory mortar</text>
+<text x="66" y="720" font-size="15" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Concrete</text>
+<text x="210" y="720" font-size="14" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Article 9.21.3.5.: Clause 4.2.6.4 of CAN/CSA-A405-M</text>
+<text x="66" y="782" font-size="15" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Metal</text>
+<text x="210" y="782" font-size="14" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Article 9.21.3.6.: stainless steel not less than 0.3 mm thick, gas or oil appliances only</text>
+<text x="66" y="844" font-size="15" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">All liners</text>
+<text x="210" y="844" font-size="14" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Articles 9.21.3.2. and 9.21.3.7. to 9.21.3.10.: joints, installation, space, mortar, extension</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Every masonry or concrete chimney has a lining</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">of clay, concrete, firebrick or metal.</text>
+<text x="1092" y="273.8" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.21.3.1.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: chimney tops with the liner showing, liner shapes and sizes illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.21.3.1. (page 9-158)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

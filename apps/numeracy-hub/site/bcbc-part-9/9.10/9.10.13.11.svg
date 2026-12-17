@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.10.13.11 Hold-Open Devices">
+<title>BCBC 2024 · 9.10.13.11 Hold-Open Devices</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.10 FIRE PROTECTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.10.13.11</text>
+<text x="323.6" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Hold-Open Devices</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="70.0,591.3 440.9,805.4 440.9,794.3 70.0,580.2" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="620.0,702.0 440.9,805.4 440.9,794.3 620.0,691.0" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="249.1,476.8 620.0,691.0 440.9,794.3 70.0,580.2" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="239.5,504.5 335.4,559.9 335.4,360.5 239.5,305.1" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="345.0,554.3 335.4,559.9 335.4,360.5 345.0,355.0" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="249.1,299.6 345.0,355.0 335.4,360.5 239.5,305.1" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="335.4,404.8 393.0,438.0 393.0,393.7 335.4,360.5" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="402.6,432.5 393.0,438.0 393.0,393.7 402.6,388.2" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="345.0,355.0 402.6,388.2 393.0,393.7 335.4,360.5" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="393.0,593.1 572.0,696.5 572.0,497.1 393.0,393.7" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="581.6,691.0 572.0,696.5 572.0,497.1 581.6,491.6" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="402.6,388.2 581.6,491.6 572.0,497.1 393.0,393.7" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="280.4,464.6 289.4,469.8 289.4,459.5 280.4,454.3" fill="#9AA4AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="291.9,468.3 289.4,469.8 289.4,459.5 291.9,458.0" fill="#828D98" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="283.0,452.8 291.9,458.0 289.4,459.5 280.4,454.3" fill="#B8C0C8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="330.0,563.0 275.0,531.3 275.0,377.7 330.0,409.4" fill="#D7B07F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="332.8,561.4 330.0,563.0 330.0,409.4 332.8,407.8" fill="#C29867" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="332.8,407.8 277.8,376.0 275.0,377.7 330.0,409.4" fill="#E8C9A0" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="204.9,476.4 213.9,481.6 213.9,477.2 204.9,472.0" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="222.8,476.4 213.9,481.6 213.9,477.2 222.8,472.0" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="213.9,466.8 222.8,472.0 213.9,477.2 204.9,472.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="406.4,360.1 415.3,365.3 415.3,360.9 406.4,355.7" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="424.3,360.1 415.3,365.3 415.3,360.9 424.3,355.7" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="415.3,350.5 424.3,355.7 415.3,360.9 406.4,355.7" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<circle cx="278.8" cy="422.7" r="3.2" fill="#1A1512"/>
+<path d="M278.8 422.7 L640.0 240.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="240.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="240.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="660.0" y="245.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Hold-open device on a door in a required</text>
+<text x="660.0" y="262.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">fire separation: installed to Article 3.1.8.14.</text>
+<circle cx="213.9" cy="476.4" r="3.2" fill="#1A1512"/>
+<path d="M213.9 476.4 L640.0 340.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="644.0" y="345.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">It must release the door as Article</text>
+<text x="644.0" y="362.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">3.1.8.14. requires, for example</text>
+<text x="644.0" y="379.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">on a fire alarm or smoke detector signal</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Where hold-open devices are used on doors in</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">required fire separations, they are installed</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">in accordance with Article 3.1.8.14.</text>
+<text x="1092" y="297.2" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.10.13.11.(1)</text>
+<text x="1092" y="339.55" font-size="18" font-weight="600" fill="#1A1512" class="fb">Article 3.1.8.14., in outline</text>
+<text x="1092" y="362.95" font-size="17" font-weight="400" fill="#5C554E" class="fb">A hold-open device is permitted on a closure in a</text>
+<text x="1092" y="386.07" font-size="17" font-weight="400" fill="#5C554E" class="fb">required fire separation, but not on an exit</text>
+<text x="1092" y="409.19" font-size="17" font-weight="400" fill="#5C554E" class="fb">stair door in a building more than 3 storeys in</text>
+<text x="1092" y="432.31" font-size="17" font-weight="400" fill="#5C554E" class="fb">building height or a vestibule door required by</text>
+<text x="1092" y="455.43" font-size="17" font-weight="400" fill="#5C554E" class="fb">Article 3.3.5.7., if it releases the closure as</text>
+<text x="1092" y="478.55" font-size="17" font-weight="400" fill="#5C554E" class="fb">the Article requires. With a fire alarm system it</text>
+<text x="1092" y="501.67" font-size="17" font-weight="400" fill="#5C554E" class="fb">releases on a fire alarm signal, or on a smoke</text>
+<text x="1092" y="524.79" font-size="17" font-weight="400" fill="#5C554E" class="fb">detector signal for the doors listed in Sentence</text>
+<text x="1092" y="547.91" font-size="17" font-weight="400" fill="#5C554E" class="fb">(3). Without one, for those doors it releases on</text>
+<text x="1092" y="571.03" font-size="17" font-weight="400" fill="#5C554E" class="fb">a smoke alarm on each side of the fire separation</text>
+<text x="1092" y="594.15" font-size="17" font-weight="400" fill="#5C554E" class="fb">at ceiling level within 1.5 m (4′-11″) of the</text>
+<text x="1092" y="617.27" font-size="17" font-weight="400" fill="#5C554E" class="fb">opening. Other closures may release on a</text>
+<text x="1092" y="640.39" font-size="17" font-weight="400" fill="#5C554E" class="fb">heat-actuated device.</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: a door held open by a wall-mounted device, with ceiling detectors on each side. Illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.10.13.11. (page 9-79)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

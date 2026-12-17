@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.23.15.3 Edge Support">
+<title>BCBC 2024 · 9.23.15.3 Edge Support</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.23 WOOD-FRAME CONSTRUCTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.23.15.3</text>
+<text x="297.84" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Edge Support</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="147.8,427.2 272.2,499.1 272.2,483.0 147.8,411.2" fill="#D2B177" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="360.0,448.4 272.2,499.1 272.2,483.0 360.0,432.3" fill="#BE9C62" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="235.6,360.5 360.0,432.3 272.2,483.0 147.8,411.2" fill="#E7CB92" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="139.0,426.8 263.4,498.6 263.4,493.6 139.0,421.7" fill="#FFD873" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="272.2,493.6 263.4,498.6 263.4,493.6 272.2,488.5" fill="#F4C548" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="147.8,416.7 272.2,488.5 263.4,493.6 139.0,421.7" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="60.0,477.9 60.0,461.9 111.2,491.5 111.2,507.5" fill="#D2B177" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="60.0,461.9 147.8,411.2 199.0,440.8 111.2,491.5" fill="#E7CB92" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="139.0,426.8 147.8,421.7 199.0,451.3 190.2,456.4" fill="#E7CB92" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="199.0,456.8 111.2,507.5 111.2,491.5 199.0,440.8 199.0,446.3 190.2,451.3 190.2,456.4 199.0,451.3" fill="#BE9C62" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<circle cx="196.1" cy="447.5" r="3.2" fill="#1A1512"/>
+<path d="M196.1 447.5 L370.0 230.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="370.0" cy="230.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="370.0" y="230.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="390.0" y="235.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Groove</text>
+<circle cx="266.3" cy="494.4" r="3.2" fill="#1A1512"/>
+<path d="M266.3 494.4 L370.0 286.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="370.0" cy="286.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="370.0" y="286.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="390.0" y="291.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Tongue</text>
+<text x="64.0" y="699.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Tongue-and-groove panel edges, (1)</text>
+<text x="64.0" y="714.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">Close-up between joists, tongue enlarged</text><rect x="42" y="152" width="466" height="598" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Tongue-and-groove edges</text><polygon points="563.0,494.6 569.7,498.5 569.7,450.8 563.0,446.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="745.5,397.0 569.7,498.5 569.7,450.8 745.5,349.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="738.8,345.4 745.5,349.3 569.7,450.8 563.0,446.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="634.5,535.9 641.2,539.7 641.2,492.0 634.5,488.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="817.0,438.2 641.2,539.7 641.2,492.0 817.0,390.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="810.3,386.7 817.0,390.5 641.2,492.0 634.5,488.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="654.3,409.7 719.1,447.1 719.1,439.4 654.3,401.9" fill="#FFD873" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="725.7,443.2 719.1,447.1 719.1,439.4 725.7,435.5" fill="#F4C548" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="660.9,398.1 725.7,435.5 719.1,439.4 654.3,401.9" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="627.9,382.9 752.1,454.6 752.1,450.7 627.9,379.0" fill="#D2B177" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="840.0,403.8 752.1,454.6 752.1,450.7 840.0,400.0" fill="#BE9C62" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="715.8,328.3 840.0,400.0 752.1,450.7 627.9,379.0" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="540.0,433.6 584.2,459.2 584.2,455.3 540.0,429.8" fill="#D2B177" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="672.1,408.4 584.2,459.2 584.2,455.3 672.1,404.6" fill="#BE9C62" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="627.9,379.0 672.1,404.6 584.2,455.3 540.0,429.8" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<circle cx="693.8" cy="428.6" r="3.2" fill="#1A1512"/>
+<path d="M693.8 428.6 L850.0 230.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="850.0" cy="230.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="850.0" y="230.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="870.0" y="235.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">38 × 38 blocking</text>
+<circle cx="598.2" cy="443.1" r="3.2" fill="#1A1512"/>
+<path d="M598.2 443.1 L850.0 286.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="850.0" cy="286.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="850.0" y="286.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="870.0" y="291.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Panel edge joint</text>
+<text x="544.0" y="699.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">38 × 38 or larger blocking securely nailed</text>
+<text x="544.0" y="714.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">between framing members, (1)</text><rect x="522" y="152" width="466" height="598" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="562" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Blocking under the edges</text><rect x="42" y="772" width="952" height="156" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="794" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">SENTENCE 9.30.2.1.(2), AS PRINTED</text>
+<text x="66" y="822" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">“Panel-type underlay shall be provided under resilient flooring, parquet flooring, felted-synthetic-fibre</text>
+<text x="66" y="844" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">floor coverings or carpeting on panel-type subflooring whose edges are unsupported. (See Article 9.23.15.3.)”</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Where the edges of panel-type subflooring are</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">required to be supported (see Sentence</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">9.30.2.1.(2)), such support consists of</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">tongue-and-groove panel edges or not less than</text>
+<text x="1092" y="319.6" font-size="18" font-weight="600" fill="#1A1512" class="fb">38 mm by 38 mm blocking securely nailed</text>
+<text x="1092" y="343" font-size="18" font-weight="600" fill="#1A1512" class="fb">between framing members.</text>
+<text x="1092" y="367.4" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.23.15.3.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: panel edge joints running across the joists. Tongue size enlarged for clarity.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.23.15.3. (page 9-223)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

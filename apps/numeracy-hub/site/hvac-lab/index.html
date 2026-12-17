@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HVAC/R Lab · Numeracy</title>
+<meta name="description" content="Animated pumps and compressors for the refrigeration and air conditioning mechanic trade. Blue is low pressure, red is high pressure.">
+<link rel="icon" href="../brand/ferralith-learning-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../shared/site.css">
+<link rel="stylesheet" href="../shared/project.css">
+<link rel="stylesheet" href="../shared/study.css">
+<link rel="stylesheet" href="lab.css">
+<link rel="stylesheet" href="../textbook/3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "../textbook/vendor/three/three.module.min.js", "three/addons/": "../textbook/vendor/three/addons/" } }</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../index.html"><img class="lockup" src="../brand/ferralith-learning-badge.svg" alt="Ferralith Learning" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="../index.html">← Numeracy</a></p>
+      <p class="eyebrow">Numeracy · Refrigeration and Air Conditioning Mechanic</p>
+      <h1>HVAC/R Lab</h1>
+      <p class="lede">See how each pump and compressor moves refrigerant, water and oil. Blue is low pressure. Red is high pressure.</p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<nav class="chips" aria-label="HVAC/R Lab pages">
+  <a class="chip" href="index.html" aria-current="page">Pumps and compressors</a>
+  <a class="chip" href="circuits.html">Live A/C circuit</a>
+  <a class="chip" href="../#hvac">HVAC trades math</a>
+</nav>
+
+<section class="section" id="pumps">
+<h2>Pumps and compressors</h2>
+<p class="key-lohi"><span><span class="sw lo"></span>Low pressure</span><span><span class="sw ramp"></span>Pressure rising</span><span><span class="sw hi"></span>High pressure</span></p>
+<div class="picker" id="pump-pick" role="group" aria-label="Choose a machine"></div>
+<div class="stage" id="pump-stage">
+  <div>
+    <div class="fig"></div>
+    <div class="ctrl">
+      <button type="button" id="pump-play">Pause</button>
+      <input type="range" id="pump-step" min="0" max="100" value="0" aria-label="Step through one turn">
+      <label>Speed <select id="pump-speed"><option value="0.1">Slow</option><option value="0.25" selected>Normal</option><option value="0.6">Fast</option></select></label>
+    </div>
+    <div class="readout" id="pump-read" aria-live="polite"></div>
+  </div>
+  <div>
+    <h3 id="pump-name"></h3>
+    <p class="where" id="pump-where"></p>
+    <ol class="steps-list" id="pump-steps"></ol>
+  </div>
+</div>
+</section>
+
+<section class="section" id="levels">
+<h2>What each level asks for</h2>
+<p class="section-note">Mechanical and electrical parts named in the SkilledTradesBC program outline (April 2025), all four levels.</p>
+<table class="levels">
+<thead><tr><th>Level</th><th>Mechanical</th><th>Electrical</th></tr></thead>
+<tbody>
+<tr><td>Level 1</td>
+<td><strong>C8</strong> compressors: rotary, reciprocating, scroll, centrifugal, screw. Open, semi-hermetic, hermetic. Evaporators, condensers. Metering devices: fixed orifice, capillary tube, hand expansion valve, AXV, TXV, EEV, low side and high side float, subcooling control valve.<br><strong>C10</strong> valves: butterfly, plug, ball, gate, globe, needle, check, pressure relief, solenoid, regulating.<br><strong>H1</strong> circulating pumps for frost protection.<br><strong>C1</strong> fluid power, Pascal, Archimedes, flow, gas laws, expansion, heat transfer.</td>
+<td><strong>E1</strong> principles of electricity and electronics. <strong>E2</strong> wiring diagrams and schematics. <strong>E3</strong> motor and motor control theory. <strong>E4</strong> control systems. <strong>E5</strong> wiring practices.</td></tr>
+<tr><td>Level 2</td>
+<td><strong>C6</strong> lubrication: oil pumps, oil separators.<br><strong>C8</strong> accessories: driers, distributors, receivers, EPR, CPR and condensing pressure regulators, accumulators, solenoid, service and check valves.<br><strong>C10</strong> four-way and three-way valves, pilot operated valves.<br><strong>F1</strong> fans: axial, centrifugal, fan laws.</td>
+<td><strong>E1</strong> transformers, millivolt circuits, thermistors (NTC, PTC, RTD), PLC ladder logic.<br><strong>E2</strong> walk-in freezer and multi-voltage HVAC circuits.<br><strong>E3</strong> motor failure, relays, capacitors, belts and sheaves.<br><strong>E4</strong> pump down, defrost, oil safety, high and low pressure, fan cycling.</td></tr>
+<tr><td>Level 3</td>
+<td><strong>F4</strong> hydronic: centrifugal pumps (classification, parts, operation, pump curves, selection), expansion tank, mixing valves, air separator, zone valves, primary and secondary piping, low-loss header, steam traps, feed pump.</td>
+<td><strong>E1</strong> diodes, SCRs, triacs, rectifiers.<br><strong>E3</strong> ECM motors and VFDs.<br><strong>E4</strong> PLC and building automation.</td></tr>
+<tr><td>Level 4</td>
+<td><strong>F2</strong> indirect brine and glycol, cascade, compound, absorption, ammonia and CO₂ systems.<br><strong>L2</strong> cooling towers and pumps.</td>
+<td><strong>E2</strong> complex circuits.<br><strong>E3</strong> part-winding, reduced voltage and wye-delta starters, voltage and current imbalance.</td></tr>
+</tbody>
+</table>
+<p class="section-note">Source: <a href="https://skilledtradesbc.ca/media/2710/download" target="_blank" rel="noopener">SkilledTradesBC Refrigeration and Air Conditioning Mechanic Program Outline</a>.</p>
+</section>
+</main>
+<script type="module">
+// 3D cutaway models for the machines that have one. pumps.js keeps the 2D diagram as a fallback.
+import { mount } from '../textbook/3d/tb3d.js';
+window.HVAC3D = { mount };
+window.dispatchEvent(new Event('hvac3d'));
+</script>
+<script src="pumps.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.32.2.2 Non-Heating-Season Natural Ventilation">
+<title>BCBC 2024 · 9.32.2.2 Non-Heating-Season Natural Ventilation</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.32 VENTILATION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.32.2.2</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Non-Heating-Season Natural Ventilation</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="956" height="380" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Table 9.32.2.2., Natural Ventilation Area</text>
+<text x="425" y="224" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Location</text>
+<text x="878" y="224" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Minimum Unobstructed Area</text>
+<line x1="70" y1="240" x2="976" y2="240" stroke="#1A1512" stroke-width="1.2"/>
+<text x="270" y="258" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Bathrooms or water-closet rooms</text>
+<text x="790" y="258" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">0.09 m²</text>
+<line x1="260" y1="268" x2="976" y2="268" stroke="#D9D2C7" stroke-width="1"/>
+<text x="270" y="286" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Unfinished basement space</text>
+<text x="790" y="286" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">0.2% of the floor area</text>
+<line x1="260" y1="296" x2="976" y2="296" stroke="#D9D2C7" stroke-width="1"/>
+<text x="270" y="314" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Dining rooms, living rooms, bedrooms, kitchens, combined rooms, dens,</text>
+<text x="270" y="330.8" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">recreation rooms and all other finished rooms</text>
+<text x="790" y="314" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">0.28 m² per room or</text>
+<text x="790" y="330.8" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">combination of rooms</text>
+<text x="80" y="288.4" font-size="12" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Within a dwelling unit</text>
+<line x1="70" y1="340.8" x2="976" y2="340.8" stroke="#D9D2C7" stroke-width="1"/>
+<text x="270" y="358.8" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Bathrooms or water-closet rooms</text>
+<text x="790" y="358.8" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">0.09 m² per water closet</text>
+<line x1="260" y1="368.8" x2="976" y2="368.8" stroke="#D9D2C7" stroke-width="1"/>
+<text x="270" y="386.8" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Sleeping areas</text>
+<text x="790" y="386.8" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">0.14 m² per occupant</text>
+<line x1="260" y1="396.8" x2="976" y2="396.8" stroke="#D9D2C7" stroke-width="1"/>
+<text x="270" y="414.8" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Laundry rooms, kitchens, recreation rooms</text>
+<text x="790" y="414.8" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">4% of the floor area</text>
+<text x="80" y="380.8" font-size="12" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Other than within a</text>
+<text x="80" y="397.6" font-size="12" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">dwelling unit</text>
+<line x1="70" y1="424.8" x2="976" y2="424.8" stroke="#1A1512" stroke-width="1.2"/>
+<text x="270" y="442.8" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Corridors, storage rooms and other similar public rooms or spaces</text>
+<text x="790" y="442.8" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">2% of the floor area</text>
+<line x1="260" y1="452.8" x2="976" y2="452.8" stroke="#D9D2C7" stroke-width="1"/>
+<text x="270" y="470.8" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Unfinished basement space not used on a shared basis</text>
+<text x="790" y="470.8" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">0.2% of the floor area</text>
+<line x1="260" y1="240" x2="260" y2="480.8" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="780" y1="200" x2="780" y2="480.8" stroke="#D9D2C7" stroke-width="1"/>
+<rect x="70" y="200" width="906" height="280.8" fill="none" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="522" y="542" width="466" height="376" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="562.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="562.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="562" y="567" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Vestibule, plan, (2)</text>
+<rect x="560.0" y="620.0" width="270.0" height="202.5" fill="#F4F1EA" stroke="#1A1512" stroke-width="2"/>
+<rect x="830.0" y="687.5" width="81.0" height="81.0" fill="#F4F1EA" stroke="#1A1512" stroke-width="2"/>
+<rect x="907.0" y="705.5" width="8.0" height="45.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1"/>
+<rect x="828.0" y="705.5" width="4" height="45.0" fill="#F4F1EA"/>
+<text x="695" y="721.25" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">Living or dining room</text>
+<text x="870.5" y="679.5" font-size="12" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">Vestibule</text>
+<line x1="731" y1="732.5" x2="906.5" y2="732.5" stroke="#2E86C1" stroke-width="2.6"/>
+<polygon points="906.5,732.5 896.4,736.8 896.4,728.2" fill="#2E86C1"/>
+<text x="550" y="856.5" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Ventilation to the outdoors for the room may be through a</text>
+<text x="550" y="874" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">vestibule that opens directly off it, (2)</text>
+<text x="536" y="906" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Plan, schematic. Arrow: air path to the exterior door</text><polygon points="113.9,748.0 290.6,850.0 290.6,697.0 113.9,594.9" fill="#D8D2C7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="306.1,841.1 290.6,850.0 290.6,697.0 306.1,688.0" fill="#C9C2B6" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="129.4,586.0 306.1,688.0 290.6,697.0 113.9,594.9" fill="#E6E1D8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="166.9,730.1 233.2,768.4 233.2,717.4 166.9,679.1" fill="#9AA1A8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="235.4,767.1 233.2,768.4 233.2,717.4 235.4,716.1" fill="#868D94" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="169.1,677.8 235.4,716.1 233.2,717.4 166.9,679.1" fill="#B5BCC3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="169.1" y1="727.6" x2="230.9" y2="763.3" stroke="#5E656C" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="169.1" y1="723.8" x2="230.9" y2="759.5" stroke="#5E656C" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="169.1" y1="719.9" x2="230.9" y2="755.7" stroke="#5E656C" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="169.1" y1="716.1" x2="230.9" y2="751.8" stroke="#5E656C" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="169.1" y1="712.3" x2="230.9" y2="748.0" stroke="#5E656C" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="169.1" y1="708.5" x2="230.9" y2="744.2" stroke="#5E656C" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="169.1" y1="704.6" x2="230.9" y2="740.4" stroke="#5E656C" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="169.1" y1="700.8" x2="230.9" y2="736.5" stroke="#5E656C" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="169.1" y1="697.0" x2="230.9" y2="732.7" stroke="#5E656C" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="169.1" y1="693.2" x2="230.9" y2="728.9" stroke="#5E656C" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="169.1" y1="689.3" x2="230.9" y2="725.0" stroke="#5E656C" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="169.1" y1="685.5" x2="230.9" y2="721.2" stroke="#5E656C" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="169.1" y1="681.7" x2="230.9" y2="717.4" stroke="#5E656C" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="170.2" y1="729.5" x2="170.2" y2="683.6" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="173.5" y1="731.4" x2="173.5" y2="685.5" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="176.8" y1="733.3" x2="176.8" y2="687.4" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="180.1" y1="735.2" x2="180.1" y2="689.3" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="183.4" y1="737.2" x2="183.4" y2="691.2" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="186.8" y1="739.1" x2="186.8" y2="693.2" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="190.1" y1="741.0" x2="190.1" y2="695.1" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="193.4" y1="742.9" x2="193.4" y2="697.0" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="196.7" y1="744.8" x2="196.7" y2="698.9" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="200.0" y1="746.7" x2="200.0" y2="700.8" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="203.3" y1="748.6" x2="203.3" y2="702.7" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="206.6" y1="750.6" x2="206.6" y2="704.6" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="209.9" y1="752.5" x2="209.9" y2="706.6" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="213.3" y1="754.4" x2="213.3" y2="708.5" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="216.6" y1="756.3" x2="216.6" y2="710.4" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="219.9" y1="758.2" x2="219.9" y2="712.3" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="223.2" y1="760.1" x2="223.2" y2="714.2" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="226.5" y1="762.0" x2="226.5" y2="716.1" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="229.8" y1="763.9" x2="229.8" y2="718.0" stroke="#5E656C" stroke-width="0.5" stroke-linecap="round"/>
+<circle cx="200.1" cy="698.2" r="3.2" fill="#1A1512"/>
+<path d="M200.1 698.2 L358.0 604.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="358.0" cy="604.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="358.0" y="604.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="378.0" y="609.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Opening other than</text>
+<text x="378.0" y="624.2" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">a window: weather</text>
+<text x="378.0" y="639.5" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">and insect protection (3)</text>
+<circle cx="222.1" cy="749.2" r="3.2" fill="#1A1512"/>
+<path d="M222.1 749.2 L358.0 700.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="358.0" cy="700.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="358.0" y="700.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="378.0" y="705.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Screening of corrosion-</text>
+<text x="378.0" y="720.2" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">resistant material (4)</text>
+<text x="62.0" y="877.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Exterior face of a wall, pictogram</text><rect x="42" y="542" width="466" height="376" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="562.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="562.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="82" y="567" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Openings and screens, (3) and (4)</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">The unobstructed openable ventilation area to</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">the outdoors for rooms and spaces in</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">residential buildings ventilated by natural</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">means conforms to Table 9.32.2.2.</text>
+<text x="1092" y="320.6" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.32.2.2.(1)</text>
+<circle cx="1068" cy="356.95" r="13" fill="#B4552D"/>
+<text x="1068" y="357.45" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="362.95" font-size="18" font-weight="600" fill="#1A1512" class="fb">Where a vestibule opens directly off a living</text>
+<text x="1092" y="386.35" font-size="18" font-weight="600" fill="#1A1512" class="fb">or dining room within a dwelling unit,</text>
+<text x="1092" y="409.75" font-size="18" font-weight="600" fill="#1A1512" class="fb">ventilation to the outdoors for such rooms may</text>
+<text x="1092" y="433.15" font-size="18" font-weight="600" fill="#1A1512" class="fb">be through the vestibule.</text>
+<text x="1092" y="457.55" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.32.2.2.(2)</text>
+<circle cx="1068" cy="493.9" r="13" fill="#B4552D"/>
+<text x="1068" y="494.4" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="499.9" font-size="18" font-weight="600" fill="#1A1512" class="fb">Openings for natural ventilation other than</text>
+<text x="1092" y="523.3" font-size="18" font-weight="600" fill="#1A1512" class="fb">windows provide protection from the weather</text>
+<text x="1092" y="546.7" font-size="18" font-weight="600" fill="#1A1512" class="fb">and insects.</text>
+<text x="1092" y="571.1" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.32.2.2.(3)</text>
+<circle cx="1068" cy="607.45" r="13" fill="#B4552D"/>
+<text x="1068" y="607.95" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="613.45" font-size="18" font-weight="600" fill="#1A1512" class="fb">Screening is of corrosion-resistant material.</text>
+<text x="1092" y="637.85" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.32.2.2.(4)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Table as printed, metric only. Its last 2 rows are on a continuation page with the group cell blank. B and C are schematic.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.32.2.2. (page 9-288)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.3.1.1 General">
+<title>BCBC 2024 · 9.3.1.1 General</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.3 MATERIALS, SYSTEMS AND EQUIPMENT</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.3.1.1</text>
+<text x="246.32" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">General</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><path d="M385.6 495.4 L710.0 682.6 L564.4 766.7 L240.0 579.4 Z" fill="#EEE8DC" fill-rule="evenodd" stroke="#D5CCBC" stroke-width="1"/>
+<polygon points="327.4,586.3 578.9,731.5 578.9,712.4 327.4,567.2" fill="#C4BFB8" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="623.9,705.6 578.9,731.5 578.9,712.4 623.9,686.4" fill="#ADA79F" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="372.4,541.2 623.9,686.4 578.9,712.4 327.4,567.2" fill="#DEDAD4" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="361.5,555.2 599.8,692.8 599.8,463.4 361.5,325.9" fill="#E8E3D2" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="604.1,690.3 599.8,692.8 599.8,463.4 604.1,461.0" fill="#D9D3BF" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="365.8,323.4 604.1,461.0 599.8,463.4 361.5,325.9" fill="#F6F3E8" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="351.5,560.9 589.9,698.5 589.9,469.2 351.5,331.6" fill="#C4BFB8" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="599.8,692.8 589.9,698.5 589.9,469.2 599.8,463.4" fill="#ADA79F" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="361.5,325.9 599.8,463.4 589.9,469.2 351.5,331.6" fill="#DEDAD4" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<circle cx="597.1" cy="667.0" r="1.4" fill="#8F877D"/>
+<circle cx="597.8" cy="674.7" r="1.4" fill="#8F877D"/>
+<circle cx="591.2" cy="516.9" r="2.0" fill="#8F877D"/>
+<circle cx="597.2" cy="571.5" r="1.2" fill="#8F877D"/>
+<circle cx="597.6" cy="666.0" r="1.1" fill="#8F877D"/>
+<circle cx="591.1" cy="510.7" r="2.1" fill="#8F877D"/>
+<circle cx="592.2" cy="649.9" r="1.3" fill="#8F877D"/>
+<circle cx="593.7" cy="530.5" r="2.2" fill="#8F877D"/>
+<circle cx="591.5" cy="673.8" r="1.8" fill="#8F877D"/>
+<circle cx="593.3" cy="580.5" r="1.1" fill="#8F877D"/>
+<circle cx="595.0" cy="671.2" r="2.3" fill="#8F877D"/>
+<circle cx="591.7" cy="572.3" r="1.3" fill="#8F877D"/>
+<circle cx="591.3" cy="567.1" r="2.2" fill="#8F877D"/>
+<circle cx="591.8" cy="580.8" r="1.5" fill="#8F877D"/>
+<circle cx="594.0" cy="596.6" r="1.1" fill="#8F877D"/>
+<circle cx="596.5" cy="511.2" r="0.9" fill="#8F877D"/>
+<circle cx="598.7" cy="550.9" r="1.2" fill="#8F877D"/>
+<circle cx="594.5" cy="587.5" r="1.3" fill="#8F877D"/>
+<circle cx="590.5" cy="650.4" r="1.5" fill="#8F877D"/>
+<circle cx="597.4" cy="550.3" r="1.2" fill="#8F877D"/>
+<circle cx="596.1" cy="525.9" r="1.3" fill="#8F877D"/>
+<circle cx="594.3" cy="492.2" r="1.0" fill="#8F877D"/>
+<circle cx="598.6" cy="638.5" r="2.0" fill="#8F877D"/>
+<circle cx="593.8" cy="639.3" r="1.3" fill="#8F877D"/>
+<circle cx="597.6" cy="588.4" r="0.9" fill="#8F877D"/>
+<circle cx="593.1" cy="494.8" r="2.3" fill="#8F877D"/>
+<circle cx="592.8" cy="480.9" r="0.8" fill="#8F877D"/>
+<circle cx="596.6" cy="477.3" r="2.0" fill="#8F877D"/>
+<circle cx="595.6" cy="482.9" r="1.8" fill="#8F877D"/>
+<circle cx="592.1" cy="628.0" r="1.1" fill="#8F877D"/>
+<circle cx="595.3" cy="660.7" r="1.4" fill="#8F877D"/>
+<circle cx="590.8" cy="620.4" r="0.8" fill="#8F877D"/>
+<circle cx="598.7" cy="651.4" r="2.1" fill="#8F877D"/>
+<circle cx="596.0" cy="626.4" r="1.0" fill="#8F877D"/>
+<circle cx="590.7" cy="600.1" r="1.1" fill="#8F877D"/>
+<circle cx="598.6" cy="676.7" r="1.1" fill="#8F877D"/>
+<circle cx="593.3" cy="659.0" r="0.9" fill="#8F877D"/>
+<circle cx="594.9" cy="636.2" r="2.4" fill="#8F877D"/>
+<circle cx="598.1" cy="572.6" r="2.0" fill="#8F877D"/>
+<circle cx="595.6" cy="473.2" r="1.6" fill="#8F877D"/>
+<circle cx="597.0" cy="599.4" r="0.9" fill="#8F877D"/>
+<circle cx="595.5" cy="635.9" r="2.2" fill="#8F877D"/>
+<circle cx="592.0" cy="582.9" r="0.9" fill="#8F877D"/>
+<circle cx="596.9" cy="636.5" r="1.1" fill="#8F877D"/>
+<circle cx="597.1" cy="498.2" r="1.0" fill="#8F877D"/>
+<circle cx="598.7" cy="484.5" r="1.7" fill="#8F877D"/>
+<circle cx="590.6" cy="604.8" r="2.2" fill="#8F877D"/>
+<circle cx="593.5" cy="517.7" r="2.0" fill="#8F877D"/>
+<circle cx="594.9" cy="670.6" r="1.1" fill="#8F877D"/>
+<circle cx="591.6" cy="494.8" r="2.3" fill="#8F877D"/>
+<circle cx="596.2" cy="545.6" r="2.1" fill="#8F877D"/>
+<circle cx="593.6" cy="512.4" r="1.6" fill="#8F877D"/>
+<circle cx="593.5" cy="540.8" r="1.2" fill="#8F877D"/>
+<circle cx="591.2" cy="482.6" r="0.9" fill="#8F877D"/>
+<circle cx="590.8" cy="481.6" r="1.9" fill="#8F877D"/>
+<circle cx="598.7" cy="490.9" r="1.0" fill="#8F877D"/>
+<circle cx="590.8" cy="546.5" r="0.9" fill="#8F877D"/>
+<circle cx="597.7" cy="549.5" r="1.7" fill="#8F877D"/>
+<circle cx="592.7" cy="488.1" r="1.1" fill="#8F877D"/>
+<circle cx="599.1" cy="485.5" r="0.8" fill="#8F877D"/>
+<circle cx="591.6" cy="667.4" r="2.1" fill="#8F877D"/>
+<circle cx="592.4" cy="499.2" r="1.7" fill="#8F877D"/>
+<circle cx="591.6" cy="648.5" r="1.9" fill="#8F877D"/>
+<circle cx="596.3" cy="493.9" r="2.0" fill="#8F877D"/>
+<circle cx="595.1" cy="575.0" r="0.8" fill="#8F877D"/>
+<circle cx="598.8" cy="557.8" r="1.6" fill="#8F877D"/>
+<circle cx="591.7" cy="559.0" r="1.0" fill="#8F877D"/>
+<circle cx="596.0" cy="521.4" r="1.6" fill="#8F877D"/>
+<circle cx="599.0" cy="504.2" r="2.1" fill="#8F877D"/>
+<circle cx="598.4" cy="569.4" r="1.4" fill="#8F877D"/>
+<polygon points="513.7,486.4 543.5,503.6 543.5,481.4 513.7,464.2" fill="#FFBC00" fill-opacity="0.75" stroke="#FFBC00" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="507.1,597.2 550.1,622.0 550.1,599.1 507.1,574.3" fill="#FFBC00" fill-opacity="0.75" stroke="#FFBC00" stroke-width="1" stroke-linejoin="round"/>
+<line x1="396.2" y1="576.4" x2="396.2" y2="317.3" stroke="#7A3E1D" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="396.2" y1="576.4" x2="396.2" y2="317.3" stroke="#C98458" stroke-width="1.26" stroke-linecap="round"/>
+<line x1="435.9" y1="599.3" x2="435.9" y2="340.2" stroke="#7A3E1D" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="435.9" y1="599.3" x2="435.9" y2="340.2" stroke="#C98458" stroke-width="1.26" stroke-linecap="round"/>
+<line x1="482.3" y1="626.1" x2="482.3" y2="366.9" stroke="#7A3E1D" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="482.3" y1="626.1" x2="482.3" y2="366.9" stroke="#C98458" stroke-width="1.26" stroke-linecap="round"/>
+<line x1="528.6" y1="652.8" x2="528.6" y2="393.7" stroke="#7A3E1D" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="528.6" y1="652.8" x2="528.6" y2="393.7" stroke="#C98458" stroke-width="1.26" stroke-linecap="round"/>
+<line x1="575.0" y1="679.6" x2="575.0" y2="420.4" stroke="#7A3E1D" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="575.0" y1="679.6" x2="575.0" y2="420.4" stroke="#C98458" stroke-width="1.26" stroke-linecap="round"/>
+<line x1="366.4" y1="388.0" x2="548.5" y2="493.1" stroke="#7A3E1D" stroke-width="3" stroke-linecap="round"/>
+<line x1="366.4" y1="388.0" x2="548.5" y2="493.1" stroke="#C98458" stroke-width="1.05" stroke-linecap="round"/>
+<line x1="518.7" y1="469.0" x2="590.8" y2="510.6" stroke="#7A3E1D" stroke-width="3" stroke-linecap="round"/>
+<line x1="518.7" y1="469.0" x2="590.8" y2="510.6" stroke="#C98458" stroke-width="1.05" stroke-linecap="round"/>
+<line x1="366.4" y1="502.6" x2="555.1" y2="611.5" stroke="#7A3E1D" stroke-width="4.4" stroke-linecap="round"/>
+<line x1="366.4" y1="502.6" x2="555.1" y2="611.5" stroke="#C98458" stroke-width="1.54" stroke-linecap="round"/>
+<line x1="512.1" y1="579.1" x2="590.8" y2="624.5" stroke="#7A3E1D" stroke-width="4.4" stroke-linecap="round"/>
+<line x1="512.1" y1="579.1" x2="590.8" y2="624.5" stroke="#C98458" stroke-width="1.54" stroke-linecap="round"/>
+<polygon points="347.2,563.4 446.5,620.7 446.5,391.4 347.2,334.1" fill="#E8E3D2" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="450.8,618.2 446.5,620.7 446.5,391.4 450.8,388.9" fill="#D9D3BF" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="351.5,331.6 450.8,388.9 446.5,391.4 347.2,334.1" fill="#F6F3E8" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<line x1="513.7" y1="478.7" x2="513.7" y2="501.4" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="543.5" y1="495.9" x2="543.5" y2="518.6" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="513.7" y1="498.6" x2="543.5" y2="515.8" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="508.7" y1="503.6" x2="518.7" y2="493.6" stroke="#1A1512" stroke-width="2"/>
+<line x1="538.5" y1="520.8" x2="548.5" y2="510.8" stroke="#1A1512" stroke-width="2"/>
+<text x="528.6" y="499.2" font-size="17" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D"></tspan></text>
+<line x1="507.1" y1="589.6" x2="507.1" y2="612.2" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="550.1" y1="614.4" x2="550.1" y2="637.0" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="507.1" y1="609.4" x2="550.1" y2="634.3" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="502.1" y1="614.4" x2="512.1" y2="604.4" stroke="#1A1512" stroke-width="2"/>
+<line x1="545.1" y1="639.3" x2="555.1" y2="629.3" stroke="#1A1512" stroke-width="2"/>
+<text x="528.6" y="613.9" font-size="17" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D"></tspan></text>
+<line x1="347.2" y1="563.4" x2="285.3" y2="527.6" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="347.2" y1="334.1" x2="285.3" y2="298.3" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="287.7" y1="529.0" x2="287.7" y2="299.7" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="282.7" y1="534.0" x2="292.7" y2="524.0" stroke="#1A1512" stroke-width="2"/>
+<line x1="282.7" y1="304.7" x2="292.7" y2="294.7" stroke="#1A1512" stroke-width="2"/>
+<text x="277.7" y="420.3" font-size="15" font-weight="500" fill="#1A1512" text-anchor="end" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≤ 3 m</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="12.3"> (9′-10⅛″)</tspan></text>
+<text x="277.7" y="287.7" font-size="14" font-weight="600" fill="#5C554E" text-anchor="end" class="fb h">floor to floor</text>
+<circle cx="548.5" cy="493.1" r="3.2" fill="#1A1512"/>
+<path d="M548.5 493.1 L778.5 483.1" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="778.5" cy="483.1" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="778.5" y="483.6" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="798.5" y="488.1" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">10M bars: lap 450 mm</text>
+<text x="798.5" y="506.4" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(17 11/16″) minimum</text>
+<circle cx="530.3" cy="622.8" r="3.2" fill="#1A1512"/>
+<path d="M530.3 622.8 L830.3 652.8" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="830.3" cy="652.8" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="830.3" y="653.3" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="850.3" y="657.8" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">15M bars: lap 650 mm</text>
+<text x="850.3" y="676.1" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(25 9/16″) minimum</text>
+<circle cx="594.8" cy="599.3" r="3.2" fill="#1A1512"/>
+<path d="M594.8 599.3 L724.8 599.3" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="728.8" y="604.3" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Concrete to CSA A23.1</text>
+<text x="728.8" y="621.4" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">aggregate 19 mm (¾″) maximum</text>
+<circle cx="575.0" cy="424.3" r="3.2" fill="#1A1512"/>
+<path d="M575.0 424.3 L715.0 374.3" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="719.0" y="379.3" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Bars to CSA G30.18</text>
+<text x="719.0" y="396.3" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">yield 400 MPa (58 015 psi) minimum</text>
+<circle cx="367.1" cy="494.6" r="3.2" fill="#1A1512"/>
+<path d="M367.1 494.6 L257.1 574.6" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="257.1" cy="574.6" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="257.1" y="575.1" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="237.1" y="579.6" font-size="15" font-weight="600" fill="#1A1512" text-anchor="end" class="fb h">Flat ICF wall</text>
+<text x="237.1" y="597.9" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="end" class="fb h">up to 2 storeys,</text>
+<text x="237.1" y="616.2" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="end" class="fb h">light-frame building</text>
+<circle cx="552.5" cy="706.3" r="3.2" fill="#1A1512"/>
+<path d="M552.5 706.3 L592.5 786.3" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="592.5" cy="786.3" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="592.5" y="786.8" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="612.5" y="791.3" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Footing: unreinforced or</text>
+<text x="612.5" y="809.6" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">nominally reinforced, “R” class concrete</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Unreinforced and nominally reinforced</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">concrete: “R” class</text>
+<text x="1092" y="272.8" font-size="17" font-weight="400" fill="#5C554E" class="fb">Designed, mixed, placed, cured and tested to the</text>
+<text x="1092" y="295.92" font-size="17" font-weight="400" fill="#5C554E" class="fb">“R” class requirements in Section 9 of CSA A23.1,</text>
+<text x="1092" y="319.04" font-size="17" font-weight="400" fill="#5C554E" class="fb">except as Sentence (2) and Articles 9.3.1.6. and</text>
+<text x="1092" y="342.16" font-size="17" font-weight="400" fill="#5C554E" class="fb">9.3.1.7. provide.</text>
+<text x="1092" y="366.28" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.3.1.1.(1)</text>
+<circle cx="1068" cy="402.63" r="13" fill="#B4552D"/>
+<text x="1068" y="403.13" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="408.63" font-size="18" font-weight="600" fill="#1A1512" class="fb">Site-batched concrete</text>
+<text x="1092" y="432.03" font-size="17" font-weight="400" fill="#5C554E" class="fb">Unreinforced and nominally reinforced</text>
+<text x="1092" y="455.15" font-size="17" font-weight="400" fill="#5C554E" class="fb">site-batched concrete is designed, mixed, placed</text>
+<text x="1092" y="478.27" font-size="17" font-weight="400" fill="#5C554E" class="fb">and cured to Articles 9.3.1.2. to 9.3.1.9.</text>
+<text x="1092" y="502.39" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.3.1.1.(2)</text>
+<circle cx="1068" cy="538.74" r="13" fill="#B4552D"/>
+<text x="1068" y="539.24" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="544.74" font-size="18" font-weight="600" fill="#1A1512" class="fb">Reinforced concrete is designed to Part 4</text>
+<text x="1092" y="568.14" font-size="17" font-weight="400" fill="#5C554E" class="fb">Except as Sentence (4) provides.</text>
+<text x="1092" y="592.26" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.3.1.1.(3)</text>
+<circle cx="1068" cy="628.61" r="13" fill="#B4552D"/>
+<text x="1068" y="629.11" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="634.61" font-size="18" font-weight="600" fill="#1A1512" class="fb">Flat ICF walls: 2 storeys or less, 3 m</text>
+<text x="1092" y="658.01" font-size="18" font-weight="600" fill="#1A1512" class="fb">(9′-10⅛″) floor to floor or less, light-frame</text>
+<text x="1092" y="681.41" font-size="18" font-weight="600" fill="#1A1512" class="fb">buildings</text>
+<text x="1092" y="704.81" font-size="17" font-weight="400" fill="#5C554E" class="fb">Part 4, or concrete to CSA A23.1 with aggregate</text>
+<text x="1092" y="727.93" font-size="17" font-weight="400" fill="#5C554E" class="fb">19 mm (¾″) maximum, and bars to CSA G30.18 with a</text>
+<text x="1092" y="751.05" font-size="17" font-weight="400" fill="#5C554E" class="fb">specified yield strength of 400 MPa (58 015 psi)</text>
+<text x="1092" y="774.17" font-size="17" font-weight="400" fill="#5C554E" class="fb">minimum, lapped 450 mm (17 11/16″) for 10M and</text>
+<text x="1092" y="797.29" font-size="17" font-weight="400" fill="#5C554E" class="fb">650 mm (25 9/16″) for 15M, minimum.</text>
+<text x="1092" y="821.41" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.3.1.1.(4) · see also 9.15.4.5. and 9.20.17.2. to</text>
+<text x="1092" y="842.66" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.20.17.4.</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: one storey of a flat ICF wall, front form panel cut back, floor levels taken at footing and wall top. Both bar sizes are shown to compare the laps.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.3.1.1. (page 9-8)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

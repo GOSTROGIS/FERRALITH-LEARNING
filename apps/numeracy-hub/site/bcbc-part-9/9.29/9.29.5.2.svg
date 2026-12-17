@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.29.5.2 Materials">
+<title>BCBC 2024 · 9.29.5.2 Materials</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.29 INTERIOR WALL AND CEILING FINISHES</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.29.5.2</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Materials</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="72.0,529.7 84.0,536.6 84.0,521.0 72.0,514.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="234.0,450.0 84.0,536.6 84.0,521.0 234.0,434.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="222.0,427.5 234.0,434.4 84.0,521.0 72.0,514.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="174.0,588.6 186.0,595.5 186.0,579.9 174.0,573.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="336.0,508.9 186.0,595.5 186.0,579.9 336.0,493.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="324.0,486.4 336.0,493.3 186.0,579.9 174.0,573.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="276.0,647.5 288.0,654.4 288.0,638.8 276.0,631.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="438.0,567.8 288.0,654.4 288.0,638.8 438.0,552.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="426.0,545.3 438.0,552.2 288.0,638.8 276.0,631.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="60.0,507.2 300.0,645.7 300.0,637.9 60.0,499.4" fill="#E3E0D8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="450.0,559.1 300.0,645.7 300.0,637.9 450.0,551.3" fill="#D2CEC4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="210.0,412.8 450.0,551.3 300.0,637.9 60.0,499.4" fill="#F1EFEA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="60.0,499.4 300.0,637.9 300.0,630.2 60.0,491.6" fill="#E3E0D8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="450.0,551.3 300.0,637.9 300.0,630.2 450.0,543.5" fill="#D2CEC4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="210.0,405.0 450.0,543.5 300.0,630.2 60.0,491.6" fill="#F1EFEA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="60.0,491.6 300.0,630.2 300.0,622.4 60.0,483.8" fill="#E3E0D8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="450.0,543.5 300.0,630.2 300.0,622.4 450.0,535.8" fill="#D2CEC4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="210.0,397.2 450.0,535.8 300.0,622.4 60.0,483.8" fill="#F1EFEA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="60.0,483.8 300.0,622.4 300.0,614.6 60.0,476.0" fill="#E3E0D8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="450.0,535.8 300.0,622.4 300.0,614.6 450.0,528.0" fill="#D2CEC4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="210.0,389.4 450.0,528.0 300.0,614.6 60.0,476.0" fill="#F1EFEA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="60.0,476.0 300.0,614.6 300.0,606.8 60.0,468.2" fill="#D8D0AF" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="450.0,528.0 300.0,614.6 300.0,606.8 450.0,520.2" fill="#C7BE9B" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="210.0,381.6 450.0,520.2 300.0,606.8 60.0,468.2" fill="#E8E1C4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="222.0" y1="392.0" x2="85.5" y2="479.4" stroke="#BFB58F" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="235.5" y1="399.8" x2="99.0" y2="487.2" stroke="#BFB58F" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="249.0" y1="407.6" x2="112.5" y2="495.0" stroke="#BFB58F" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="262.5" y1="415.4" x2="126.0" y2="502.8" stroke="#BFB58F" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="276.0" y1="423.2" x2="139.5" y2="510.6" stroke="#BFB58F" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="289.5" y1="430.9" x2="153.0" y2="518.4" stroke="#BFB58F" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="303.0" y1="438.7" x2="166.5" y2="526.2" stroke="#BFB58F" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="316.5" y1="446.5" x2="180.0" y2="534.0" stroke="#BFB58F" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="330.0" y1="454.3" x2="193.5" y2="541.8" stroke="#BFB58F" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="343.5" y1="462.1" x2="207.0" y2="549.6" stroke="#BFB58F" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="357.0" y1="469.9" x2="220.5" y2="557.4" stroke="#BFB58F" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="370.5" y1="477.7" x2="234.0" y2="565.2" stroke="#BFB58F" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="384.0" y1="485.5" x2="247.5" y2="573.0" stroke="#BFB58F" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="397.5" y1="493.3" x2="261.0" y2="580.8" stroke="#BFB58F" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="411.0" y1="501.1" x2="274.5" y2="588.6" stroke="#BFB58F" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="424.5" y1="508.9" x2="288.0" y2="596.4" stroke="#BFB58F" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="438.0" y1="516.7" x2="301.5" y2="604.2" stroke="#BFB58F" stroke-width="0.6" stroke-linecap="round"/>
+<circle cx="255.0" cy="494.2" r="3.2" fill="#1A1512"/>
+<path d="M255.0 494.2 L450.0 240.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="450.0" cy="240.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="450.0" y="240.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="470.0" y="245.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Coated glass mat</text>
+<text x="470.0" y="260.2" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">water-resistant gypsum</text>
+<text x="470.0" y="275.5" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">backing panel, (a)</text>
+<circle cx="345.0" cy="608.1" r="3.2" fill="#1A1512"/>
+<path d="M345.0 608.1 L450.0 330.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="450.0" cy="330.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="450.0" y="330.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="470.0" y="335.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Gypsum board, (b)</text>
+<text x="62.0" y="877.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Gypsum products, pictogram</text><rect x="42" y="152" width="586" height="766" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Gypsum products</text><rect x="652" y="152" width="342" height="776" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="666" y="174" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">STANDARDS</text>
+<text x="674" y="204" font-size="13.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(a) ASTM C1178/C1178M</text>
+<text x="674" y="224" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">"Standard Specification for Coated Glass Mat</text>
+<text x="674" y="242.125" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Water-Resistant Gypsum Backing Panel"</text>
+<text x="674" y="272.25" font-size="13.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(b) ASTM C1396/C1396M</text>
+<text x="674" y="292.25" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">"Standard Specification for Gypsum Board"</text>
+<text x="674" y="322.375" font-size="13.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Except, under (b)</text>
+<text x="674" y="342.375" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">The flame-spread rating of gypsum board is</text>
+<text x="674" y="360.5" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">determined in accordance with CAN/ULC-S102,</text>
+<text x="674" y="378.625" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">"Standard Method of Test for Surface Burning</text>
+<text x="674" y="396.75" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Characteristics of Building Materials and</text>
+<text x="674" y="414.875" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Assemblies."</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Gypsum products conform to</text>
+<text x="1092" y="249.4" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) ASTM C1178/C1178M, "Standard Specification</text>
+<text x="1092" y="272.52" font-size="17" font-weight="400" fill="#5C554E" class="fb">for Coated Glass Mat Water-Resistant Gypsum</text>
+<text x="1092" y="295.64" font-size="17" font-weight="400" fill="#5C554E" class="fb">Backing Panel" or (b) ASTM C1396/C1396M,</text>
+<text x="1092" y="318.76" font-size="17" font-weight="400" fill="#5C554E" class="fb">"Standard Specification for Gypsum Board," except</text>
+<text x="1092" y="341.88" font-size="17" font-weight="400" fill="#5C554E" class="fb">that the flame-spread rating of gypsum board is</text>
+<text x="1092" y="365" font-size="17" font-weight="400" fill="#5C554E" class="fb">determined in accordance with CAN/ULC-S102,</text>
+<text x="1092" y="388.12" font-size="17" font-weight="400" fill="#5C554E" class="fb">"Standard Method of Test for Surface Burning</text>
+<text x="1092" y="411.24" font-size="17" font-weight="400" fill="#5C554E" class="fb">Characteristics of Building Materials and</text>
+<text x="1092" y="434.36" font-size="17" font-weight="400" fill="#5C554E" class="fb">Assemblies."</text>
+<text x="1092" y="458.48" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.29.5.2.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">The board stack is a pictogram, board thickness exaggerated. Colours and the glass mat texture are schematic.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.29.5.2. (page 9-274)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

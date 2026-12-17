@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.10.8.1 Fire-Resistance Ratings for Floors and Roofs">
+<title>BCBC 2024 · 9.10.8.1 Fire-Resistance Ratings for Floors and Roofs</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.10 FIRE PROTECTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.10.8.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Fire-Resistance Ratings for Floors and Roofs</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="60.0,471.0 172.5,536.0 172.5,535.6 60.0,470.6" fill="#D1A86F" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="285.1,471.0 172.5,536.0 172.5,535.6 285.1,470.6" fill="#BE955C" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="172.5,405.6 285.1,470.6 172.5,535.6 60.0,470.6" fill="#E2BC86" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="84.6,470.6 172.5,521.3 172.5,465.5 84.6,414.7" fill="#BCD2EA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="260.5,470.6 172.5,521.3 172.5,465.5 260.5,414.7" fill="#9FBCDD" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="172.5,364.0 260.5,414.7 172.5,465.5 84.6,414.7" fill="#DCE8F5" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="248.2,461.4 227.1,473.6 227.1,449.3 248.2,437.1" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="96.9,461.4 118.0,473.6 118.0,449.3 96.9,437.1" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="209.5,483.8 188.4,496.0 188.4,471.6 209.5,459.4" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="135.6,483.8 156.7,496.0 156.7,471.6 135.6,459.4" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="79.3,414.7 172.5,468.6 172.5,463.5 79.3,409.7" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="265.7,414.7 172.5,468.6 172.5,463.5 265.7,409.7" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="172.5,355.9 265.7,409.7 172.5,463.5 79.3,409.7" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<text x="182.5" y="470.0" font-size="13" font-weight="800" fill="#B4552D" text-anchor="start" class="fb h">Floor: 45 min</text>
+<polygon points="84.6,409.7 172.5,460.4 172.5,404.6 84.6,353.8" fill="#BCD2EA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="260.5,409.7 172.5,460.4 172.5,404.6 260.5,353.8" fill="#9FBCDD" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="172.5,303.1 260.5,353.8 172.5,404.6 84.6,353.8" fill="#DCE8F5" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="248.2,400.5 227.1,412.7 227.1,388.4 248.2,376.2" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="96.9,400.5 118.0,412.7 118.0,388.4 96.9,376.2" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="209.5,422.9 188.4,435.1 188.4,410.7 209.5,398.5" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="135.6,422.9 156.7,435.1 156.7,410.7 135.6,398.5" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="79.3,353.8 172.5,407.6 172.5,402.6 79.3,348.8" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="265.7,353.8 172.5,407.6 172.5,402.6 265.7,348.8" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="172.5,294.9 265.7,348.8 172.5,402.6 79.3,348.8" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<text x="182.5" y="409.1" font-size="13" font-weight="800" fill="#B4552D" text-anchor="start" class="fb h">Floor: 45 min</text>
+<polygon points="84.6,348.8 172.5,399.5 172.5,343.7 84.6,292.9" fill="#BCD2EA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="260.5,348.8 172.5,399.5 172.5,343.7 260.5,292.9" fill="#9FBCDD" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="172.5,242.2 260.5,292.9 172.5,343.7 84.6,292.9" fill="#DCE8F5" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="248.2,339.6 227.1,351.8 227.1,327.4 248.2,315.3" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="96.9,339.6 118.0,351.8 118.0,327.4 96.9,315.3" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="209.5,362.0 188.4,374.1 188.4,349.8 209.5,337.6" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="135.6,362.0 156.7,374.1 156.7,349.8 135.6,337.6" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="79.3,292.9 172.5,346.7 172.5,341.6 79.3,287.8" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="265.7,292.9 172.5,346.7 172.5,341.6 265.7,287.8" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="172.5,234.0 265.7,287.8 172.5,341.6 79.3,287.8" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<text x="182.5" y="348.2" font-size="13" font-weight="800" fill="#5C554E" text-anchor="start" class="fb h">Roof: no rating</text>
+<text x="172.5" y="197.1" font-size="15" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb h">Residential (Group C)</text>
+<text x="172.5" y="215.1" font-size="13" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb h">3 storeys</text>
+<polygon points="362.5,471.0 475.0,536.0 475.0,535.6 362.5,470.6" fill="#D1A86F" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="587.5,471.0 475.0,536.0 475.0,535.6 587.5,470.6" fill="#BE955C" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="475.0,405.6 587.5,470.6 475.0,535.6 362.5,470.6" fill="#E2BC86" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="387.1,470.6 475.0,521.3 475.0,465.5 387.1,414.7" fill="#C8E0B8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="562.9,470.6 475.0,521.3 475.0,465.5 562.9,414.7" fill="#AED098" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="475.0,364.0 562.9,414.7 475.0,465.5 387.1,414.7" fill="#E3F0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="550.6,461.4 529.5,473.6 529.5,449.3 550.6,437.1" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="399.4,461.4 420.5,473.6 420.5,449.3 399.4,437.1" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="511.9,483.8 490.8,496.0 490.8,471.6 511.9,459.4" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="438.1,483.8 459.2,496.0 459.2,471.6 438.1,459.4" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="381.8,414.7 475.0,468.6 475.0,463.5 381.8,409.7" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="568.2,414.7 475.0,468.6 475.0,463.5 568.2,409.7" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="475.0,355.9 568.2,409.7 475.0,463.5 381.8,409.7" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<text x="485.0" y="470.0" font-size="13" font-weight="800" fill="#B4552D" text-anchor="start" class="fb h">Floor: 45 min</text>
+<polygon points="387.1,409.7 475.0,460.4 475.0,404.6 387.1,353.8" fill="#C8E0B8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="562.9,409.7 475.0,460.4 475.0,404.6 562.9,353.8" fill="#AED098" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="475.0,303.1 562.9,353.8 475.0,404.6 387.1,353.8" fill="#E3F0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="550.6,400.5 529.5,412.7 529.5,388.4 550.6,376.2" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="399.4,400.5 420.5,412.7 420.5,388.4 399.4,376.2" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="511.9,422.9 490.8,435.1 490.8,410.7 511.9,398.5" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="438.1,422.9 459.2,435.1 459.2,410.7 438.1,398.5" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="381.8,353.8 475.0,407.6 475.0,402.6 381.8,348.8" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="568.2,353.8 475.0,407.6 475.0,402.6 568.2,348.8" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="475.0,294.9 568.2,348.8 475.0,402.6 381.8,348.8" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<text x="485.0" y="409.1" font-size="13" font-weight="800" fill="#5C554E" text-anchor="start" class="fb h">Roof: no rating</text>
+<text x="475.0" y="258.0" font-size="15" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb h">All other occupancies</text>
+<text x="475.0" y="276.0" font-size="13" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb h">2 storeys</text>
+<polygon points="664.9,471.0 777.5,536.0 777.5,535.6 664.9,470.6" fill="#D1A86F" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="890.0,471.0 777.5,536.0 777.5,535.6 890.0,470.6" fill="#BE955C" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="777.5,405.6 890.0,470.6 777.5,535.6 664.9,470.6" fill="#E2BC86" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="689.5,470.6 777.5,521.3 777.5,465.5 689.5,414.7" fill="#C8E0B8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="865.4,470.6 777.5,521.3 777.5,465.5 865.4,414.7" fill="#AED098" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="777.5,364.0 865.4,414.7 777.5,465.5 689.5,414.7" fill="#E3F0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="853.1,461.4 832.0,473.6 832.0,449.3 853.1,437.1" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="701.8,461.4 722.9,473.6 722.9,449.3 701.8,437.1" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="814.4,483.8 793.3,496.0 793.3,471.6 814.4,459.4" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="740.5,483.8 761.6,496.0 761.6,471.6 740.5,459.4" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="684.3,414.7 777.5,468.6 777.5,463.5 684.3,409.7" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="870.7,414.7 777.5,468.6 777.5,463.5 870.7,409.7" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="777.5,355.9 870.7,409.7 777.5,463.5 684.3,409.7" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<text x="787.5" y="470.0" font-size="13" font-weight="800" fill="#B4552D" text-anchor="start" class="fb h">Floor: 45 min</text>
+<polygon points="689.5,409.7 777.5,460.4 777.5,404.6 689.5,353.8" fill="#C8E0B8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="865.4,409.7 777.5,460.4 777.5,404.6 865.4,353.8" fill="#AED098" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="777.5,303.1 865.4,353.8 777.5,404.6 689.5,353.8" fill="#E3F0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="853.1,400.5 832.0,412.7 832.0,388.4 853.1,376.2" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="701.8,400.5 722.9,412.7 722.9,388.4 701.8,376.2" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="814.4,422.9 793.3,435.1 793.3,410.7 814.4,398.5" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="740.5,422.9 761.6,435.1 761.6,410.7 740.5,398.5" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="684.3,353.8 777.5,407.6 777.5,402.6 684.3,348.8" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="870.7,353.8 777.5,407.6 777.5,402.6 870.7,348.8" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="777.5,294.9 870.7,348.8 777.5,402.6 684.3,348.8" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<text x="787.5" y="409.1" font-size="13" font-weight="800" fill="#B4552D" text-anchor="start" class="fb h">Floor: 45 min</text>
+<polygon points="689.5,348.8 777.5,399.5 777.5,343.7 689.5,292.9" fill="#C8E0B8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="865.4,348.8 777.5,399.5 777.5,343.7 865.4,292.9" fill="#AED098" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="777.5,242.2 865.4,292.9 777.5,343.7 689.5,292.9" fill="#E3F0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="853.1,339.6 832.0,351.8 832.0,327.4 853.1,315.3" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="701.8,339.6 722.9,351.8 722.9,327.4 701.8,315.3" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="814.4,362.0 793.3,374.1 793.3,349.8 814.4,337.6" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="740.5,362.0 761.6,374.1 761.6,349.8 740.5,337.6" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="684.3,292.9 777.5,346.7 777.5,341.6 684.3,287.8" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="870.7,292.9 777.5,346.7 777.5,341.6 870.7,287.8" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="777.5,234.0 870.7,287.8 777.5,341.6 684.3,287.8" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<text x="787.5" y="348.2" font-size="13" font-weight="800" fill="#B4552D" text-anchor="start" class="fb h">Roof: 45 min</text>
+<text x="777.5" y="197.1" font-size="15" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb h">All other occupancies</text>
+<text x="777.5" y="215.1" font-size="13" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb h">3 storeys</text><rect x="40" y="600" width="954" height="308" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="54" y="622" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">TABLE 9.10.8.1. FIRE-RESISTANCE RATINGS FOR FLOORS AND ROOFS (MINIMUM, MIN)</text>
+<text x="64" y="660" font-size="14" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Major occupancy</text>
+<text x="64" y="680" font-size="14" font-weight="700" fill="#5C554E" text-anchor="start" class="fb"></text>
+<text x="290" y="660" font-size="14" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Maximum building</text>
+<text x="290" y="680" font-size="14" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">height, storeys</text>
+<text x="470" y="660" font-size="14" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Floors except floors</text>
+<text x="470" y="680" font-size="14" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">over crawl spaces</text>
+<text x="700" y="660" font-size="14" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Mezzanine</text>
+<text x="700" y="680" font-size="14" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">floors</text>
+<text x="840" y="660" font-size="14" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Roofs</text>
+<text x="840" y="680" font-size="14" font-weight="700" fill="#5C554E" text-anchor="start" class="fb"></text>
+<line x1="60" y1="692" x2="974" y2="692" stroke="#E4DED8" stroke-width="1"/>
+<text x="64" y="728" font-size="17" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Residential (Group C)</text>
+<text x="290" y="728" font-size="17" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3</text>
+<text x="470" y="728" font-size="17" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">45</text>
+<text x="700" y="728" font-size="17" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">45</text>
+<text x="840" y="728" font-size="17" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">-</text>
+<text x="64" y="772" font-size="17" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">All other occupancies</text>
+<text x="290" y="772" font-size="17" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">2</text>
+<text x="470" y="772" font-size="17" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">45</text>
+<text x="700" y="772" font-size="17" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">-</text>
+<text x="840" y="772" font-size="17" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">-</text>
+<text x="64" y="816" font-size="17" font-weight="600" fill="#1A1512" text-anchor="start" class="fb"></text>
+<text x="290" y="816" font-size="17" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3</text>
+<text x="470" y="816" font-size="17" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">45</text>
+<text x="700" y="816" font-size="17" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">45</text>
+<text x="840" y="816" font-size="17" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">45</text>
+<text x="64" y="886" font-size="13" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">See Subsection 9.10.2. for mixed occupancies and Subsection 9.10.21. for construction camps.</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">The fire-resistance ratings of floors and</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">roofs conform to Table 9.10.8.1.</text>
+<text x="1092" y="272.8" font-size="17" font-weight="400" fill="#5C554E" class="fb">Except as otherwise provided in this Subsection.</text>
+<text x="1092" y="295.92" font-size="17" font-weight="400" fill="#5C554E" class="fb">See Subsection 9.10.2. for mixed occupancies and</text>
+<text x="1092" y="319.04" font-size="17" font-weight="400" fill="#5C554E" class="fb">Subsection 9.10.21. for construction camps.</text>
+<text x="1092" y="343.16" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.10.8.1.(1)</text>
+<text x="1092" y="385.51" font-size="18" font-weight="600" fill="#1A1512" class="fb">Reading the Table</text>
+<text x="1092" y="408.91" font-size="17" font-weight="400" fill="#5C554E" class="fb">A hyphen means the Table sets no rating for that</text>
+<text x="1092" y="432.03" font-size="17" font-weight="400" fill="#5C554E" class="fb">element. Mezzanine floors are shown in the Table,</text>
+<text x="1092" y="455.15" font-size="17" font-weight="400" fill="#5C554E" class="fb">not drawn here.</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: one building for each row of the Table. Red: rated floors and roofs. Colours as in Table 9.10.2.1.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.10.8.1. (page 9-64)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

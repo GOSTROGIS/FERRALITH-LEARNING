@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Piping measurement terms: centre to centre, end to centre, socket depth and fitting allowance</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Piping measurement terms</text>
+<rect x="60" y="150" width="70" height="40" rx="4" fill="#C47A3C" stroke="#1A1512" stroke-width="2"/>
+<rect x="80" y="190" width="40" height="120" rx="4" fill="#C47A3C" stroke="#1A1512" stroke-width="2"/>
+<rect x="130" y="156" width="460" height="28" rx="0" fill="#E9A66B" stroke="#1A1512" stroke-width="2"/>
+<rect x="590" y="150" width="70" height="40" rx="4" fill="#C47A3C" stroke="#1A1512" stroke-width="2"/>
+<rect x="600" y="190" width="40" height="120" rx="4" fill="#C47A3C" stroke="#1A1512" stroke-width="2"/>
+<line x1="100" y1="120" x2="100" y2="330" stroke="#C25A2C" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="620" y1="120" x2="620" y2="330" stroke="#C25A2C" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="100" y="112" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#C25A2C">centre line</text>
+<text x="620" y="112" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#C25A2C">centre line</text>
+<line x1="100" y1="80" x2="620" y2="80" stroke="#C25A2C" stroke-width="1.5"/>
+<line x1="100" y1="72" x2="100" y2="88" stroke="#C25A2C" stroke-width="1.5"/>
+<line x1="620" y1="72" x2="620" y2="88" stroke="#C25A2C" stroke-width="1.5"/>
+<text x="360.0" y="74" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#C25A2C">centre to centre (C to C)</text>
+<line x1="130" y1="230" x2="590" y2="230" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="130" y1="222" x2="130" y2="238" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="590" y1="222" x2="590" y2="238" stroke="#1A1512" stroke-width="1.5"/>
+<text x="360.0" y="224" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">tube length = end to end</text>
+<line x1="100" y1="262" x2="130" y2="262" stroke="#16338C" stroke-width="1.5"/>
+<line x1="100" y1="254" x2="100" y2="270" stroke="#16338C" stroke-width="1.5"/>
+<line x1="130" y1="254" x2="130" y2="270" stroke="#16338C" stroke-width="1.5"/>
+<text x="115.0" y="256" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#16338C"></text>
+<line x1="100" y1="292" x2="150" y2="292" stroke="#1D5E2C" stroke-width="1.5"/>
+<line x1="100" y1="284" x2="100" y2="300" stroke="#1D5E2C" stroke-width="1.5"/>
+<line x1="150" y1="284" x2="150" y2="300" stroke="#1D5E2C" stroke-width="1.5"/>
+<text x="125.0" y="286" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1D5E2C"></text>
+<text x="170" y="266" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#16338C">fitting allowance (take out): centre to the tube end</text>
+<text x="170" y="296" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1D5E2C">end to centre of the fitting (centre to face)</text>
+<line x1="130" y1="150" x2="130" y2="140" stroke="#625D58" stroke-width="1"/>
+<line x1="150" y1="150" x2="150" y2="140" stroke="#625D58" stroke-width="1"/>
+<text x="140" y="136" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">socket depth</text>
+<text x="360" y="360" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">Tube length = C to C minus the two fitting allowances.</text>
+<text x="360" y="382" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1A1512">Fitting allowance = end to centre minus socket depth.</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.14.6.1 Surface Drainage">
+<title>BCBC 2024 · 9.14.6.1 Surface Drainage</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.14 DRAINAGE</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.14.6.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Surface Drainage</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="507.7,483.3 507.7,444.3 423.4,493.0 423.4,532.0" fill="#A28F72" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="507.7,444.3 316.6,319.4 232.2,368.1 423.4,493.0" fill="#CDBB9F" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="316.6,319.4 226.6,267.4 142.3,316.1 232.2,368.1" fill="#CDBB9F" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="142.3,369.7 423.4,532.0 423.4,493.0 232.2,368.1 142.3,316.1" fill="#B8A486" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="142.3,316.1 226.6,364.8 226.6,293.4 142.3,244.7" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="310.9,316.1 226.6,364.8 226.6,293.4 310.9,244.7" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="226.6,196.0 310.9,244.7 226.6,293.4 142.3,244.7" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<path d="M302.5 341.1 L377.3 389.7" stroke="#2B6CA3" stroke-width="2" stroke-linecap="round"/>
+<path d="M384.0 394.0 L374.9 393.4 L379.7 386.0 Z" fill="#2B6CA3"/>
+<path d="M268.8 360.6 L343.6 409.2" stroke="#2B6CA3" stroke-width="2" stroke-linecap="round"/>
+<path d="M350.3 413.5 L341.2 412.8 L346.0 405.5 Z" fill="#2B6CA3"/>
+<circle cx="296.9" cy="440.3" r="15" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M290.1 440.3 l4.5 5.2 l8.2 -10.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="341.9" cy="366.8" r="3.2" fill="#1A1512"/>
+<path d="M341.9 366.8 L640.0 250.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="644.0" y="255.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Site graded so water flows away and does</text>
+<text x="644.0" y="272.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">not accumulate at or near the building</text><rect x="42" y="152" width="954" height="388" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="84" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Water led away</text><polygon points="511.1,875.4 511.1,825.8 425.2,875.4 425.2,925.0" fill="#A28F72" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="511.1,825.8 316.4,721.6 230.5,771.2 425.2,875.4" fill="#CDBB9F" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="316.4,721.6 224.8,668.7 138.9,718.3 230.5,771.2" fill="#CDBB9F" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="138.9,759.7 425.2,925.0 425.2,875.4 230.5,771.2 138.9,718.3" fill="#B8A486" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="138.9,718.3 224.8,767.9 224.8,695.2 138.9,645.6" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="310.7,718.3 224.8,767.9 224.8,695.2 310.7,645.6" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="224.8,596.0 310.7,645.6 224.8,695.2 138.9,645.6" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<path d="M399.5 795.1 L326.3 756.2" stroke="#2B6CA3" stroke-width="2" stroke-linecap="round"/>
+<path d="M319.3 752.4 L328.4 752.3 L324.3 760.0 Z" fill="#2B6CA3"/>
+<path d="M365.1 814.9 L292.0 776.0" stroke="#2B6CA3" stroke-width="2" stroke-linecap="round"/>
+<path d="M284.9 772.2 L294.0 772.1 L289.9 779.9 Z" fill="#2B6CA3"/>
+<polygon points="233.4,763.0 279.2,789.4 279.2,789.2 233.4,762.8" fill="#7FB5DB" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="347.9,749.8 279.2,789.4 279.2,789.2 347.9,749.6" fill="#64A1CE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="302.1,723.1 347.9,749.6 279.2,789.2 233.4,762.8" fill="#9CC9E8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<circle cx="296.4" cy="836.0" r="15" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<path d="M290.4 830.0 L302.4 842.0 M302.4 830.0 L290.4 842.0" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<circle cx="290.6" cy="756.2" r="3.2" fill="#1A1512"/>
+<path d="M290.6 756.2 L640.0 640.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="644.0" y="645.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Water accumulating at the building:</text>
+<text x="644.0" y="662.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">not permitted</text><rect x="42" y="552" width="954" height="381" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="572.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="572.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="84" y="577" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Water accumulating at the building</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">The building is located or the building site</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">graded so that water will not accumulate at or</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">near the building</text>
+<text x="1092" y="297.2" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.14.6.1.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: ground at a building wall cut through. Slopes are exaggerated. The Article does not set a slope.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.14.6.1. (page 9-117)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

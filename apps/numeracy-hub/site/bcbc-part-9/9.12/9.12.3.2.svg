@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.12.3.2 Grading of Backfill">
+<title>BCBC 2024 · 9.12.3.2 Grading of Backfill</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.12 EXCAVATION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.12.3.2</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Grading of Backfill</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="325.0,359.8 325.0,354.5 210.3,420.7 210.3,426.0" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="325.0,354.5 256.2,314.7 141.4,381.0 210.3,420.7" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="141.4,386.3 210.3,426.0 210.3,420.7 141.4,381.0" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="334.2,365.1 334.2,253.8 219.4,320.0 219.4,431.3" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="334.2,253.8 325.0,248.5 210.3,314.7 219.4,320.0" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="210.3,426.0 219.4,431.3 219.4,320.0 210.3,314.7" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="141.4,275.0 219.4,320.0 219.4,307.3 141.4,262.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="334.2,253.8 219.4,320.0 219.4,307.3 334.2,241.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="256.2,196.0 334.2,241.0 219.4,307.3 141.4,262.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="508.6,465.8 508.6,394.2 393.8,460.5 393.8,532.0" fill="#B19F78" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="508.6,394.2 334.2,277.6 219.4,343.9 393.8,460.5" fill="#D8C9A6" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="219.4,431.3 393.8,532.0 393.8,460.5 219.4,343.9" fill="#C6B48D" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<line x1="219.4" y1="333.3" x2="393.8" y2="449.9" stroke="#5C554E" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="6 4"/>
+<path d="M317.0 315.9 L415.9 382.0" stroke="#2F6FA8" stroke-width="2" stroke-linecap="round"/>
+<path d="M422.5 386.4 L413.4 385.7 L418.3 378.3 Z" fill="#2F6FA8"/>
+<path d="M271.1 342.4 L370.0 408.5" stroke="#2F6FA8" stroke-width="2" stroke-linecap="round"/>
+<path d="M376.6 412.9 L367.5 412.2 L372.4 404.8 Z" fill="#2F6FA8"/>
+<circle cx="302.1" cy="433.0" r="15" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M295.3 433.0 l4.5 5.2 l8.2 -10.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="370.9" cy="434.5" r="3.2" fill="#1A1512"/>
+<path d="M370.9 434.5 L640.0 230.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="644.0" y="235.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Dashed: backfill as placed</text>
+<circle cx="339.9" cy="331.4" r="3.2" fill="#1A1512"/>
+<path d="M339.9 331.4 L640.0 300.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="644.0" y="305.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">After settling, the surface still</text>
+<text x="644.0" y="322.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">slopes away from the foundation</text><rect x="42" y="152" width="954" height="388" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="84" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Graded so it still drains away after settling</text><polygon points="325.0,756.3 325.0,751.2 212.6,816.0 212.6,821.2" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="325.0,751.2 257.6,712.2 145.2,777.1 212.6,816.0" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="145.2,782.3 212.6,821.2 212.6,816.0 145.2,777.1" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="334.0,761.5 334.0,652.6 221.6,717.4 221.6,826.4" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="334.0,652.6 325.0,647.4 212.6,712.2 221.6,717.4" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="212.6,821.2 221.6,826.4 221.6,717.4 212.6,712.2" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="145.2,673.3 221.6,717.4 221.6,705.0 145.2,660.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="334.0,652.6 221.6,717.4 221.6,705.0 334.0,640.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="257.6,596.0 334.0,640.1 221.6,705.0 145.2,660.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="504.8,860.1 504.8,784.9 392.4,849.8 392.4,925.0" fill="#B19F78" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="504.8,784.9 334.0,696.7 221.6,761.5 392.4,849.8" fill="#D8C9A6" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="221.6,826.4 392.4,925.0 392.4,849.8 221.6,761.5" fill="#C6B48D" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<line x1="221.6" y1="748.6" x2="392.4" y2="847.2" stroke="#5C554E" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="6 4"/>
+<path d="M420.5 784.1 L324.2 734.4" stroke="#B4552D" stroke-width="2" stroke-linecap="round"/>
+<path d="M317.1 730.7 L326.3 730.5 L322.2 738.3 Z" fill="#B4552D"/>
+<path d="M375.6 810.1 L279.3 760.3" stroke="#B4552D" stroke-width="2" stroke-linecap="round"/>
+<path d="M272.2 756.7 L281.3 756.4 L277.3 764.3 Z" fill="#B4552D"/>
+<circle cx="302.5" cy="837.4" r="15" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<path d="M296.5 831.4 L308.5 843.4 M308.5 831.4 L296.5 843.4" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<circle cx="369.9" cy="834.2" r="3.2" fill="#1A1512"/>
+<path d="M369.9 834.2 L640.0 620.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="644.0" y="625.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Dashed: backfill as placed</text>
+<circle cx="339.6" cy="742.6" r="3.2" fill="#1A1512"/>
+<path d="M339.6 742.6 L640.0 690.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="644.0" y="695.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Settled lowest at the wall: drainage</text>
+<text x="644.0" y="712.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">runs towards the foundation</text><rect x="42" y="552" width="954" height="381" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="572.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="572.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="84" y="577" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Settled towards the foundation</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Backfill is graded to prevent drainage towards</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">the foundation after settling</text>
+<text x="1092" y="273.8" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.12.3.2.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: backfill against a foundation wall, cut through. Slopes are exaggerated, sizes are illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.12.3.2. (page 9-108)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

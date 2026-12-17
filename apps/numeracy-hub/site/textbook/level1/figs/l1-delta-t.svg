@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320"><title>Measuring the temperature difference across an evaporator coil</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C25A2C"/></marker></defs><rect width="720" height="320" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">The temperature split (ΔT) test</text>
+<rect x="280" y="80" width="160" height="180" rx="6" fill="#DDE8FF" stroke="#16338C" stroke-width="2"/>
+<text x="360" y="72" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">evaporator</text>
+<line x1="296" y1="96" x2="424" y2="96" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="296" y1="116" x2="424" y2="116" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="296" y1="136" x2="424" y2="136" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="296" y1="156" x2="424" y2="156" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="296" y1="176" x2="424" y2="176" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="296" y1="196" x2="424" y2="196" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="296" y1="216" x2="424" y2="216" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="296" y1="236" x2="424" y2="236" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="90" y1="170" x2="270" y2="170" stroke="#C25A2C" stroke-width="4" marker-end="url(#arrD2181F)"/>
+<text x="170" y="156" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#C25A2C">return air 24°C</text>
+<line x1="450" y1="170" x2="640" y2="170" stroke="#16338C" stroke-width="4" marker-end="url(#arr16338C)"/>
+<text x="550" y="156" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#16338C">supply air 12°C</text>
+<text x="360" y="294" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">ΔT = 24 - 12 = 12 K. Compare with the manufacturer's expected range and past readings.</text>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.3.1.9 Cold Weather Requirements">
+<title>BCBC 2024 · 9.3.1.9 Cold Weather Requirements</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.3 MATERIALS, SYSTEMS AND EQUIPMENT</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.3.1.9</text>
+<text x="246.32" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Cold Weather Requirements</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><path d="M408.7 436.4 L800.0 662.3 L581.3 788.6 L190.0 562.7 Z" fill="#F2F6F8" fill-rule="evenodd" stroke="#D5DEE3" stroke-width="1"/>
+<polygon points="371.3,557.7 613.0,697.2 613.0,677.3 371.3,537.7" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="650.4,675.6 613.0,697.2 613.0,677.3 650.4,655.7" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="408.7,516.1 650.4,655.7 613.0,677.3 371.3,537.7" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="372.7,556.8 614.4,696.4 614.4,676.5 372.7,536.9" fill="#C4BFB8" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="648.9,676.5 614.4,696.4 614.4,676.5 648.9,656.5" fill="#ADA79F" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="407.2,517.0 648.9,656.5 614.4,676.5 372.7,536.9" fill="#DEDAD4" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="407.5,514.2 655.0,657.0 655.0,635.8 407.5,492.9" fill="#D2B177" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="657.3,655.7 655.0,657.0 655.0,635.8 657.3,634.4" fill="#BE9C62" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="409.8,491.6 657.3,634.4 655.0,635.8 407.5,492.9" fill="#E7CB92" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="365.5,538.4 613.0,681.3 613.0,660.0 365.5,517.1" fill="#D2B177" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="615.3,679.9 613.0,681.3 613.0,660.0 615.3,658.7" fill="#BE9C62" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="367.8,515.8 615.3,658.7 613.0,660.0 365.5,517.1" fill="#E7CB92" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="372.7,536.9 614.4,676.5 614.4,659.8 372.7,520.3" fill="#C4BFB8" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="648.9,656.5 614.4,676.5 614.4,659.8 648.9,639.9" fill="#ADA79F" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="407.2,500.4 648.9,639.9 614.4,659.8 372.7,520.3" fill="#DEDAD4" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="483.5,591.2 610.1,664.3 610.1,658.4 483.5,585.3" fill="#FFD873" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="664.8,632.8 610.1,664.3 610.1,658.4 664.8,626.8" fill="#F4C548" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="538.2,553.7 664.8,626.8 610.1,658.4 483.5,585.3" fill="#FFE7A3" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="378.8,626.5 391.4,633.8 391.4,619.1 378.8,611.8" fill="#D5ECF6" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="404.1,626.5 391.4,633.8 391.4,619.1 404.1,611.8" fill="#BFE1F0" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="391.4,604.5 404.1,611.8 391.4,619.1 378.8,611.8" fill="#EAF6FB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="383.4,641.1 396.0,648.4 396.0,633.8 383.4,626.5" fill="#D5ECF6" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="408.7,641.1 396.0,648.4 396.0,633.8 408.7,626.5" fill="#BFE1F0" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="396.0,619.1 408.7,626.5 396.0,633.8 383.4,626.5" fill="#EAF6FB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="408.7,643.7 421.3,651.0 421.3,636.4 408.7,629.1" fill="#D5ECF6" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="434.0,643.7 421.3,651.0 421.3,636.4 434.0,629.1" fill="#BFE1F0" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="421.3,621.8 434.0,629.1 421.3,636.4 408.7,629.1" fill="#EAF6FB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="413.3,658.4 425.9,665.7 425.9,651.0 413.3,643.7" fill="#D5ECF6" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="438.6,658.4 425.9,665.7 425.9,651.0 438.6,643.7" fill="#BFE1F0" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="425.9,636.4 438.6,643.7 425.9,651.0 413.3,643.7" fill="#EAF6FB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="358.9,592.6 358.8,594.5 358.4,596.4 357.8,598.3 356.9,600.1 355.7,601.9 354.3,603.7 352.7,605.3 350.8,606.9 348.8,608.4 346.5,609.8 344.1,611.1 341.5,612.3 338.7,613.4 335.8,614.3 332.8,615.1 329.7,615.8 326.5,616.3 323.2,616.7 319.9,616.9 316.6,617.0 316.6,559.3" fill="#9A948A" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="316.6,617.0 313.3,616.9 310.0,616.7 306.7,616.3 303.5,615.8 300.4,615.1 297.4,614.3 294.5,613.4 291.7,612.3 289.1,611.1 286.7,609.8 284.4,608.4 282.4,606.9 280.5,605.3 278.9,603.7 277.5,601.9 276.4,600.1 275.5,598.3 274.8,596.4 274.4,594.5 274.3,592.6 316.6,559.3" fill="#B0AAA0" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="397.2" cy="581.1" r="15" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<path d="M391.2 575.1 L403.2 587.1 M403.2 575.1 L391.2 587.1" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<rect x="74" y="170" width="12" height="80" rx="6" fill="#fff" stroke="#1A1512" stroke-width="1.6"/>
+<circle cx="80" cy="256" r="11" fill="#3A78B8" stroke="#1A1512" stroke-width="1.6"/>
+<rect x="77" y="198" width="6" height="58" fill="#3A78B8"/>
+<text x="100.0" y="192.0" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb h">Air below 5°C</text>
+<text x="100.0" y="212.0" font-size="14" font-weight="700" fill="#B4552D" text-anchor="start" class="fm h">(41°F)</text>
+<rect x="354" y="170" width="12" height="80" rx="6" fill="#fff" stroke="#1A1512" stroke-width="1.6"/>
+<circle cx="360" cy="256" r="11" fill="#B4552D" stroke="#1A1512" stroke-width="1.6"/>
+<rect x="357" y="198" width="6" height="58" fill="#B4552D"/>
+<text x="380.0" y="192.0" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb h">Mixed and placed</text>
+<text x="380.0" y="212.0" font-size="14" font-weight="700" fill="#B4552D" text-anchor="start" class="fm h">10 to 25°C (50°F to 77°F)</text>
+<rect x="694" y="170" width="12" height="80" rx="6" fill="#fff" stroke="#1A1512" stroke-width="1.6"/>
+<circle cx="700" cy="256" r="11" fill="#B4552D" stroke="#1A1512" stroke-width="1.6"/>
+<rect x="697" y="198" width="6" height="58" fill="#B4552D"/>
+<text x="720.0" y="192.0" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb h">For 72 h after placing</text>
+<text x="720.0" y="212.0" font-size="14" font-weight="700" fill="#B4552D" text-anchor="start" class="fm h">10°C (50°F) minimum</text>
+<circle cx="441.8" cy="540.2" r="3.2" fill="#1A1512"/>
+<path d="M360.0 270.0 L441.8 540.2" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="562.6" cy="599.4" r="3.2" fill="#1A1512"/>
+<path d="M700.0 270.0 L562.6 599.4" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="546.8" cy="621.8" r="3.2" fill="#1A1512"/>
+<path d="M546.8 621.8 L606.8 711.8" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="610.8" y="716.8" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Insulated cover</text>
+<text x="610.8" y="733.9" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">one way to hold the heat</text>
+<circle cx="394.3" cy="640.7" r="3.2" fill="#1A1512"/>
+<path d="M394.3 640.7 L334.3 760.7" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="334.3" cy="760.7" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="334.3" y="761.2" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="314.3" y="765.7" font-size="15" font-weight="600" fill="#1A1512" text-anchor="end" class="fb h">No frozen material</text>
+<text x="314.3" y="784.0" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="end" class="fb h">or ice in the mix</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">When the air temperature is below 5°C (41°F),</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">concrete is</text>
+<text x="1092" y="272.8" font-size="17" font-weight="400" fill="#5C554E" class="fb">kept at not less than 10°C (50°F) or more than</text>
+<text x="1092" y="295.92" font-size="17" font-weight="400" fill="#5C554E" class="fb">25°C (77°F) while being mixed and placed, and</text>
+<text x="1092" y="319.04" font-size="17" font-weight="400" fill="#5C554E" class="fb">maintained at not less than 10°C (50°F) for 72 h</text>
+<text x="1092" y="342.16" font-size="17" font-weight="400" fill="#5C554E" class="fb">after placing.</text>
+<text x="1092" y="366.28" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.3.1.9.(1)(a) and (b)</text>
+<circle cx="1068" cy="402.63" r="13" fill="#B4552D"/>
+<text x="1068" y="403.13" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="408.63" font-size="18" font-weight="600" fill="#1A1512" class="fb">No frozen material or ice is used in that</text>
+<text x="1092" y="432.03" font-size="18" font-weight="600" fill="#1A1512" class="fb">concrete.</text>
+<text x="1092" y="456.43" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.3.1.9.(2)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: a footing placed in cold weather, the finished part under an insulated cover. The cover is one method, the Article sets only the temperatures.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.3.1.9. (page 9-10)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

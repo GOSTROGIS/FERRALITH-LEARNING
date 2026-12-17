@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.13.3.1 Required Waterproofing">
+<title>BCBC 2024 · 9.13.3.1 Required Waterproofing</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.13 DAMPPROOFING, WATERPROOFING AND SOIL GAS CONTROL</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.13.3.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Required Waterproofing</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="496.3,468.0 496.3,438.9 385.5,502.9 385.5,532.0" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="496.3,438.9 264.5,305.1 153.7,369.1 385.5,502.9" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="153.7,398.2 385.5,532.0 385.5,502.9 153.7,369.1" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="420.7,395.3 420.7,390.9 309.9,454.9 309.9,459.3" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="420.7,390.9 264.5,300.7 153.7,364.7 309.9,454.9" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="153.7,369.1 309.9,459.3 309.9,454.9 153.7,364.7" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="396.3,376.8 396.3,375.9 285.4,439.9 285.4,440.8" fill="#222E41" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="396.3,375.9 264.5,299.9 153.7,363.9 285.4,439.9" fill="#3A4A63" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="153.7,364.7 285.4,440.8 285.4,439.9 153.7,363.9" fill="#2D3B52" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="395.5,375.5 395.5,366.8 284.7,430.8 284.7,439.5" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="395.5,366.8 365.3,349.3 254.5,413.3 284.7,430.8" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="254.5,422.0 284.7,439.5 284.7,430.8 254.5,413.3" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="365.3,358.0 365.3,349.3 254.5,413.3 254.5,422.0" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="365.3,349.3 264.5,291.1 153.7,355.1 254.5,413.3" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="153.7,363.9 254.5,422.0 254.5,413.3 153.7,355.1" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="396.3,375.9 396.3,366.3 285.4,430.3 285.4,439.9" fill="#222E41" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="396.3,366.3 395.5,365.9 284.7,429.9 285.4,430.3" fill="#3A4A63" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="284.7,439.5 285.4,439.9 285.4,430.3 284.7,429.9" fill="#2D3B52" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="396.3,367.2 396.3,366.3 285.4,430.3 285.4,431.2" fill="#222E41" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="396.3,366.3 385.5,360.1 274.6,424.1 285.4,430.3" fill="#3A4A63" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="274.6,424.9 285.4,431.2 285.4,430.3 274.6,424.1" fill="#2D3B52" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="385.5,360.9 385.5,201.8 274.6,265.8 274.6,424.9" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="385.5,201.8 375.4,196.0 264.5,260.0 274.6,265.8" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="264.5,419.1 274.6,424.9 274.6,265.8 264.5,260.0" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="386.2,360.5 386.2,225.5 275.4,289.5 275.4,424.5" fill="#222E41" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="386.2,225.5 385.5,225.1 274.6,289.1 275.4,289.5" fill="#3A4A63" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="274.6,424.1 275.4,424.5 275.4,289.5 274.6,289.1" fill="#2D3B52" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="496.3,438.9 496.3,289.1 430.8,326.9 430.8,476.7" fill="#A28F72" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="496.3,289.1 386.2,225.5 320.7,263.3 430.8,326.9" fill="#CDBB9F" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="355.2,433.1 430.8,476.7 430.8,326.9 320.7,263.3 320.7,398.3 330.8,404.1 330.8,414.6 355.2,428.7" fill="#B8A486" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<line x1="375.4" y1="370.5" x2="430.8" y2="402.5" stroke="#2B6CA3" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="8 5"/>
+<path d="M385.5 374.4 l7 -11 h-14 Z" fill="#2B6CA3"/>
+<line x1="153.7" y1="294.9" x2="264.5" y2="358.9" stroke="#2B6CA3" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<path d="M395.5 405.5 L338.5 372.5" stroke="#2B6CA3" stroke-width="2" stroke-linecap="round"/>
+<path d="M331.6 368.5 L340.7 368.7 L336.3 376.3 Z" fill="#2B6CA3"/>
+<path d="M395.5 428.7 L338.5 395.8" stroke="#2B6CA3" stroke-width="2" stroke-linecap="round"/>
+<path d="M331.6 391.8 L340.7 392.0 L336.3 399.6 Z" fill="#2B6CA3"/>
+<path d="M178.9 408.4 L178.9 393.1" stroke="#2B6CA3" stroke-width="2" stroke-linecap="round"/>
+<path d="M178.9 385.1 L183.3 393.1 L174.5 393.1 Z" fill="#2B6CA3"/>
+<path d="M219.2 431.6 L219.2 416.4" stroke="#2B6CA3" stroke-width="2" stroke-linecap="round"/>
+<path d="M219.2 408.4 L223.6 416.4 L214.8 416.4 Z" fill="#2B6CA3"/>
+<circle cx="385.5" cy="376.4" r="3.2" fill="#1A1512"/>
+<path d="M385.5 376.4 L640.0 220.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="220.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="220.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="660.0" y="225.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Groundwater above the floor:</text>
+<text x="660.0" y="242.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">hydrostatic pressure occurs</text>
+<circle cx="295.5" cy="330.3" r="3.2" fill="#1A1512"/>
+<path d="M295.5 330.3 L640.0 290.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="290.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="290.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="660.0" y="295.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Waterproofing on the assemblies separating</text>
+<text x="660.0" y="312.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">interior space from the ground</text>
+<circle cx="204.1" cy="393.4" r="3.2" fill="#1A1512"/>
+<path d="M204.1 393.4 L640.0 380.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="380.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="380.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="660.0" y="385.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Floor membrane between 2 layers of</text>
+<text x="660.0" y="402.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">concrete (Article 9.13.3.5.)</text><rect x="42" y="152" width="954" height="388" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="84" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Where hydrostatic pressure occurs, Sentence (1)</text><polygon points="484.8,880.9 484.8,865.8 408.4,910.0 408.4,925.0" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="484.8,865.8 241.6,725.4 165.2,769.5 408.4,910.0" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="165.2,784.6 408.4,925.0 408.4,910.0 165.2,769.5" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="285.9,751.0 285.9,621.6 209.5,665.7 209.5,795.1" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="285.9,621.6 241.6,596.0 165.2,640.1 209.5,665.7" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="165.2,769.5 209.5,795.1 209.5,665.7 165.2,640.1" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="286.8,751.5 286.8,645.1 210.3,689.3 210.3,795.6" fill="#222E41" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="286.8,645.1 285.9,644.6 209.5,688.8 210.3,689.3" fill="#3A4A63" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="209.5,795.1 210.3,795.6 210.3,689.3 209.5,688.8" fill="#2D3B52" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="293.7,746.5 293.7,658.2 217.3,702.3 217.3,790.6" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="293.7,658.2 286.8,654.2 210.3,698.3 217.3,702.3" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="210.3,786.6 217.3,790.6 217.3,702.3 210.3,698.3" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="440.5,840.2 440.5,839.2 364.1,883.4 364.1,884.4" fill="#222E41" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="440.5,839.2 285.9,750.0 209.5,794.1 364.1,883.4" fill="#3A4A63" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="209.5,795.1 364.1,884.4 364.1,883.4 209.5,794.1" fill="#2D3B52" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="439.7,838.7 439.7,830.7 363.2,874.8 363.2,882.9" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="439.7,830.7 286.8,742.4 210.3,786.6 363.2,874.8" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="210.3,794.6 363.2,882.9 363.2,874.8 210.3,786.6" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="439.7,830.7 439.7,742.4 363.2,786.6 363.2,874.8" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="439.7,742.4 432.7,738.4 356.3,782.6 363.2,786.6" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="356.3,870.8 363.2,874.8 363.2,786.6 356.3,782.6" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="440.5,840.2 440.5,733.9 364.1,778.1 364.1,884.4" fill="#222E41" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="440.5,733.9 439.7,733.4 363.2,777.6 364.1,778.1" fill="#3A4A63" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="363.2,883.9 364.1,884.4 364.1,778.1 363.2,777.6" fill="#2D3B52" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="484.8,865.8 484.8,736.4 408.4,780.6 408.4,910.0" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="484.8,736.4 440.5,710.8 364.1,755.0 408.4,780.6" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="364.1,884.4 408.4,910.0 408.4,780.6 364.1,755.0" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="439.7,742.4 439.7,734.4 363.2,778.6 363.2,786.6" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="439.7,734.4 286.8,646.2 210.3,690.3 363.2,778.6" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="210.3,698.3 363.2,786.6 363.2,778.6 210.3,690.3" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="440.5,734.9 440.5,733.9 364.1,778.1 364.1,779.1" fill="#222E41" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="440.5,733.9 285.9,644.6 209.5,688.8 364.1,778.1" fill="#3A4A63" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="209.5,689.8 364.1,779.1 364.1,778.1 209.5,688.8" fill="#2D3B52" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="440.5,733.9 440.5,710.8 364.1,755.0 364.1,778.1" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="440.5,710.8 285.9,621.6 209.5,665.7 364.1,755.0" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="209.5,688.8 364.1,778.1 364.1,755.0 209.5,665.7" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<path d="M241.6 686.7 L241.6 697.1" stroke="#2B6CA3" stroke-width="2" stroke-linecap="round"/>
+<path d="M241.6 705.1 L237.2 697.1 L246.0 697.1 Z" fill="#2B6CA3"/>
+<path d="M286.8 712.8 L286.8 723.2" stroke="#2B6CA3" stroke-width="2" stroke-linecap="round"/>
+<path d="M286.8 731.2 L282.4 723.2 L291.2 723.2 Z" fill="#2B6CA3"/>
+<path d="M331.9 738.8 L331.9 749.3" stroke="#2B6CA3" stroke-width="2" stroke-linecap="round"/>
+<path d="M331.9 757.3 L327.5 749.3 L336.3 749.3 Z" fill="#2B6CA3"/>
+<circle cx="286.8" cy="733.9" r="3.2" fill="#1A1512"/>
+<path d="M286.8 733.9 L640.0 640.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="640.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="640.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="660.0" y="645.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Roof of an underground structure:</text>
+<text x="660.0" y="662.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">waterproofed against the ingress of water</text>
+<circle cx="363.6" cy="835.0" r="3.2" fill="#1A1512"/>
+<path d="M363.6 835.0 L640.0 720.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="644.0" y="725.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Dark lining: waterproofing</text><rect x="42" y="552" width="954" height="381" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="572.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="572.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="84" y="577" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Roofs of underground structures, Sentence (2)</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Where hydrostatic pressure occurs,</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">waterproofing is required for assemblies</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">separating interior space from the ground to</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">prevent the ingress of water into building</text>
+<text x="1092" y="319.6" font-size="18" font-weight="600" fill="#1A1512" class="fb">assemblies and interior spaces</text>
+<text x="1092" y="344" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.13.3.1.(1)</text>
+<circle cx="1068" cy="380.35" r="13" fill="#B4552D"/>
+<text x="1068" y="380.85" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="386.35" font-size="18" font-weight="600" fill="#1A1512" class="fb">Waterproofing is required for roofs of</text>
+<text x="1092" y="409.75" font-size="18" font-weight="600" fill="#1A1512" class="fb">underground structures to prevent the ingress</text>
+<text x="1092" y="433.15" font-size="18" font-weight="600" fill="#1A1512" class="fb">of water into building assemblies and interior</text>
+<text x="1092" y="456.55" font-size="18" font-weight="600" fill="#1A1512" class="fb">spaces</text>
+<text x="1092" y="480.95" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.13.3.1.(2)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: sections cut through, soil cut back in A. Blue: groundwater. Junction detail is one example.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.13.3.1. (page 9-111)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

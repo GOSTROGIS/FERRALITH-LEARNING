@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 510" width="720" height="510"><title>Reactions of a simply supported beam</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C25A2C"/></marker></defs><rect width="720" height="510" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Reactions of a simply supported beam</text>
+<rect x="86" y="170" width="568" height="16" rx="2" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<polygon points="100,186 80,220 120,220" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<line x1="70" y1="222" x2="130" y2="222" stroke="#1A1512" stroke-width="2"/>
+<polygon points="640,186 620,220 660,220" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<line x1="610" y1="222" x2="670" y2="222" stroke="#1A1512" stroke-width="2"/>
+<line x1="235.0" y1="82.0" x2="235.0" y2="166" stroke="#C25A2C" stroke-width="4" marker-end="url(#arrD2181F)"/>
+<text x="235.0" y="74.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#C25A2C">400 N</text>
+<line x1="370.0" y1="122.0" x2="370.0" y2="166" stroke="#C25A2C" stroke-width="4" marker-end="url(#arrD2181F)"/>
+<text x="370.0" y="114.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#C25A2C">200 N</text>
+<line x1="550.0" y1="138.0" x2="550.0" y2="166" stroke="#C25A2C" stroke-width="4" marker-end="url(#arrD2181F)"/>
+<text x="550.0" y="130.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#C25A2C">120 N</text>
+<line x1="100" y1="314.0" x2="100" y2="228" stroke="#16338C" stroke-width="4" marker-end="url(#arr16338C)"/>
+<text x="100" y="334.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#16338C">R1 = 420 N</text>
+<line x1="640" y1="290.0" x2="640" y2="228" stroke="#16338C" stroke-width="4" marker-end="url(#arr16338C)"/>
+<text x="640" y="310.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#16338C">R2 = 300 N</text>
+<line x1="100" y1="366" x2="235.0" y2="366" stroke="#625D58" stroke-width="1.5"/>
+<line x1="235.0" y1="360" x2="235.0" y2="372" stroke="#625D58" stroke-width="1.5"/>
+<text x="243.0" y="371" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">0.75 m</text>
+<line x1="100" y1="388" x2="370.0" y2="388" stroke="#625D58" stroke-width="1.5"/>
+<line x1="370.0" y1="382" x2="370.0" y2="394" stroke="#625D58" stroke-width="1.5"/>
+<text x="378.0" y="393" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">1.5 m</text>
+<line x1="100" y1="410" x2="550.0" y2="410" stroke="#625D58" stroke-width="1.5"/>
+<line x1="550.0" y1="404" x2="550.0" y2="416" stroke="#625D58" stroke-width="1.5"/>
+<text x="558.0" y="415" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">2.5 m</text>
+<line x1="100" y1="432" x2="640.0" y2="432" stroke="#625D58" stroke-width="1.5"/>
+<line x1="640.0" y1="426" x2="640.0" y2="438" stroke="#625D58" stroke-width="1.5"/>
+<text x="648.0" y="437" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">3 m</text>
+<line x1="100" y1="358" x2="100" y2="438" stroke="#625D58" stroke-width="1.5"/>
+<text x="360" y="472" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">Moments about R1:  400 × 0.75 + 200 × 1.5 + 120 × 2.5 = R2 × 3, so R2 = 900 ÷ 3 = 300 N</text>
+<text x="360" y="494" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">Up equals down:  R1 = 400 + 200 + 120 − 300 = 420 N</text>
+</svg>

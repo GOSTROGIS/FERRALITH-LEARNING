@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D figure</title>
+<link rel="stylesheet" href="tb3d.css">
+<style>
+  html, body { margin: 0; background: transparent; }
+  #fig { position: fixed; inset: 0; }
+  body.render .tb3d-ui, body.render .tb3d-hint { display: none; }
+</style>
+<script type="importmap">{ "imports": { "three": "../vendor/three/three.module.min.js", "three/addons/": "../vendor/three/addons/" } }</script>
+</head>
+<body>
+<div id="fig"></div>
+<script type="module">
+  import { mount } from './tb3d.js';
+  const q = new URLSearchParams(location.search);
+  const render = q.has('render');
+  if (render) document.body.classList.add('render');
+  mount(document.getElementById('fig'), q.get('scene') || 'f2-basic-cycle', { render, mode: q.get('mode') || undefined, steps: +q.get('steps') || 90 })
+    .then(() => { window.__done = true; })
+    .catch(e => { window.__error = String(e && e.stack || e); console.error(e); });
+</script>
+</body>
+</html>

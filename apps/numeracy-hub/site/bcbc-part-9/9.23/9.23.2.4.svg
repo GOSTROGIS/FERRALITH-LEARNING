@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.23.2.4 Connections to Preservative-Treated Wood">
+<title>BCBC 2024 · 9.23.2.4 Connections to Preservative-Treated Wood</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.23 WOOD-FRAME CONSTRUCTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.23.2.4</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Connections to Preservative-Treated Wood</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="160.7,304.9 531.7,519.1 531.7,431.6 160.7,217.4" fill="#B5BE87" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="568.8,497.7 531.7,519.1 531.7,431.6 568.8,410.2" fill="#9FA86F" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="197.8,196.0 568.8,410.2 531.7,431.6 160.7,217.4" fill="#CBD3A2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="304.3,376.8 317.6,384.5 317.6,329.4 304.3,321.8" fill="#C9D0D6" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="318.6,383.9 317.6,384.5 317.6,329.4 318.6,328.8" fill="#B1BAC2" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="305.4,321.2 318.6,328.8 317.6,329.4 304.3,321.8" fill="#E1E6EA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="249.7,424.9 250.8,425.5 250.8,369.2 249.7,368.6" fill="#C9D0D6" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="319.7,385.7 250.8,425.5 250.8,369.2 319.7,329.4" fill="#B1BAC2" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="318.6,328.8 319.7,329.4 250.8,369.2 249.7,368.6" fill="#E1E6EA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="249.7,424.9 261.9,431.9 261.9,430.7 249.7,423.7" fill="#C9D0D6" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="330.8,392.1 261.9,431.9 261.9,430.7 330.8,390.9" fill="#B1BAC2" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="318.6,383.9 330.8,390.9 261.9,430.7 249.7,423.7" fill="#E1E6EA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="81.2,522.2 91.3,528.0 91.3,456.1 81.2,450.3" fill="#B5BE87" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="329.8,390.3 91.3,528.0 91.3,456.1 329.8,318.4" fill="#9FA86F" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="319.7,312.6 329.8,318.4 91.3,456.1 81.2,450.3" fill="#CBD3A2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="260.9,431.3 261.9,431.9 261.9,375.6 260.9,375.0" fill="#C9D0D6" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="330.8,392.1 261.9,431.9 261.9,375.6 330.8,335.8" fill="#B1BAC2" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="329.8,335.2 330.8,335.8 261.9,375.6 260.9,375.0" fill="#E1E6EA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="329.8,391.5 343.0,399.2 343.0,344.1 329.8,336.4" fill="#C9D0D6" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="344.1,398.6 343.0,399.2 343.0,344.1 344.1,343.5" fill="#B1BAC2" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="330.8,335.8 344.1,343.5 343.0,344.1 329.8,336.4" fill="#E1E6EA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="312.8,366.4 312.6,365.4 312.1,364.4 311.4,363.5 310.5,363.0 309.8,363.0 309.3,363.5 309.1,364.3 309.3,365.3 309.8,366.4 310.5,367.2 311.4,367.7 312.1,367.7 312.6,367.3" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="312.8,342.0 312.6,340.9 312.1,339.9 311.4,339.0 310.5,338.6 309.8,338.5 309.3,339.0 309.1,339.8 309.3,340.9 309.8,341.9 310.5,342.7 311.4,343.2 312.1,343.2 312.6,342.8" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="338.2,381.1 338.1,380.1 337.6,379.0 336.8,378.2 336.0,377.7 335.2,377.7 334.7,378.2 334.5,379.0 334.7,380.0 335.2,381.1 336.0,381.9 336.8,382.4 337.6,382.4 338.1,381.9" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="338.2,356.6 338.1,355.6 337.6,354.6 336.8,353.7 336.0,353.2 335.2,353.2 334.7,353.7 334.5,354.5 334.7,355.5 335.2,356.6 336.0,357.4 336.8,357.9 337.6,357.9 338.1,357.5" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="307.8,373.6 308.0,372.6 308.5,371.5 309.2,370.7 310.0,370.2 310.8,370.2 311.3,370.7 311.5,371.5 311.3,372.5 310.8,373.6 310.0,374.4 309.2,374.9 308.5,374.9 308.0,374.5" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="278.6,390.5 278.8,389.4 279.3,388.4 280.1,387.5 280.9,387.1 281.6,387.0 282.2,387.5 282.3,388.3 282.2,389.4 281.6,390.4 280.9,391.2 280.1,391.7 279.3,391.7 278.8,391.3" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<circle cx="342.5" cy="349.9" r="3.2" fill="#1A1512"/>
+<path d="M342.5 349.9 L640.0 200.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="200.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="200.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="660.0" y="205.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Connector: Z550 hot-dip galvanized to ASTM</text>
+<text x="660.0" y="222.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">A653/A653M, stainless steel, or equal</text>
+<text x="660.0" y="239.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">corrosion protection, (1)</text>
+<circle cx="280.5" cy="389.4" r="3.2" fill="#1A1512"/>
+<path d="M280.5 389.4 L640.0 300.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="300.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="300.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="660.0" y="305.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Fasteners: galvanized to ASTM A153/A153M,</text>
+<text x="660.0" y="322.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">or equal performance and compatible</text>
+<text x="660.0" y="339.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">with the connector, (2)</text><rect x="42" y="152" width="954" height="384" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="84" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Joist hanger on preservative-treated wood</text><polygon points="136.9,730.0 466.1,920.0 466.1,811.4 136.9,621.4" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="513.1,892.9 466.1,920.0 466.1,811.4 513.1,784.3" fill="#ADA79F" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="183.9,594.2 513.1,784.3 466.1,811.4 136.9,621.4" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="144.0,617.3 473.1,807.3 473.1,797.0 144.0,607.0" fill="#B5BE87" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="506.0,788.3 473.1,807.3 473.1,797.0 506.0,778.0" fill="#9FA86F" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="176.9,588.0 506.0,778.0 473.1,797.0 144.0,607.0" fill="#CBD3A2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="153.4,764.5 162.3,769.6 162.3,705.8 153.4,700.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="326.9,674.6 162.3,769.6 162.3,705.8 326.9,610.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="317.9,605.6 326.9,610.8 162.3,705.8 153.4,700.7" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="298.7,690.9 299.6,691.4 299.6,656.1 298.7,655.6" fill="#5A5F66" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="320.8,679.2 299.6,691.4 299.6,656.1 320.8,643.9" fill="#4A4E54" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="319.8,643.4 320.8,643.9 299.6,656.1 298.7,655.6" fill="#6E737A" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="298.7,690.9 315.1,700.4 315.1,699.3 298.7,689.8" fill="#5A5F66" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="336.3,688.2 315.1,700.4 315.1,699.3 336.3,687.1" fill="#4A4E54" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="319.8,677.6 336.3,687.1 315.1,699.3 298.7,689.8" fill="#6E737A" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="308.5,674.9 308.7,673.9 309.2,673.0 309.8,672.3 310.6,671.9 311.2,671.8 311.7,672.2 311.8,673.0 311.7,673.9 311.2,674.8 310.6,675.6 309.8,676.0 309.2,676.0 308.7,675.6" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="308.5,658.6 308.7,657.7 309.2,656.7 309.8,656.0 310.6,655.6 311.2,655.6 311.7,655.9 311.8,656.7 311.7,657.6 311.2,658.5 310.6,659.3 309.8,659.7 309.2,659.7 308.7,659.3" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="323.1,691.7 322.2,692.0 321.2,692.1 320.2,691.9 319.5,691.5 319.2,690.9 319.3,690.3 319.8,689.8 320.7,689.5 321.7,689.4 322.7,689.6 323.4,690.0 323.8,690.6 323.7,691.2" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<circle cx="322.2" cy="695.2" r="3.2" fill="#1A1512"/>
+<path d="M322.2 695.2 L640.0 620.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="620.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="620.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="660.0" y="625.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Wood treated with SBX (DOT) or zinc borate,</text>
+<text x="660.0" y="642.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">in a dry interior: uncoated carbon steel</text>
+<text x="660.0" y="659.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">connector and fasteners permitted, (3)</text><rect x="42" y="544" width="954" height="384" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="564.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="564.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="84" y="569" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Borate-treated sill plate, dry interior</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="17" font-weight="600" fill="#1A1512" class="fb">Except as provided in Sentence (3), connectors in</text>
+<text x="1092" y="248.1" font-size="17" font-weight="600" fill="#1A1512" class="fb">contact with preservative-treated wood are made</text>
+<text x="1092" y="270.2" font-size="17" font-weight="600" fill="#1A1512" class="fb">of</text>
+<text x="1092" y="292.3" font-size="16" font-weight="400" fill="#5C554E" class="fb">(a) hot-dipped, zinc-coated galvanized steel with a</text>
+<text x="1092" y="314.06" font-size="16" font-weight="400" fill="#5C554E" class="fb">coating weight not less than Z550 conforming to ASTM</text>
+<text x="1092" y="335.82" font-size="16" font-weight="400" fill="#5C554E" class="fb">A653/A653M, (b) a material that provides an</text>
+<text x="1092" y="357.58" font-size="16" font-weight="400" fill="#5C554E" class="fb">equivalent level of corrosion protection, or (c)</text>
+<text x="1092" y="379.34" font-size="16" font-weight="400" fill="#5C554E" class="fb">stainless steel.</text>
+<text x="1092" y="402.1" font-size="13.76" font-weight="600" fill="#7F3A1E" class="fm">9.23.2.4.(1)</text>
+<circle cx="1068" cy="435.9" r="13" fill="#B4552D"/>
+<text x="1068" y="436.4" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="441.9" font-size="17" font-weight="600" fill="#1A1512" class="fb">Fasteners used to attach these connectors are</text>
+<text x="1092" y="464" font-size="17" font-weight="600" fill="#1A1512" class="fb">made of</text>
+<text x="1092" y="486.1" font-size="16" font-weight="400" fill="#5C554E" class="fb">(a) galvanized steel coated with zinc in accordance</text>
+<text x="1092" y="507.86" font-size="16" font-weight="400" fill="#5C554E" class="fb">with ASTM A153/A153M, or (b) a material that</text>
+<text x="1092" y="529.62" font-size="16" font-weight="400" fill="#5C554E" class="fb">provides an equivalent level of performance and is</text>
+<text x="1092" y="551.38" font-size="16" font-weight="400" fill="#5C554E" class="fb">compatible with the connector.</text>
+<text x="1092" y="574.14" font-size="13.76" font-weight="600" fill="#7F3A1E" class="fm">9.23.2.4.(2)</text>
+<circle cx="1068" cy="607.94" r="13" fill="#B4552D"/>
+<text x="1068" y="608.44" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="613.94" font-size="17" font-weight="600" fill="#1A1512" class="fb">Connectors and fasteners in contact with wood</text>
+<text x="1092" y="636.04" font-size="17" font-weight="600" fill="#1A1512" class="fb">treated with SBX (DOT) or zinc borate and</text>
+<text x="1092" y="658.14" font-size="17" font-weight="600" fill="#1A1512" class="fb">installed in a dry interior environment are</text>
+<text x="1092" y="680.24" font-size="17" font-weight="600" fill="#1A1512" class="fb">permitted to be uncoated carbon steel.</text>
+<text x="1092" y="703.34" font-size="13.76" font-weight="600" fill="#7F3A1E" class="fm">9.23.2.4.(3)</text>
+<text x="1092" y="743.14" font-size="17" font-weight="600" fill="#1A1512" class="fb">Note A-9.23.2.4.(3)</text>
+<text x="1092" y="765.24" font-size="16" font-weight="400" fill="#5C554E" class="fb">Interior construction, including sill plates, not in</text>
+<text x="1092" y="787" font-size="16" font-weight="400" fill="#5C554E" class="fb">contact with the ground but exposed to occasional</text>
+<text x="1092" y="808.76" font-size="16" font-weight="400" fill="#5C554E" class="fb">sources of moisture, is a dry interior environment.</text>
+<text x="1092" y="831.52" font-size="13.76" font-weight="600" fill="#7F3A1E" class="fm">Note A-9.23.2.4.(3)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: generic hanger and angle, no make or model. Galvanized steel light grey, uncoated steel dark grey, treated wood green.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.23.2.4. (page 9-166)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

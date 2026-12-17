@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.31.1.1 Application">
+<title>BCBC 2024 · 9.31.1.1 Application</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.31 PLUMBING FACILITIES</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.31.1.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Application</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="60.0,563.4 326.2,717.1 326.2,715.6 60.0,562.0" fill="#DCD6CA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="450.0,645.6 326.2,717.1 326.2,715.6 450.0,644.2" fill="#CFC8BA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="183.8,490.5 450.0,644.2 326.2,715.6 60.0,562.0" fill="#E9E4DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="177.6,494.1 443.8,647.7 443.8,476.2 177.6,322.5" fill="#E3E0D8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="450.0,644.2 443.8,647.7 443.8,476.2 450.0,472.6" fill="#D2CEC4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="183.8,318.9 450.0,472.6 443.8,476.2 177.6,322.5" fill="#F1EFEA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="60.0,562.0 66.2,565.5 66.2,394.0 60.0,390.4" fill="#E3E0D8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="183.8,497.6 66.2,565.5 66.2,394.0 183.8,326.1" fill="#D2CEC4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="177.6,322.5 183.8,326.1 66.2,394.0 60.0,390.4" fill="#F1EFEA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="208.3,528.4 208.0,530.8 206.8,533.2 205.0,535.4 202.6,537.5 199.6,539.2 196.1,540.6 192.2,541.7 188.1,542.3 183.8,542.5 179.6,542.3 175.4,541.7 171.6,540.6 168.1,539.2 165.0,537.5 162.6,535.4 160.8,533.2 159.7,530.8 159.3,528.4 159.3,421.1 159.7,423.6 160.8,426.0 162.6,428.2 165.0,430.2 168.1,432.0 171.6,433.4 175.4,434.4 179.6,435.1 183.8,435.3 188.1,435.1 192.2,434.4 196.1,433.4 199.6,432.0 202.6,430.2 205.0,428.2 206.8,426.0 208.0,423.6 208.3,421.1" fill="#B9B9B9" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="201.1,431.2 197.9,432.7 194.2,434.0 190.2,434.8 185.9,435.2 181.7,435.2 177.5,434.8 173.4,434.0 169.7,432.7 166.5,431.2 163.7,429.3 161.6,427.1 160.1,424.8 159.4,422.4 159.4,419.9 160.1,417.5 161.6,415.2 163.7,413.0 166.5,411.1 169.7,409.5 173.4,408.3 177.5,407.5 181.7,407.0 185.9,407.0 190.2,407.5 194.2,408.3 197.9,409.5 201.1,411.1 203.9,413.0 206.0,415.2 207.5,417.5 208.2,419.9 208.2,422.4 207.5,424.8 206.0,427.1 203.9,429.3" fill="#EDEDED" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<line x1="178.9" y1="418.3" x2="178.9" y2="382.5" stroke="#2471A3" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="188.8" y1="424.0" x2="188.8" y2="388.3" stroke="#C0392B" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="261.2" y1="542.3" x2="261.2" y2="492.3" stroke="#2471A3" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="256.8" y1="539.8" x2="256.8" y2="489.8" stroke="#C0392B" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="212.9,548.7 250.0,570.2 250.0,513.0 212.9,491.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="279.8,553.0 250.0,570.2 250.0,513.0 279.8,495.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="242.6,474.4 279.8,495.8 250.0,513.0 212.9,491.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="212.9,491.6 250.0,513.0 250.0,511.2 212.9,489.8" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="279.8,495.8 250.0,513.0 250.0,511.2 279.8,494.1" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="242.6,472.6 279.8,494.1 250.0,511.2 212.9,489.8" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="256.2,499.0 253.2,500.2 249.4,500.5 245.2,500.1 240.9,499.0 237.1,497.2 234.0,495.0 232.1,492.6 231.4,490.1 232.0,487.9 234.0,486.2 237.0,485.1 240.8,484.7 245.0,485.1 249.3,486.2 253.1,488.0 256.2,490.2 258.1,492.6 258.8,495.1 258.2,497.3" fill="#E3EEF3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="257.1,484.8 258.6,485.7 258.6,477.1 257.1,476.3" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="260.1,484.8 258.6,485.7 258.6,477.1 260.1,476.3" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="258.6,475.4 260.1,476.3 258.6,477.1 257.1,476.3" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="310.1" y1="570.6" x2="310.1" y2="524.1" stroke="#2471A3" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="284.1,541.2 313.8,558.4 313.8,531.2 284.1,514.1" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="325.0,552.0 313.8,558.4 313.8,531.2 325.0,524.8" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="295.2,507.6 325.0,524.8 313.8,531.2 284.1,514.1" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="300.8,584.5 300.6,586.0 299.9,587.4 298.8,588.8 297.4,590.0 295.5,591.1 293.4,591.9 291.0,592.6 288.5,592.9 286.0,593.1 283.4,592.9 280.9,592.6 278.5,591.9 276.4,591.1 274.6,590.0 273.1,588.8 272.0,587.4 271.3,586.0 271.1,584.5 271.1,555.9 271.3,557.4 272.0,558.8 273.1,560.2 274.6,561.4 276.4,562.5 278.5,563.3 280.9,564.0 283.4,564.3 286.0,564.5 288.5,564.3 291.0,564.0 293.4,563.3 295.5,562.5 297.4,561.4 298.8,560.2 299.9,558.8 300.6,557.4 300.8,555.9" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="296.5,562.0 294.5,562.9 292.2,563.7 289.8,564.2 287.2,564.4 284.7,564.4 282.1,564.2 279.7,563.7 277.4,562.9 275.4,562.0 273.8,560.8 272.5,559.5 271.6,558.1 271.1,556.6 271.1,555.1 271.6,553.7 272.5,552.3 273.8,551.0 275.4,549.8 277.4,548.8 279.7,548.1 282.1,547.6 284.7,547.3 287.2,547.3 289.8,547.6 292.2,548.1 294.5,548.8 296.5,549.8 298.1,551.0 299.4,552.3 300.3,553.7 300.8,555.1 300.8,556.6 300.3,558.1 299.4,559.5 298.1,560.8" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="294.6,561.6 290.5,563.4 285.9,564.5 281.3,564.9 277.0,564.3 273.6,563.0 271.3,561.0 270.4,558.5 270.9,555.9 272.9,553.2 276.0,550.8 280.1,549.0 284.7,547.9 289.4,547.6 293.7,548.1 297.1,549.4 299.4,551.4 300.3,553.9 299.8,556.6 297.8,559.2" fill="#F7F7F7" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="381.9" y1="612.0" x2="381.9" y2="569.1" stroke="#2471A3" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="377.5" y1="609.5" x2="377.5" y2="566.6" stroke="#C0392B" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="294.6,615.9 387.5,669.5 387.5,637.4 294.6,583.8" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="434.5,642.4 387.5,669.5 387.5,637.4 434.5,610.2" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="341.7,556.6 434.5,610.2 387.5,637.4 294.6,583.8" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="341.7,562.3 424.6,610.2 387.5,631.7 304.5,583.8" fill="#E3EEF3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<circle cx="183.8" cy="421.1" r="3.2" fill="#1A1512"/>
+<path d="M183.8 421.1 L450.0 240.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="450.0" cy="240.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="450.0" y="240.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="470.0" y="245.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Service water heating:</text>
+<text x="470.0" y="260.2" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">energy efficiency,</text>
+<text x="470.0" y="275.5" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">Section 9.36. (4)</text>
+<circle cx="246.3" cy="491.9" r="3.2" fill="#1A1512"/>
+<path d="M246.3 491.9 L450.0 360.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="450.0" cy="360.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="450.0" y="360.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="470.0" y="365.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Plumbing facilities</text>
+<text x="470.0" y="380.2" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">and plumbing systems</text>
+<text x="470.0" y="395.5" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">in a dwelling unit (1)</text>
+<circle cx="364.6" cy="597.0" r="3.2" fill="#1A1512"/>
+<path d="M364.6 597.0 L450.0 480.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="450.0" cy="480.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="450.0" y="480.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="470.0" y="485.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Bathtub</text>
+<text x="62.0" y="877.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Bathroom in a dwelling unit, pictogram</text><rect x="42" y="152" width="586" height="766" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Within a dwelling unit, (1)</text><rect x="652" y="152" width="342" height="776" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="666" y="174" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">ELSEWHERE IN THE CODE</text>
+<text x="674" y="204" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(2) Other occupancies</text>
+<text x="674" y="224.8" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Plumbing facilities, grab bars, floor</text>
+<text x="674" y="243.65" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">drains, and floor and wall finishes around</text>
+<text x="674" y="262.5" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">urinals: Subsection 3.7.2. Plumbing</text>
+<text x="674" y="281.35" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Facilities. See also Section 3.8.</text>
+<text x="674" y="300.2" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Accessibility.</text>
+<text x="674" y="331.05" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(3) Medical gas piping</text>
+<text x="674" y="351.85" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Subsection 3.7.3. Medical Gas Piping</text>
+<text x="674" y="370.7" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Systems.</text>
+<text x="674" y="401.55" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(4) Service water heating</text>
+<text x="674" y="422.35" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Energy efficiency requirements in Section</text>
+<text x="674" y="441.2" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">9.36. Energy Efficiency.</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">This Section applies to the plumbing</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">facilities and plumbing systems within</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">dwelling units.</text>
+<text x="1092" y="297.2" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.31.1.1.(1)</text>
+<circle cx="1068" cy="333.55" r="13" fill="#B4552D"/>
+<text x="1068" y="334.05" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="339.55" font-size="18" font-weight="600" fill="#1A1512" class="fb">In occupancies other than dwelling units,</text>
+<text x="1092" y="362.95" font-size="18" font-weight="600" fill="#1A1512" class="fb">plumbing facilities, grab bars, floor drains,</text>
+<text x="1092" y="386.35" font-size="18" font-weight="600" fill="#1A1512" class="fb">and floor and wall finishes around urinals</text>
+<text x="1092" y="409.75" font-size="18" font-weight="600" fill="#1A1512" class="fb">conform to Subsection 3.7.2.</text>
+<text x="1092" y="433.15" font-size="17" font-weight="400" fill="#5C554E" class="fb">(See also Section 3.8. regarding accessible</text>
+<text x="1092" y="456.27" font-size="17" font-weight="400" fill="#5C554E" class="fb">plumbing facilities.)</text>
+<text x="1092" y="480.39" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.31.1.1.(2)</text>
+<circle cx="1068" cy="516.74" r="13" fill="#B4552D"/>
+<text x="1068" y="517.24" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="522.74" font-size="18" font-weight="600" fill="#1A1512" class="fb">Medical gas piping systems conform to</text>
+<text x="1092" y="546.14" font-size="18" font-weight="600" fill="#1A1512" class="fb">Subsection 3.7.3.</text>
+<text x="1092" y="570.54" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.31.1.1.(3)</text>
+<circle cx="1068" cy="606.89" r="13" fill="#B4552D"/>
+<text x="1068" y="607.39" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="612.89" font-size="18" font-weight="600" fill="#1A1512" class="fb">Systems used for service water heating conform</text>
+<text x="1092" y="636.29" font-size="18" font-weight="600" fill="#1A1512" class="fb">to the energy efficiency requirements in</text>
+<text x="1092" y="659.69" font-size="18" font-weight="600" fill="#1A1512" class="fb">Section 9.36.</text>
+<text x="1092" y="684.09" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.31.1.1.(4)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Fixtures and pipes are a pictogram, hot red and cold blue. Titles in the box are from the Code contents.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.31.1.1. (page 9-284)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

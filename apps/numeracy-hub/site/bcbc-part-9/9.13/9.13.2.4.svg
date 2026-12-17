@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.13.2.4 Application of Dampproofing Material">
+<title>BCBC 2024 · 9.13.2.4 Application of Dampproofing Material</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.13 DAMPPROOFING, WATERPROOFING AND SOIL GAS CONTROL</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.13.2.4</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Application of Dampproofing Material</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="488.1,468.3 488.1,300.3 377.7,364.0 377.7,532.0" fill="#A28F72" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="488.1,300.3 457.9,282.9 347.6,346.6 377.7,364.0" fill="#CDBB9F" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="457.9,282.9 412.8,395.9 302.4,459.6 347.6,346.6" fill="#A28F72" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="412.8,395.9 272.3,314.8 161.9,378.5 302.4,459.6" fill="#CDBB9F" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="161.9,407.4 377.7,532.0 377.7,364.0 347.6,346.6 302.4,459.6 161.9,378.5" fill="#B8A486" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="367.6,369.8 367.6,358.2 257.3,421.9 257.3,433.5" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="367.6,358.2 337.5,340.8 227.2,404.6 257.3,421.9" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="227.2,416.1 257.3,433.5 257.3,421.9 227.2,404.6" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="357.6,352.4 357.6,201.8 247.2,265.5 247.2,416.1" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="357.6,201.8 347.6,196.0 237.2,259.7 247.2,265.5" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="237.2,410.3 247.2,416.1 247.2,265.5 237.2,259.7" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="358.4,352.8 358.4,225.4 248.0,289.1 248.0,416.6" fill="#1D1F22" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="358.4,225.4 357.6,225.0 247.2,288.7 248.0,289.1" fill="#3B3F45" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="247.2,416.1 248.0,416.6 248.0,289.1 247.2,288.7" fill="#2A2D31" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="248.0" y1="289.1" x2="347.6" y2="346.6" stroke="#5C554E" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="248.0" y1="289.1" x2="358.4" y2="225.4" stroke="#5C554E" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="362.6" y="347.3" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb h">Finished ground level</text>
+<circle cx="292.1" cy="263.6" r="3.2" fill="#1A1512"/>
+<path d="M292.1 263.6 L640.0 230.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="230.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="230.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="660.0" y="235.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">From finished ground level ...</text>
+<circle cx="296.4" cy="393.5" r="3.2" fill="#1A1512"/>
+<path d="M296.4 393.5 L640.0 420.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="420.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="420.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="660.0" y="425.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">... to the top of the exterior of the footing</text><rect x="42" y="152" width="954" height="388" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="84" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Extent of exterior dampproofing, Sentence (1)</text><polygon points="454.0,844.3 454.0,813.3 314.2,894.0 314.2,925.0" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="454.0,813.3 335.8,745.0 196.0,825.7 314.2,894.0" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="196.0,856.7 314.2,925.0 314.2,894.0 196.0,825.7" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="400.3,782.2 400.3,769.8 260.5,850.5 260.5,862.9" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="400.3,769.8 368.0,751.2 228.2,831.9 260.5,850.5" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="228.2,844.3 260.5,862.9 260.5,850.5 228.2,831.9" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="389.5,763.6 389.5,602.2 249.7,682.9 249.7,844.3" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="389.5,602.2 378.8,596.0 239.0,676.7 249.7,682.9" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="239.0,838.1 249.7,844.3 249.7,682.9 239.0,676.7" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="390.3,764.1 390.3,627.5 250.5,708.2 250.5,844.8" fill="#1D1F22" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="390.3,627.5 389.5,627.0 249.7,707.7 250.5,708.2" fill="#3B3F45" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="249.7,844.3 250.5,844.8 250.5,708.2 249.7,707.7" fill="#2A2D31" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<g transform="matrix(0.05376 -0.03104 0.00000 0.06208 250.5 708.2)"><path d="M600 900 l120 160 l-60 140 l150 210 l-40 180 l120 200" stroke="#9A9A94" stroke-width="70" fill="none" stroke-linejoin="round"/><path d="M1500 300 v2200" stroke="#9A9A94" stroke-width="70"/><circle cx="2050" cy="1300" r="190" fill="#9A9A94" stroke="#1A1512" stroke-width="10"/></g>
+<polygon points="354.8,735.5 413.2,769.2 413.2,755.5 354.8,721.9" fill="#D2D2CA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="425.0,762.4 413.2,769.2 413.2,755.5 425.0,748.7" fill="#BCBCB3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="366.7,715.0 425.0,748.7 413.2,755.5 354.8,721.9" fill="#E8E8E2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<circle cx="285.5" cy="768.7" r="3.2" fill="#1A1512"/>
+<path d="M285.5 768.7 L259.5 752.7" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="259.5" cy="752.7" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="259.5" y="753.2" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<circle cx="331.2" cy="705.1" r="3.2" fill="#1A1512"/>
+<path d="M331.2 705.1 L353.2 689.1" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="353.2" cy="689.1" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="353.2" y="689.6" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<circle cx="419.1" cy="758.9" r="3.2" fill="#1A1512"/>
+<path d="M419.1 758.9 L441.1 766.9" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="441.1" cy="766.9" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="441.1" y="767.4" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<circle cx="650.0" cy="640.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="650.0" y="640.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="670.0" y="645.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Crack sealed</text>
+<circle cx="650.0" cy="680.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="650.0" y="680.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="670.0" y="685.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Joint sealed</text>
+<circle cx="650.0" cy="720.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="650.0" y="720.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="670.0" y="725.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Penetration sealed, here a pipe</text>
+<text x="650.0" y="775.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Grey: sealant, where the dampproofing</text>
+<text x="650.0" y="792.5" font-size="12.6" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">cannot bridge the discontinuity</text><rect x="42" y="552" width="954" height="381" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="572.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="572.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="84" y="577" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Continuity, Sentence (3)</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Exterior dampproofing is applied from finished</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">ground level to the top of the exterior of the</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">footing</text>
+<text x="1092" y="297.2" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.13.2.4.(1)</text>
+<circle cx="1068" cy="333.55" r="13" fill="#B4552D"/>
+<text x="1068" y="334.05" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="339.55" font-size="18" font-weight="600" fill="#1A1512" class="fb">Unless otherwise stated in this Subsection,</text>
+<text x="1092" y="362.95" font-size="18" font-weight="600" fill="#1A1512" class="fb">dampproofing is installed in accordance with</text>
+<text x="1092" y="386.35" font-size="18" font-weight="600" fill="#1A1512" class="fb">the manufacturer's instructions with regard to</text>
+<text x="1092" y="409.75" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) surface priming, (b) conditions during</text>
+<text x="1092" y="432.87" font-size="17" font-weight="400" fill="#5C554E" class="fb">application, (c) application quantity and rate,</text>
+<text x="1092" y="455.99" font-size="17" font-weight="400" fill="#5C554E" class="fb">and (d) curing times.</text>
+<text x="1092" y="480.11" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.13.2.4.(2)</text>
+<circle cx="1068" cy="516.46" r="13" fill="#B4552D"/>
+<text x="1068" y="516.96" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="522.46" font-size="18" font-weight="600" fill="#1A1512" class="fb">Joints, cracks and penetrations are sealed to</text>
+<text x="1092" y="545.86" font-size="18" font-weight="600" fill="#1A1512" class="fb">maintain the continuity of the dampproofing,</text>
+<text x="1092" y="569.26" font-size="18" font-weight="600" fill="#1A1512" class="fb">where the dampproofing material is not capable</text>
+<text x="1092" y="592.66" font-size="18" font-weight="600" fill="#1A1512" class="fb">of bridging such discontinuities</text>
+<text x="1092" y="617.06" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.13.2.4.(3)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: walls cut through before backfilling. Dark: dampproofing. Sizes are illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.13.2.4. (page 9-110)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

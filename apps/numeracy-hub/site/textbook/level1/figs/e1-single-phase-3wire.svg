@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360"><title>120/240 V single phase three wire service from a centre tapped transformer</title><rect width="720" height="360" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Single phase, 3 wire, 120/240 V</text>
+<path d="M 200 90 a 14 20 0 0 1 0 40" stroke="#1A1512" stroke-width="3" fill="none"/>
+<path d="M 200 130 a 14 20 0 0 1 0 40" stroke="#1A1512" stroke-width="3" fill="none"/>
+<path d="M 200 170 a 14 20 0 0 1 0 40" stroke="#1A1512" stroke-width="3" fill="none"/>
+<path d="M 200 210 a 14 20 0 0 1 0 40" stroke="#1A1512" stroke-width="3" fill="none"/>
+<line x1="180" y1="80" x2="180" y2="260" stroke="#625D58" stroke-width="3"/>
+<text x="150" y="180" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#1A1512">utility</text>
+<text x="150" y="198" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#1A1512">transformer</text>
+<line x1="200" y1="90" x2="520" y2="90" stroke="#C25A2C" stroke-width="4"/>
+<text x="530" y="95" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#C25A2C">L1 (hot)</text>
+<line x1="214" y1="170" x2="520" y2="170" stroke="#FFFFFF" stroke-width="1"/>
+<line x1="214" y1="170" x2="520" y2="170" stroke="#625D58" stroke-width="4"/>
+<text x="530" y="175" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#625D58">N (neutral, grounded)</text>
+<line x1="200" y1="250" x2="520" y2="250" stroke="#1A1512" stroke-width="4"/>
+<text x="530" y="255" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">L2 (hot)</text>
+<line x1="300" y1="170" x2="300" y2="180" stroke="#1D5E2C" stroke-width="2"/>
+<line x1="286" y1="180" x2="314" y2="180" stroke="#1D5E2C" stroke-width="2"/>
+<line x1="291" y1="185" x2="309" y2="185" stroke="#1D5E2C" stroke-width="2"/>
+<line x1="296" y1="190" x2="304" y2="190" stroke="#1D5E2C" stroke-width="2"/>
+<line x1="380" y1="90" x2="380" y2="170" stroke="#1D5E2C" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="386" y="135.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1D5E2C">120 V</text>
+<line x1="440" y1="170" x2="440" y2="250" stroke="#1D5E2C" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="446" y="215.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1D5E2C">120 V</text>
+<line x1="260" y1="90" x2="260" y2="250" stroke="#1D5E2C" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="266" y="175.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1D5E2C">240 V</text>
+<text x="360" y="310" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">Lights and outlets use 120 V. Condensers, heat pumps and baseboards use 240 V.</text>
+</svg>

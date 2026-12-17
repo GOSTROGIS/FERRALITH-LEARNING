@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440"><title>CSA Z11-18 ladder grades against a 105 kg load</title><rect width="720" height="440" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Ladder grades: does the rating cover the load?</text>
+<line x1="230.0" y1="78" x2="230.0" y2="345" stroke="#CFC8C1" stroke-width="1"/>
+<text x="230.0" y="362" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">0</text>
+<line x1="282.0" y1="78" x2="282.0" y2="345" stroke="#CFC8C1" stroke-width="1"/>
+<text x="282.0" y="362" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">20</text>
+<line x1="334.0" y1="78" x2="334.0" y2="345" stroke="#CFC8C1" stroke-width="1"/>
+<text x="334.0" y="362" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">40</text>
+<line x1="386.0" y1="78" x2="386.0" y2="345" stroke="#CFC8C1" stroke-width="1"/>
+<text x="386.0" y="362" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">60</text>
+<line x1="438.0" y1="78" x2="438.0" y2="345" stroke="#CFC8C1" stroke-width="1"/>
+<text x="438.0" y="362" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">80</text>
+<line x1="490.0" y1="78" x2="490.0" y2="345" stroke="#CFC8C1" stroke-width="1"/>
+<text x="490.0" y="362" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">100</text>
+<line x1="542.0" y1="78" x2="542.0" y2="345" stroke="#CFC8C1" stroke-width="1"/>
+<text x="542.0" y="362" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">120</text>
+<line x1="594.0" y1="78" x2="594.0" y2="345" stroke="#CFC8C1" stroke-width="1"/>
+<text x="594.0" y="362" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">140</text>
+<line x1="646.0" y1="78" x2="646.0" y2="345" stroke="#CFC8C1" stroke-width="1"/>
+<text x="646.0" y="362" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">160</text>
+<line x1="698.0" y1="78" x2="698.0" y2="345" stroke="#CFC8C1" stroke-width="1"/>
+<text x="698.0" y="362" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">180</text>
+<text x="464.0" y="380" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">load rating, kg</text>
+<text x="30" y="102" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#16338C">Grade 1AA</text>
+<text x="30" y="118" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">Special duty</text>
+<rect x="230" y="86" width="442.0" height="30" rx="3" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<text x="242" y="107" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#FFFFFF">170 kg</text>
+<text x="30" y="154" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#16338C">Grade 1A</text>
+<text x="30" y="170" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">Extra heavy duty</text>
+<rect x="230" y="138" width="353.6" height="30" rx="3" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<text x="242" y="159" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#FFFFFF">136 kg</text>
+<text x="30" y="206" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#16338C">Grade 1</text>
+<text x="30" y="222" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">Heavy duty</text>
+<rect x="230" y="190" width="293.8" height="30" rx="3" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<text x="242" y="211" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#FFFFFF">113 kg</text>
+<text x="30" y="258" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#C25A2C">Grade 2</text>
+<text x="30" y="274" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">Medium duty</text>
+<rect x="230" y="242" width="265.2" height="30" rx="3" fill="#C25A2C" stroke="#C25A2C" stroke-width="2"/>
+<text x="242" y="263" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#FFFFFF">102 kg</text>
+<text x="30" y="310" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#C25A2C">Grade 3</text>
+<text x="30" y="326" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">Light duty</text>
+<rect x="230" y="294" width="236.6" height="30" rx="3" fill="#C25A2C" stroke="#C25A2C" stroke-width="2"/>
+<text x="242" y="315" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#FFFFFF">91 kg</text>
+<line x1="503.0" y1="70" x2="503.0" y2="350" stroke="#1A1512" stroke-width="2.5"/>
+<text x="509.0" y="52" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">load 105 kg</text>
+<text x="509.0" y="67" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">person 92 + PPE 4 + tools 9</text>
+<rect x="30" y="398" width="14" height="14" rx="2" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<text x="52" y="410" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">carries the load</text>
+<rect x="200" y="398" width="14" height="14" rx="2" fill="#C25A2C" stroke="#C25A2C" stroke-width="2"/>
+<text x="222" y="410" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">too light for this load</text>
+<text x="360" y="432" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">Ratings from CSA Z11-18 (via CCOHS). The 105 kg load is an illustrative example.</text>
+</svg>

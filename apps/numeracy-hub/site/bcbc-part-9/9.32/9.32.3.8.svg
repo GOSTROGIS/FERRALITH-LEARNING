@@ -1,0 +1,329 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.32.3.8 Air Ducts">
+<title>BCBC 2024 · 9.32.3.8 Air Ducts</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.32 VENTILATION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.32.3.8</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Air Ducts</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="626" height="396" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Table 9.32.3.8.</text>
+<text x="359" y="202" font-size="13" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">Maximum Equivalent Duct Length (1), m</text>
+<text x="359" y="218" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Forming Part of Sentence 9.32.3.8.(3)</text>
+<text x="359" y="242" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Flexible Duct</text>
+<line x1="58" y1="248" x2="660" y2="248" stroke="#D9D2C7" stroke-width="1"/>
+<text x="201" y="267" font-size="11" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Equivalent Diameter, mm (Cross Section</text>
+<text x="201" y="281" font-size="11" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Area for Rectangular Ducts, cm²)</text>
+<text x="392" y="263" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Fan Capacity, L/s</text>
+<line x1="344" y1="270" x2="660" y2="270" stroke="#D9D2C7" stroke-width="1"/>
+<text x="392" y="285" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">25</text>
+<text x="462" y="285" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">40</text>
+<text x="506" y="285" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">50</text>
+<text x="550" y="285" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">60</text>
+<text x="594" y="285" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">70</text>
+<text x="638" y="285" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">80</text>
+<line x1="58" y1="292" x2="660" y2="292" stroke="#1A1512" stroke-width="1.2"/>
+<text x="201" y="306" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">125 (123)</text>
+<text x="392" y="306" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">32</text>
+<text x="462" y="306" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">15</text>
+<text x="506" y="306" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">-</text>
+<text x="550" y="306" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">-</text>
+<text x="594" y="306" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">-</text>
+<text x="638" y="306" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">-</text>
+<line x1="58" y1="311" x2="660" y2="311" stroke="#D9D2C7" stroke-width="1"/>
+<text x="201" y="325" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">150 (177)</text>
+<text x="392" y="325" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="462" y="325" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">40</text>
+<text x="506" y="325" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">28</text>
+<text x="550" y="325" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">18</text>
+<text x="594" y="325" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">13</text>
+<text x="638" y="325" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">-</text>
+<rect x="487" y="312.5" width="38" height="16" fill="none" stroke="#B4552D" stroke-width="2.4" rx="4"/>
+<line x1="58" y1="330" x2="660" y2="330" stroke="#D9D2C7" stroke-width="1"/>
+<text x="201" y="344" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">175 (240)</text>
+<text x="392" y="344" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="462" y="344" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="506" y="344" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="550" y="344" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="594" y="344" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="638" y="344" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">24</text>
+<line x1="58" y1="349" x2="660" y2="349" stroke="#D9D2C7" stroke-width="1"/>
+<text x="201" y="363" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">200 (314)</text>
+<text x="392" y="363" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="462" y="363" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="506" y="363" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="550" y="363" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="594" y="363" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="638" y="363" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<line x1="344" y1="248" x2="344" y2="368" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="440" y1="248" x2="440" y2="368" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="484" y1="270" x2="484" y2="368" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="528" y1="270" x2="528" y2="368" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="572" y1="270" x2="572" y2="368" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="616" y1="270" x2="616" y2="368" stroke="#D9D2C7" stroke-width="1"/>
+<rect x="58" y="228" width="602" height="140" fill="none" stroke="#1A1512" stroke-width="1.2"/>
+<text x="359" y="382" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Rigid Duct</text>
+<line x1="58" y1="388" x2="660" y2="388" stroke="#D9D2C7" stroke-width="1"/>
+<text x="201" y="407" font-size="11" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Equivalent Diameter, mm (Cross Section</text>
+<text x="201" y="421" font-size="11" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Area for Rectangular Ducts, cm²)</text>
+<text x="392" y="403" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Fan Capacity, L/s</text>
+<line x1="344" y1="410" x2="660" y2="410" stroke="#D9D2C7" stroke-width="1"/>
+<text x="392" y="425" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">25</text>
+<text x="462" y="425" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">40</text>
+<text x="506" y="425" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">50</text>
+<text x="550" y="425" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">60</text>
+<text x="594" y="425" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">70</text>
+<text x="638" y="425" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">80</text>
+<line x1="58" y1="432" x2="660" y2="432" stroke="#1A1512" stroke-width="1.2"/>
+<text x="201" y="446" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">100 (79)</text>
+<text x="392" y="446" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">32</text>
+<text x="462" y="446" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">15</text>
+<text x="506" y="446" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">-</text>
+<text x="550" y="446" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">-</text>
+<text x="594" y="446" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">-</text>
+<text x="638" y="446" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">-</text>
+<line x1="58" y1="451" x2="660" y2="451" stroke="#D9D2C7" stroke-width="1"/>
+<text x="201" y="465" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">125 (123)</text>
+<text x="392" y="465" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="462" y="465" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">40</text>
+<text x="506" y="465" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">28</text>
+<text x="550" y="465" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">18</text>
+<text x="594" y="465" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">13</text>
+<text x="638" y="465" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">-</text>
+<line x1="58" y1="470" x2="660" y2="470" stroke="#D9D2C7" stroke-width="1"/>
+<text x="201" y="484" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">150 (177)</text>
+<text x="392" y="484" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="462" y="484" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="506" y="484" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="550" y="484" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="594" y="484" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="638" y="484" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">24</text>
+<line x1="58" y1="489" x2="660" y2="489" stroke="#D9D2C7" stroke-width="1"/>
+<text x="201" y="503" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">175 (240)</text>
+<text x="392" y="503" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="462" y="503" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="506" y="503" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="550" y="503" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="594" y="503" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<text x="638" y="503" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">46</text>
+<line x1="344" y1="388" x2="344" y2="508" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="440" y1="388" x2="440" y2="508" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="484" y1="410" x2="484" y2="508" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="528" y1="410" x2="528" y2="508" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="572" y1="410" x2="572" y2="508" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="616" y1="410" x2="616" y2="508" stroke="#D9D2C7" stroke-width="1"/>
+<rect x="58" y="368" width="602" height="140" fill="none" stroke="#1A1512" stroke-width="1.2"/>
+<text x="58" y="523" font-size="10.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Notes to Table 9.32.3.8.: (1) The equivalent length of a duct is the length of the duct plus 10 m for the</text>
+<text x="58" y="536.65" font-size="10.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">exterior hood and 3 m for each 90° elbow.</text>
+<rect x="682" y="152" width="306" height="398" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="702.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="702.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="722" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Reading the Table, computed</text>
+<line x1="690" y1="268" x2="980" y2="202" stroke="#1A1512" stroke-width="2"/>
+<line x1="690" y1="330" x2="980" y2="330" stroke="#1A1512" stroke-width="2"/>
+<path d="M730.0 328.0 L730.0 300.0 L895.0 300.0 L895.0 222.0" fill="none" stroke="#1A1512" stroke-width="10.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M730.0 328.0 L730.0 300.0 L895.0 300.0 L895.0 222.0" fill="none" stroke="#E8E1F1" stroke-width="8" stroke-linejoin="round" stroke-linecap="butt"/>
+<rect x="712.0" y="330.0" width="36.0" height="16.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.4"/>
+<circle cx="730.0" cy="338.0" r="6.0" fill="#FFFFFF" stroke="#7D5BA6" stroke-width="1.6"/>
+<path d="M730.0 338.0 Q727.0 333.5 730.0 333.2" fill="none" stroke="#7D5BA6" stroke-width="1.6"/>
+<path d="M730.0 338.0 Q727.7 342.9 725.8 340.4" fill="none" stroke="#7D5BA6" stroke-width="1.6"/>
+<path d="M730.0 338.0 Q735.4 337.6 734.2 340.4" fill="none" stroke="#7D5BA6" stroke-width="1.6"/>
+<rect x="883.0" y="210.0" width="24.0" height="12.0" fill="#E1E6EA" stroke="#1A1512" stroke-width="1.2"/>
+<polygon points="875.0,210.0 895.0,198.0 915.0,210.0" fill="#C9D0D6" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="909" y1="216" x2="929" y2="216" stroke="#7D5BA6" stroke-width="2"/>
+<polygon points="929.0,216.0 918.9,220.3 918.9,211.7" fill="#7D5BA6"/>
+<circle cx="730.0" cy="300.0" r="4" fill="#B4552D"/>
+<circle cx="895.0" cy="300.0" r="4" fill="#B4552D"/>
+<text x="740" y="320" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Elbow 1</text>
+<text x="885" y="320" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="end" class="fb">Elbow 2</text>
+<text x="812.5" y="288" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">2.5 m (8′-2⅜″)</text>
+<text x="905" y="262" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">1.5 m</text>
+<text x="905" y="276" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(4′-11″)</text>
+<text x="756" y="344" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Fan, 50 L/s (106 cfm)</text>
+<line x1="883" y1="216" x2="696" y2="220" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="883.0" cy="216.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="700" y="214" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Exterior hood</text>
+<text x="698" y="376" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Equivalent length, Note (1):</text>
+<text x="698" y="392.5" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">2.5 + 1.5 = 4.0 m of flexible duct</text>
+<text x="698" y="409" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">4.0 + 10 (hood) + 2 × 3 (elbows)</text>
+<text x="698" y="425.5" font-size="12" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">= 20 m (65′-7⅜″)</text>
+<text x="698" y="442" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Flexible Duct block, 50 L/s column:</text>
+<text x="698" y="458.5" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">125 (123): "-", no length given</text>
+<text x="698" y="475" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">150 (177): 28 m (91′-10⅜″) ≥ 20 m</text>
+<text x="698" y="491.5" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Smallest equivalent diameter:</text>
+<text x="698" y="508" font-size="12" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">150 mm (5⅞″), Clause (4)(b)</text>
+<text x="696" y="538" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Schematic, not to scale. Route is an example</text>
+<rect x="42" y="562" width="346" height="356" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="582.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="582.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="82" y="587" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Duct near a cooktop, (7)</text>
+<rect x="52.0" y="658.0" width="334.0" height="10.0" fill="#F1EFEB" stroke="#1A1512" stroke-width="1"/>
+<path d="M118.0 658.0 L118.0 612.0 L370.0 612.0" fill="none" stroke="#1A1512" stroke-width="12.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M118.0 658.0 L118.0 612.0 L370.0 612.0" fill="none" stroke="#E8E1F1" stroke-width="10" stroke-linejoin="round" stroke-linecap="butt"/>
+<line x1="366" y1="612" x2="386" y2="612" stroke="#7D5BA6" stroke-width="2.4"/>
+<polygon points="386.0,612.0 375.9,616.3 375.9,607.7" fill="#7D5BA6"/>
+<text x="302" y="602" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">To outdoors</text>
+<rect x="100.0" y="668.0" width="36.0" height="6.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="100.0" y="674.0" width="36.0" height="8.0" fill="#F6E3B0" stroke="#1A1512" stroke-width="1"/>
+<line x1="102" y1="681" x2="108" y2="675" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="109" y1="681" x2="115" y2="675" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="116" y1="681" x2="122" y2="675" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="123" y1="681" x2="129" y2="675" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="130" y1="681" x2="136" y2="675" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="52" y1="878" x2="386" y2="878" stroke="#1A1512" stroke-width="2"/>
+<rect x="200.0" y="810.0" width="170.0" height="68.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="196.0" y="802.0" width="178.0" height="8.0" fill="#E7E5E1" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="226.0" y="796.0" width="104.0" height="6.0" fill="#3A3F44" stroke="#1A1512" stroke-width="1"/>
+<text x="278" y="788" font-size="11" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Cooktop</text>
+<line x1="136" y1="684" x2="136" y2="762" stroke="#5C554E" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="226" y1="794" x2="226" y2="750" stroke="#5C554E" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="136" y1="756" x2="226" y2="756" stroke="#B4552D" stroke-width="0.9" stroke-dasharray="4 3"/>
+<polygon points="136.0,756.0 143.0,752.5 143.0,759.5" fill="#B4552D" stroke="#B4552D" stroke-width="0.5"/>
+<polygon points="226.0,756.0 219.0,752.5 219.0,759.5" fill="#B4552D" stroke="#B4552D" stroke-width="0.5"/>
+<text x="181" y="748" font-size="11.5" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">≤ 1.2 m</text>
+<text x="181" y="774" font-size="11.5" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">(3′-11¼″)</text>
+<line x1="164" y1="621" x2="123" y2="632" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="123.0" cy="632.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="164" y="634" font-size="11" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(7)(a) Noncombustible, corrosion-</text>
+<text x="164" y="648.3" font-size="10.12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">resistant and cleanable duct</text>
+<line x1="136" y1="678" x2="160" y2="712.95" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="136.0" cy="678.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="164" y="692" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(7)(b) Grease filter at</text>
+<text x="164" y="706.95" font-size="10.58" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">the intake end</text>
+<text x="56" y="891.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Section, schematic. Distance taken from the</text>
+<text x="56" y="906" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">cooktop's nearest edge, an interpretation</text>
+<rect x="402" y="562" width="286" height="356" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="422.0" cy="582.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="422.0" y="582.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">D</text>
+<text x="442" y="587" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Duct insulation, (5) and (6)</text>
+<text x="416" y="616" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(5) Exhaust duct, space not conditioned</text>
+<rect x="416.0" y="626.0" width="268.0" height="76.0" fill="#F4F1EC" stroke="#1A1512" stroke-width="1"/>
+<text x="424" y="642" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Not conditioned space, e.g. an attic</text>
+<rect x="424.0" y="654.0" width="252.0" height="32.0" fill="#FFE7A3" stroke="#1A1512" stroke-width="1"/>
+<rect x="424.0" y="664.0" width="252.0" height="12.0" fill="#E8E1F1" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="530" y1="670" x2="580" y2="670" stroke="#7D5BA6" stroke-width="1.8"/>
+<polygon points="580.0,670.0 569.9,674.3 569.9,665.7" fill="#7D5BA6"/>
+<line x1="420" y1="712.5" x2="460" y2="686" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="460.0" cy="686.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="420" y="726" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Insulated per Article 9.36.3.2.,</text>
+<text x="420" y="740.95" font-size="10.58" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">never less than RSI 0.75 (R-4.26)</text>
+<text x="416" y="766" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(6) Principal ventilation supply duct</text>
+<rect x="416.0" y="776.0" width="268.0" height="74.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1"/>
+<text x="424" y="792" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Conditioned space</text>
+<rect x="426.0" y="803.0" width="248.0" height="32.0" fill="#FFE7A3" stroke="#1A1512" stroke-width="1"/>
+<rect x="424" y="801" width="252" height="36" fill="none" stroke="#3E4A57" stroke-width="2.4"/>
+<rect x="426.0" y="813.0" width="248.0" height="12.0" fill="#DCEBF6" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="530" y1="819" x2="580" y2="819" stroke="#2E86C1" stroke-width="1.8"/>
+<polygon points="580.0,819.0 569.9,823.3 569.9,814.7" fill="#2E86C1"/>
+<line x1="420" y1="858.5" x2="460" y2="837" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="460.0" cy="837.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="420" y="872" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(a) RSI 0.75 (R-4.26) minimum</text>
+<text x="420" y="886.95" font-size="10.58" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">(b) Effective vapour barrier</text>
+<text x="416" y="906" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Sections, schematic. Dark line: vapour barrier</text>
+<rect x="702" y="562" width="286" height="356" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="722.0" cy="582.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="722.0" y="582.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">E</text>
+<text x="742" y="587" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Joints and combustion air, (8), (9)</text>
+<rect x="840.0" y="614.0" width="130.0" height="24.0" fill="#E1E6EA" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="720.0" y="612.0" width="130.0" height="28.0" fill="#E1E6EA" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="832.0" y="608.0" width="30.0" height="36.0" fill="#C9CED3" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="834" y1="642" x2="840" y2="610" stroke="#FFFFFF" stroke-width="1"/>
+<line x1="840" y1="642" x2="846" y2="610" stroke="#FFFFFF" stroke-width="1"/>
+<line x1="846" y1="642" x2="852" y2="610" stroke="#FFFFFF" stroke-width="1"/>
+<line x1="852" y1="642" x2="858" y2="610" stroke="#FFFFFF" stroke-width="1"/>
+<line x1="858" y1="642" x2="864" y2="610" stroke="#FFFFFF" stroke-width="1"/>
+<text x="716" y="664" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(8) Joints sealed with any one of:</text>
+<text x="716" y="682" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(a) sealants or gaskets made from liquids,</text>
+<text x="716" y="696.3" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">mastics or heat-applied materials</text>
+<text x="716" y="710.6" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(b) mastic with embedded fabric</text>
+<text x="716" y="724.9" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(c) foil-faced butyl tape</text>
+<text x="716" y="739.2" font-size="11" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(d) aluminum foil tape</text>
+<text x="716" y="757.5" font-size="10.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Exhaust ducts, and supply ducts that conduct</text>
+<text x="716" y="771.15" font-size="10.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">conditioned air. Not the supply air systems of</text>
+<text x="716" y="784.8" font-size="10.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Sentence 9.32.3.4.(2) or (3).</text>
+<rect x="720.0" y="808.4" width="30.0" height="44.0" fill="#D9D6D0" stroke="#1A1512" stroke-width="1.2"/>
+<circle cx="735.0" cy="835.7" r="9.0" fill="#FFFFFF" stroke="#5C554E" stroke-width="1.6"/>
+<path d="M735.0 835.7 Q730.4 829.0 735.0 828.5" fill="none" stroke="#5C554E" stroke-width="1.6"/>
+<path d="M735.0 835.7 Q731.5 843.0 728.8 839.3" fill="none" stroke="#5C554E" stroke-width="1.6"/>
+<path d="M735.0 835.7 Q743.1 835.1 741.2 839.3" fill="none" stroke="#5C554E" stroke-width="1.6"/>
+<path d="M808.0 822.4 L752.0 822.4" fill="none" stroke="#1A1512" stroke-width="10.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M808.0 822.4 L752.0 822.4" fill="none" stroke="#DCEBF6" stroke-width="8" stroke-linejoin="round" stroke-linecap="butt"/>
+<line x1="772" y1="813.45" x2="790" y2="831.45" stroke="#B4552D" stroke-width="2.6"/>
+<line x1="772" y1="831.45" x2="790" y2="813.45" stroke="#B4552D" stroke-width="2.6"/>
+<text x="820" y="816.45" font-size="11" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">(9) Ventilation supply</text>
+<text x="820" y="830.75" font-size="11" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">ducts are not used for</text>
+<text x="820" y="845.05" font-size="11" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">combustion or dilution air</text>
+<text x="820" y="859.35" font-size="11" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">to fuel-burning appliances</text>
+<text x="716" y="906" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Pictograms, schematic. Tape shown at the joint</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Except as required by Sentence (3), this Article applies to air ducts</text>
+<text x="1092" y="240.95" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">other than those described in Article 9.32.1.3.</text>
+<text x="1092" y="256.9" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.8.(1)</text>
+<circle cx="1068" cy="276.675" r="13" fill="#B4552D"/>
+<text x="1068" y="277.175" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="282.675" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Exhaust ducts discharge to the outdoors.</text>
+<text x="1092" y="298.625" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.8.(2)</text>
+<circle cx="1068" cy="318.4" r="13" fill="#B4552D"/>
+<text x="1068" y="318.9" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="324.4" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Exhaust ducts that are downstream of an exhaust fan have no connections</text>
+<text x="1092" y="339.35" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">to other fans or ducts.</text>
+<text x="1092" y="355.3" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.8.(3)</text>
+<circle cx="1068" cy="375.075" r="13" fill="#B4552D"/>
+<text x="1068" y="375.575" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="381.075" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Exhaust ducts, and supply ducts that conduct heated or cooled air,</text>
+<text x="1092" y="396.025" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(a) are sized in accordance with the requirements of the manufacturer of the</text>
+<text x="1092" y="410.305" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">fans to which they are connected, and (b) have an equivalent diameter not less</text>
+<text x="1092" y="424.585" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">than that specified by Table 9.32.3.8.(3).</text>
+<text x="1092" y="439.865" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.8.(4)</text>
+<circle cx="1068" cy="459.64" r="13" fill="#B4552D"/>
+<text x="1068" y="460.14" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="465.64" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Where an exhaust duct passes through or is located adjacent to a space</text>
+<text x="1092" y="480.59" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">that is not conditioned space, the duct conforms to Article 9.36.3.2.,</text>
+<text x="1092" y="495.54" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">except that in no case is such a duct insulated to less than RSI 0.75</text>
+<text x="1092" y="510.49" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">(R-4.26).</text>
+<text x="1092" y="526.44" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.8.(5)</text>
+<circle cx="1068" cy="546.215" r="13" fill="#B4552D"/>
+<text x="1068" y="546.715" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">6</text>
+<text x="1092" y="552.215" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Where a principal ventilation system supply duct passes through or is</text>
+<text x="1092" y="567.165" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">located adjacent to a conditioned space, the duct is</text>
+<text x="1092" y="582.115" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(a) insulated to not less than RSI 0.75 (R-4.26), and (b) provided with an</text>
+<text x="1092" y="596.395" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">effective vapour barrier.</text>
+<text x="1092" y="611.675" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.8.(6)</text>
+<circle cx="1068" cy="631.45" r="13" fill="#B4552D"/>
+<text x="1068" y="631.95" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">7</text>
+<text x="1092" y="637.45" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Where a kitchen exhaust fan grille is installed within 1.2 m (3′-11¼″)</text>
+<text x="1092" y="652.4" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">horizontally of a cooktop, the exhaust fan duct</text>
+<text x="1092" y="667.35" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(a) is constructed of a material that is noncombustible, corrosion-resistant,</text>
+<text x="1092" y="681.63" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">and cleanable, and (b) is equipped with a grease filter at the intake end.</text>
+<text x="1092" y="696.91" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.8.(7)</text>
+<circle cx="1068" cy="716.685" r="13" fill="#B4552D"/>
+<text x="1068" y="717.185" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">8</text>
+<text x="1092" y="722.685" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Except for a supply air system described in Sentence 9.32.3.4.(2) or (3),</text>
+<text x="1092" y="737.635" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">all joints in exhaust ducts, and in supply ducts that conduct conditioned</text>
+<text x="1092" y="752.585" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">air, are sealed against air leakage with</text>
+<text x="1092" y="767.535" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(a) sealants or gaskets made from liquids, mastics or heat-applied materials,</text>
+<text x="1092" y="781.815" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(b) mastic with embedded fabric, (c) foil-faced butyl tape, or (d) aluminum foil</text>
+<text x="1092" y="796.095" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">tape.</text>
+<text x="1092" y="811.375" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.8.(8)</text>
+<circle cx="1068" cy="831.15" r="13" fill="#B4552D"/>
+<text x="1068" y="831.65" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">9</text>
+<text x="1092" y="837.15" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Supply ducts for a mechanical ventilation system are not used to provide</text>
+<text x="1092" y="852.1" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">combustion or dilution air to fuel-burning appliances.</text>
+<text x="1092" y="868.05" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.8.(9)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Table as printed, metric only. (4)(b) cites "Table 9.32.3.8.(3)" and the Table forms part of Sentence (3), as printed. B computed. Schematic.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.32.3.8. (page 9-293)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Fleet angle seen from above</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="26" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Fleet angle (top view, angle exaggerated)</text>
+<rect x="70" y="110" width="60" height="160" rx="3" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<rect x="62" y="96" width="76" height="14" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="62" y="270" width="76" height="14" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<line x1="74" y1="123.33333333333333" x2="126" y2="123.33333333333333" stroke="#1A1512" stroke-width="0.7"/>
+<line x1="74" y1="136.66666666666666" x2="126" y2="136.66666666666666" stroke="#1A1512" stroke-width="0.7"/>
+<line x1="74" y1="150.0" x2="126" y2="150.0" stroke="#1A1512" stroke-width="0.7"/>
+<line x1="74" y1="163.33333333333334" x2="126" y2="163.33333333333334" stroke="#1A1512" stroke-width="0.7"/>
+<line x1="74" y1="176.66666666666669" x2="126" y2="176.66666666666669" stroke="#1A1512" stroke-width="0.7"/>
+<line x1="74" y1="190.0" x2="126" y2="190.0" stroke="#1A1512" stroke-width="0.7"/>
+<line x1="74" y1="203.33333333333331" x2="126" y2="203.33333333333331" stroke="#1A1512" stroke-width="0.7"/>
+<line x1="74" y1="216.66666666666669" x2="126" y2="216.66666666666669" stroke="#1A1512" stroke-width="0.7"/>
+<line x1="74" y1="230.0" x2="126" y2="230.0" stroke="#1A1512" stroke-width="0.7"/>
+<line x1="74" y1="243.33333333333334" x2="126" y2="243.33333333333334" stroke="#1A1512" stroke-width="0.7"/>
+<line x1="74" y1="256.66666666666663" x2="126" y2="256.66666666666663" stroke="#1A1512" stroke-width="0.7"/>
+<text x="100" y="310" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">drum</text>
+<circle cx="620" cy="190.0" r="22" fill="#16338C" stroke="#1A1512" stroke-width="2"/>
+<text x="620" y="236.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">first sheave</text>
+<line x1="130" y1="112" x2="614" y2="184.0" stroke="#C25A2C" stroke-width="2"/>
+<line x1="130" y1="268" x2="614" y2="196.0" stroke="#C25A2C" stroke-width="2"/>
+<line x1="130" y1="190.0" x2="598" y2="190.0" stroke="#625D58" stroke-width="1"/>
+<text x="330" y="184.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">drum centreline</text>
+<text x="500" y="142.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#C25A2C">left fleet angle</text>
+<text x="500" y="252.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#C25A2C">right fleet angle</text>
+<text x="330" y="80" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">distance to the first sheave</text>
+<line x1="130" y1="90" x2="620" y2="90" stroke="#625D58" stroke-width="1"/>
+<text x="40" y="340" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#16338C">Grooved drum: 1/4° to 1 1/4°.  Smooth drum: 1° to 2°.</text>
+<text x="40" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Too large: the rope rubs the flanges and sheave sides. Too small: it piles up against the flange.</text>
+<text x="40" y="378" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">Example: 12 in from centreline to flange, 480 in away: angle = tan⁻¹(12 / 480) = 1.43°.</text>
+<text x="360" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">Ranges from the Millwright Level 1 Rigging Procedures module.</text>
+</svg>

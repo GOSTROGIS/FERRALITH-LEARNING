@@ -1,0 +1,34 @@
+/* Ferralith Learning textbook: 3D figure viewer */
+.tb3d-host{position:relative;width:100%;aspect-ratio:16/10;border-radius:var(--r,.5rem);background:var(--poster) center/contain no-repeat,var(--surface-2,#FBF9F7);overflow:hidden;border:1px solid var(--line,#E5E0DA)}
+.tb3d{background:radial-gradient(120% 90% at 50% 18%,var(--surface,#FFFFFF) 0%,var(--bg,#F7F4F1) 55%,var(--line,#E5E0DA) 100%)}
+.tb3d-stage{position:absolute;inset:0}
+.tb3d-stage canvas{display:block;width:100%;height:100%}
+.tb3d-labels{position:absolute;inset:0;cursor:grab;touch-action:none}
+.tb3d-labels:active{cursor:grabbing}
+.tb3d-label{pointer-events:none;display:flex;align-items:center;gap:.4rem;transform:translate(.6rem,-50%);white-space:nowrap}
+.tb3d-label .dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--gold,#FFBC00);box-shadow:0 0 0 2px var(--ink,#1A1512);flex:none;margin-left:-.9rem}
+.tb3d-label .txt{font:600 .75rem/1.2 var(--font-body,Arial,sans-serif);color:var(--ink,#1A1512);background:var(--surface,#FFFFFF);border:1px solid var(--line-2,#CFC8C1);border-radius:2rem;padding:.2rem .55rem;box-shadow:var(--shadow)}
+.tb3d-label.hi .txt{background:var(--red,#C25A2C);color:var(--on-red,#FFFFFF);border-color:var(--red,#C25A2C)}
+.tb3d-label.lo .txt{background:var(--blue,#16338C);color:var(--on-red,#FFFFFF);border-color:var(--blue,#16338C)}
+.tb3d-ui{position:absolute;left:.6rem;top:.6rem;display:flex;flex-wrap:wrap;gap:.4rem;z-index:3}
+.tb3d-ui button{font:600 .75rem/1 var(--font-body,Arial,sans-serif);color:var(--ink,#1A1512);background:var(--surface,#FFFFFF);border:1px solid var(--line-2,#CFC8C1);border-radius:2rem;padding:.45rem .7rem;cursor:pointer}
+.tb3d-ui button.on{background:var(--ink,#1A1512);color:var(--surface,#FFFFFF);border-color:var(--ink,#1A1512)}
+.tb3d-ui button:focus-visible{outline:3px solid var(--focus,#B4552D);outline-offset:2px}
+.tb3d-hint{position:absolute;right:.75rem;bottom:.5rem;margin:0;font:.75rem var(--font-body,Arial,sans-serif);color:var(--muted,#625D58);z-index:3;pointer-events:none}
+.tb3d-info{position:absolute;right:.75rem;top:.75rem;width:min(19rem,46%);background:var(--surface,#FFFFFF);border:1px solid var(--line-2,#CFC8C1);border-left:4px solid var(--gold,#FFBC00);border-radius:var(--r,.5rem);padding:.75rem .9rem;z-index:4;box-shadow:var(--shadow)}
+.tb3d-info h4{margin:0 1.5rem .4rem 0;font-size:.95rem}
+.tb3d-info p{margin:0;font-size:.85rem;line-height:1.45}
+.tb3d-info .x{position:absolute;right:.4rem;top:.25rem;border:0;background:none;font-size:1.25rem;cursor:pointer;color:var(--muted,#625D58)}
+.tb3d-legend{position:absolute;left:.75rem;bottom:.6rem;max-width:calc(100% - 17rem);display:flex;flex-wrap:wrap;gap:.5rem;z-index:3;font:.75rem var(--font-body,Arial,sans-serif);color:var(--ink,#1A1512)}
+.tb3d-legend span{display:inline-flex;align-items:center;gap:.3rem;background:var(--surface,#FFFFFF);border-radius:2rem;padding:.2rem .5rem;border:1px solid var(--line,#E5E0DA)}
+.tb3d-legend i{width:.6rem;height:.6rem;border-radius:50%;display:inline-block}
+@media (max-width:640px){.tb3d-host{aspect-ratio:4/5}.tb3d-label .txt{font-size:.65rem;padding:.12rem .45rem}.tb3d-info{width:auto;left:.75rem;top:auto;bottom:2.1rem}.tb3d-hint{display:none}}
+@media print{.tb3d-ui,.tb3d-hint,.tb3d-info{display:none}}
+.tb3d-sliders{position:absolute;left:.6rem;top:3rem;display:grid;gap:.35rem;z-index:3;background:var(--surface,#FFFFFF);border:1px solid var(--line-2,#CFC8C1);border-radius:var(--r,.5rem);padding:.5rem .7rem;font:.75rem var(--font-body,Arial,sans-serif);color:var(--ink,#1A1512);box-shadow:var(--shadow)}
+.tb3d-slider{display:grid;grid-template-columns:auto 8rem 3.5rem;gap:.5rem;align-items:center}
+.tb3d-slider input{width:100%;accent-color:var(--red,#C25A2C)}
+.tb3d-slider b{font-variant-numeric:tabular-nums;text-align:right}
+body.render .tb3d-sliders{display:none}
+.tb3d-host.live3d{margin:0 0 .4rem;max-width:62rem}
+.tb3d-host.live3d[hidden],.tb3d-flip[hidden]{display:none}
+.tb3d-flip{font:600 .8rem var(--font-body,Arial,sans-serif);padding:.35rem .7rem;border:1px solid var(--line-2,#CFC8C1);border-radius:2rem;background:var(--surface,#FFFFFF);color:var(--ink,#1A1512);cursor:pointer;margin:.25rem 0 .6rem}

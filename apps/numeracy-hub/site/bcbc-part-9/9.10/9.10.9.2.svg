@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.10.9.2 Continuous Barrier">
+<title>BCBC 2024 · 9.10.9.2 Continuous Barrier</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.10 FIRE PROTECTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.10.9.2</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Continuous Barrier</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="217.4,554.5 572.3,759.4 572.3,506.1 217.4,301.2" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="591.6,748.2 572.3,759.4 572.3,506.1 591.6,494.9" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="236.8,290.0 591.6,494.9 572.3,506.1 217.4,301.2" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="88.4,629.0 414.2,817.1 414.2,802.2 88.4,614.1" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="543.3,742.6 414.2,817.1 414.2,802.2 543.3,727.7" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="217.4,539.6 543.3,727.7 414.2,802.2 88.4,614.1" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="414.2,817.1 423.9,822.7 423.9,807.8 414.2,802.2" fill="#E0832C" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="552.9,748.2 423.9,822.7 423.9,807.8 552.9,733.3" fill="#C76E1A" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="543.3,727.7 552.9,733.3 423.9,807.8 414.2,802.2" fill="#F39C4A" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="223.9,692.3 233.5,697.9 233.5,500.5 223.9,494.9" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="362.6,623.4 233.5,697.9 233.5,500.5 362.6,426.0" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="352.9,420.4 362.6,426.0 233.5,500.5 223.9,494.9" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="223.9,494.9 233.5,500.5 233.5,489.3 223.9,483.7" fill="#E0832C" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="362.6,426.0 233.5,500.5 233.5,489.3 362.6,414.8" fill="#C76E1A" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="352.9,409.2 362.6,414.8 233.5,489.3 223.9,483.7" fill="#F39C4A" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<line x1="330.3" y1="642.0" x2="330.3" y2="444.6" stroke="#5C554E" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="2 3"/>
+<line x1="265.8" y1="679.3" x2="265.8" y2="481.9" stroke="#5C554E" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="2 3"/>
+<polygon points="88.4,405.5 414.2,593.6 414.2,578.7 88.4,390.6" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="543.3,519.1 414.2,593.6 414.2,578.7 543.3,504.2" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="217.4,316.1 543.3,504.2 414.2,578.7 88.4,390.6" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="414.2,593.6 423.9,599.2 423.9,584.3 414.2,578.7" fill="#E0832C" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="552.9,524.7 423.9,599.2 423.9,584.3 552.9,509.8" fill="#C76E1A" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="543.3,504.2 552.9,509.8 423.9,584.3 414.2,578.7" fill="#F39C4A" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="423.9,882.3 443.2,893.5 443.2,565.7 423.9,554.5" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="572.3,819.0 443.2,893.5 443.2,565.7 572.3,491.2" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="552.9,480.0 572.3,491.2 443.2,565.7 423.9,554.5" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="443.2,893.5 445.8,895.0 445.8,567.2 443.2,565.7" fill="#C9D0D6" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="574.9,820.5 445.8,895.0 445.8,567.2 574.9,492.7" fill="#B1BAC2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="572.3,491.2 574.9,492.7 445.8,567.2 443.2,565.7" fill="#E1E6EA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<circle cx="228.7" cy="605.7" r="3.2" fill="#1A1512"/>
+<path d="M228.7 605.7 L650.0 230.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="650.0" cy="230.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="650.0" y="230.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="670.0" y="235.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Wall or floor required to be a fire separation:</text>
+<text x="670.0" y="252.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">a continuous barrier against fire and smoke</text>
+<circle cx="228.7" cy="492.1" r="3.2" fill="#1A1512"/>
+<path d="M228.7 492.1 L650.0 320.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="650.0" cy="320.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="650.0" y="320.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="670.0" y="325.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Where it abuts another fire separation, a floor,</text>
+<text x="670.0" y="342.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">a ceiling or a roof: firestop with an FT rating</text>
+<text x="670.0" y="359.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">not less than the abutting fire separation</text>
+<text x="670.0" y="376.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(CAN/ULC-S115)</text>
+<circle cx="419.0" cy="589.0" r="3.2" fill="#1A1512"/>
+<path d="M419.0 589.0 L650.0 450.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="650.0" cy="450.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="650.0" y="450.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="670.0" y="455.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Joint between a floor and an exterior wall:</text>
+<text x="670.0" y="472.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">firestop with an F rating not less than the</text>
+<text x="670.0" y="489.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">floor fire separation (ASTM E2307)</text>
+<circle cx="298.1" cy="548.9" r="3.2" fill="#1A1512"/>
+<path d="M298.1 548.9 L650.0 560.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="650.0" cy="560.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="650.0" y="560.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="670.0" y="565.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Gypsum board joints to CSA A82.31-M, to keep</text>
+<text x="670.0" y="582.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">the smoke-tight barrier over the whole surface</text>
+<circle cx="360.0" cy="602.6" r="3.2" fill="#1A1512"/>
+<path d="M360.0 602.6 L650.0 650.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="650.0" cy="650.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="650.0" y="650.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">6</text>
+<text x="670.0" y="655.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Gypsum board joints at ceilings, floors and</text>
+<text x="670.0" y="672.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">corners, fixed to framing so they restrict</text>
+<text x="670.0" y="689.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">flame and smoke: need not meet (3) to (5)</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">A wall or floor assembly required to be a fire separation is</text>
+<text x="1092" y="243.55" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">constructed as a continuous barrier against the spread of fire</text>
+<text x="1092" y="261.1" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">and retards the passage of smoke</text>
+<text x="1092" y="278.65" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">Except as permitted in Article 9.10.9.3.</text>
+<text x="1092" y="296.65" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.10.9.2.(1)</text>
+<circle cx="1068" cy="321.525" r="13" fill="#B4552D"/>
+<text x="1068" y="322.025" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="327.525" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Reserved</text>
+<text x="1092" y="346.075" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.10.9.2.(2)</text>
+<circle cx="1068" cy="370.95" r="13" fill="#B4552D"/>
+<text x="1068" y="371.45" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="376.95" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">The continuity of a fire separation where it abuts another</text>
+<text x="1092" y="394.5" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">fire separation, a floor, a ceiling or a roof is maintained by</text>
+<text x="1092" y="412.05" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">a firestop with an FT rating not less than the fire-resistance</text>
+<text x="1092" y="429.6" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">rating for the abutting fire separation</text>
+<text x="1092" y="447.15" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">Tested to CAN/ULC-S115, "Standard Method of Fire Tests of Firestop</text>
+<text x="1092" y="464.15" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">Systems". Except as provided in Sentence (6). See Note</text>
+<text x="1092" y="481.15" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">A-3.1.8.3.(2).</text>
+<text x="1092" y="499.15" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.10.9.2.(3)</text>
+<circle cx="1068" cy="524.025" r="13" fill="#B4552D"/>
+<text x="1068" y="524.525" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="530.025" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Joints in a horizontal plane between a floor and an exterior</text>
+<text x="1092" y="547.575" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">wall are sealed by a firestop with an F rating not less than</text>
+<text x="1092" y="565.125" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">the fire-resistance rating for the horizontal fire separation</text>
+<text x="1092" y="582.675" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">Tested to ASTM E2307, perimeter fire barriers. Except as provided</text>
+<text x="1092" y="599.675" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">in Sentence (6).</text>
+<text x="1092" y="617.675" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.10.9.2.(4)</text>
+<circle cx="1068" cy="642.55" r="13" fill="#B4552D"/>
+<text x="1068" y="643.05" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="648.55" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">All gypsum board joints in these assemblies conform to CSA</text>
+<text x="1092" y="666.1" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">A82.31-M, "Gypsum Board Application", to maintain the</text>
+<text x="1092" y="683.65" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">integrity of the smoke-tight barrier over the entire surface</text>
+<text x="1092" y="701.2" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">Except as provided in Sentence (6).</text>
+<text x="1092" y="719.2" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.10.9.2.(5)</text>
+<circle cx="1068" cy="744.075" r="13" fill="#B4552D"/>
+<text x="1068" y="744.575" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">6</text>
+<text x="1092" y="750.075" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Joints between ceilings and walls, between floors and walls,</text>
+<text x="1092" y="767.625" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">and between walls at corners need not comply with Sentences</text>
+<text x="1092" y="785.175" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">(3) to (5)</text>
+<text x="1092" y="802.725" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">Where such joints consist of gypsum board attached to framing</text>
+<text x="1092" y="819.725" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">members and arranged so as to restrict the passage of flame and</text>
+<text x="1092" y="836.725" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">smoke through the joints. See Note A-3.1.8.3.(5).</text>
+<text x="1092" y="854.725" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.10.9.2.(6)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: a slice, cut face toward you. Red: fire separations. Orange: firestops, joint widths exaggerated. Dotted lines: board joints.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.10.9.2. (page 9-66)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.10.6.1 Combustible Elements in Noncombustible Construction">
+<title>BCBC 2024 · 9.10.6.1 Combustible Elements in Noncombustible Construction</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.10 FIRE PROTECTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.10.6.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Combustible Elements in Noncombustible Construction</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="311.4,392.4 567.0,540.0 567.0,535.7 311.4,388.1" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="728.6,446.7 567.0,540.0 567.0,535.7 728.6,442.3" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="473.0,294.8 728.6,442.3 567.0,535.7 311.4,388.1" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="467.4,315.4 473.0,318.7 473.0,254.6 467.4,251.4" fill="#9AA4AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="478.7,315.4 473.0,318.7 473.0,254.6 478.7,251.4" fill="#828D98" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="473.0,248.1 478.7,251.4 473.0,254.6 467.4,251.4" fill="#B8C0C8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="341.5,388.1 347.1,391.3 347.1,327.3 341.5,324.1" fill="#9AA4AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="352.7,388.1 347.1,391.3 347.1,327.3 352.7,324.1" fill="#828D98" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="347.1,320.8 352.7,324.1 347.1,327.3 341.5,324.1" fill="#B8C0C8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="580.1,380.5 585.8,383.8 585.8,319.7 580.1,316.5" fill="#9AA4AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="591.4,380.5 585.8,383.8 585.8,319.7 591.4,316.5" fill="#828D98" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="585.8,313.2 591.4,316.5 585.8,319.7 580.1,316.5" fill="#B8C0C8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="454.2,453.2 459.9,456.5 459.9,392.4 454.2,389.2" fill="#9AA4AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="465.5,453.2 459.9,456.5 459.9,392.4 465.5,389.2" fill="#828D98" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="459.9,385.9 465.5,389.2 459.9,392.4 454.2,389.2" fill="#B8C0C8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="687.3,442.3 692.9,445.6 692.9,381.6 687.3,378.3" fill="#9AA4AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="698.5,442.3 692.9,445.6 692.9,381.6 698.5,378.3" fill="#828D98" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="692.9,375.1 698.5,378.3 692.9,381.6 687.3,378.3" fill="#B8C0C8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="561.3,515.0 567.0,518.3 567.0,454.3 561.3,451.0" fill="#9AA4AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="572.6,515.0 567.0,518.3 567.0,454.3 572.6,451.0" fill="#828D98" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="567.0,447.8 572.6,451.0 567.0,454.3 561.3,451.0" fill="#B8C0C8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="335.8,324.1 567.0,457.5 567.0,452.1 335.8,318.7" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="704.2,378.3 567.0,457.5 567.0,452.1 704.2,372.9" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="473.0,239.4 704.2,372.9 567.0,452.1 335.8,318.7" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="467.4,246.0 473.0,249.2 473.0,185.2 467.4,181.9" fill="#9AA4AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="478.7,246.0 473.0,249.2 473.0,185.2 478.7,181.9" fill="#828D98" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="473.0,178.7 478.7,181.9 473.0,185.2 467.4,181.9" fill="#B8C0C8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="341.5,318.7 347.1,321.9 347.1,257.9 341.5,254.6" fill="#9AA4AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="352.7,318.7 347.1,321.9 347.1,257.9 352.7,254.6" fill="#828D98" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="347.1,251.4 352.7,254.6 347.1,257.9 341.5,254.6" fill="#B8C0C8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="580.1,311.1 585.8,314.3 585.8,250.3 580.1,247.0" fill="#9AA4AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="591.4,311.1 585.8,314.3 585.8,250.3 591.4,247.0" fill="#828D98" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="585.8,243.8 591.4,247.0 585.8,250.3 580.1,247.0" fill="#B8C0C8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="454.2,383.8 459.9,387.0 459.9,323.0 454.2,319.7" fill="#9AA4AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="465.5,383.8 459.9,387.0 459.9,323.0 465.5,319.7" fill="#828D98" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="459.9,316.5 465.5,319.7 459.9,323.0 454.2,319.7" fill="#B8C0C8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="687.3,372.9 692.9,376.2 692.9,312.1 687.3,308.9" fill="#9AA4AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="698.5,372.9 692.9,376.2 692.9,312.1 698.5,308.9" fill="#828D98" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="692.9,305.6 698.5,308.9 692.9,312.1 687.3,308.9" fill="#B8C0C8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="561.3,445.6 567.0,448.9 567.0,384.8 561.3,381.6" fill="#9AA4AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="572.6,445.6 567.0,448.9 567.0,384.8 572.6,381.6" fill="#828D98" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="567.0,378.3 572.6,381.6 567.0,384.8 561.3,381.6" fill="#B8C0C8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="335.8,254.6 567.0,388.1 567.0,382.7 335.8,249.2" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="704.2,308.9 567.0,388.1 567.0,382.7 704.2,303.5" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="473.0,170.0 704.2,303.5 567.0,382.7 335.8,249.2" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<text x="520.0" y="280.3" font-size="14" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb h">Steel frame, concrete floors and roof</text><rect x="40" y="572" width="954" height="336" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="54" y="594" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">SUBSECTION 3.1.5. ARTICLES THAT LIMIT COMBUSTIBLE ELEMENTS</text>
+<text x="64" y="626" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.1. Noncombustible Materials</text>
+<text x="64" y="649" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.2. Minor Combustible Components</text>
+<text x="64" y="672" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.3. Combustible Roofing Materials</text>
+<text x="64" y="695" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.4. Combustible Windows, Glazing and Skylights</text>
+<text x="64" y="718" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.5. Combustible Cladding on Exterior Walls</text>
+<text x="64" y="741" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.6. Combustible Components in Exterior Walls</text>
+<text x="64" y="764" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.7. Factory-Assembled Panels</text>
+<text x="64" y="787" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.8. Nailing Elements</text>
+<text x="64" y="810" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.9. Combustible Millwork</text>
+<text x="64" y="833" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.10. Combustible Flooring Elements</text>
+<text x="64" y="856" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.11. Combustible Stairs in Dwelling Units</text>
+<text x="64" y="879" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.12. Combustible Interior Finishes</text>
+<text x="534" y="626" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.13. Gypsum Board</text>
+<text x="534" y="649" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.14. Combustible Insulation</text>
+<text x="534" y="672" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.15. Foamed Plastic Insulation</text>
+<text x="534" y="695" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.16. Combustible Elements in Partitions</text>
+<text x="534" y="718" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.17. Storage Lockers in Residential Buildings</text>
+<text x="534" y="741" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.18. Combustible Ducts</text>
+<text x="534" y="764" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.19. Combustible Piping Materials</text>
+<text x="534" y="787" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.20. Combustible Plumbing Fixtures</text>
+<text x="534" y="810" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.21. Wires and Cables</text>
+<text x="534" y="833" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.22. Combustible Travelling Cables for Elevators</text>
+<text x="534" y="856" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.23. Non-metallic Raceways</text>
+<text x="534" y="879" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">3.1.5.24. Decorative Wood Cladding</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Where a building or part of a building is</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">required to be of noncombustible construction,</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">combustible elements are limited in</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">conformance with the requirements in</text>
+<text x="1092" y="319.6" font-size="18" font-weight="600" fill="#1A1512" class="fb">Subsection 3.1.5.</text>
+<text x="1092" y="344" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.10.6.1.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: a noncombustible frame. The list shows the titles of the Articles in Subsection 3.1.5.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.10.6.1. (page 9-64)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

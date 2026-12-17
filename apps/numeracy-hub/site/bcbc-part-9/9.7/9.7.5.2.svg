@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.7.5.2 Resistance to Forced Entry for Swinging Doors">
+<title>BCBC 2024 · 9.7.5.2 Resistance to Forced Entry for Swinging Doors</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.7 WINDOWS, DOORS AND SKYLIGHTS</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.7.5.2</text>
+<text x="246.32" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Resistance to Forced Entry for Swinging Doors</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="316.4,502.1 529.4,625.0 529.4,623.6 316.4,500.7" fill="#D1A86F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="653.6,553.3 529.4,625.0 529.4,623.6 653.6,551.9" fill="#BE955C" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="440.6,429.0 653.6,551.9 529.4,623.6 316.4,500.7" fill="#E2BC86" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="411.1,459.7 413.3,461.0 413.3,294.3 411.1,293.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="418.6,458.0 413.3,461.0 413.3,294.3 418.6,291.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="416.3,290.0 418.6,291.3 413.3,294.3 411.1,293.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="456.1,485.7 458.4,487.0 458.4,320.4 456.1,319.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="463.6,484.0 458.4,487.0 458.4,320.4 463.6,317.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="461.4,316.0 463.6,317.3 458.4,320.4 456.1,319.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="458.4,487.0 460.6,488.3 460.6,321.7 458.4,320.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="465.9,485.3 460.6,488.3 460.6,321.7 465.9,318.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="463.6,317.3 465.9,318.6 460.6,321.7 458.4,320.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="527.0,526.6 529.2,527.9 529.2,361.3 527.0,360.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="534.5,524.9 529.2,527.9 529.2,361.3 534.5,358.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="532.3,356.9 534.5,358.2 529.2,361.3 527.0,360.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="529.2,527.9 531.5,529.2 531.5,362.6 529.2,361.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="536.8,526.2 531.5,529.2 531.5,362.6 536.8,359.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="534.5,358.2 536.8,359.5 531.5,362.6 529.2,361.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="564.9,548.5 567.1,549.8 567.1,383.1 564.9,381.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="572.4,546.8 567.1,549.8 567.1,383.1 572.4,380.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="570.1,378.8 572.4,380.1 567.1,383.1 564.9,381.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="588.5,562.2 590.8,563.5 590.8,396.8 588.5,395.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="596.0,560.4 590.8,563.5 590.8,396.8 596.0,393.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="593.8,392.5 596.0,393.8 590.8,396.8 588.5,395.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="456.1,342.3 531.5,385.8 531.5,373.2 456.1,329.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="536.8,382.8 531.5,385.8 531.5,373.2 536.8,370.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="461.4,326.7 536.8,370.2 531.5,373.2 456.1,329.7" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="411.1,295.6 590.8,399.4 590.8,396.8 411.1,293.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="596.0,396.4 590.8,399.4 590.8,396.8 596.0,393.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="416.3,290.0 596.0,393.8 590.8,396.8 411.1,293.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="458.9,488.0 460.0,488.7 460.0,348.0 458.9,347.3" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="466.5,484.9 460.0,488.7 460.0,348.0 466.5,344.2" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="465.4,343.6 466.5,344.2 460.0,348.0 458.9,347.3" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="525.2,526.3 526.3,527.0 526.3,386.3 525.2,385.6" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="532.9,523.2 526.3,527.0 526.3,386.3 532.9,382.5" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="531.7,381.8 532.9,382.5 526.3,386.3 525.2,385.6" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="460.0,349.3 525.2,386.9 525.2,385.6 460.0,348.0" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="531.7,383.1 525.2,386.9 525.2,385.6 531.7,381.8" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="466.5,344.2 531.7,381.8 525.2,385.6 460.0,348.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="527.5,466.2 529.8,467.5 529.8,449.7 527.5,448.4" fill="#FFD873" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="534.0,465.1 529.8,467.5 529.8,449.7 534.0,447.3" fill="#F4C548" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="531.7,446.0 534.0,447.3 529.8,449.7 527.5,448.4" fill="#FFE7A3" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="459.0,426.6 460.1,427.2 460.1,409.5 459.0,408.8" fill="#FFD873" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="464.2,424.8 460.1,427.2 460.1,409.5 464.2,407.1" fill="#F4C548" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="463.1,406.4 464.2,407.1 460.1,409.5 459.0,408.8" fill="#FFE7A3" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="462.8,487.1 527.6,524.5 527.6,385.5 462.8,348.1" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="530.3,523.0 527.6,524.5 527.6,385.5 530.3,384.0" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="465.4,346.6 530.3,384.0 527.6,385.5 462.8,348.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="462.6,475.3 466.2,477.4 466.2,470.6 462.6,468.5" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="466.5,477.2 466.2,477.4 466.2,470.6 466.5,470.4" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="463.0,468.3 466.5,470.4 466.2,470.6 462.6,468.5" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="462.6,419.3 466.2,421.4 466.2,414.6 462.6,412.5" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="466.5,421.2 466.2,421.4 466.2,414.6 466.5,414.3" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="463.0,412.3 466.5,414.3 466.2,414.6 462.6,412.5" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="462.6,363.3 466.2,365.4 466.2,358.5 462.6,356.5" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="466.5,365.2 466.2,365.4 466.2,358.5 466.5,358.3" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="463.0,356.3 466.5,358.3 466.2,358.5 462.6,356.5" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="518.3,459.3 521.9,461.3 521.9,457.2 518.3,455.2" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="524.2,459.9 521.9,461.3 521.9,457.2 524.2,455.8" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="520.7,453.8 524.2,455.8 521.9,457.2 518.3,455.2" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="518.9,445.3 522.4,447.3 522.4,443.2 518.9,441.2" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="524.2,446.3 522.4,447.3 522.4,443.2 524.2,442.2" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="520.7,440.1 524.2,442.2 522.4,443.2 518.9,441.2" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<circle cx="478.1" cy="393.7" r="3.2" fill="#1A1512"/>
+<path d="M478.1 393.7 L388.1 193.7" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="388.1" cy="193.7" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="388.1" y="194.2" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="368.1" y="198.7" font-size="15" font-weight="600" fill="#1A1512" text-anchor="end" class="fb h">Solid core or stile-and-rail,</text>
+<text x="368.1" y="217.0" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="end" class="fb h">at least 45 mm (1¾″) thick</text>
+<circle cx="521.1" cy="444.0" r="3.2" fill="#1A1512"/>
+<path d="M521.1 444.0 L671.1 294.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="671.1" cy="294.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="671.1" y="294.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="691.1" y="299.0" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Deadbolt: 5-pin cylinder,</text>
+<text x="691.1" y="317.3" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">25 mm (1″) throw</text>
+<circle cx="464.6" cy="416.8" r="3.2" fill="#1A1512"/>
+<path d="M464.6 416.8 L314.6 496.8" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="314.6" cy="496.8" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="314.6" y="497.3" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">6</text>
+<text x="294.6" y="501.8" font-size="15" font-weight="600" fill="#1A1512" text-anchor="end" class="fb h">Hinge screws into solid wood</text>
+<circle cx="529.7" cy="456.1" r="3.2" fill="#1A1512"/>
+<path d="M529.7 456.1 L699.7 516.1" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="699.7" cy="516.1" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="699.7" y="516.6" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">9</text>
+<text x="719.7" y="521.1" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Solid blocking at lock height,</text>
+<text x="719.7" y="539.4" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">both sides</text>
+<rect x="520" y="632" width="470" height="290" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="534" y="654" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">PLAN AT THE LOCK, STRIKE SIDE</text>
+<rect x="550.0" y="764.2" width="232.5" height="69.8" rx="0" fill="#E8C99A" stroke="#1A1512" stroke-width="1.1"/>
+<rect x="787.1" y="710.0" width="29.4" height="178.2" rx="0" fill="#F4F1EC" stroke="#1A1512" stroke-width="1.1"/>
+<rect x="816.6" y="728.6" width="18.6" height="141.1" rx="0" fill="#FFBC00" stroke="#1A1512" stroke-width="1.1"/>
+<rect x="835.2" y="730.1" width="58.9" height="138.0" rx="0" fill="#E8C99A" stroke="#1A1512" stroke-width="1.1"/>
+<rect x="894.1" y="730.1" width="58.9" height="138.0" rx="0" fill="#E8C99A" stroke="#1A1512" stroke-width="1.1"/>
+<rect x="720.5" y="789.0" width="100.8" height="20.2" rx="0" fill="#9DA5AE" stroke="#1A1512" stroke-width="1.1"/>
+<rect x="784.0" y="772.0" width="4.7" height="54.2" rx="0" fill="#7C858E" stroke="#1A1512" stroke-width="1.1"/>
+<line x1="788.7" y1="776.6" x2="891.0" y2="776.6" stroke="#1A1512" stroke-width="1.4"/>
+<line x1="891.0" y1="776.6" x2="884.8" y2="773.5" stroke="#1A1512" stroke-width="1.4"/>
+<line x1="788.7" y1="821.6" x2="891.0" y2="821.6" stroke="#1A1512" stroke-width="1.4"/>
+<line x1="891.0" y1="821.6" x2="884.8" y2="818.5" stroke="#1A1512" stroke-width="1.4"/>
+<line x1="782.5" y1="688.3" x2="782.5" y2="789.0" stroke="#B4552D" stroke-width="0.9" stroke-dasharray="3 3"/>
+<line x1="821.2" y1="688.3" x2="821.2" y2="789.0" stroke="#B4552D" stroke-width="0.9" stroke-dasharray="3 3"/>
+<line x1="782.5" y1="694.5" x2="821.2" y2="694.5" stroke="#B4552D" stroke-width="1.2"/>
+<line x1="782.5" y1="688.5" x2="782.5" y2="700.5" stroke="#B4552D" stroke-width="1.2"/>
+<line x1="821.2" y1="688.5" x2="821.2" y2="700.5" stroke="#B4552D" stroke-width="1.2"/>
+<text x="801.875" y="685.5" font-size="12.5" font-weight="700" fill="#B4552D" text-anchor="middle" class="fb">25 mm</text>
+<line x1="584.1" y1="764.2" x2="584.1" y2="834.0" stroke="#B4552D" stroke-width="1.2"/>
+<line x1="578.1" y1="764.2" x2="590.1" y2="764.2" stroke="#B4552D" stroke-width="1.2"/>
+<line x1="578.1" y1="834.0" x2="590.1" y2="834.0" stroke="#B4552D" stroke-width="1.2"/>
+<text x="594.1" y="803.125" font-size="12.5" font-weight="700" fill="#B4552D" text-anchor="start" class="fb">45 mm</text>
+<text x="666.25" y="753.4" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">door</text>
+<text x="553.1" y="865" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Strike screws run into solid wood</text>
+<text x="799.55" y="905.3" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="end" class="fb">jamb</text>
+<text x="819.7" y="905.3" font-size="11.5" font-weight="700" fill="#7F3A1E" text-anchor="start" class="fb">blocking</text>
+<text x="912.7" y="905.3" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">studs</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Applies to swinging entrance doors to dwelling units, doors between</text>
+<text x="1092" y="240.95" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">dwelling units and attached garages or other ancillary spaces, and doors</text>
+<text x="1092" y="255.9" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">giving access directly or indirectly from a storage garage to a dwelling</text>
+<text x="1092" y="270.85" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">unit</text>
+<text x="1092" y="285.8" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">Not exterior doors to garages and other ancillary spaces.</text>
+<text x="1092" y="301.08" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.7.5.2.(1)</text>
+<circle cx="1068" cy="320.855" r="13" fill="#B4552D"/>
+<text x="1068" y="321.355" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="326.855" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Or: doors, frames and hardware at least Grade 10 in the Annex to ASTM</text>
+<text x="1092" y="341.805" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">F476</text>
+<text x="1092" y="356.755" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">These need not conform to Sentences (3) to (7).</text>
+<text x="1092" y="372.035" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.7.5.2.(2) · Note A-9.7.5.2.(2)</text>
+<circle cx="1068" cy="391.81" r="13" fill="#B4552D"/>
+<text x="1068" y="392.31" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="397.81" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Wood doors: solid core or stile-and-rail, at least 45 mm thick</text>
+<text x="1092" y="412.76" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">Stile-and-rail panels at least 19 mm (¾″) thick, total panel area not more than</text>
+<text x="1092" y="427.04" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">half the door area.</text>
+<text x="1092" y="442.32" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.7.5.2.(3)</text>
+<circle cx="1068" cy="462.095" r="13" fill="#B4552D"/>
+<text x="1068" y="462.595" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="468.095" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Deadbolt: cylinder with no fewer than 5 pins, bolt throw at least 25 mm</text>
+<text x="1092" y="483.045" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">Protected with a solid or hardened free-turning ring or beveled cylinder</text>
+<text x="1092" y="497.325" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">housing. See Article 9.9.6.7.</text>
+<text x="1092" y="512.605" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.7.5.2.(4)</text>
+<circle cx="1068" cy="532.38" r="13" fill="#B4552D"/>
+<text x="1068" y="532.88" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="538.38" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Inactive leaf of double doors: heavy-duty bolts top and bottom,</text>
+<text x="1092" y="553.33" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">engagement at least 15 mm (9/16″)</text>
+<text x="1092" y="569.28" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.7.5.2.(5)</text>
+<circle cx="1068" cy="589.055" r="13" fill="#B4552D"/>
+<text x="1068" y="589.555" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">6</text>
+<text x="1092" y="595.055" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Hinges: into wood doors with wood screws at least 25 mm long, and into</text>
+<text x="1092" y="610.005" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">wood frames so that at least 2 screws per hinge penetrate 30 mm (1 3/16″)</text>
+<text x="1092" y="624.955" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">into solid wood</text>
+<text x="1092" y="639.905" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">Metal doors and frames: machine screws not smaller than No. 10, at least 10 mm</text>
+<text x="1092" y="654.185" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">long.</text>
+<text x="1092" y="669.465" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.7.5.2.(6) · Note A-9.7.5.2.(6)</text>
+<circle cx="1068" cy="689.24" r="13" fill="#B4552D"/>
+<text x="1068" y="689.74" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">7</text>
+<text x="1092" y="695.24" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Deadbolt strikeplates: wood screws 30 mm into solid wood</text>
+<text x="1092" y="710.19" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">Metal frames: machine screws not smaller than No. 8, at least 10 mm long.</text>
+<text x="1092" y="725.47" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.7.5.2.(7)</text>
+<circle cx="1068" cy="745.245" r="13" fill="#B4552D"/>
+<text x="1068" y="745.745" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">8</text>
+<text x="1092" y="751.245" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Outswinging doors: hinges or pins so the door cannot be removed when</text>
+<text x="1092" y="766.195" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">closed</text>
+<text x="1092" y="781.145" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">Except storm or screen doors.</text>
+<text x="1092" y="796.425" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.7.5.2.(8) · Note A-9.7.5.2.(8)</text>
+<circle cx="1068" cy="816.2" r="13" fill="#B4552D"/>
+<text x="1068" y="816.7" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">9</text>
+<text x="1092" y="822.2" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Solid blocking on both sides at lock height, between the jambs and the</text>
+<text x="1092" y="837.15" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">framing</text>
+<text x="1092" y="852.1" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">So the jambs resist spreading by force.</text>
+<text x="1092" y="867.38" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.7.5.2.(9)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: a door in exposed framing; gold is the solid blocking. Plan inset not to scale.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.7.5.2. (page 9-27)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

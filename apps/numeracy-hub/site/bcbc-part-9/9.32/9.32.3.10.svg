@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.32.3.10 Interior Distribution">
+<title>BCBC 2024 · 9.32.3.10 Interior Distribution</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.32 VENTILATION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.32.3.10</text>
+<text x="297.84" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Interior Distribution</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="91.4,387.0 219.5,461.0 219.5,459.7 91.4,385.7" fill="#DCD6CA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="308.6,409.5 219.5,461.0 219.5,459.7 308.6,408.3" fill="#CFC8BA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="180.5,334.3 308.6,408.3 219.5,459.7 91.4,385.7" fill="#E9E4DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="147.1,353.6 180.5,372.9 180.5,218.5 147.1,199.2" fill="#E7E6E1" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="186.1,369.7 180.5,372.9 180.5,218.5 186.1,215.3" fill="#D6D4CE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="152.7,196.0 186.1,215.3 180.5,218.5 147.1,199.2" fill="#FAFAF7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="226.2,399.3 275.2,427.6 275.2,273.2 226.2,244.9" fill="#E7E6E1" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="280.8,424.3 275.2,427.6 275.2,273.2 280.8,270.0" fill="#D6D4CE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="231.8,241.7 280.8,270.0 275.2,273.2 226.2,244.9" fill="#FAFAF7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="180.5,241.0 226.2,267.4 226.2,244.9 180.5,218.5" fill="#E7E6E1" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="231.8,264.2 226.2,267.4 226.2,244.9 231.8,241.7" fill="#D6D4CE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="186.1,215.3 231.8,241.7 226.2,244.9 180.5,218.5" fill="#FAFAF7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="182.7,371.5 227.3,397.2 227.3,266.8 182.7,241.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="229.5,395.9 227.3,397.2 227.3,266.8 229.5,265.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="185.0,239.7 229.5,265.5 227.3,266.8 182.7,241.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="217.3,333.6 220.6,335.6 220.6,331.7 217.3,329.8" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="223.4,334.0 220.6,335.6 220.6,331.7 223.4,330.1" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="220.1,328.2 223.4,330.1 220.6,331.7 217.3,329.8" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M158.8 411.4 L191.6 392.5" stroke="#2E86C1" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M201.1 387.0 L194.6 397.7 L188.6 387.2 Z" fill="#2E86C1"/>
+<circle cx="205.0" cy="288.6" r="3.2" fill="#1A1512"/>
+<path d="M205.0 288.6 L358.0 220.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="358.0" cy="220.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="358.0" y="220.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="378.0" y="225.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Interior door</text>
+<circle cx="205.0" cy="384.7" r="3.2" fill="#1A1512"/>
+<path d="M205.0 384.7 L358.0 330.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="358.0" cy="330.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="358.0" y="330.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="378.0" y="335.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Undercut at least 12 mm</text>
+<text x="378.0" y="349.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(½″) above the finished</text>
+<text x="378.0" y="364.3" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">floor, see C</text>
+<text x="62.0" y="488.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Pictogram. The gap is to scale here, see C</text><rect x="42" y="152" width="466" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Door undercut</text><polygon points="571.4,387.0 699.5,461.0 699.5,459.7 571.4,385.7" fill="#DCD6CA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="788.6,409.5 699.5,461.0 699.5,459.7 788.6,408.3" fill="#CFC8BA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="660.5,334.3 788.6,408.3 699.5,459.7 571.4,385.7" fill="#E9E4DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="627.1,353.6 660.5,372.9 660.5,218.5 627.1,199.2" fill="#E7E6E1" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="666.1,369.7 660.5,372.9 660.5,218.5 666.1,215.3" fill="#D6D4CE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="632.7,196.0 666.1,215.3 660.5,218.5 627.1,199.2" fill="#FAFAF7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="706.2,399.3 755.2,427.6 755.2,273.2 706.2,244.9" fill="#E7E6E1" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="760.8,424.3 755.2,427.6 755.2,273.2 760.8,270.0" fill="#D6D4CE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="711.8,241.7 760.8,270.0 755.2,273.2 706.2,244.9" fill="#FAFAF7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="660.5,241.0 706.2,267.4 706.2,244.9 660.5,218.5" fill="#E7E6E1" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="711.8,264.2 706.2,267.4 706.2,244.9 711.8,241.7" fill="#D6D4CE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="666.1,215.3 711.8,241.7 706.2,244.9 660.5,218.5" fill="#FAFAF7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="662.7,372.2 707.3,398.0 707.3,266.8 662.7,241.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="709.5,396.7 707.3,398.0 707.3,266.8 709.5,265.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="665.0,239.7 709.5,265.5 707.3,266.8 662.7,241.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="697.3,333.6 700.6,335.6 700.6,331.7 697.3,329.8" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="703.4,334.0 700.6,335.6 700.6,331.7 703.4,330.1" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="700.1,328.2 703.4,330.1 700.6,331.7 697.3,329.8" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="719.0,285.7 738.5,297.0 738.5,287.4 719.0,276.1" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<line x1="719.8" y1="284.6" x2="737.6" y2="294.9" stroke="#5C554E" stroke-width="1" stroke-linecap="round"/>
+<line x1="719.8" y1="283.0" x2="737.6" y2="293.3" stroke="#5C554E" stroke-width="1" stroke-linecap="round"/>
+<line x1="719.8" y1="281.4" x2="737.6" y2="291.7" stroke="#5C554E" stroke-width="1" stroke-linecap="round"/>
+<line x1="719.8" y1="279.8" x2="737.6" y2="290.1" stroke="#5C554E" stroke-width="1" stroke-linecap="round"/>
+<line x1="719.8" y1="278.2" x2="737.6" y2="288.5" stroke="#5C554E" stroke-width="1" stroke-linecap="round"/>
+<path d="M678.6 315.5 L717.5 293.0" stroke="#2E86C1" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M727.1 287.5 L720.6 298.2 L714.5 287.8 Z" fill="#2E86C1"/>
+<circle cx="728.7" cy="281.7" r="3.2" fill="#1A1512"/>
+<path d="M728.7 281.7 L838.0 220.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="838.0" cy="220.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="838.0" y="220.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="858.0" y="225.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Air-transfer grille,</text>
+<text x="858.0" y="239.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">unobstructed vent area</text>
+<text x="858.0" y="254.3" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">at least 100 cm²</text>
+<text x="858.0" y="268.9" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(15.5 in²), see D</text>
+<circle cx="685.0" cy="320.8" r="3.2" fill="#1A1512"/>
+<path d="M685.0 320.8 L838.0 330.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="838.0" cy="330.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="838.0" y="330.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="858.0" y="335.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Door, not undercut:</text>
+<text x="858.0" y="349.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">the grille is the</text>
+<text x="858.0" y="364.3" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">alternative</text>
+<text x="542.0" y="488.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Pictogram. Grille location is an example</text><rect x="522" y="152" width="466" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="562" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Air-transfer grille</text><rect x="42" y="541" width="466" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="561.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="561.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="82" y="566" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Undercut, section, 5 times actual</text>
+<rect x="52.0" y="789.0" width="454.0" height="40.0" fill="#DDB683" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="52.0" y="829.0" width="454.0" height="40.0" fill="#E7CB92" stroke="#1A1512" stroke-width="1"/>
+<line x1="52" y1="789" x2="506" y2="789" stroke="#1A1512" stroke-width="2"/>
+<polygon points="240.0,729.0 465.0,729.0 465.0,599.0 440.0,607.0 390.0,597.0 340.0,609.0 290.0,595.0 240.0,605.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="1.4"/>
+<line x1="228" y1="729" x2="228" y2="789" stroke="#B4552D" stroke-width="0.9" stroke-dasharray="4 3"/>
+<polygon points="228.0,729.0 224.5,736.0 231.5,736.0" fill="#B4552D" stroke="#B4552D" stroke-width="0.5"/>
+<polygon points="228.0,789.0 224.5,782.0 231.5,782.0" fill="#B4552D" stroke="#B4552D" stroke-width="0.5"/>
+<line x1="218" y1="729" x2="240" y2="729" stroke="#5C554E" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="220" y="755" font-size="12.5" font-weight="800" fill="#B4552D" text-anchor="end" class="fb">12 mm</text>
+<text x="220" y="771" font-size="12.5" font-weight="800" fill="#B4552D" text-anchor="end" class="fb">(½″)</text>
+<line x1="455" y1="759" x2="260" y2="759" stroke="#2E86C1" stroke-width="2.4"/>
+<polygon points="260.0,759.0 270.1,754.7 270.1,763.3" fill="#2E86C1"/>
+<line x1="280" y1="669" x2="56" y2="639.95" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="280.0" cy="669.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="60" y="619" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Door slab, 45 mm</text>
+<text x="60" y="633.95" font-size="10.58" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">(1¾″) thick, example</text>
+<text x="60" y="813" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Finished flooring, example</text>
+<text x="56" y="891.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Drawn 5 times actual. Gap measured from the finished</text>
+<text x="56" y="906" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">floor to the underside of the door</text>
+<rect x="522" y="541" width="466" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="561.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="561.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">D</text>
+<text x="562" y="566" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Grille vent area, computed</text>
+<rect x="550.0" y="597.0" width="250.0" height="40.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.4"/>
+<text x="550" y="655" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">250 × 40 mm = 10 000 mm² = 100 cm² (15.5 in²)</text>
+<text x="550" y="671" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">100 ≥ 100 cm²: meets</text>
+<rect x="550.0" y="693.0" width="300.0" height="50.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.4"/>
+<text x="550" y="761" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">300 × 50 mm = 15 000 mm² = 150 cm² (23.3 in²)</text>
+<text x="550" y="777" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">150 ≥ 100 cm²: meets</text>
+<rect x="550.0" y="799.0" width="200.0" height="40.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.4"/>
+<text x="550" y="857" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">200 × 40 mm = 8 000 mm² = 80 cm² (12.4 in²)</text>
+<text x="550" y="873" font-size="12" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">80 &lt; 100 cm²: too small</text>
+<text x="536" y="891.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Clear openings drawn actual size. Count only the unobstructed</text>
+<text x="536" y="906" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">area, not the face size of a louvred grille. Sizes are examples</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Interior doors are undercut by a minimum of 12</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">mm (½″) above the finished floor or the rooms</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">are provided with an air-transfer grille with</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">an unobstructed vent area that is not less</text>
+<text x="1092" y="319.6" font-size="18" font-weight="600" fill="#1A1512" class="fb">than 100 cm² (15.5 in²).</text>
+<text x="1092" y="344" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.10.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">A and B are pictograms. C is drawn 5 times actual, door and flooring thicknesses are examples. D computed.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.32.3.10. (page 9-295)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

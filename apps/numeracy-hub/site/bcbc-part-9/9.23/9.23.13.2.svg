@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.23.13.2 Requirements for High Wind and Seismic Forces">
+<title>BCBC 2024 · 9.23.13.2 Requirements for High Wind and Seismic Forces</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.23 WOOD-FRAME CONSTRUCTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.23.13.2</text>
+<text x="297.84" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Requirements for High Wind and Seismic Forces</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="103.5,339.8 150.0,366.6 150.0,353.2 103.5,326.3" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="184.8,346.5 150.0,366.6 150.0,353.2 184.8,333.0" fill="#ADA79F" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="138.3,306.2 184.8,333.0 150.0,353.2 103.5,326.3" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="103.5,326.3 150.0,353.2 150.0,349.8 103.5,323.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="184.8,333.0 150.0,353.2 150.0,349.8 184.8,329.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="138.3,302.8 184.8,329.7 150.0,349.8 103.5,323.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="103.5,323.0 150.0,349.8 150.0,319.6 103.5,292.8" fill="#FFD873" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="184.8,329.7 150.0,349.8 150.0,319.6 184.8,299.5" fill="#F4C548" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="138.3,272.6 184.8,299.5 150.0,319.6 103.5,292.8" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="103.5,292.8 150.0,319.6 150.0,316.3 103.5,289.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="184.8,299.5 150.0,319.6 150.0,316.3 184.8,296.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="138.3,269.3 184.8,296.1 150.0,316.3 103.5,289.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="103.5,289.4 150.0,316.3 150.0,286.1 103.5,259.2" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="184.8,296.1 150.0,316.3 150.0,286.1 184.8,265.9" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="138.3,239.1 184.8,265.9 150.0,286.1 103.5,259.2" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="103.5,259.2 150.0,286.1 150.0,282.7 103.5,255.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="184.8,265.9 150.0,286.1 150.0,282.7 184.8,262.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="138.3,235.7 184.8,262.6 150.0,282.7 103.5,255.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="103.5,255.9 150.0,282.7 150.0,252.5 103.5,225.6" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="184.8,262.6 150.0,282.7 150.0,252.5 184.8,232.4" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="138.3,205.5 184.8,232.4 150.0,252.5 103.5,225.6" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="96.7,226.2 118.0,196.0 170.3,226.2 149.0,256.4" fill="#E7CB92" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="118.0,196.0 139.3,201.6 191.6,231.8 170.3,226.2" fill="#E7CB92" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="191.6,231.8 149.0,256.4 170.3,226.2" fill="#BE9C62" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="175.2,381.2 221.7,408.0 221.7,394.6 175.2,367.7" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="256.5,387.9 221.7,408.0 221.7,394.6 256.5,374.4" fill="#ADA79F" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="210.0,347.6 256.5,374.4 221.7,394.6 175.2,367.7" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="175.2,367.7 221.7,394.6 221.7,391.2 175.2,364.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="256.5,374.4 221.7,394.6 221.7,391.2 256.5,371.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="210.0,344.2 256.5,371.1 221.7,391.2 175.2,364.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="175.2,364.4 221.7,391.2 221.7,361.0 175.2,334.2" fill="#FFD873" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="256.5,371.1 221.7,391.2 221.7,361.0 256.5,340.9" fill="#F4C548" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="210.0,314.0 256.5,340.9 221.7,361.0 175.2,334.2" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="174.1,365.0 220.6,391.8 220.6,361.6 174.1,334.8" fill="#BE8165" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="221.7,391.2 220.6,391.8 220.6,361.6 221.7,361.0" fill="#A86B52" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="175.2,334.2 221.7,361.0 220.6,361.6 174.1,334.8" fill="#D39A7C" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="220.6,391.8 221.7,392.4 221.7,362.2 220.6,361.6" fill="#BE8165" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="257.6,371.7 221.7,392.4 221.7,362.2 257.6,341.5" fill="#A86B52" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="256.5,340.9 257.6,341.5 221.7,362.2 220.6,361.6" fill="#D39A7C" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="175.2,334.2 221.7,361.0 221.7,357.7 175.2,330.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="256.5,340.9 221.7,361.0 221.7,357.7 256.5,337.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="210.0,310.7 256.5,337.5 221.7,357.7 175.2,330.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="175.2,330.8 221.7,357.7 221.7,327.5 175.2,300.6" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="256.5,337.5 221.7,357.7 221.7,327.5 256.5,307.3" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="210.0,280.5 256.5,307.3 221.7,327.5 175.2,300.6" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="174.1,331.4 220.6,358.3 220.6,328.1 174.1,301.2" fill="#BE8165" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="221.7,357.7 220.6,358.3 220.6,328.1 221.7,327.5" fill="#A86B52" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="175.2,300.6 221.7,327.5 220.6,328.1 174.1,301.2" fill="#D39A7C" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="220.6,358.3 221.7,358.9 221.7,328.7 220.6,328.1" fill="#BE8165" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="257.6,338.1 221.7,358.9 221.7,328.7 257.6,307.9" fill="#A86B52" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="256.5,307.3 257.6,307.9 221.7,328.7 220.6,328.1" fill="#D39A7C" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="168.4,301.2 189.7,271.0 242.0,301.2 220.7,331.4" fill="#E7CB92" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="189.7,271.0 211.0,276.5 263.3,306.8 242.0,301.2" fill="#E7CB92" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="263.3,306.8 220.7,331.4 242.0,301.2" fill="#BE9C62" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<circle cx="117.4" cy="315.9" r="3.2" fill="#1A1512"/>
+<path d="M117.4 315.9 L330.0 230.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="330.0" cy="230.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="330.0" y="230.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="350.0" y="235.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Normal-weight: roof and</text>
+<text x="350.0" y="249.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">not more than 2 floors</text>
+<circle cx="192.7" cy="360.6" r="3.2" fill="#1A1512"/>
+<path d="M192.7 360.6 L330.0 320.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="330.0" cy="320.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="330.0" y="320.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="350.0" y="325.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Heavyweight or full-height</text>
+<text x="350.0" y="339.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">veneer: roof and 1 floor</text>
+<text x="64.0" y="433.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Floors on the lowest exterior frame wall,</text>
+<text x="64.0" y="448.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(1)(d)(i) and (ii)</text><rect x="42" y="152" width="466" height="328" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Floors on the lowest frame wall</text><rect x="522" y="152" width="466" height="328" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="562" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">HWP and Smax limits</text>
+<rect x="612" y="232" width="330" height="140" fill="#EFEBE4" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="612" y="258.25" width="247.5" height="113.75" fill="#FFD873" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="612" y="351.438" width="123.75" height="20.5625" fill="#EFEBE4" stroke="#1A1512" stroke-width="1.2"/>
+<text x="612" y="388" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">0</text>
+<text x="735.75" y="388" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">0.60</text>
+<text x="859.5" y="388" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">1.2</text>
+<text x="604" y="376" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="end" class="fb">0</text>
+<text x="604" y="355.438" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="end" class="fb">0.47</text>
+<text x="604" y="262.25" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="end" class="fb">2.6</text>
+<text x="777" y="408" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">HWP, kPa (1-in-50-year hourly wind pressure)</text>
+<text transform="translate(568 302) rotate(-90)" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Smax, seismic design parameter</text>
+<text x="673.875" y="370.75" font-size="11" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">9.23.13.1.</text>
+<text x="766.688" y="314.75" font-size="11" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">9.23.13.2.</text>
+<text x="900.75" y="314.75" font-size="11" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">9.23.13.3.</text>
+<text x="544" y="444" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">HWP and Smax limits only. The height and floor</text>
+<text x="544" y="460" font-size="12" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">conditions of each Article are assumed met.</text>
+<rect x="42" y="500" width="466" height="418" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="522" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">AVERAGE DEAD WEIGHT PER STOREY, (3)</text>
+<text x="62" y="545" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Not more than</text>
+<text x="331" y="545" font-size="11" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Normal-weight (a)</text>
+<text x="440" y="545" font-size="11" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Heavyweight (b)</text>
+<line x1="56" y1="554.75" x2="494" y2="554.75" stroke="#1A1512" stroke-width="1.2"/>
+<text x="62" y="570.25" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Floors</text>
+<text x="331" y="570.25" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">0.5 kPa</text>
+<text x="440" y="570.25" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.5 kPa</text>
+<line x1="56" y1="577.75" x2="494" y2="577.75" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="593.25" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Partitions and interior walls</text>
+<text x="331" y="593.25" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">0.5 kPa</text>
+<text x="440" y="593.25" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">0.5 kPa</text>
+<line x1="56" y1="600.75" x2="494" y2="600.75" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="616.25" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Roof</text>
+<text x="331" y="616.25" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">0.5 kPa</text>
+<text x="440" y="616.25" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.0 kPa</text>
+<line x1="56" y1="623.75" x2="494" y2="623.75" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="639.25" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Exterior walls</text>
+<text x="331" y="639.25" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">0.4 kPa</text>
+<text x="440" y="639.25" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.2 kPa</text>
+<line x1="56" y1="646.75" x2="494" y2="646.75" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="672.25" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Masonry veneer, average dead weight (c)</text>
+<text x="440" y="672.25" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.9 kPa</text>
+<line x1="56" y1="679.75" x2="494" y2="679.75" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="695.25" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Stone veneer, average dead weight (d)</text>
+<text x="440" y="695.25" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.2 kPa</text>
+<line x1="56" y1="702.75" x2="494" y2="702.75" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="56" y="724.75" font-size="11" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Clause (b) lists the heavyweight limits with “or” as printed. See Note</text>
+<text x="56" y="738.75" font-size="11" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">A-9.23.13.2.(3).</text>
+<rect x="522" y="500" width="466" height="418" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="536" y="522" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">WHICH ARTICLE APPLIES</text>
+<rect x="536" y="680" width="438" height="114" fill="#FFD873" opacity="0.6"/>
+<text x="542" y="545" font-size="10" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Article</text>
+<text x="634" y="545" font-size="10" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Applies where</text>
+<text x="854" y="545" font-size="10" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Bracing designed and</text>
+<text x="854" y="557.5" font-size="10" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">constructed to</text>
+<line x1="536" y1="566" x2="974" y2="566" stroke="#1A1512" stroke-width="1.2"/>
+<text x="542" y="579.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">9.23.13.1. Low</text>
+<text x="542" y="593" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">to moderate</text>
+<text x="634" y="579.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Smax for Site Class C 0.47 or less,</text>
+<text x="634" y="593" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">HWP 0.60 kPa or less, braced wall</text>
+<text x="634" y="606.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">panels 3.1 m high or less, lowest</text>
+<text x="634" y="620" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">exterior frame wall supports a roof</text>
+<text x="634" y="633.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">and not more than 2 floors</text>
+<text x="854" y="579.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Article 9.23.13.11.</text>
+<text x="854" y="593" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(simplified</text>
+<text x="854" y="606.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">approach), Articles</text>
+<text x="854" y="620" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">A-9.23.13.4. to</text>
+<text x="854" y="633.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">9.23.13.10., Part 4,</text>
+<text x="854" y="647" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">or CWC “Engineering</text>
+<text x="854" y="660.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Guide for Wood Frame</text>
+<text x="854" y="674" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Construction”</text>
+<line x1="536" y1="680" x2="974" y2="680" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="542" y="693.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">9.23.13.2.</text>
+<text x="542" y="707" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">High</text>
+<text x="634" y="693.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Except as in 9.23.13.1.: braced wall</text>
+<text x="634" y="707" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">panels 3.1 m high or less, HWP 1.2</text>
+<text x="634" y="720.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">kPa or less, Smax 2.6 or less, lowest</text>
+<text x="634" y="734" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">exterior frame wall supports a roof</text>
+<text x="634" y="747.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">and not more than 2 floors</text>
+<text x="634" y="761" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(normal-weight) or 1 floor</text>
+<text x="634" y="774.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(heavyweight, or masonry or stone</text>
+<text x="634" y="788" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">veneer at full height)</text>
+<text x="854" y="693.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Articles</text>
+<text x="854" y="707" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">A-9.23.13.4. to</text>
+<text x="854" y="720.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">9.23.13.10., Part 4,</text>
+<text x="854" y="734" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">or CWC “Engineering</text>
+<text x="854" y="747.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Guide for Wood Frame</text>
+<text x="854" y="761" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Construction”</text>
+<line x1="536" y1="794" x2="974" y2="794" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="542" y="807.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">9.23.13.3.</text>
+<text x="542" y="821" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Extreme</text>
+<text x="634" y="807.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Except as in 9.23.13.1. and</text>
+<text x="634" y="821" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">9.23.13.2.: HWP over 1.2 kPa, or Smax</text>
+<text x="634" y="834.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">over 2.6, or Smax for Site Class C</text>
+<text x="634" y="848" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">over 0.47 with the lowest exterior</text>
+<text x="634" y="861.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">frame wall supporting a roof and more</text>
+<text x="634" y="875" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">than 1 floor (heavyweight, or masonry</text>
+<text x="634" y="888.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">or stone veneer at full height)</text>
+<text x="854" y="807.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Part 4, or CWC</text>
+<text x="854" y="821" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">“Engineering Guide</text>
+<text x="854" y="834.5" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">for Wood Frame</text>
+<text x="854" y="848" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Construction”</text>
+<line x1="536" y1="894.5" x2="974" y2="894.5" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="536" y="912.5" font-size="11" font-weight="700" fill="#B4552D" text-anchor="start" class="fb">Reproduced as printed: “Articles A-9.23.13.4. to 9.23.13.10.”</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="16" font-weight="600" fill="#1A1512" class="fb">Except as provided in Article 9.23.13.1., this</text>
+<text x="1092" y="246.8" font-size="16" font-weight="600" fill="#1A1512" class="fb">Article applies where</text>
+<text x="1092" y="267.6" font-size="15" font-weight="400" fill="#5C554E" class="fb">(a) the unsupported height of the braced wall panels in</text>
+<text x="1092" y="288" font-size="15" font-weight="400" fill="#5C554E" class="fb">the building is not greater than 3.1 m, (b) 1-in-50-year</text>
+<text x="1092" y="308.4" font-size="15" font-weight="400" fill="#5C554E" class="fb">hourly wind pressure (HWP) is not greater than 1.2 kPa,</text>
+<text x="1092" y="328.8" font-size="15" font-weight="400" fill="#5C554E" class="fb">(c) the seismic design parameter, Smax, is not greater</text>
+<text x="1092" y="349.2" font-size="15" font-weight="400" fill="#5C554E" class="fb">than 2.6, and (d) the lowest exterior frame wall</text>
+<text x="1092" y="369.6" font-size="15" font-weight="400" fill="#5C554E" class="fb">supports a roof and not more than (i) 2 floors in a</text>
+<text x="1092" y="390" font-size="15" font-weight="400" fill="#5C554E" class="fb">building of normal-weight construction, or (ii) 1 floor</text>
+<text x="1092" y="410.4" font-size="15" font-weight="400" fill="#5C554E" class="fb">in a building of heavyweight construction or clad at</text>
+<text x="1092" y="430.8" font-size="15" font-weight="400" fill="#5C554E" class="fb">full height with masonry veneer or stone veneer.</text>
+<text x="1092" y="452.2" font-size="12.9" font-weight="600" fill="#7F3A1E" class="fm">9.23.13.2.(1)</text>
+<circle cx="1068" cy="483.45" r="13" fill="#B4552D"/>
+<text x="1068" y="483.95" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="489.45" font-size="16" font-weight="600" fill="#1A1512" class="fb">Bracing to resist lateral loads is designed and</text>
+<text x="1092" y="510.25" font-size="16" font-weight="600" fill="#1A1512" class="fb">constructed in accordance with</text>
+<text x="1092" y="531.05" font-size="15" font-weight="400" fill="#5C554E" class="fb">(a) Articles A-9.23.13.4. to 9.23.13.10., (b) Part 4, or</text>
+<text x="1092" y="551.45" font-size="15" font-weight="400" fill="#5C554E" class="fb">(c) good engineering practice such as that provided in</text>
+<text x="1092" y="571.85" font-size="15" font-weight="400" fill="#5C554E" class="fb">CWC “Engineering Guide for Wood Frame Construction.”</text>
+<text x="1092" y="593.25" font-size="12.9" font-weight="600" fill="#7F3A1E" class="fm">9.23.13.2.(2)</text>
+<circle cx="1068" cy="624.5" r="13" fill="#B4552D"/>
+<text x="1068" y="625" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="630.5" font-size="16" font-weight="600" fill="#1A1512" class="fb">For the purposes of Sentence (1) and this Part,</text>
+<text x="1092" y="651.3" font-size="16" font-weight="600" fill="#1A1512" class="fb">average dead weights per storey are limited</text>
+<text x="1092" y="672.1" font-size="15" font-weight="400" fill="#5C554E" class="fb">(a) normal-weight construction: 0.5 kPa for floors and</text>
+<text x="1092" y="692.5" font-size="15" font-weight="400" fill="#5C554E" class="fb">0.5 kPa for partitions and interior walls, 0.5 kPa for</text>
+<text x="1092" y="712.9" font-size="15" font-weight="400" fill="#5C554E" class="fb">the roof, and 0.4 kPa for exterior walls, (b)</text>
+<text x="1092" y="733.3" font-size="15" font-weight="400" fill="#5C554E" class="fb">heavyweight construction: as in Clause (a), except 1.5</text>
+<text x="1092" y="753.7" font-size="15" font-weight="400" fill="#5C554E" class="fb">kPa for floors and 0.5 kPa for partitions and interior</text>
+<text x="1092" y="774.1" font-size="15" font-weight="400" fill="#5C554E" class="fb">walls, 1.0 kPa for the roof, or 1.2 kPa for exterior</text>
+<text x="1092" y="794.5" font-size="15" font-weight="400" fill="#5C554E" class="fb">walls, (c) masonry veneer: 1.9 kPa, and (d) stone</text>
+<text x="1092" y="814.9" font-size="15" font-weight="400" fill="#5C554E" class="fb">veneer: 3.2 kPa. (See Note A-9.23.13.2.(3).)</text>
+<text x="1092" y="836.3" font-size="12.9" font-weight="600" fill="#7F3A1E" class="fm">9.23.13.2.(3)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: buildings as simple blocks, lowest exterior frame walls in yellow, veneer in brick colour. Sizes are illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.23.13.2. (page 9-188)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

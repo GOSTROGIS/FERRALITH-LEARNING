@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.7.4.2 Standards">
+<title>BCBC 2024 · 9.7.4.2 Standards</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.7 WINDOWS, DOORS AND SKYLIGHTS</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.7.4.2</text>
+<text x="246.32" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Standards</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="260.0,587.5 666.1,821.9 666.1,820.8 260.0,586.3" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="780.0,756.2 666.1,821.9 666.1,820.8 780.0,755.0" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="373.9,520.6 780.0,755.0 666.1,820.8 260.0,586.3" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="344.2,554.9 383.8,577.8 383.8,440.5 344.2,417.6" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="391.7,573.2 383.8,577.8 383.8,440.5 391.7,435.9" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="352.1,413.1 391.7,435.9 383.8,440.5 344.2,417.6" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="383.8,577.8 463.0,623.5 463.0,577.8 383.8,532.0" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="471.0,618.9 463.0,623.5 463.0,577.8 471.0,573.2" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="391.7,527.4 471.0,573.2 463.0,577.8 383.8,532.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="383.8,457.7 463.0,503.4 463.0,486.3 383.8,440.5" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="471.0,498.8 463.0,503.4 463.0,486.3 471.0,481.7" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="391.7,435.9 471.0,481.7 463.0,486.3 383.8,440.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="463.0,623.5 502.7,646.4 502.7,509.1 463.0,486.3" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="510.6,641.8 502.7,646.4 502.7,509.1 510.6,504.6" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="471.0,481.7 510.6,504.6 502.7,509.1 463.0,486.3" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="389.6,528.7 462.8,571.0 462.8,503.5 389.6,461.2" fill="#C5E2EE" fill-opacity="0.9" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="464.0,570.3 462.8,571.0 462.8,503.5 464.0,502.8" fill="#AFD3E3" fill-opacity="0.9" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="390.7,460.5 464.0,502.8 462.8,503.5 389.6,461.2" fill="#DCEFF6" fill-opacity="0.9" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="404.2" y1="527.0" x2="417.4" y2="507.7" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="420.3" y1="536.3" x2="433.5" y2="517.0" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="383.8,461.1 463.0,506.8 463.0,503.4 383.8,457.7" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="468.5,503.7 463.0,506.8 463.0,503.4 468.5,500.3" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="389.3,454.5 468.5,500.3 463.0,503.4 383.8,457.7" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="383.8,528.6 386.8,530.3 386.8,462.8 383.8,461.1" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="392.2,527.1 386.8,530.3 386.8,462.8 392.2,459.7" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="389.3,458.0 392.2,459.7 386.8,462.8 383.8,461.1" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="460.1,572.6 463.0,574.3 463.0,506.8 460.1,505.1" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="468.5,571.2 463.0,574.3 463.0,506.8 468.5,503.7" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="465.5,502.0 468.5,503.7 463.0,506.8 460.1,505.1" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="383.8,532.0 463.0,577.8 463.0,574.3 383.8,528.6" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="468.5,574.6 463.0,577.8 463.0,574.3 468.5,571.2" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="389.3,525.4 468.5,571.2 463.0,574.3 383.8,528.6" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="390.7,529.7 406.6,538.9 406.6,528.0 390.7,518.9" fill="#FFFFFF" stroke="#5C554E" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="487.8,712.7 666.1,815.6 666.1,815.1 487.8,712.1" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="730.5,778.5 666.1,815.6 666.1,815.1 730.5,777.9" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="552.2,675.0 730.5,777.9 666.1,815.1 487.8,712.1" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="552.2,675.0 611.6,709.3 611.6,572.0 552.2,537.7" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="619.5,704.7 611.6,709.3 611.6,572.0 619.5,567.5" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="560.1,533.2 619.5,567.5 611.6,572.0 552.2,537.7" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="611.6,593.2 656.2,618.9 656.2,597.8 611.6,572.0" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="664.1,614.4 656.2,618.9 656.2,597.8 664.1,593.2" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="619.5,567.5 664.1,593.2 656.2,597.8 611.6,572.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="656.2,735.0 720.6,772.2 720.6,634.9 656.2,597.8" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="728.5,767.6 720.6,772.2 720.6,634.9 728.5,630.4" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="664.1,593.2 728.5,630.4 720.6,634.9 656.2,597.8" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="610.1,710.1 654.7,735.9 654.7,619.8 610.1,594.1" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="656.9,734.6 654.7,735.9 654.7,619.8 656.9,618.5" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="612.4,592.8 656.9,618.5 654.7,619.8 610.1,594.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="646.3,679.0 649.3,680.7 649.3,677.3 646.3,675.5" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="651.7,679.3 649.3,680.7 649.3,677.3 651.7,675.8" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="648.8,674.1 651.7,675.8 649.3,677.3 646.3,675.5" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="589.3" y="747.9" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb h">Unconditioned garage side</text>
+<rect x="603.6" y="606.4" width="28" height="16" rx="3" fill="#FFFFFF" stroke="#7F3A1E" stroke-width="1.4"/>
+<text x="617.562" y="618.855" font-size="10.5" font-weight="800" fill="#7F3A1E" text-anchor="middle" class="fb">LW</text>
+<circle cx="398.7" cy="528.9" r="3.2" fill="#1A1512"/>
+<path d="M398.7 528.9 L308.7 698.9" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="308.7" cy="698.9" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="308.7" y="699.4" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="288.7" y="703.9" font-size="15" font-weight="600" fill="#1A1512" text-anchor="end" class="fb h">Product conforms to NAFS and the</text>
+<text x="288.7" y="722.2" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="end" class="fb h">Canadian Supplement CSA A440S1</text>
+<circle cx="617.6" cy="614.4" r="3.2" fill="#1A1512"/>
+<path d="M617.6 614.4 L677.6 414.4" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="677.6" cy="414.4" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="677.6" y="414.9" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="697.6" y="419.4" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">"Limited Water" door: only where</text>
+<text x="697.6" y="437.7" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">Sentence (2) allows it</text>
+<rect x="60" y="166" width="420" height="150" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="74" y="188" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">LABEL, PER NOTE A-9.7.4.2.(1)</text>
+<text x="78" y="216" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">•  Design pressure, where applicable</text>
+<text x="78" y="240" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">•  Negative design pressure, where applicable</text>
+<text x="78" y="264" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">•  Water penetration test pressure</text>
+<text x="78" y="288" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">•  Canadian air infiltration and exfiltration levels</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Windows, doors and skylights and their</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">components conform to AAMA/WDMA/CSA</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">101/I.S.2/A440 (the Harmonized Standard, NAFS)</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">and CSA A440S1 (the Canadian Supplement)</text>
+<text x="1092" y="319.6" font-size="17" font-weight="400" fill="#5C554E" class="fb">Except as permitted by Sentence (2) and Article</text>
+<text x="1092" y="342.72" font-size="17" font-weight="400" fill="#5C554E" class="fb">9.7.4.3.</text>
+<text x="1092" y="366.84" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.7.4.2.(1)(a) and (b)</text>
+<circle cx="1068" cy="403.19" r="13" fill="#B4552D"/>
+<text x="1068" y="403.69" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="409.19" font-size="18" font-weight="600" fill="#1A1512" class="fb">A door designated "Limited Water" under the</text>
+<text x="1092" y="432.59" font-size="18" font-weight="600" fill="#1A1512" class="fb">Harmonized Standard is used only where the</text>
+<text x="1092" y="455.99" font-size="18" font-weight="600" fill="#1A1512" class="fb">door</text>
+<text x="1092" y="479.39" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) separates a dwelling unit from an</text>
+<text x="1092" y="502.51" font-size="17" font-weight="400" fill="#5C554E" class="fb">unconditioned storage garage or a carport, (b) is</text>
+<text x="1092" y="525.63" font-size="17" font-weight="400" fill="#5C554E" class="fb">designed with a clear width, a clear and level</text>
+<text x="1092" y="548.75" font-size="17" font-weight="400" fill="#5C554E" class="fb">space, a door-opening device and a door closer to</text>
+<text x="1092" y="571.87" font-size="17" font-weight="400" fill="#5C554E" class="fb">Subsection 3.8.3. (see Article 3.8.3.6.), or (c)</text>
+<text x="1092" y="594.99" font-size="17" font-weight="400" fill="#5C554E" class="fb">meets Sentence 9.27.3.8.(3) so that flashing</text>
+<text x="1092" y="618.11" font-size="17" font-weight="400" fill="#5C554E" class="fb">would not be required.</text>
+<text x="1092" y="642.23" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.7.4.2.(2)</text>
+<text x="1092" y="684.58" font-size="18" font-weight="600" fill="#1A1512" class="fb">The label</text>
+<text x="1092" y="707.98" font-size="17" font-weight="400" fill="#5C554E" class="fb">The Canadian Supplement requires performance</text>
+<text x="1092" y="731.1" font-size="17" font-weight="400" fill="#5C554E" class="fb">ratings on a label. To carry a label in Canada, a</text>
+<text x="1092" y="754.22" font-size="17" font-weight="400" fill="#5C554E" class="fb">product meets all applicable requirements of both</text>
+<text x="1092" y="777.34" font-size="17" font-weight="400" fill="#5C554E" class="fb">standards, including forced entry.</text>
+<text x="1092" y="801.46" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">Note A-9.7.4.2.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: a window with its label, and a house-to-garage door rated Limited Water (LW). The label list is from the Note.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.7.4.2. (page 9-26), with Note A-9.7.4.2.(1).</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

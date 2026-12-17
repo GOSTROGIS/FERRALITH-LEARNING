@@ -1,0 +1,288 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.10.9.17 Separation of Public Corridors">
+<title>BCBC 2024 · 9.10.9.17 Separation of Public Corridors</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.10 FIRE PROTECTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.10.9.17</text>
+<text x="297.84" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Separation of Public Corridors</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="105.7,305.5 293.6,414.0 293.6,410.9 105.7,302.4" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="444.3,327.0 293.6,414.0 293.6,410.9 444.3,323.9" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="256.4,215.4 444.3,323.9 293.6,410.9 105.7,302.4" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="194.3,257.4 371.6,359.8 371.6,359.1 194.3,256.8" fill="#C8E0B8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="433.7,323.9 371.6,359.8 371.6,359.1 433.7,323.3" fill="#AED098" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="256.4,221.0 433.7,323.3 371.6,359.1 194.3,256.8" fill="#E3F0DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="155.3,279.9 332.6,382.3 332.6,381.7 155.3,279.3" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="371.6,359.8 332.6,382.3 332.6,381.7 371.6,359.1" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="194.3,256.8 371.6,359.1 332.6,381.7 155.3,279.3" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="111.0,305.5 288.3,407.9 288.3,407.2 111.0,304.9" fill="#C8E0B8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="332.6,382.3 288.3,407.9 288.3,407.2 332.6,381.7" fill="#AED098" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="155.3,279.3 332.6,381.7 288.3,407.2 111.0,304.9" fill="#E3F0DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="108.4,304.0 111.0,305.5 111.0,283.0 108.4,281.5" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="256.4,221.6 111.0,305.5 111.0,283.0 256.4,199.1" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="253.7,197.5 256.4,199.1 111.0,283.0 108.4,281.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="192.6,258.4 215.6,271.7 215.6,249.2 192.6,235.9" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="217.4,270.7 215.6,271.7 215.6,249.2 217.4,248.2" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="194.3,234.9 217.4,248.2 215.6,249.2 192.6,235.9" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="253.7,220.1 433.7,323.9 433.7,301.4 253.7,197.5" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="436.3,322.4 433.7,323.9 433.7,301.4 436.3,299.9" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="256.4,196.0 436.3,299.9 433.7,301.4 253.7,197.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="153.6,280.9 176.6,294.3 176.6,271.7 153.6,258.4" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="178.4,293.2 176.6,294.3 176.6,271.7 178.4,270.7" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="155.3,257.4 178.4,270.7 176.6,271.7 153.6,258.4" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="282.1,308.1 283.9,309.1 283.9,286.6 282.1,285.6" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="345.9,273.3 283.9,309.1 283.9,286.6 345.9,250.8" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="344.1,249.7 345.9,250.8 283.9,286.6 282.1,285.6" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="231.6,280.9 313.1,328.0 313.1,305.5 231.6,258.4" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="314.9,327.0 313.1,328.0 313.1,305.5 314.9,304.5" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="233.3,257.4 314.9,304.5 313.1,305.5 231.6,258.4" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="192.6,303.5 274.1,350.5 274.1,328.0 192.6,280.9" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="275.9,349.5 274.1,350.5 274.1,328.0 275.9,327.0" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="194.3,279.9 275.9,327.0 274.1,328.0 192.6,280.9" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="198.8,356.2 200.5,357.2 200.5,334.7 198.8,333.7" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="244.9,331.6 200.5,357.2 200.5,334.7 244.9,309.1" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="243.1,308.1 244.9,309.1 200.5,334.7 198.8,333.7" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="329.1,337.2 369.8,360.8 369.8,338.3 329.1,314.7" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="371.6,359.8 369.8,360.8 369.8,338.3 371.6,337.2" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="330.8,313.7 371.6,337.2 369.8,338.3 329.1,314.7" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="290.1,359.8 330.8,383.3 330.8,360.8 290.1,337.2" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="332.6,382.3 330.8,383.3 330.8,360.8 332.6,359.8" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="291.8,336.2 332.6,359.8 330.8,360.8 290.1,337.2" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<text x="262.6" y="319.7" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb h">Public corridor</text>
+<circle cx="245.8" cy="266.6" r="3.2" fill="#1A1512"/>
+<path d="M245.8 266.6 L70.0 442.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="70.0" cy="442.0" r="12" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M64.6 442.0 l3.6 4.2 l6.6 -8.4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90.0" y="447.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Public corridor: fire separation of at</text>
+<text x="90.0" y="464.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">least 45 min from the rest of the building</text><rect x="42" y="152" width="466" height="380" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Public corridor</text><polygon points="585.7,305.5 773.6,414.0 773.6,410.9 585.7,302.4" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="924.3,327.0 773.6,414.0 773.6,410.9 924.3,323.9" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="736.4,215.4 924.3,323.9 773.6,410.9 585.7,302.4" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="674.3,257.4 851.6,359.8 851.6,359.1 674.3,256.8" fill="#C8E0B8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="913.7,323.9 851.6,359.8 851.6,359.1 913.7,323.3" fill="#AED098" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="736.4,221.0 913.7,323.3 851.6,359.1 674.3,256.8" fill="#E3F0DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="635.3,279.9 812.6,382.3 812.6,381.7 635.3,279.3" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="851.6,359.8 812.6,382.3 812.6,381.7 851.6,359.1" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="674.3,256.8 851.6,359.1 812.6,381.7 635.3,279.3" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="591.0,305.5 768.3,407.9 768.3,407.2 591.0,304.9" fill="#C8E0B8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="812.6,382.3 768.3,407.9 768.3,407.2 812.6,381.7" fill="#AED098" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="635.3,279.3 812.6,381.7 768.3,407.2 591.0,304.9" fill="#E3F0DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="588.4,304.0 591.0,305.5 591.0,283.0 588.4,281.5" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="736.4,221.6 591.0,305.5 591.0,283.0 736.4,199.1" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="733.7,197.5 736.4,199.1 591.0,283.0 588.4,281.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="672.6,258.4 695.6,271.7 695.6,249.2 672.6,235.9" fill="#F8E3E7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="697.4,270.7 695.6,271.7 695.6,249.2 697.4,248.2" fill="#EFD2D8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="674.3,234.9 697.4,248.2 695.6,249.2 672.6,235.9" fill="#FFF4F6" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="733.7,220.1 913.7,323.9 913.7,301.4 733.7,197.5" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="916.3,322.4 913.7,323.9 913.7,301.4 916.3,299.9" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="736.4,196.0 916.3,299.9 913.7,301.4 733.7,197.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="633.6,280.9 656.6,294.3 656.6,271.7 633.6,258.4" fill="#F8E3E7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="658.4,293.2 656.6,294.3 656.6,271.7 658.4,270.7" fill="#EFD2D8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="635.3,257.4 658.4,270.7 656.6,271.7 633.6,258.4" fill="#FFF4F6" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="762.1,308.1 763.9,309.1 763.9,286.6 762.1,285.6" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="825.9,273.3 763.9,309.1 763.9,286.6 825.9,250.8" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="824.1,249.7 825.9,250.8 763.9,286.6 762.1,285.6" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="711.6,280.9 793.1,328.0 793.1,305.5 711.6,258.4" fill="#F8E3E7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="794.9,327.0 793.1,328.0 793.1,305.5 794.9,304.5" fill="#EFD2D8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="713.3,257.4 794.9,304.5 793.1,305.5 711.6,258.4" fill="#FFF4F6" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="672.6,303.5 754.1,350.5 754.1,328.0 672.6,280.9" fill="#F8E3E7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="755.9,349.5 754.1,350.5 754.1,328.0 755.9,327.0" fill="#EFD2D8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="674.3,279.9 755.9,327.0 754.1,328.0 672.6,280.9" fill="#FFF4F6" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="678.8,356.2 680.5,357.2 680.5,334.7 678.8,333.7" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="724.9,331.6 680.5,357.2 680.5,334.7 724.9,309.1" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="723.1,308.1 724.9,309.1 680.5,334.7 678.8,333.7" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="809.1,337.2 849.8,360.8 849.8,338.3 809.1,314.7" fill="#F8E3E7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="851.6,359.8 849.8,360.8 849.8,338.3 851.6,337.2" fill="#EFD2D8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="810.8,313.7 851.6,337.2 849.8,338.3 809.1,314.7" fill="#FFF4F6" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="770.1,359.8 810.8,383.3 810.8,360.8 770.1,337.2" fill="#F8E3E7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="812.6,382.3 810.8,383.3 810.8,360.8 812.6,359.8" fill="#EFD2D8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="771.8,336.2 812.6,359.8 810.8,360.8 770.1,337.2" fill="#FFF4F6" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<text x="742.6" y="319.7" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb h">Public corridor</text>
+<circle cx="725.8" cy="266.6" r="3.2" fill="#1A1512"/>
+<path d="M725.8 266.6 L550.0 442.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="550.0" cy="442.0" r="12" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M544.6 442.0 l3.6 4.2 l6.6 -8.4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="570.0" y="447.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Not residential, floor area sprinklered,</text>
+<text x="570.0" y="464.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">supervised, signal to the fire department:</text>
+<text x="570.0" y="481.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">fire separation with no rating required</text><rect x="522" y="152" width="466" height="380" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="562" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Sprinklered, not residential</text><polygon points="103.0,712.4 265.1,806.0 265.1,803.4 103.0,709.8" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="447.0,701.0 265.1,806.0 265.1,803.4 447.0,698.3" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="284.9,604.8 447.0,698.3 265.1,803.4 103.0,709.8" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="231.4,641.0 384.3,729.2 384.3,728.7 231.4,640.4" fill="#C8E0B8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="437.8,698.3 384.3,729.2 384.3,728.7 437.8,697.8" fill="#AED098" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="284.9,609.5 437.8,697.8 384.3,728.7 231.4,640.4" fill="#E3F0DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="145.8,690.4 298.7,778.6 298.7,778.1 145.8,689.9" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="384.3,729.2 298.7,778.6 298.7,778.1 384.3,728.7" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="231.4,640.4 384.3,728.7 298.7,778.1 145.8,689.9" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="107.6,712.4 260.5,800.7 260.5,800.2 107.6,711.9" fill="#C8E0B8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="298.7,778.6 260.5,800.7 260.5,800.2 298.7,778.1" fill="#AED098" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="145.8,689.9 298.7,778.1 260.5,800.2 107.6,711.9" fill="#E3F0DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="282.6,608.7 437.8,698.3 437.8,678.9 282.6,589.3" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="440.1,697.0 437.8,698.3 437.8,678.9 440.1,677.6" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="284.9,588.0 440.1,677.6 437.8,678.9 282.6,589.3" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="105.3,711.1 107.6,712.4 107.6,693.0 105.3,691.7" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="284.9,610.1 107.6,712.4 107.6,693.0 284.9,590.6" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="282.6,589.3 284.9,590.6 107.6,693.0 105.3,691.7" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="307.1,684.6 308.6,685.5 308.6,666.1 307.1,665.2" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="362.1,654.6 308.6,685.5 308.6,666.1 362.1,635.2" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="360.6,634.3 362.1,635.2 308.6,666.1 307.1,665.2" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="183.3,756.1 184.8,757.0 184.8,737.6 183.3,736.7" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="223.0,735.0 184.8,757.0 184.8,737.6 223.0,715.5" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="221.5,714.7 223.0,715.5 184.8,737.6 183.3,736.7" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<text x="264.3" y="709.7" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb h">Public corridor</text>
+<line x1="361.4" y1="715.4" x2="375.7" y2="723.7" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="275.8" y1="764.9" x2="290.1" y2="773.1" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="375.1" y1="723.4" x2="289.5" y2="772.8" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="370.1" y1="728.4" x2="380.1" y2="718.4" stroke="#1A1512" stroke-width="2"/>
+<line x1="284.5" y1="777.8" x2="294.5" y2="767.8" stroke="#1A1512" stroke-width="2"/>
+<text x="344.3" y="752.1" font-size="14" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">over 5 m</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="11.48"> (16′-4⅞″)</tspan></text>
+<circle cx="234.5" cy="691.6" r="3.2" fill="#1A1512"/>
+<path d="M234.5 691.6 L70.0 834.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="70.0" cy="834.0" r="12" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M64.6 834.0 l3.6 4.2 l6.6 -8.4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90.0" y="839.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">As in (2), and the corridor is over 5 m</text>
+<text x="90.0" y="856.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(16′-4⅞″) wide: no fire separation required</text><rect x="42" y="544" width="466" height="380" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="564.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="564.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="82" y="569" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Wide corridor</text><polygon points="585.7,697.5 773.6,806.0 773.6,802.9 585.7,694.4" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="924.3,719.0 773.6,806.0 773.6,802.9 924.3,715.9" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="736.4,607.4 924.3,715.9 773.6,802.9 585.7,694.4" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="674.3,649.4 851.6,751.8 851.6,751.1 674.3,648.8" fill="#C8E0B8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="913.7,715.9 851.6,751.8 851.6,751.1 913.7,715.3" fill="#AED098" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="736.4,613.0 913.7,715.3 851.6,751.1 674.3,648.8" fill="#E3F0DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="635.3,671.9 812.6,774.3 812.6,773.7 635.3,671.3" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="851.6,751.8 812.6,774.3 812.6,773.7 851.6,751.1" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="674.3,648.8 851.6,751.1 812.6,773.7 635.3,671.3" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="591.0,697.5 768.3,799.9 768.3,799.2 591.0,696.9" fill="#C8E0B8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="812.6,774.3 768.3,799.9 768.3,799.2 812.6,773.7" fill="#AED098" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="635.3,671.3 812.6,773.7 768.3,799.2 591.0,696.9" fill="#E3F0DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="588.4,696.0 591.0,697.5 591.0,675.0 588.4,673.5" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="736.4,613.6 591.0,697.5 591.0,675.0 736.4,591.1" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="733.7,589.5 736.4,591.1 591.0,675.0 588.4,673.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="672.6,650.4 695.6,663.7 695.6,641.2 672.6,627.9" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="697.4,662.7 695.6,663.7 695.6,641.2 697.4,640.2" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="674.3,626.9 697.4,640.2 695.6,641.2 672.6,627.9" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="733.7,612.1 913.7,715.9 913.7,693.4 733.7,589.5" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="916.3,714.4 913.7,715.9 913.7,693.4 916.3,691.9" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="736.4,588.0 916.3,691.9 913.7,693.4 733.7,589.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="734.6,684.2 736.4,685.2 736.4,662.7 734.6,661.7" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="798.4,649.4 736.4,685.2 736.4,662.7 798.4,626.9" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="796.7,625.9 798.4,626.9 736.4,662.7 734.6,661.7" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="711.6,672.9 734.6,686.3 734.6,663.7 711.6,650.4" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="736.4,685.2 734.6,686.3 734.6,663.7 736.4,662.7" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="713.3,649.4 736.4,662.7 734.6,663.7 711.6,650.4" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="633.6,672.9 656.6,686.3 656.6,663.7 633.6,650.4" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="658.4,685.2 656.6,686.3 656.6,663.7 658.4,662.7" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="635.3,649.4 658.4,662.7 656.6,663.7 633.6,650.4" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="789.6,715.9 791.3,717.0 791.3,694.4 789.6,693.4" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="853.4,681.1 791.3,717.0 791.3,694.4 853.4,658.6" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="851.6,657.6 853.4,658.6 791.3,694.4 789.6,693.4" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="672.6,695.5 754.1,742.5 754.1,720.0 672.6,672.9" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="755.9,741.5 754.1,742.5 754.1,720.0 755.9,719.0" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="674.3,671.9 755.9,719.0 754.1,720.0 672.6,672.9" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="787.8,717.0 814.4,732.3 814.4,709.8 787.8,694.4" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="816.2,731.3 814.4,732.3 814.4,709.8 816.2,708.8" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="789.6,693.4 816.2,708.8 814.4,709.8 787.8,694.4" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="678.8,748.2 680.5,749.2 680.5,726.7 678.8,725.7" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="723.1,724.6 680.5,749.2 680.5,726.7 723.1,702.1" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="721.3,701.1 723.1,702.1 680.5,726.7 678.8,725.7" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="830.3,741.5 849.8,752.8 849.8,730.3 830.3,719.0" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="851.6,751.8 849.8,752.8 849.8,730.3 851.6,729.2" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="832.1,718.0 851.6,729.2 849.8,730.3 830.3,719.0" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="770.1,751.8 810.8,775.3 810.8,752.8 770.1,729.2" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="812.6,774.3 810.8,775.3 810.8,752.8 812.6,751.8" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="771.8,728.2 812.6,751.8 810.8,752.8 770.1,729.2" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="736.4,685.2 789.6,715.9 789.6,715.3 736.4,684.6" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="851.6,680.1 789.6,715.9 789.6,715.3 851.6,679.5" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="798.4,648.8 851.6,679.5 789.6,715.3 736.4,684.6" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="786.9,659.5 794.9,664.1 794.9,655.5 786.9,650.9" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="806.4,657.5 794.9,664.1 794.9,655.5 806.4,648.9" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="798.4,644.3 806.4,648.9 794.9,655.5 786.9,650.9" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="802.9,668.8 810.8,673.4 810.8,664.8 802.9,660.2" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="822.4,666.7 810.8,673.4 810.8,664.8 822.4,658.1" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="814.4,653.5 822.4,658.1 810.8,664.8 802.9,660.2" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="818.8,678.0 826.8,682.6 826.8,674.0 818.8,669.4" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="838.3,675.9 826.8,682.6 826.8,674.0 838.3,667.3" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="830.3,662.7 838.3,667.3 826.8,674.0 818.8,669.4" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="741.7,685.6 787.8,712.2 787.8,694.9 741.7,668.2" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="797.5,706.6 787.8,712.2 787.8,694.9 797.5,689.2" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="751.5,662.6 797.5,689.2 787.8,694.9 741.7,668.2" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="794.9" y="681.5" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb h">Washroom</text>
+<text x="742.6" y="711.7" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb h">Public corridor</text>
+<circle cx="763.0" cy="700.0" r="3.2" fill="#1A1512"/>
+<path d="M763.0 700.0 L550.0 834.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="550.0" cy="834.0" r="12" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M544.6 834.0 l3.6 4.2 l6.6 -8.4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="570.0" y="839.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Sprinklered floor area: washroom open to the</text>
+<text x="570.0" y="856.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">corridor, both separated from the rest of the</text>
+<text x="570.0" y="873.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">storey, fixtures not in a dwelling unit or suite</text><rect x="522" y="544" width="466" height="380" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="564.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="564.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="562" y="569" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Washroom off the corridor</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="12.5" font-weight="600" fill="#1A1512" class="fb">Public corridors are separated from the remainder of the building</text>
+<text x="1092" y="242.25" font-size="12.5" font-weight="600" fill="#1A1512" class="fb">by a fire separation having not less than a 45 min fire-resistance</text>
+<text x="1092" y="258.5" font-size="12.5" font-weight="600" fill="#1A1512" class="fb">rating</text>
+<text x="1092" y="274.75" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">Except as otherwise required by this Part and as provided in Sentences</text>
+<text x="1092" y="290.39" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">(2) to (5).</text>
+<text x="1092" y="307.03" font-size="9.89" font-weight="600" fill="#7F3A1E" class="fm">9.10.9.17.(1)</text>
+<circle cx="1068" cy="329.355" r="13" fill="#B4552D"/>
+<text x="1068" y="329.855" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="335.355" font-size="12.5" font-weight="600" fill="#1A1512" class="fb">In other than residential occupancies, no fire-resistance rating is</text>
+<text x="1092" y="351.605" font-size="12.5" font-weight="600" fill="#1A1512" class="fb">required for the fire separation between a public corridor and the</text>
+<text x="1092" y="367.855" font-size="12.5" font-weight="600" fill="#1A1512" class="fb">remainder of the building if</text>
+<text x="1092" y="384.105" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">(a) the floor area is sprinklered, (b) the sprinkler system is</text>
+<text x="1092" y="399.745" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">electrically supervised in conformance with Sentence 3.2.4.9.(3), and (c)</text>
+<text x="1092" y="415.385" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">its operation causes a signal to be transmitted to the fire department in</text>
+<text x="1092" y="431.025" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">conformance with Sentence 3.2.4.7.(4).</text>
+<text x="1092" y="447.665" font-size="9.89" font-weight="600" fill="#7F3A1E" class="fm">9.10.9.17.(2)</text>
+<circle cx="1068" cy="469.99" r="13" fill="#B4552D"/>
+<text x="1068" y="470.49" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="475.99" font-size="12.5" font-weight="600" fill="#1A1512" class="fb">In other than residential occupancies, no fire separation is</text>
+<text x="1092" y="492.24" font-size="12.5" font-weight="600" fill="#1A1512" class="fb">required between a public corridor and the remainder of the</text>
+<text x="1092" y="508.49" font-size="12.5" font-weight="600" fill="#1A1512" class="fb">building if</text>
+<text x="1092" y="524.74" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">Clauses (a) to (c) of Sentence (2) are met, and (d) the corridor exceeds</text>
+<text x="1092" y="540.38" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">5 m (16′-4⅞″) in width.</text>
+<text x="1092" y="557.02" font-size="9.89" font-weight="600" fill="#7F3A1E" class="fm">9.10.9.17.(3)</text>
+<circle cx="1068" cy="579.345" r="13" fill="#B4552D"/>
+<text x="1068" y="579.845" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="585.345" font-size="12.5" font-weight="600" fill="#1A1512" class="fb">A public corridor in a house with a secondary suite is separated</text>
+<text x="1092" y="601.595" font-size="12.5" font-weight="600" fill="#1A1512" class="fb">from the remainder of the spaces in the house by a fire separation</text>
+<text x="1092" y="617.845" font-size="12.5" font-weight="600" fill="#1A1512" class="fb">rated</text>
+<text x="1092" y="634.095" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">(a) not less than 15 min when all smoke alarms in the house are</text>
+<text x="1092" y="649.735" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">photo-electric and interconnected as in Clause 9.10.19.5.(2)(a) (see also</text>
+<text x="1092" y="665.375" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">Sentence 9.10.3.1.(2)), (b) not less than 30 min when additional</text>
+<text x="1092" y="681.015" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">photo-electric smoke alarms are installed and interconnected as in Clause</text>
+<text x="1092" y="696.655" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">9.10.19.5.(2)(b) (see also Sentence 9.10.3.1.(3)), (c) not less than 45</text>
+<text x="1092" y="712.295" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">min when smoke alarms are not installed and interconnected as in (a) or</text>
+<text x="1092" y="727.935" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">(b), or (d) no rating if the building is sprinklered.</text>
+<text x="1092" y="744.575" font-size="9.89" font-weight="600" fill="#7F3A1E" class="fm">9.10.9.17.(4)</text>
+<circle cx="1068" cy="766.9" r="13" fill="#B4552D"/>
+<text x="1068" y="767.4" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="772.9" font-size="12.5" font-weight="600" fill="#1A1512" class="fb">No fire separation is required in a sprinklered floor area between</text>
+<text x="1092" y="789.15" font-size="12.5" font-weight="600" fill="#1A1512" class="fb">a public corridor and a space containing plumbing fixtures required</text>
+<text x="1092" y="805.4" font-size="12.5" font-weight="600" fill="#1A1512" class="fb">by Article 3.7.2.2. and Section 9.31., provided</text>
+<text x="1092" y="821.65" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">(a) the space and the corridor are separated from the remainder of the</text>
+<text x="1092" y="837.29" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">storey by a fire separation rated not less than that required between the</text>
+<text x="1092" y="852.93" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">corridor and the remainder of the storey, and (b) the plumbing fixtures</text>
+<text x="1092" y="868.57" font-size="11.5" font-weight="400" fill="#5C554E" class="fb">are not located within a dwelling unit or suite.</text>
+<text x="1092" y="885.21" font-size="9.89" font-weight="600" fill="#7F3A1E" class="fm">9.10.9.17.(5)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: floor plans, walls cut low. Red: rated fire separations. Pale pink: fire separation with no rating. Sentence (4) is in the panel.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.10.9.17. (page 9-72)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

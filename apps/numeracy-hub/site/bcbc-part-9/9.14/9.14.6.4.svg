@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.14.6.4 Catch Basin">
+<title>BCBC 2024 · 9.14.6.4 Catch Basin</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.14 DRAINAGE</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.14.6.4</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Catch Basin</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="670.0,708.3 670.0,674.4 567.9,733.4 567.9,767.3" fill="#ADA79F" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="670.0,674.4 516.8,593.4 414.7,652.3 567.9,733.4" fill="#DEDAD4" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="516.8,593.4 338.1,490.2 236.0,549.1 414.7,652.3" fill="#DEDAD4" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="236.0,575.7 567.9,767.3 567.9,733.4 414.7,652.3 236.0,549.1" fill="#C4BFB8" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="82.8,487.2 236.0,575.7 236.0,546.2 82.8,457.7" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="338.1,516.7 236.0,575.7 236.0,546.2 338.1,487.2" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="184.9,398.8 338.1,487.2 236.0,546.2 82.8,457.7" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="70.0,459.2 75.1,462.2 75.1,388.5 70.0,385.5" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="192.6,394.4 75.1,462.2 75.1,388.5 192.6,320.7" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="187.4,317.7 192.6,320.7 75.1,388.5 70.0,385.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="177.2,403.2 90.4,453.3 90.4,388.5 177.2,338.3" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="228.3,555.0 241.1,562.4 241.1,543.2 228.3,535.9" fill="#2A2D31" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="327.9,512.3 241.1,562.4 241.1,543.2 327.9,493.1" fill="#1D1F22" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="315.1,485.7 327.9,493.1 241.1,543.2 228.3,535.9" fill="#3B3F45" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="312.6" y1="487.2" x2="325.3" y2="494.5" stroke="#9AA0A6" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="302.3" y1="493.1" x2="315.1" y2="500.4" stroke="#9AA0A6" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="292.1" y1="499.0" x2="304.9" y2="506.3" stroke="#9AA0A6" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="281.9" y1="504.9" x2="294.7" y2="512.2" stroke="#9AA0A6" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="271.7" y1="510.7" x2="284.5" y2="518.1" stroke="#9AA0A6" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="261.5" y1="516.6" x2="274.3" y2="524.0" stroke="#9AA0A6" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="251.3" y1="522.5" x2="264.0" y2="529.9" stroke="#9AA0A6" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="241.1" y1="528.4" x2="253.8" y2="535.8" stroke="#9AA0A6" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="230.9" y1="534.3" x2="243.6" y2="541.7" stroke="#9AA0A6" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M588.3 664.1 L322.1 515.9" stroke="#2B6CA3" stroke-width="2" stroke-linecap="round"/>
+<path d="M315.1 512.0 L324.2 512.0 L320.0 519.7 Z" fill="#2B6CA3"/>
+<path d="M547.4 687.7 L281.2 539.5" stroke="#2B6CA3" stroke-width="2" stroke-linecap="round"/>
+<path d="M274.3 535.6 L283.4 535.6 L279.1 543.3 Z" fill="#2B6CA3"/>
+<circle cx="234.7" cy="539.6" r="3.2" fill="#1A1512"/>
+<path d="M234.7 539.6 L700.0 450.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="700.0" cy="450.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="700.0" y="450.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="720.0" y="455.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Catch basin where driveway runoff is</text>
+<text x="720.0" y="472.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">likely to accumulate or enter the garage</text>
+<circle cx="435.1" cy="577.1" r="3.2" fill="#1A1512"/>
+<path d="M435.1 577.1 L700.0 330.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="704.0" y="335.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Driveway sloping towards the garage</text>
+<circle cx="90.4" cy="412.0" r="3.2" fill="#1A1512"/>
+<path d="M90.4 412.0 L700.0 560.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="704.0" y="565.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Garage door</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Where runoff water from a driveway is likely</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">to accumulate or enter a garage, a catch basin</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">is installed to provide adequate drainage</text>
+<text x="1092" y="297.2" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.14.6.4.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: a driveway falling towards a garage, slab cut through. Grate and basin form are one example.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.14.6.4. (page 9-117)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

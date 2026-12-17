@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.5.1.1 Method of Measurement">
+<title>BCBC 2024 · 9.5.1.1 Method of Measurement</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.5 DESIGN OF AREAS AND SPACES</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.5.1.1</text>
+<text x="246.32" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Method of Measurement</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="248.2,636.5 501.6,782.8 501.6,766.6 248.2,620.3" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="720.0,656.7 501.6,782.8 501.6,766.6 720.0,640.6" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="466.6,494.2 720.0,640.6 501.6,766.6 248.2,620.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="256.4,625.0 501.6,766.6 501.6,765.3 256.4,623.7" fill="#D2B177" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="711.8,645.3 501.6,766.6 501.6,765.3 711.8,643.9" fill="#BE9C62" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="466.6,502.3 711.8,643.9 501.6,765.3 256.4,623.7" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="256.4,623.7 501.6,765.3 501.6,763.9 256.4,622.3" fill="#D1A86F" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="711.8,643.9 501.6,765.3 501.6,763.9 711.8,642.6" fill="#BE955C" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="466.6,501.0 711.8,642.6 501.6,763.9 256.4,622.3" fill="#E2BC86" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="458.4,497.6 711.8,643.9 711.8,463.2 458.4,316.9" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="720.0,639.2 711.8,643.9 711.8,463.2 720.0,458.5" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="466.6,312.2 720.0,458.5 711.8,463.2 458.4,316.9" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="248.2,619.0 256.4,623.7 256.4,443.0 248.2,438.3" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="466.6,502.3 256.4,623.7 256.4,443.0 466.6,321.6" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="458.4,316.9 466.6,321.6 256.4,443.0 248.2,438.3" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="384.8,385.0 630.1,526.6 630.1,525.7 384.8,384.1" fill="#F1EEEA" fill-opacity="0.8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="711.8,479.4 630.1,526.6 630.1,525.7 711.8,478.5" fill="#E4E0DA" fill-opacity="0.8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="466.6,336.9 711.8,478.5 630.1,525.7 384.8,384.1" fill="#FFFFFF" fill-opacity="0.8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="240.0,623.7 493.4,770.0 493.4,709.3 240.0,563.0" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="501.6,765.3 493.4,770.0 493.4,709.3 501.6,704.6" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="248.2,558.3 501.6,704.6 493.4,709.3 240.0,563.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<line x1="688.5" y1="629.1" x2="478.2" y2="750.5" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="683.5" y1="634.1" x2="693.5" y2="624.1" stroke="#1A1512" stroke-width="2"/>
+<line x1="473.2" y1="755.5" x2="483.2" y2="745.5" stroke="#1A1512" stroke-width="2"/>
+<text x="583.4" y="679.8" font-size="14" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fb" font-weight="700" fill="#B4552D">finished wall to finished wall</tspan></text>
+<line x1="519.1" y1="531.3" x2="519.1" y2="368.1" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="514.1" y1="536.3" x2="524.1" y2="526.3" stroke="#1A1512" stroke-width="2"/>
+<line x1="514.1" y1="373.1" x2="524.1" y2="363.1" stroke="#1A1512" stroke-width="2"/>
+<text x="529.1" y="455.7" font-size="14" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fb" font-weight="700" fill="#B4552D">finished floor to finished ceiling</tspan></text>
+<circle cx="605.5" cy="497.6" r="3.2" fill="#1A1512"/>
+<path d="M605.5 497.6 L745.5 347.6" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="745.5" cy="347.6" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="745.5" y="348.1" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="765.5" y="352.6" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Wall finish face</text>
+<text x="765.5" y="370.9" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">not the stud or the sheathing</text>
+<circle cx="438.5" cy="630.4" r="3.2" fill="#1A1512"/>
+<path d="M438.5 630.4 L398.5 790.4" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="398.5" cy="790.4" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="398.5" y="790.9" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="378.5" y="795.4" font-size="15" font-weight="600" fill="#1A1512" text-anchor="end" class="fb h">Top of the finished floor</text>
+<circle cx="597.4" cy="460.5" r="3.2" fill="#1A1512"/>
+<path d="M597.4 460.5 L757.4 400.5" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="757.4" cy="400.5" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="757.4" y="401.0" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="777.4" y="405.5" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Underside of the ceiling finish</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Rooms and spaces are measured between finished</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">wall surfaces, and between finished floor and</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">ceiling surfaces</text>
+<text x="1092" y="296.2" font-size="17" font-weight="400" fill="#5C554E" class="fb">Unless otherwise indicated.</text>
+<text x="1092" y="320.32" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.5.1.1.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: a room corner with its front wall cut low. Finish layers are thicker than life so they read.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.5.1.1. (page 9-19)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.20.2.7 Compressive Strength">
+<title>BCBC 2024 · 9.20.2.7 Compressive Strength</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.20 MASONRY AND INSULATING CONCRETE FORM WALLS NOT IN CONTACT WITH THE GROUND</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.20.2.7</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Compressive Strength</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="83.7,421.5 233.4,508.0 233.4,423.8 83.7,337.3" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="306.3,465.9 233.4,508.0 233.4,423.8 306.3,381.6" fill="#ADA79F" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="156.6,295.2 306.3,381.6 233.4,423.8 83.7,337.3" fill="#F6C4CA" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="156.7,310.8 210.5,341.8 164.4,368.4 110.6,337.4" fill="#6F6A63" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="225.6,350.5 279.4,381.6 233.3,408.2 179.5,377.1" fill="#6F6A63" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M157.6 196.0 L157.6 315.6" stroke="#B4552D" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M157.6 324.6 L152.6 315.6 L162.5 315.6 Z" fill="#B4552D"/>
+<path d="M195.0 217.6 L195.0 337.2" stroke="#B4552D" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M195.0 346.2 L190.1 337.2 L199.9 337.2 Z" fill="#B4552D"/>
+<path d="M232.4 239.2 L232.4 358.8" stroke="#B4552D" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M232.4 367.8 L227.5 358.8 L237.4 358.8 Z" fill="#B4552D"/>
+<text x="68.0" y="535.0" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Hollow block: net area tinted,</text>
+<text x="68.0" y="551.2" font-size="11.7" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">cores not counted</text><rect x="42" y="152" width="306" height="428" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Solid or hollow concrete</text><polygon points="380.0,390.0 582.5,506.9 582.5,429.0 380.0,312.1" fill="#E4E2DC" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="650.0,467.9 582.5,506.9 582.5,429.0 650.0,390.0" fill="#D3D0C9" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="447.5,273.1 650.0,390.0 582.5,429.0 380.0,312.1" fill="#F6C4CA" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M464.4 197.1 L464.4 301.1" stroke="#B4552D" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M464.4 310.1 L459.4 301.1 L469.3 301.1 Z" fill="#B4552D"/>
+<path d="M515.0 226.3 L515.0 330.3" stroke="#B4552D" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M515.0 339.3 L510.1 330.3 L520.0 330.3 Z" fill="#B4552D"/>
+<path d="M565.6 255.5 L565.6 359.6" stroke="#B4552D" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M565.6 368.6 L560.7 359.6 L570.6 359.6 Z" fill="#B4552D"/>
+<text x="388.0" y="535.0" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Solid unit: the whole bed face</text>
+<text x="388.0" y="551.2" font-size="11.7" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">is net area</text><rect x="362" y="152" width="306" height="428" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="382.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="382.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="402" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Solid loadbearing cellular</text><polygon points="712.2,386.4 922.7,508.0 922.7,427.0 712.2,305.4" fill="#E4E2DC" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="957.8,487.7 922.7,508.0 922.7,427.0 957.8,406.7" fill="#D3D0C9" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="747.3,285.1 957.8,406.7 922.7,427.0 712.2,305.4" fill="#F6C4CA" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M782.4 196.0 L782.4 304.5" stroke="#B4552D" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M782.4 313.5 L777.4 304.5 L787.3 304.5 Z" fill="#B4552D"/>
+<path d="M835.0 226.4 L835.0 334.9" stroke="#B4552D" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M835.0 343.9 L830.0 334.9 L840.0 334.9 Z" fill="#B4552D"/>
+<path d="M887.6 256.8 L887.6 365.3" stroke="#B4552D" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M887.6 374.3 L882.7 365.3 L892.6 365.3 Z" fill="#B4552D"/>
+<text x="708.0" y="535.0" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Solid unit: the whole bed face</text>
+<text x="708.0" y="551.2" font-size="11.7" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">is net area</text><rect x="682" y="152" width="306" height="428" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="702.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="702.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="722" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Solid non-loadbearing cellular</text><rect x="42" y="596" width="952" height="328" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="618" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">TABLE 9.20.2.7. COMPRESSIVE STRENGTH OF CONCRETE BLOCKS</text>
+<text x="486" y="648" font-size="12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Minimum compressive strength over net area, MPa</text>
+<text x="66" y="674" font-size="13" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Type of unit</text>
+<text x="486" y="674" font-size="13" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Exposed to weather</text>
+<text x="716" y="674" font-size="13" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Not exposed to weather</text>
+<line x1="66" y1="686" x2="970" y2="686" stroke="#1A1512" stroke-width="1.4"/>
+<text x="66" y="720" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Solid or hollow concrete blocks</text>
+<text x="486" y="720" font-size="16" font-weight="700" fill="#B4552D" text-anchor="start" class="fm">15</text>
+<text x="512" y="720" font-size="12" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(2 175 psi)</text>
+<text x="716" y="720" font-size="16" font-weight="700" fill="#B4552D" text-anchor="start" class="fm">10</text>
+<text x="742" y="720" font-size="12" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(1 450 psi)</text>
+<line x1="66" y1="738" x2="970" y2="738" stroke="#E4DED8" stroke-width="1"/>
+<text x="66" y="770" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Solid loadbearing cellular blocks</text>
+<text x="486" y="770" font-size="14" font-weight="700" fill="#B4552D" text-anchor="start" class="fb">Not permitted</text>
+<text x="716" y="770" font-size="16" font-weight="700" fill="#B4552D" text-anchor="start" class="fm">5</text>
+<text x="742" y="770" font-size="12" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(725 psi)</text>
+<line x1="66" y1="788" x2="970" y2="788" stroke="#E4DED8" stroke-width="1"/>
+<text x="66" y="820" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Solid non-loadbearing cellular blocks</text>
+<text x="486" y="820" font-size="14" font-weight="700" fill="#B4552D" text-anchor="start" class="fb">Not permitted</text>
+<text x="716" y="820" font-size="16" font-weight="700" fill="#B4552D" text-anchor="start" class="fm">2</text>
+<text x="742" y="820" font-size="12" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(290 psi)</text>
+<line x1="66" y1="838" x2="970" y2="838" stroke="#E4DED8" stroke-width="1"/>
+<text x="66" y="876" font-size="12" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">Cellular concrete masonry is not used in contact with the soil or exposed to the weather, Article 9.20.2.4.</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">The compressive strength of concrete blocks</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">conforms to Table 9.20.2.7.</text>
+<text x="1092" y="273.8" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.20.2.7.(1)</text>
+<text x="1092" y="316.15" font-size="18" font-weight="600" fill="#1A1512" class="fb">Exposed blocks also need</text>
+<text x="1092" y="339.55" font-size="17" font-weight="400" fill="#5C554E" class="fb">density and water absorption to concrete type A,</text>
+<text x="1092" y="362.67" font-size="17" font-weight="400" fill="#5C554E" class="fb">B, C or D in CSA A165.1.</text>
+<text x="1092" y="386.79" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.20.2.6.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: one unit of each type under load, sizes illustration only. Tinted: the net area the strength is over.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.20.2.7. (page 9-139)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

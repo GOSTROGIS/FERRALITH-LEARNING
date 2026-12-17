@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.23.17.2 Thickness, Rating and Material Standards">
+<title>BCBC 2024 · 9.23.17.2 Thickness, Rating and Material Standards</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.23 WOOD-FRAME CONSTRUCTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.23.17.2</text>
+<text x="297.84" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Thickness, Rating and Material Standards</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="952" height="462" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="58" y="178" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Table 9.23.17.2.-A Wall Sheathing Thickness and Specifications</text>
+<text x="58" y="193" font-size="10" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Forming Part of Sentence 9.23.17.2.(1)</text>
+<text x="64" y="232" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Type of Sheathing</text>
+<text x="628" y="215" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Minimum Thickness, mm (1)</text>
+<line x1="512" y1="221" x2="744" y2="221" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="568" y="235" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">With Supports</text>
+<text x="568" y="248" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">400 mm o.c.</text>
+<text x="688" y="235" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">With Supports</text>
+<text x="688" y="248" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">600 mm o.c.</text>
+<text x="754" y="232" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Material Standards</text>
+<line x1="58" y1="256" x2="978" y2="256" stroke="#1A1512" stroke-width="1.2"/>
+<text x="64" y="270" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Fibreboard (insulating)</text>
+<text x="568" y="270" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9.5</text>
+<text x="688" y="270" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">11.1</text>
+<text x="754" y="270" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CAN/ULC-S706.1</text>
+<line x1="58" y1="276" x2="978" y2="276" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="64" y="290" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Gypsum sheathing</text>
+<text x="568" y="290" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9.5</text>
+<text x="688" y="290" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">12.7</text>
+<text x="754" y="290" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">ASTM C1177/C1177M</text>
+<text x="754" y="305" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">ASTM C1396/C1396M (2)</text>
+<line x1="58" y1="311" x2="978" y2="311" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="64" y="325" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Lumber</text>
+<text x="568" y="325" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">17.0</text>
+<text x="688" y="325" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">17.0</text>
+<text x="754" y="325" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">See Table 9.3.2.1.</text>
+<line x1="58" y1="331" x2="978" y2="331" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="64" y="345" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Mineral Fibre, Rigid Board, Type 2</text>
+<text x="568" y="345" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">25</text>
+<text x="688" y="345" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">25</text>
+<text x="754" y="345" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CAN/ULC-S702.1</text>
+<line x1="58" y1="351" x2="978" y2="351" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="64" y="365" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">OSB, O-2 Grade</text>
+<text x="568" y="365" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6.0</text>
+<text x="688" y="365" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7.5</text>
+<text x="754" y="365" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CSA O437.0</text>
+<line x1="58" y1="371" x2="978" y2="371" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="64" y="385" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">OSB, O-1 Grade, and Waferboard, R-1 Grade</text>
+<text x="568" y="385" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6.35</text>
+<text x="688" y="385" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7.9</text>
+<text x="754" y="385" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CSA O437.0</text>
+<line x1="58" y1="391" x2="978" y2="391" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="64" y="405" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Phenolic, faced</text>
+<text x="568" y="405" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">25</text>
+<text x="688" y="405" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">25</text>
+<text x="754" y="405" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CAN/CGSB-51.25-M</text>
+<line x1="58" y1="411" x2="978" y2="411" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="64" y="425" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Plywood (exterior type)</text>
+<text x="568" y="425" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6.0</text>
+<text x="688" y="425" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7.5</text>
+<text x="754" y="425" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CSA O121</text>
+<text x="754" y="440" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CSA O151</text>
+<text x="754" y="455" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CSA O153</text>
+<line x1="58" y1="461" x2="978" y2="461" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="64" y="475" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Polystyrene, Types 1 and 2</text>
+<text x="568" y="475" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">38</text>
+<text x="688" y="475" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">38</text>
+<text x="754" y="475" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CAN/ULC-S701.1</text>
+<line x1="58" y1="481" x2="978" y2="481" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="64" y="495" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Polystyrene, Types 3 and 4</text>
+<text x="568" y="495" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">25</text>
+<text x="688" y="495" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">25</text>
+<text x="754" y="495" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CAN/ULC-S701.1</text>
+<line x1="58" y1="501" x2="978" y2="501" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="64" y="515" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Polyurethane and Polyisocyanurate Type 1, faced</text>
+<text x="568" y="515" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">38</text>
+<text x="688" y="515" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">38</text>
+<text x="754" y="515" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CAN/ULC-S704.1</text>
+<line x1="58" y1="521" x2="978" y2="521" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="64" y="535" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Polyurethane and Polyisocyanurate Types 2 and 3, faced</text>
+<text x="568" y="535" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">25</text>
+<text x="688" y="535" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">25</text>
+<text x="754" y="535" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CAN/ULC-S704.1</text>
+<line x1="58" y1="541" x2="978" y2="541" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="58" y="555" font-size="10" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Notes to Table 9.23.17.2.-A:</text>
+<text x="58" y="568" font-size="10" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(1) See also Sentences 9.27.5.1.(2) to (4).</text>
+<text x="58" y="580.5" font-size="10" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(2) The flame-spread rating of gypsum board shall be determined in accordance with CAN/ULC-S102, "Standard Method of Test for Surface Burning Characteristics of Building</text>
+<text x="58" y="593" font-size="10" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">Materials and Assemblies."</text>
+<rect x="42" y="626" width="470" height="302" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="58" y="652" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Table 9.23.17.2.-B Rating for Wall Sheathing when</text>
+<text x="58" y="668" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Applying CSA O325</text>
+<text x="58" y="683" font-size="10" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Forming Part of Sentence 9.23.17.2.(1)</text>
+<text x="203" y="704" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Maximum Spacing of Supports, mm</text>
+<text x="422" y="704" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Panel Mark</text>
+<line x1="58" y1="713.125" x2="496" y2="713.125" stroke="#1A1512" stroke-width="1.2"/>
+<text x="203" y="728.625" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="422" y="728.625" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">W16</text>
+<line x1="58" y1="735.125" x2="496" y2="735.125" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="203" y="750.625" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">500</text>
+<text x="422" y="750.625" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">W20</text>
+<line x1="58" y1="757.125" x2="496" y2="757.125" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="203" y="772.625" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="422" y="772.625" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">W24</text>
+<line x1="58" y1="779.125" x2="496" y2="779.125" stroke="#D9D2C7" stroke-width="0.8"/><polygon points="616.7,772.9 746.7,848.0 746.7,845.6 616.7,770.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="751.5,845.2 746.7,848.0 746.7,845.6 751.5,842.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="621.5,767.7 751.5,842.8 746.7,845.6 616.7,770.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="616.7,770.5 618.7,771.7 618.7,674.0 616.7,672.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="623.5,768.9 618.7,771.7 618.7,674.0 623.5,671.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="621.5,670.0 623.5,671.2 618.7,674.0 616.7,672.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="638.3,783.0 640.4,784.2 640.4,686.5 638.3,685.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="645.2,781.4 640.4,784.2 640.4,686.5 645.2,683.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="643.2,682.5 645.2,683.7 640.4,686.5 638.3,685.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="660.0,795.6 662.1,796.7 662.1,699.0 660.0,697.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="666.9,794.0 662.1,796.7 662.1,699.0 666.9,696.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="664.8,695.0 666.9,696.2 662.1,699.0 660.0,697.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="681.7,808.1 683.8,809.3 683.8,711.5 681.7,710.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="688.6,806.5 683.8,809.3 683.8,711.5 688.6,708.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="686.5,707.5 688.6,708.7 683.8,711.5 681.7,710.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="703.4,820.6 705.4,821.8 705.4,724.0 703.4,722.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="710.3,819.0 705.4,821.8 705.4,724.0 710.3,721.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="708.2,720.1 710.3,721.3 705.4,724.0 703.4,722.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="725.0,833.1 727.1,834.3 727.1,736.6 725.0,735.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="731.9,831.5 727.1,834.3 727.1,736.6 731.9,733.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="729.9,732.6 731.9,733.8 727.1,736.6 725.0,735.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="744.7,844.4 746.7,845.6 746.7,747.9 744.7,746.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="751.5,842.8 746.7,845.6 746.7,747.9 751.5,745.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="749.5,743.9 751.5,745.1 746.7,747.9 744.7,746.7" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="616.1,773.3 681.1,810.8 681.1,710.7 616.1,673.1" fill="#D2B177" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="681.7,810.5 681.1,810.8 681.1,710.7 681.7,710.3" fill="#BE9C62" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="616.7,672.8 681.7,710.3 681.1,710.7 616.1,673.1" fill="#E7CB92" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="616.7" y1="772.9" x2="598.5" y2="783.4" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="638.3" y1="785.4" x2="620.1" y2="795.9" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="600.4" y1="782.3" x2="622.1" y2="794.8" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="595.4" y1="787.3" x2="605.4" y2="777.3" stroke="#1A1512" stroke-width="2"/>
+<line x1="617.1" y1="799.8" x2="627.1" y2="789.8" stroke="#1A1512" stroke-width="2"/>
+<text x="611.2" y="806.6" font-size="11.5" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fb" font-weight="700" fill="#B4552D">Spacing of supports</tspan></text>
+<circle cx="648.6" cy="723.2" r="3.2" fill="#1A1512"/>
+<path d="M648.6 723.2 L820.0 694.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="820.0" cy="694.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="820.0" y="694.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="840.0" y="699.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Sheathing: thickness from</text>
+<text x="840.0" y="713.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">Table -A or panel mark</text>
+<text x="840.0" y="728.3" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">from Table -B</text>
+<text x="544.0" y="871.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Wall sheathing where it is required by this</text>
+<text x="544.0" y="886.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">Section, (1)</text><rect x="522" y="626" width="466" height="292" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="646.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="646.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="562" y="651" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Sheathing on studs</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Where wall sheathing is required for the</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">purpose of complying with this Section, it</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">conforms to either Table 9.23.17.2.-A or</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">9.23.17.2.-B. (See also Article 9.25.5.1.)</text>
+<text x="1092" y="320.6" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.23.17.2.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Tables as printed, Table -B joined across the page break. Wall drawing is illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.23.17.2. (page 9-227)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.10.18.3 Design and Installation Requirements">
+<title>BCBC 2024 · 9.10.18.3 Design and Installation Requirements</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.10 FIRE PROTECTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.10.18.3</text>
+<text x="297.84" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Design and Installation Requirements</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="96.3,421.4 405.7,600.0 405.7,594.1 96.3,415.5" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="613.7,479.9 405.7,600.0 405.7,594.1 613.7,474.1" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="304.3,295.4 613.7,474.1 405.7,594.1 96.3,415.5" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="299.2,298.4 608.6,477.0 608.6,371.6 299.2,192.9" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="613.7,474.1 608.6,477.0 608.6,371.6 613.7,368.6" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="304.3,190.0 613.7,368.6 608.6,371.6 299.2,192.9" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="96.3,415.5 101.4,418.4 101.4,313.0 96.3,310.1" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="304.3,301.3 101.4,418.4 101.4,313.0 304.3,195.9" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="299.2,192.9 304.3,195.9 101.4,313.0 96.3,310.1" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="499.7,414.9 533.5,434.4 533.5,352.4 499.7,332.9" fill="#D7B07F" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="534.2,434.0 533.5,434.4 533.5,352.4 534.2,352.0" fill="#C29867" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="500.4,332.5 534.2,352.0 533.5,352.4 499.7,332.9" fill="#E8C9A0" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="240.0,303.2 245.4,306.4 245.4,271.2 240.0,268.1" fill="#CFD8DC" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="269.1,292.7 245.4,306.4 245.4,271.2 269.1,257.6" fill="#B0BEC5" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="263.7,254.4 269.1,257.6 245.4,271.2 240.0,268.1" fill="#ECEFF1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="250.5,285.9 250.7,286.0 250.7,276.2 250.5,276.1" fill="#C5E2EE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="264.2,278.2 250.7,286.0 250.7,276.2 264.2,268.4" fill="#AFD3E3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="264.0,268.3 264.2,268.4 250.7,276.2 250.5,276.1" fill="#DCEFF6" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="545.7,400.1 550.5,402.8 550.5,395.4 545.7,392.7" fill="#C62828" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="552.5,401.6 550.5,402.8 550.5,395.4 552.5,394.2" fill="#A11F1F" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="547.8,391.5 552.5,394.2 550.5,395.4 545.7,392.7" fill="#E8473F" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="510.9,333.1 518.3,337.4 518.3,328.8 510.9,324.5" fill="#C62828" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="521.4,335.6 518.3,337.4 518.3,328.8 521.4,327.1" fill="#A11F1F" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="513.9,322.8 521.4,327.1 518.3,328.8 510.9,324.5" fill="#E8473F" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M257.3 264.4 L257.3 230.4 L287.4 304.4 L395.6 398.1" fill="none" stroke="#B4552D" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<path d="M267.4 224.6 L307.7 201.3 L515.6 321.4 L515.6 326.1" fill="none" stroke="#B4552D" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<path d="M519.3 323.5 L548.1 340.1 L548.1 394.0" fill="none" stroke="#B4552D" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="304.3" y1="190.0" x2="613.7" y2="368.6" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="613.7" y1="368.6" x2="405.7" y2="488.7" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="405.7" y1="488.7" x2="96.3" y2="310.1" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="96.3" y1="310.1" x2="304.3" y2="190.0" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="304.3" y1="190.0" x2="613.7" y2="368.6" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="613.7" y1="368.6" x2="405.7" y2="488.7" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="405.7" y1="488.7" x2="96.3" y2="310.1" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="96.3" y1="310.1" x2="304.3" y2="190.0" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="304.3" y1="190.0" x2="304.3" y2="190.0" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="613.7" y1="368.6" x2="613.7" y2="368.6" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="405.7" y1="488.7" x2="405.7" y2="488.7" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="96.3" y1="310.1" x2="96.3" y2="310.1" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="298.8,306.0 298.5,307.7 297.3,309.3 295.5,310.7 293.1,311.7 290.3,312.4 287.4,312.6 284.4,312.4 281.6,311.7 279.3,310.7 277.4,309.3 276.3,307.7 275.9,306.0 275.9,303.2 276.3,305.0 277.4,306.6 279.3,307.9 281.6,309.0 284.4,309.6 287.4,309.9 290.3,309.6 293.1,309.0 295.5,307.9 297.3,306.6 298.5,305.0 298.8,303.2" fill="#D5DADF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="295.5,307.9 293.1,309.0 290.3,309.6 287.4,309.9 284.4,309.6 281.6,309.0 279.3,307.9 277.4,306.6 276.3,305.0 275.9,303.2 276.3,301.5 277.4,299.9 279.3,298.6 281.6,297.5 284.4,296.8 287.4,296.6 290.3,296.8 293.1,297.5 295.5,298.6 297.3,299.9 298.5,301.5 298.8,303.2 298.5,305.0 297.3,306.6" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="407.1,399.7 406.7,401.4 405.5,403.0 403.7,404.4 401.3,405.4 398.6,406.1 395.6,406.3 392.6,406.1 389.8,405.4 387.5,404.4 385.6,403.0 384.5,401.4 384.1,399.7 384.1,397.0 384.5,398.7 385.6,400.3 387.5,401.6 389.8,402.7 392.6,403.4 395.6,403.6 398.6,403.4 401.3,402.7 403.7,401.6 405.5,400.3 406.7,398.7 407.1,397.0" fill="#E39443" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="403.7,401.6 401.3,402.7 398.6,403.4 395.6,403.6 392.6,403.4 389.8,402.7 387.5,401.6 385.6,400.3 384.5,398.7 384.1,397.0 384.5,395.2 385.6,393.6 387.5,392.3 389.8,391.2 392.6,390.6 395.6,390.3 398.6,390.6 401.3,391.2 403.7,392.3 405.5,393.6 406.7,395.2 407.1,397.0 406.7,398.7 405.5,400.3" fill="#FFC98A" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<circle cx="254.6" cy="274.5" r="3.2" fill="#1A1512"/>
+<path d="M254.6 274.5 L640.0 230.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="644.0" y="235.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Fire alarm control unit</text>
+<circle cx="287.4" cy="306.0" r="3.2" fill="#1A1512"/>
+<path d="M287.4 306.0 L640.0 290.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="644.0" y="295.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Smoke detector</text>
+<circle cx="395.6" cy="399.7" r="3.2" fill="#1A1512"/>
+<path d="M395.6 399.7 L640.0 350.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="644.0" y="355.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Heat detector</text>
+<circle cx="516.1" cy="330.1" r="3.2" fill="#1A1512"/>
+<path d="M516.1 330.1 L640.0 410.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="644.0" y="415.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Audible signal device</text>
+<circle cx="549.1" cy="397.0" r="3.2" fill="#1A1512"/>
+<path d="M549.1 397.0 L640.0 470.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="644.0" y="475.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Manual station near the exit door</text>
+<text x="644.0" y="492.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">3.2.4.16.</text><rect x="40" y="632" width="954" height="292" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="54" y="654" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">ARTICLES OF SUBSECTION 3.2.4. THAT DO NOT APPLY TO PART 9 BUILDINGS, SENTENCE (2)</text>
+<text x="64" y="684" font-size="12.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Article</text>
+<text x="170" y="684" font-size="12.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Title in Subsection 3.2.4.</text>
+<text x="680" y="684" font-size="12.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Same topic in Part 9</text>
+<line x1="64" y1="694" x2="970" y2="694" stroke="#1A1512" stroke-width="1"/>
+<text x="64" y="720" font-size="14" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">3.2.4.1.</text>
+<text x="170" y="720" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Determination of Requirement for a Fire Alarm System</text>
+<text x="680" y="720" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">9.10.18.2.</text>
+<text x="64" y="747" font-size="14" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">3.2.4.10.</text>
+<text x="170" y="747" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Fire Detectors</text>
+<text x="680" y="747" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">9.10.18.4.</text>
+<text x="64" y="774" font-size="14" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">3.2.4.11.</text>
+<text x="170" y="774" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Smoke Detectors</text>
+<text x="680" y="774" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">9.10.18.4.</text>
+<text x="64" y="801" font-size="14" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">3.2.4.12.</text>
+<text x="170" y="801" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Prevention of Smoke Circulation</text>
+<text x="680" y="801" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">9.10.18.5.</text>
+<text x="64" y="828" font-size="14" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">3.2.4.13.</text>
+<text x="170" y="828" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Vacuum Cleaning System Shutdown</text>
+<text x="680" y="828" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">9.10.18.7.</text>
+<text x="64" y="855" font-size="14" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">3.2.4.22.</text>
+<text x="170" y="855" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Voice Communication Systems for High Buildings</text>
+<text x="680" y="855" font-size="14" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">none in 9.10.18.</text>
+<text x="64" y="902" font-size="13" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">The rest of 3.2.4. applies, for example 3.2.4.5.: installed to CAN/ULC-S524 and verified to CAN/ULC-S537.</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Where fire alarm, fire detection and smoke</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">detection devices and systems are installed,</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">these devices and systems and their</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">installation conform to Subsection 3.2.4.</text>
+<text x="1092" y="319.6" font-size="17" font-weight="400" fill="#5C554E" class="fb">Except as stated in Sentence (2) and as required</text>
+<text x="1092" y="342.72" font-size="17" font-weight="400" fill="#5C554E" class="fb">by this Subsection.</text>
+<text x="1092" y="366.84" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.10.18.3.(1)</text>
+<circle cx="1068" cy="403.19" r="13" fill="#B4552D"/>
+<text x="1068" y="403.69" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="409.19" font-size="18" font-weight="600" fill="#1A1512" class="fb">Articles 3.2.4.1., 3.2.4.10., 3.2.4.11.,</text>
+<text x="1092" y="432.59" font-size="18" font-weight="600" fill="#1A1512" class="fb">3.2.4.12., 3.2.4.13. and 3.2.4.22. in</text>
+<text x="1092" y="455.99" font-size="18" font-weight="600" fill="#1A1512" class="fb">Subsection 3.2.4. regarding fire alarm systems</text>
+<text x="1092" y="479.39" font-size="18" font-weight="600" fill="#1A1512" class="fb">do not apply to Part 9 buildings</text>
+<text x="1092" y="502.79" font-size="17" font-weight="400" fill="#5C554E" class="fb">Their titles are listed under the drawing.</text>
+<text x="1092" y="526.91" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.10.18.3.(2)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: a room with near walls cut away and the ceiling shown as a dashed outline. Red dashed: wiring.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.10.18.3. (page 9-96), with Subsection 3.2.4. titles and Article 3.2.4.5.</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

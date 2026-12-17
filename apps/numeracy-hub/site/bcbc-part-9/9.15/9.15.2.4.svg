@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.15.2.4 Wood-Frame Foundations">
+<title>BCBC 2024 · 9.15.2.4 Wood-Frame Foundations</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.15 FOOTINGS AND FOUNDATIONS</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.15.2.4</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Wood-Frame Foundations</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="484.9,469.3 484.9,441.4 376.3,504.1 376.3,532.0" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="484.9,441.4 273.7,319.5 165.1,382.2 376.3,504.1" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="165.1,410.0 376.3,532.0 376.3,504.1 165.1,382.2" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="484.9,441.4 484.9,427.5 376.3,490.2 376.3,504.1" fill="#9A948A" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="484.9,427.5 273.7,305.5 165.1,368.2 376.3,490.2" fill="#C6C1B8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="165.1,382.2 376.3,504.1 376.3,490.2 165.1,368.2" fill="#B0AAA0" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="355.2,352.6 355.2,289.8 246.5,352.6 246.5,415.3" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="355.2,289.8 273.7,242.8 165.1,305.5 246.5,352.6" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="165.1,368.2 246.5,415.3 246.5,352.6 165.1,305.5" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="246.5,415.3 273.1,430.6 273.1,428.0 246.5,412.6" fill="#B3C48E" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="381.7,367.9 273.1,430.6 273.1,428.0 381.7,365.2" fill="#9CB077" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="355.2,349.9 381.7,365.2 273.1,428.0 246.5,412.6" fill="#C9D7A8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="254.3,417.1 254.7,417.3 254.7,357.3 254.3,357.0" fill="#B7D3E8" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="363.3,354.6 254.7,417.3 254.7,357.3 363.3,294.5" fill="#9FC3DE" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="363.0,294.3 363.3,294.5 254.7,357.3 254.3,357.0" fill="#CFE3F1" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="254.7,417.3 255.6,417.9 255.6,259.2 254.7,258.7" fill="#D2B177" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="364.2,355.1 255.6,417.9 255.6,259.2 364.2,196.5" fill="#BE9C62" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="363.3,196.0 364.2,196.5 255.6,259.2 254.7,258.7" fill="#E7CB92" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="363.0,354.4 363.0,294.3 254.3,357.0 254.3,417.1" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="363.0,294.3 355.2,289.8 246.5,352.6 254.3,357.0" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="246.5,412.6 254.3,417.1 254.3,357.0 246.5,352.6" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="255.6,417.9 264.0,422.7 264.0,420.1 255.6,415.2" fill="#B3C48E" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="372.7,360.0 264.0,422.7 264.0,420.1 372.7,357.4" fill="#9CB077" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="364.2,352.5 372.7,357.4 264.0,420.1 255.6,415.2" fill="#C9D7A8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="361.9,353.8 370.4,358.7 370.4,205.4 361.9,200.5" fill="#B3C48E" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="372.7,357.4 370.4,358.7 370.4,205.4 372.7,204.0" fill="#9CB077" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="364.2,199.2 372.7,204.0 370.4,205.4 361.9,200.5" fill="#C9D7A8" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="337.8,367.7 346.2,372.6 346.2,219.3 337.8,214.4" fill="#B3C48E" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="348.5,371.3 346.2,372.6 346.2,219.3 348.5,218.0" fill="#9CB077" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="340.1,213.1 348.5,218.0 346.2,219.3 337.8,214.4" fill="#C9D7A8" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="313.7,381.7 322.1,386.6 322.1,233.2 313.7,228.4" fill="#B3C48E" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="324.4,385.2 322.1,386.6 322.1,233.2 324.4,231.9" fill="#9CB077" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="315.9,227.0 324.4,231.9 322.1,233.2 313.7,228.4" fill="#C9D7A8" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="289.5,395.6 298.0,400.5 298.0,247.2 289.5,242.3" fill="#B3C48E" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="300.3,399.2 298.0,400.5 298.0,247.2 300.3,245.9" fill="#9CB077" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="291.8,241.0 300.3,245.9 298.0,247.2 289.5,242.3" fill="#C9D7A8" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="265.4,409.6 273.8,414.4 273.8,261.1 265.4,256.2" fill="#B3C48E" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="276.1,413.1 273.8,414.4 273.8,261.1 276.1,259.8" fill="#9CB077" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="267.7,254.9 276.1,259.8 273.8,261.1 265.4,256.2" fill="#C9D7A8" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="255.6,261.9 264.0,266.8 264.0,264.1 255.6,259.2" fill="#B3C48E" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="372.7,204.0 264.0,266.8 264.0,264.1 372.7,201.4" fill="#9CB077" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="364.2,196.5 372.7,201.4 264.0,264.1 255.6,259.2" fill="#C9D7A8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="484.9,427.5 484.9,420.5 376.3,483.2 376.3,490.2" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="484.9,420.5 381.7,360.9 273.1,423.6 376.3,483.2" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="273.1,430.6 376.3,490.2 376.3,483.2 273.1,423.6" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="335.3" cy="300.6" r="3.2" fill="#1A1512"/>
+<path d="M335.3 300.6 L640.0 220.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="220.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="220.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="660.0" y="225.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Wood-frame foundation to CSA S406,</text>
+<text x="660.0" y="242.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">or designed to Part 4</text>
+<circle cx="267.7" cy="426.8" r="3.2" fill="#1A1512"/>
+<path d="M267.7 426.8 L640.0 300.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="644.0" y="305.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Wood footing plate on a granular layer</text>
+<circle cx="254.7" cy="308.5" r="3.2" fill="#1A1512"/>
+<path d="M254.7 308.5 L640.0 360.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="644.0" y="365.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Sheathing; soil on the outside (left)</text><rect x="42" y="152" width="954" height="388" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="84" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Foundations of wood-frame construction, Sentence (1)</text><rect x="42" y="548" width="952" height="376" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="570" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">NOTE A-9.15.2.4.(1): ASSUMPTIONS BEHIND THE TABLES AND FIGURES IN CSA S406</text>
+<text x="62" y="600" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Soil bearing capacity</text>
+<text x="400" y="600" font-size="12.5" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">75 kPa or more</text>
+<text x="62" y="627" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Clear spans for floors</text>
+<text x="400" y="627" font-size="12.5" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">5 000 mm or less</text>
+<text x="62" y="654" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Floor loadings</text>
+<text x="400" y="654" font-size="12.5" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">1.9 kPa first floor and suspended floor, 1.4 kPa second storey floor</text>
+<text x="62" y="681" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Foundation wall heights</text>
+<text x="400" y="681" font-size="12.5" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">2 400 mm for slab floor, 3 000 mm for suspended wood floor</text>
+<text x="62" y="708" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Top of granular layer to top of suspended wood floor</text>
+<text x="400" y="708" font-size="12.5" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">600 mm</text>
+<text x="62" y="735" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Lateral load from soil pressure</text>
+<text x="400" y="735" font-size="12.5" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">equivalent to fluid pressure of 4.7 kPa per metre of depth</text>
+<text x="62" y="762" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Ground snow load</text>
+<text x="400" y="762" font-size="12.5" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">3 kPa</text>
+<text x="62" y="789" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Basic snow load coefficient</text>
+<text x="400" y="789" font-size="12.5" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">0.6</text>
+<text x="62" y="816" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Roof loads</text>
+<text x="400" y="816" font-size="12.5" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">carried to the exterior wall</text>
+<text x="62" y="843" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Dead loads</text>
+<text x="400" y="843" font-size="12.5" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">roof 0.50 kPa, floor 0.47 kPa, wall (with siding) 0.32 kPa, wall (with masonry</text>
+<text x="400" y="859" font-size="12.5" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">veneer) 1.94 kPa, foundation wall 0.27 kPa, partitions 0.20 kPa</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Foundations of wood-frame construction conform</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">to</text>
+<text x="1092" y="272.8" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) CSA S406, "Specification of permanent wood</text>
+<text x="1092" y="295.92" font-size="17" font-weight="400" fill="#5C554E" class="fb">foundations for housing and small buildings" or</text>
+<text x="1092" y="319.04" font-size="17" font-weight="400" fill="#5C554E" class="fb">(b) Part 4.</text>
+<text x="1092" y="343.16" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.15.2.4.(1), Note A-9.15.2.4.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: a wood foundation wall cut through, one example. Treated-wood green colour is illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.15.2.4. (page 9-119)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

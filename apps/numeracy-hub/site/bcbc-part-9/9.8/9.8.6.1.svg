@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.8.6.1 Application">
+<title>BCBC 2024 · 9.8.6.1 Application</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.8 STAIRS, RAMPS, LANDINGS, HANDRAILS AND GUARDS</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.8.6.1</text>
+<text x="246.32" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Application</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="240.0,535.1 591.3,737.9 591.3,736.8 240.0,534.0" fill="#D1A86F" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="730.0,657.9 591.3,737.9 591.3,736.8 730.0,656.8" fill="#BE955C" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="378.7,453.9 730.0,656.8 591.3,736.8 240.0,534.0" fill="#E2BC86" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="258.5,523.3 408.3,609.8 408.3,532.9 258.5,446.5" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="528.5,540.4 408.3,609.8 408.3,532.9 528.5,463.6" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="378.7,377.1 528.5,463.6 408.3,532.9 258.5,446.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="473.0,572.4 485.9,579.9 485.9,512.7 473.0,505.2" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="532.2,553.2 485.9,579.9 485.9,512.7 532.2,486.0" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="519.2,478.5 532.2,486.0 485.9,512.7 473.0,505.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="485.9,579.9 498.9,587.4 498.9,529.7 485.9,522.3" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="545.1,560.7 498.9,587.4 498.9,529.7 545.1,503.1" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="532.2,495.6 545.1,503.1 498.9,529.7 485.9,522.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="498.9,587.4 511.8,594.9 511.8,546.8 498.9,539.4" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="558.0,568.2 511.8,594.9 511.8,546.8 558.0,520.1" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="545.1,512.7 558.0,520.1 511.8,546.8 498.9,539.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="511.8,594.9 524.8,602.3 524.8,563.9 511.8,556.4" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="571.0,575.6 524.8,602.3 524.8,563.9 571.0,537.2" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="558.0,529.7 571.0,537.2 524.8,563.9 511.8,556.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="524.8,602.3 537.7,609.8 537.7,581.0 524.8,573.5" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="583.9,583.1 537.7,609.8 537.7,581.0 583.9,554.3" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="571.0,546.8 583.9,554.3 537.7,581.0 524.8,573.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="537.7,609.8 550.6,617.3 550.6,598.1 537.7,590.6" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="596.9,590.6 550.6,617.3 550.6,598.1 596.9,571.4" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="583.9,563.9 596.9,571.4 550.6,598.1 537.7,590.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="550.6,617.3 563.6,624.8 563.6,615.1 550.6,607.7" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="609.8,598.1 563.6,624.8 563.6,615.1 609.8,588.5" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="596.9,581.0 609.8,588.5 563.6,615.1 550.6,607.7" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="468.4,439.5 519.2,468.8 473.0,495.5 422.1,466.2" fill="#FFBC00" fill-opacity="0.55" stroke="#B4552D" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="609.8,598.0 660.7,627.4 614.4,654.1 563.6,624.7" fill="#FFBC00" fill-opacity="0.55" stroke="#B4552D" stroke-width="1.2" stroke-linejoin="round"/>
+<circle cx="470.7" cy="467.6" r="3.2" fill="#1A1512"/>
+<path d="M470.7 467.6 L410.7 287.6" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="410.7" cy="287.6" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="410.7" y="288.1" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="390.7" y="292.6" font-size="15" font-weight="600" fill="#1A1512" text-anchor="end" class="fb h">Finished floor at the top:</text>
+<text x="390.7" y="310.9" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="end" class="fb h">it is the landing</text>
+<circle cx="612.1" cy="626.1" r="3.2" fill="#1A1512"/>
+<path d="M612.1 626.1 L732.1 756.1" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="732.1" cy="756.1" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="732.1" y="756.6" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="752.1" y="761.1" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Floor or ground at the bottom,</text>
+<text x="752.1" y="779.4" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">slope 1 in 50 or less: a landing</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">This Subsection applies to landings, except</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">landings for ramps in an accessible path of</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">travel</text>
+<text x="1092" y="297.2" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.8.6.1.(1)</text>
+<circle cx="1068" cy="333.55" r="13" fill="#B4552D"/>
+<text x="1068" y="334.05" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="339.55" font-size="18" font-weight="600" fill="#1A1512" class="fb">Landings for ramps in an accessible path of</text>
+<text x="1092" y="362.95" font-size="18" font-weight="600" fill="#1A1512" class="fb">travel conform to Article 3.8.3.5.</text>
+<text x="1092" y="387.35" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.8.6.1.(2)</text>
+<circle cx="1068" cy="423.7" r="13" fill="#B4552D"/>
+<text x="1068" y="424.2" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="429.7" font-size="18" font-weight="600" fill="#1A1512" class="fb">Finished floors, and ground surfaces with a</text>
+<text x="1092" y="453.1" font-size="18" font-weight="600" fill="#1A1512" class="fb">slope not exceeding 1 in 50, at the top and</text>
+<text x="1092" y="476.5" font-size="18" font-weight="600" fill="#1A1512" class="fb">bottom of stairs or ramps are considered</text>
+<text x="1092" y="499.9" font-size="18" font-weight="600" fill="#1A1512" class="fb">landings</text>
+<text x="1092" y="524.3" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.8.6.1.(3)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: a flight between two floors. Gold marks the floor areas that serve as its landings.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.8.6.1. (page 9-34)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440"><title>Schematic of a CSR compressor with potential relay, start capacitor and run capacitor</title><rect width="720" height="440" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Potential relay starting a CSR compressor</text>
+<line x1="60" y1="70" x2="60" y2="340" stroke="#C25A2C" stroke-width="4"/>
+<line x1="660" y1="70" x2="660" y2="340" stroke="#16338C" stroke-width="4"/>
+<text x="60" y="60" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#C25A2C">L1</text>
+<text x="660" y="60" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#16338C">L2</text>
+<line x1="60" y1="110" x2="140" y2="110" stroke="#1A1512" stroke-width="2"/>
+<circle cx="140" cy="110" r="5" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<text x="140" y="98" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">C</text>
+<line x1="140" y1="110" x2="300" y2="110" stroke="#1A1512" stroke-width="2"/>
+<path d="M 300 110 a 8 8 0 0 1 16 0" stroke="#16338C" stroke-width="2.5" fill="none"/>
+<path d="M 316 110 a 8 8 0 0 1 16 0" stroke="#16338C" stroke-width="2.5" fill="none"/>
+<path d="M 332 110 a 8 8 0 0 1 16 0" stroke="#16338C" stroke-width="2.5" fill="none"/>
+<path d="M 348 110 a 8 8 0 0 1 16 0" stroke="#16338C" stroke-width="2.5" fill="none"/>
+<text x="332" y="94" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#16338C">run winding (C to R)</text>
+<line x1="364" y1="110" x2="600" y2="110" stroke="#1A1512" stroke-width="2"/>
+<circle cx="600" cy="110" r="5" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<text x="600" y="98" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">R</text>
+<line x1="600" y1="110" x2="660" y2="110" stroke="#1A1512" stroke-width="2"/>
+<line x1="140" y1="110" x2="140" y2="190" stroke="#1A1512" stroke-width="2"/>
+<line x1="140" y1="190" x2="300" y2="190" stroke="#1A1512" stroke-width="2"/>
+<path d="M 300 190 a 8 8 0 0 1 16 0" stroke="#C25A2C" stroke-width="2.5" fill="none"/>
+<path d="M 316 190 a 8 8 0 0 1 16 0" stroke="#C25A2C" stroke-width="2.5" fill="none"/>
+<path d="M 332 190 a 8 8 0 0 1 16 0" stroke="#C25A2C" stroke-width="2.5" fill="none"/>
+<path d="M 348 190 a 8 8 0 0 1 16 0" stroke="#C25A2C" stroke-width="2.5" fill="none"/>
+<text x="332" y="174" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#C25A2C">start winding (C to S)</text>
+<line x1="364" y1="190" x2="420" y2="190" stroke="#1A1512" stroke-width="2"/>
+<circle cx="420" cy="190" r="5" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<text x="420" y="178" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">S</text>
+<line x1="420" y1="190" x2="510" y2="190" stroke="#1A1512" stroke-width="2"/>
+<line x1="510" y1="176" x2="510" y2="204" stroke="#1A1512" stroke-width="3"/>
+<line x1="522" y1="176" x2="522" y2="204" stroke="#1A1512" stroke-width="3"/>
+<text x="516" y="222" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">run cap</text>
+<line x1="522" y1="190" x2="660" y2="190" stroke="#1A1512" stroke-width="2"/>
+<line x1="420" y1="190" x2="420" y2="270" stroke="#1A1512" stroke-width="2"/>
+<text x="430" y="262" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">2</text>
+<line x1="420" y1="270" x2="430" y2="270" stroke="#1A1512" stroke-width="2"/>
+<line x1="430" y1="258" x2="430" y2="282" stroke="#1A1512" stroke-width="2"/>
+<line x1="454" y1="258" x2="454" y2="282" stroke="#1A1512" stroke-width="2"/>
+<line x1="454" y1="270" x2="464" y2="270" stroke="#1A1512" stroke-width="2"/>
+<line x1="426" y1="284" x2="458" y2="256" stroke="#1A1512" stroke-width="2"/>
+<text x="442" y="252" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">contacts 2 to 1</text>
+<text x="470" y="262" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">1</text>
+<line x1="464" y1="270" x2="540" y2="270" stroke="#1A1512" stroke-width="2"/>
+<rect x="540" y="258" width="50" height="24" rx="3" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="565" y="300" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">start cap</text>
+<line x1="590" y1="270" x2="660" y2="270" stroke="#1A1512" stroke-width="2"/>
+<line x1="420" y1="270" x2="420" y2="330" stroke="#1A1512" stroke-width="2"/>
+<line x1="420" y1="330" x2="296" y2="330" stroke="#1A1512" stroke-width="2"/>
+<circle cx="280" cy="330" r="16" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="280" y="335" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">2-5</text>
+<line x1="264" y1="330" x2="140" y2="330" stroke="#1A1512" stroke-width="2"/>
+<line x1="140" y1="330" x2="140" y2="190" stroke="#1A1512" stroke-width="2"/>
+<text x="152" y="322" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">5</text>
+<text x="40" y="380" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">At start the NC contacts put the start capacitor in circuit. As the motor nears full speed, the start winding</text>
+<text x="40" y="398" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">generates a higher voltage (back EMF) across coil 2-5, which pulls in and opens contacts 1-2.</text>
+</svg>

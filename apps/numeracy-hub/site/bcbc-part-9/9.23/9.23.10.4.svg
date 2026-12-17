@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.23.10.4 Continuity of Studs">
+<title>BCBC 2024 · 9.23.10.4 Continuity of Studs</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.23 WOOD-FRAME CONSTRUCTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.23.10.4</text>
+<text x="297.84" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Continuity of Studs</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="123.2,500.8 177.2,532.0 177.2,527.3 123.2,496.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="186.8,526.5 177.2,532.0 177.2,527.3 186.8,521.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="132.8,490.5 186.8,521.7 177.2,527.3 123.2,496.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="123.2,496.1 127.3,498.5 127.3,213.4 123.2,211.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="136.9,492.9 127.3,498.5 127.3,213.4 136.9,207.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="132.8,205.5 136.9,207.8 127.3,213.4 123.2,211.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="173.1,524.9 177.2,527.3 177.2,242.2 173.1,239.8" fill="#FFD873" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="186.8,521.7 177.2,527.3 177.2,242.2 186.8,236.7" fill="#F4C548" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="182.7,234.3 186.8,236.7 177.2,242.2 173.1,239.8" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="123.2,211.0 177.2,242.2 177.2,237.5 123.2,206.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="186.8,236.7 177.2,242.2 177.2,237.5 186.8,231.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="132.8,200.7 186.8,231.9 177.2,237.5 123.2,206.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="123.2,206.3 177.2,237.5 177.2,232.7 123.2,201.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="186.8,231.9 177.2,237.5 177.2,232.7 186.8,227.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="132.8,196.0 186.8,227.2 177.2,232.7 123.2,201.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="150.2" cy="441.6" r="15" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M143.4 441.6 l4.5 5.2 l8.2 -10.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62.0" y="563.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">One piece for the full storey</text>
+<text x="62.0" y="578.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">height, (1)</text><rect x="42" y="152" width="226" height="458" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Continuous stud</text><polygon points="362.7,500.8 416.7,532.0 416.7,527.3 362.7,496.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="426.3,526.5 416.7,532.0 416.7,527.3 426.3,521.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="372.3,490.5 426.3,521.7 416.7,527.3 362.7,496.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="362.7,496.1 366.8,498.5 366.8,213.4 362.7,211.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="376.4,492.9 366.8,498.5 366.8,213.4 376.4,207.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="372.3,205.5 376.4,207.8 366.8,213.4 362.7,211.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="412.6,524.9 416.7,527.3 416.7,382.4 412.6,380.0" fill="#FFD873" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="426.3,521.7 416.7,527.3 416.7,382.4 426.3,376.8" fill="#F4C548" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="422.2,374.4 426.3,376.8 416.7,382.4 412.6,380.0" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="412.6,380.0 416.7,382.4 416.7,242.2 412.6,239.8" fill="#FFD873" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="426.3,376.8 416.7,382.4 416.7,242.2 426.3,236.7" fill="#F4C548" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="422.2,234.3 426.3,236.7 416.7,242.2 412.6,239.8" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="417.8,419.1 419.8,420.3 419.8,345.5 417.8,344.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="427.3,416.0 419.8,420.3 419.8,345.5 427.3,341.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="425.2,340.0 427.3,341.2 419.8,345.5 417.8,344.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="362.7,211.0 416.7,242.2 416.7,237.5 362.7,206.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="426.3,236.7 416.7,242.2 416.7,237.5 426.3,231.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="372.3,200.7 426.3,231.9 416.7,237.5 362.7,206.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="362.7,206.3 416.7,237.5 416.7,232.7 362.7,201.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="426.3,231.9 416.7,237.5 416.7,232.7 426.3,227.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="372.3,196.0 426.3,227.2 416.7,232.7 362.7,201.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="389.7" cy="441.6" r="15" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<path d="M383.7 435.6 L395.7 447.6 M395.7 435.6 L383.7 447.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="302.0" y="563.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Stud spliced with a butt joint</text>
+<text x="302.0" y="578.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">and a scab: not permitted, (1)</text><rect x="282" y="152" width="226" height="458" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="302.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="302.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="322" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Spliced stud</text><polygon points="603.2,500.8 657.2,532.0 657.2,527.3 603.2,496.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="666.8,526.5 657.2,532.0 657.2,527.3 666.8,521.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="612.8,490.5 666.8,521.7 657.2,527.3 603.2,496.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="603.2,496.1 607.3,498.5 607.3,213.4 603.2,211.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="616.9,492.9 607.3,498.5 607.3,213.4 616.9,207.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="612.8,205.5 616.9,207.8 607.3,213.4 603.2,211.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="653.1,524.9 657.2,527.3 657.2,242.2 653.1,239.8" fill="#FFD873" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="666.8,521.7 657.2,527.3 657.2,242.2 666.8,236.7" fill="#F4C548" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="662.7,234.3 666.8,236.7 657.2,242.2 653.1,239.8" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M653.1 385.6 L653.8 374.8 L654.5 386.4 L655.1 375.6 L655.8 387.2 L656.5 376.4 L657.2 388.0" fill="none" stroke="#1A1512" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="655.1" cy="381.2" r="3.2" fill="#1A1512"/>
+<path d="M655.1 381.2 L550.0 390.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="554.0" y="395.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Fingerjoint</text>
+<polygon points="603.2,211.0 657.2,242.2 657.2,237.5 603.2,206.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="666.8,236.7 657.2,242.2 657.2,237.5 666.8,231.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="612.8,200.7 666.8,231.9 657.2,237.5 603.2,206.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="603.2,206.3 657.2,237.5 657.2,232.7 603.2,201.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="666.8,231.9 657.2,237.5 657.2,232.7 666.8,227.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="612.8,196.0 666.8,227.2 657.2,232.7 603.2,201.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="630.2" cy="441.6" r="15" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M623.4 441.6 l4.5 5.2 l8.2 -10.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="542.0" y="563.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Fingerjoined with a structural</text>
+<text x="542.0" y="578.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">adhesive, (1)</text><rect x="522" y="152" width="226" height="458" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="562" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Fingerjoined stud</text><polygon points="812.0,464.1 929.6,532.0 929.6,527.8 812.0,459.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="938.0,527.1 929.6,532.0 929.6,527.8 938.0,523.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="820.4,455.1 938.0,523.0 929.6,527.8 812.0,459.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="812.0,459.9 815.6,462.0 815.6,211.3 812.0,209.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="824.0,457.1 815.6,462.0 815.6,211.3 824.0,206.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="820.4,204.3 824.0,206.4 815.6,211.3 812.0,209.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="850.0,481.9 853.6,484.0 853.6,233.2 850.0,231.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="862.0,479.1 853.6,484.0 853.6,233.2 862.0,228.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="858.4,226.3 862.0,228.4 853.6,233.2 850.0,231.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="853.6,484.0 857.2,486.0 857.2,303.8 853.6,301.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="865.6,481.2 857.2,486.0 857.2,303.8 865.6,298.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="862.0,296.8 865.6,298.9 857.2,303.8 853.6,301.7" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="870.8,493.9 874.4,496.0 874.4,401.4 870.8,399.3" fill="#FFD873" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="882.8,491.1 874.4,496.0 874.4,401.4 882.8,396.5" fill="#F4C548" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="879.2,394.5 882.8,396.5 874.4,401.4 870.8,399.3" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="857.2,391.5 888.0,409.3 888.0,405.1 857.2,387.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="896.4,404.4 888.0,409.3 888.0,405.1 896.4,400.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="865.6,382.5 896.4,400.2 888.0,405.1 857.2,387.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="888.0,503.8 891.6,505.9 891.6,323.6 888.0,321.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="900.0,501.0 891.6,505.9 891.6,323.6 900.0,318.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="896.4,316.6 900.0,318.7 891.6,323.6 888.0,321.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="853.6,301.7 891.6,323.6 891.6,308.3 853.6,286.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="900.0,318.7 891.6,323.6 891.6,308.3 900.0,303.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="862.0,281.4 900.0,303.4 891.6,308.3 853.6,286.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="870.8,296.2 874.4,298.3 874.4,245.2 870.8,243.2" fill="#FFD873" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="882.8,293.4 874.4,298.3 874.4,245.2 882.8,240.4" fill="#F4C548" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="879.2,238.3 882.8,240.4 874.4,245.2 870.8,243.2" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="891.6,505.9 895.2,508.0 895.2,257.3 891.6,255.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="903.6,503.1 895.2,508.0 895.2,257.3 903.6,252.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="900.0,250.3 903.6,252.4 895.2,257.3 891.6,255.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="926.0,525.7 929.6,527.8 929.6,277.1 926.0,275.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="938.0,523.0 929.6,527.8 929.6,277.1 938.0,272.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="934.4,270.1 938.0,272.2 929.6,277.1 926.0,275.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="812.0,209.2 929.6,277.1 929.6,272.9 812.0,205.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="938.0,272.2 929.6,277.1 929.6,272.9 938.0,268.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="820.4,200.2 938.0,268.1 929.6,272.9 812.0,205.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="812.0,205.0 929.6,272.9 929.6,268.8 812.0,200.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="938.0,268.1 929.6,272.9 929.6,268.8 938.0,263.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="820.4,196.0 938.0,263.9 929.6,268.8 812.0,200.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="831.0" cy="396.1" r="15" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M824.2 396.1 l4.5 5.2 l8.2 -10.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="782.0" y="563.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Short studs above and below</text>
+<text x="782.0" y="578.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">an opening, (1)</text><rect x="762" y="152" width="226" height="458" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="782.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="782.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">D</text>
+<text x="802" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">At an opening</text><rect x="42" y="632" width="952" height="296" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="654" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">NOTE A-9.23.10.4.(1), FINGERJOINED LUMBER</text>
+<text x="66" y="684" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">NLGA 2017, "Standard Grading Rules for Canadian Lumber," referenced in Article 9.3.2.1., refers to two special product</text>
+<text x="66" y="709" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">standards: SPS-1, "Fingerjoined Structural Lumber," and SPS-3, "Fingerjoined ‘Vertical Stud Use Only’ Lumber." Material</text>
+<text x="66" y="734" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">identified as conforming to these standards is considered to meet this Sentence for joining with a structural adhesive.</text>
+<text x="66" y="759" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Lumber fingerjoined to SPS-3 is used as a vertical end-loaded member in compression only, where sustained bending or</text>
+<text x="66" y="784" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">tension-loading conditions are not present, and where the moisture content of the wood will not exceed 19%.</text>
+<text x="66" y="809" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Fingerjoined lumber may not be visually regraded or remanufactured into a higher stress grade.</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Wall studs are continuous for the full storey</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">height except at openings and are not spliced</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">except by fingerjoining with a structural</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">adhesive. (See Note A-9.23.10.4.(1).)</text>
+<text x="1092" y="320.6" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.23.10.4.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: the stud in question in yellow. The fingerjoint is drawn larger than real for clarity.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.23.10.4. (page 9-183)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

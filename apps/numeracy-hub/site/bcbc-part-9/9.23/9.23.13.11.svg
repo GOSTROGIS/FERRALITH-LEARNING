@@ -1,0 +1,498 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.23.13.11 Simplified Approach for Braced Wall Panel Length">
+<title>BCBC 2024 · 9.23.13.11 Simplified Approach for Braced Wall Panel Length</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.23 WOOD-FRAME CONSTRUCTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.23.13.11</text>
+<text x="323.6" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Simplified Approach for Braced Wall Panel Length</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="466" height="384" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="52" y="172" font-size="10" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Table 9.23.13.11.-A Minimum Total Length of Braced Wall Panels where HWP ≤ 0.5 kPa</text>
+<text x="52" y="184.5" font-size="10" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">and Smax ≤ 0.3</text>
+<text x="52" y="197" font-size="9.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Forming Part of Sentence 9.23.13.11.(2)</text>
+<text x="300" y="216" font-size="9.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Minimum Total Length Braced Wall Panels, m</text>
+<line x1="102" y1="221" x2="498" y2="221" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="122" y="230" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Diagonal-</text>
+<text x="122" y="238.6" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Lumber-</text>
+<text x="122" y="247.2" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Sheathed</text>
+<text x="122" y="255.8" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Framing</text>
+<text x="122" y="264.4" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Type</text>
+<text x="122" y="273" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">(with</text>
+<text x="122" y="281.6" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">gypsum</text>
+<text x="122" y="290.2" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">board on</text>
+<text x="122" y="298.8" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">opposite</text>
+<text x="122" y="307.4" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">side) (1)</text>
+<text x="258" y="230" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Gypsum-Sheathed Framing Type (with gypsum board on only</text>
+<text x="258" y="238.6" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">one side) (1) (2)</text>
+<text x="436" y="230" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Wood-Sheathed Framing Type</text>
+<text x="436" y="238.6" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">(with gypsum board on opposite</text>
+<text x="436" y="247.2" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">side) (1)</text>
+<line x1="102" y1="311" x2="498" y2="311" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="122" y="322" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">DWB</text>
+<text x="171" y="322" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">GWB-A</text>
+<text x="229" y="322" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">GWB-B</text>
+<text x="287" y="322" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">GWB-C</text>
+<text x="345" y="322" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">GWB-D</text>
+<text x="386.4" y="320" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="386.4" y="328" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">A</text>
+<text x="411.2" y="320" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="411.2" y="328" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">B</text>
+<text x="436" y="320" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="436" y="328" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">C</text>
+<text x="460.8" y="320" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="460.8" y="328" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">D</text>
+<text x="485.6" y="320" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="485.6" y="328" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">E</text>
+<text x="77" y="271" font-size="9.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Storey</text>
+<line x1="52" y1="331" x2="498" y2="331" stroke="#1A1512" stroke-width="1.1"/>
+<rect x="53" y="360.5" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M51 360.5 L59 353.5 L67 360.5 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="69" y="360.5" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="69" y="350" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M67 350 L75 343 L83 350 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="85" y="360.5" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="85" y="350" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="85" y="339.5" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M83 339.5 L91 332.5 L99 339.5 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<text x="122" y="356" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.89</text>
+<text x="171" y="356" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9.47(4.74)</text>
+<text x="229" y="356" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5.50(2.75)</text>
+<text x="287" y="356" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4.08(2.04)</text>
+<text x="345" y="356" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.32(1.66)</text>
+<text x="386.4" y="356" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.32</text>
+<text x="411.2" y="356" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.76</text>
+<text x="436" y="356" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.53</text>
+<text x="460.8" y="356" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.39</text>
+<text x="485.6" y="356" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.26</text>
+<line x1="52" y1="375" x2="498" y2="375" stroke="#D9D2C7" stroke-width="0.8"/>
+<rect x="53" y="404.5" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M51 404.5 L59 397.5 L67 404.5 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="69" y="404.5" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="69" y="394" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M67 394 L75 387 L83 394 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="85" y="404.5" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="85" y="394" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="85" y="383.5" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M83 383.5 L91 376.5 L99 383.5 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<text x="122" y="400" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.89</text>
+<text x="171" y="400" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">19.45(9.73)</text>
+<text x="229" y="400" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">11.30(5.65)</text>
+<text x="287" y="400" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8.38(4.19)</text>
+<text x="345" y="400" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6.82(3.41)</text>
+<text x="386.4" y="400" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6.82</text>
+<text x="411.2" y="400" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.61</text>
+<text x="436" y="400" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.14</text>
+<text x="460.8" y="400" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2.86</text>
+<text x="485.6" y="400" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2.59</text>
+<line x1="52" y1="419" x2="498" y2="419" stroke="#D9D2C7" stroke-width="0.8"/>
+<rect x="69" y="448.5" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="69" y="438" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="69" y="427.5" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M67 427.5 L75 420.5 L83 427.5 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<text x="122" y="444" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5.88</text>
+<text x="171" y="444" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">NP(14.71)</text>
+<text x="229" y="444" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">17.09(8.55)</text>
+<text x="287" y="444" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">12.67(6.34)</text>
+<text x="345" y="444" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10.31(5.16)</text>
+<text x="386.4" y="444" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10.31</text>
+<text x="411.2" y="444" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5.46</text>
+<text x="436" y="444" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4.74</text>
+<text x="460.8" y="444" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4.33</text>
+<text x="485.6" y="444" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.92</text>
+<line x1="52" y1="463" x2="498" y2="463" stroke="#1A1512" stroke-width="1.1"/>
+<line x1="102" y1="205" x2="102" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="142" y1="205" x2="142" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="200" y1="205" x2="200" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="258" y1="205" x2="258" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="316" y1="205" x2="316" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="374" y1="205" x2="374" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="398.8" y1="205" x2="398.8" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="423.6" y1="205" x2="423.6" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="448.4" y1="205" x2="448.4" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="473.2" y1="205" x2="473.2" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="52" y="475" font-size="9" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Notes to Table 9.23.13.11.-A.:</text>
+<text x="52" y="486" font-size="9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(1) See Sentence 9.23.3.5.(3) for a description of framing types and fastening requirements.</text>
+<text x="52" y="497" font-size="9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(2) NP = not permitted. Values within round brackets are permitted for braced wall panels</text>
+<text x="52" y="508" font-size="9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">with gypsum board installed on both sides.</text>
+<rect x="528" y="152" width="466" height="384" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="538" y="172" font-size="10" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Table 9.23.13.11.-B Minimum Total Length of Braced Wall Panels where HWP ≤ 0.6 kPa</text>
+<text x="538" y="184.5" font-size="10" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">and Smax ≤ 0.47</text>
+<text x="538" y="197" font-size="9.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Forming Part of Sentence 9.23.13.11.(2)</text>
+<text x="786" y="216" font-size="9.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Minimum Total Length Braced Wall Panels, m</text>
+<line x1="588" y1="221" x2="984" y2="221" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="608" y="230" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Diagonal-</text>
+<text x="608" y="238.6" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Lumber-</text>
+<text x="608" y="247.2" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Sheathed</text>
+<text x="608" y="255.8" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Framing</text>
+<text x="608" y="264.4" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Type</text>
+<text x="608" y="273" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">(with</text>
+<text x="608" y="281.6" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">gypsum</text>
+<text x="608" y="290.2" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">board on</text>
+<text x="608" y="298.8" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">opposite</text>
+<text x="608" y="307.4" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">side) (1)</text>
+<text x="744" y="230" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Gypsum-Sheathed Framing Type (with gypsum board on only</text>
+<text x="744" y="238.6" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">one side) (2)</text>
+<text x="922" y="230" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Wood-Sheathed Framing Type</text>
+<text x="922" y="238.6" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">(with gypsum board on opposite</text>
+<text x="922" y="247.2" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">side) (1)</text>
+<line x1="588" y1="311" x2="984" y2="311" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="608" y="322" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">DWB</text>
+<text x="657" y="322" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">GWB-A</text>
+<text x="715" y="322" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">GWB-B</text>
+<text x="773" y="322" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">GWB-C</text>
+<text x="831" y="322" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">GWB-D</text>
+<text x="872.4" y="320" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="872.4" y="328" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">A</text>
+<text x="897.2" y="320" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="897.2" y="328" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">B</text>
+<text x="922" y="320" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="922" y="328" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">C</text>
+<text x="946.8" y="320" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="946.8" y="328" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">D</text>
+<text x="971.6" y="320" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="971.6" y="328" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">E</text>
+<text x="563" y="271" font-size="9.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Storey</text>
+<line x1="538" y1="331" x2="984" y2="331" stroke="#1A1512" stroke-width="1.1"/>
+<rect x="539" y="360.5" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M537 360.5 L545 353.5 L553 360.5 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="555" y="360.5" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="555" y="350" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M553 350 L561 343 L569 350 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="571" y="360.5" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="571" y="350" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="571" y="339.5" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M569 339.5 L577 332.5 L585 339.5 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<text x="608" y="356" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2.27</text>
+<text x="657" y="356" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">11.36(5.68)</text>
+<text x="715" y="356" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6.60(3.30)</text>
+<text x="773" y="356" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4.89(2.45)</text>
+<text x="831" y="356" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.98(1.99)</text>
+<text x="872.4" y="356" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.98</text>
+<text x="897.2" y="356" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2.11</text>
+<text x="922" y="356" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.83</text>
+<text x="946.8" y="356" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.67</text>
+<text x="971.6" y="356" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.51</text>
+<line x1="538" y1="375" x2="984" y2="375" stroke="#D9D2C7" stroke-width="0.8"/>
+<rect x="539" y="404.5" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M537 404.5 L545 397.5 L553 404.5 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="555" y="404.5" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="555" y="394" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M553 394 L561 387 L569 394 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="571" y="404.5" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="571" y="394" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="571" y="383.5" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M569 383.5 L577 376.5 L585 383.5 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<text x="608" y="400" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4.66</text>
+<text x="657" y="400" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">NP(11.68)</text>
+<text x="715" y="400" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">13.56(6.78)</text>
+<text x="773" y="400" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10.06(5.03)</text>
+<text x="831" y="400" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8.18(4.09)</text>
+<text x="872.4" y="400" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8.18</text>
+<text x="897.2" y="400" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4.34</text>
+<text x="922" y="400" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.76</text>
+<text x="946.8" y="400" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.44</text>
+<text x="971.6" y="400" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.11</text>
+<line x1="538" y1="419" x2="984" y2="419" stroke="#D9D2C7" stroke-width="0.8"/>
+<rect x="555" y="448.5" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="555" y="438" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="555" y="427.5" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M553 427.5 L561 420.5 L569 427.5 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<text x="608" y="444" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7.05</text>
+<text x="657" y="444" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">NP(17.96)</text>
+<text x="715" y="444" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">20.86(10.43)</text>
+<text x="773" y="444" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">15.47(7.74)</text>
+<text x="831" y="444" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">12.59(6.30)</text>
+<text x="872.4" y="444" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">12.37</text>
+<text x="897.2" y="444" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6.56</text>
+<text x="922" y="444" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5.69</text>
+<text x="946.8" y="444" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5.19</text>
+<text x="971.6" y="444" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4.70</text>
+<line x1="538" y1="463" x2="984" y2="463" stroke="#1A1512" stroke-width="1.1"/>
+<line x1="588" y1="205" x2="588" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="628" y1="205" x2="628" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="686" y1="205" x2="686" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="744" y1="205" x2="744" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="802" y1="205" x2="802" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="860" y1="205" x2="860" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="884.8" y1="205" x2="884.8" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="909.6" y1="205" x2="909.6" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="934.4" y1="205" x2="934.4" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="959.2" y1="205" x2="959.2" y2="463" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="538" y="475" font-size="9" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Notes to Table 9.23.13.11.-B.:</text>
+<text x="538" y="486" font-size="9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(1) See Sentence 9.23.3.5.(3) for a description of framing types and fastening requirements.</text>
+<text x="538" y="497" font-size="9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(2) NP = not permitted. Values within round brackets are permitted for braced wall panels</text>
+<text x="538" y="508" font-size="9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">with gypsum board installed on both sides.</text>
+<rect x="42" y="548" width="466" height="384" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="52" y="568" font-size="10" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Table 9.23.13.11.-C Minimum Total Length of Braced Wall Panels in a Braced Wall Band</text>
+<text x="52" y="580.5" font-size="10" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Perpendicular to a Building Face Partially Clad with Masonary Veneer where HWP ≤ 0.5</text>
+<text x="52" y="593" font-size="10" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">kPa and Smax ≤ 0.3</text>
+<text x="52" y="605.5" font-size="9.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Forming Part of Sentence 9.23.13.11.(3)</text>
+<text x="300" y="624.5" font-size="9.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Minimum Total Length Braced Wall Panels, m</text>
+<line x1="102" y1="629.5" x2="498" y2="629.5" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="122" y="638.5" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Diagonal-</text>
+<text x="122" y="647.1" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Lumber-</text>
+<text x="122" y="655.7" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Sheathed</text>
+<text x="122" y="664.3" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Framing</text>
+<text x="122" y="672.9" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Type</text>
+<text x="122" y="681.5" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">(with</text>
+<text x="122" y="690.1" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">gypsum</text>
+<text x="122" y="698.7" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">board on</text>
+<text x="122" y="707.3" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">opposite</text>
+<text x="122" y="715.9" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">side) (1)</text>
+<text x="258" y="638.5" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Gypsum-Sheathed Framing Type (with gypsum board on only</text>
+<text x="258" y="647.1" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">one side) (1) (2)</text>
+<text x="436" y="638.5" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Wood-Sheathed Framing Type</text>
+<text x="436" y="647.1" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">(with gypsum board on opposite</text>
+<text x="436" y="655.7" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">side) (1)</text>
+<line x1="102" y1="719.5" x2="498" y2="719.5" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="122" y="730.5" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">DWB</text>
+<text x="171" y="730.5" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">GWB-A</text>
+<text x="229" y="730.5" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">GWB-B</text>
+<text x="287" y="730.5" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">GWB-C</text>
+<text x="345" y="730.5" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">GWB-D</text>
+<text x="386.4" y="728.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="386.4" y="736.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">A</text>
+<text x="411.2" y="728.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="411.2" y="736.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">B</text>
+<text x="436" y="728.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="436" y="736.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">C</text>
+<text x="460.8" y="728.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="460.8" y="736.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">D</text>
+<text x="485.6" y="728.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="485.6" y="736.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">E</text>
+<text x="77" y="679.5" font-size="9.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Storey</text>
+<line x1="52" y1="739.5" x2="498" y2="739.5" stroke="#1A1512" stroke-width="1.1"/>
+<rect x="53" y="769" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M51 769 L59 762 L67 769 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="69" y="769" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="69" y="758.5" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M67 758.5 L75 751.5 L83 758.5 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="85" y="769" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="85" y="758.5" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="85" y="748" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M83 748 L91 741 L99 748 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<text x="122" y="764.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.89</text>
+<text x="171" y="764.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9.47(4.74)</text>
+<text x="229" y="764.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5.50(2.75)</text>
+<text x="287" y="764.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4.08(2.04)</text>
+<text x="345" y="764.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.25(1.63)</text>
+<text x="386.4" y="764.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.32</text>
+<text x="411.2" y="764.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.76</text>
+<text x="436" y="764.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.53</text>
+<text x="460.8" y="764.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.39</text>
+<text x="485.6" y="764.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.26</text>
+<line x1="52" y1="783.5" x2="498" y2="783.5" stroke="#D9D2C7" stroke-width="0.8"/>
+<rect x="61" y="813" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="61" y="802.5" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M59 802.5 L67 795.5 L75 802.5 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="77" y="813" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="77" y="802.5" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="77" y="792" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M75 792 L83 785 L91 792 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<text x="122" y="808.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.89</text>
+<text x="171" y="808.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">19.45(9.73)</text>
+<text x="229" y="808.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">11.30(5.65)</text>
+<text x="287" y="808.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8.38(4.19)</text>
+<text x="345" y="808.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6.75(3.37)</text>
+<text x="386.4" y="808.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6.82</text>
+<text x="411.2" y="808.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.61</text>
+<text x="436" y="808.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.14</text>
+<text x="460.8" y="808.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2.86</text>
+<text x="485.6" y="808.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2.59</text>
+<line x1="52" y1="827.5" x2="498" y2="827.5" stroke="#D9D2C7" stroke-width="0.8"/>
+<rect x="69" y="857" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="69" y="846.5" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="69" y="836" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M67 836 L75 829 L83 836 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<text x="122" y="852.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5.88</text>
+<text x="171" y="852.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">NP(15.01)</text>
+<text x="229" y="852.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">17.44(8.72)</text>
+<text x="287" y="852.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">12.93(6.46)</text>
+<text x="345" y="852.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10.49(5.25)</text>
+<text x="386.4" y="852.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10.31</text>
+<text x="411.2" y="852.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5.46</text>
+<text x="436" y="852.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4.74</text>
+<text x="460.8" y="852.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4.33</text>
+<text x="485.6" y="852.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.92</text>
+<line x1="52" y1="871.5" x2="498" y2="871.5" stroke="#1A1512" stroke-width="1.1"/>
+<line x1="102" y1="613.5" x2="102" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="142" y1="613.5" x2="142" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="200" y1="613.5" x2="200" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="258" y1="613.5" x2="258" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="316" y1="613.5" x2="316" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="374" y1="613.5" x2="374" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="398.8" y1="613.5" x2="398.8" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="423.6" y1="613.5" x2="423.6" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="448.4" y1="613.5" x2="448.4" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="473.2" y1="613.5" x2="473.2" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="52" y="883.5" font-size="9" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Notes to Table 9.23.13.11.-C.:</text>
+<text x="52" y="894.5" font-size="9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(1) See Sentence 9.23.3.5.(3) for a description of framing types and fastening requirements.</text>
+<text x="52" y="905.5" font-size="9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(2) NP = not permitted. Values within round brackets are permitted for braced wall panels</text>
+<text x="52" y="916.5" font-size="9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">with gypsum board installed on both sides.</text>
+<rect x="528" y="548" width="466" height="384" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="538" y="568" font-size="10" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Table 9.23.13.11.-D Minimum Total Length of Braced Wall Panels in a Braced Wall Band</text>
+<text x="538" y="580.5" font-size="10" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Perpendicular to a Building Face Partially Clad with Masonary Veneer where ≤ 0.6 kPa</text>
+<text x="538" y="593" font-size="10" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">and Smax ≤ 0.47</text>
+<text x="538" y="605.5" font-size="9.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Forming Part of Sentence 9.23.13.11.(3)</text>
+<text x="786" y="624.5" font-size="9.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Minimum Total Length Braced Wall Panels, m</text>
+<line x1="588" y1="629.5" x2="984" y2="629.5" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="608" y="638.5" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Diagonal-</text>
+<text x="608" y="647.1" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Lumber-</text>
+<text x="608" y="655.7" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Sheathed</text>
+<text x="608" y="664.3" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Framing</text>
+<text x="608" y="672.9" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Type</text>
+<text x="608" y="681.5" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">(with</text>
+<text x="608" y="690.1" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">gypsum</text>
+<text x="608" y="698.7" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">board on</text>
+<text x="608" y="707.3" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">opposite</text>
+<text x="608" y="715.9" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">side) (1)</text>
+<text x="744" y="638.5" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Gypsum-Sheathed Framing Type (with gypsum board on only</text>
+<text x="744" y="647.1" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">one side) (1) (2)</text>
+<text x="922" y="638.5" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Wood-Sheathed Framing Type</text>
+<text x="922" y="647.1" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">(with gypsum board on opposite</text>
+<text x="922" y="655.7" font-size="7.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">side) (1)</text>
+<line x1="588" y1="719.5" x2="984" y2="719.5" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="608" y="730.5" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">DWB</text>
+<text x="657" y="730.5" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">GWB-A</text>
+<text x="715" y="730.5" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">GWB-B</text>
+<text x="773" y="730.5" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">GWB-C</text>
+<text x="831" y="730.5" font-size="8.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">GWB-D</text>
+<text x="872.4" y="728.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="872.4" y="736.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">A</text>
+<text x="897.2" y="728.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="897.2" y="736.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">B</text>
+<text x="922" y="728.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="922" y="736.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">C</text>
+<text x="946.8" y="728.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="946.8" y="736.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">D</text>
+<text x="971.6" y="728.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">WSP-</text>
+<text x="971.6" y="736.5" font-size="7.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">E</text>
+<text x="563" y="679.5" font-size="9.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Storey</text>
+<line x1="538" y1="739.5" x2="984" y2="739.5" stroke="#1A1512" stroke-width="1.1"/>
+<rect x="539" y="769" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M537 769 L545 762 L553 769 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="555" y="769" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="555" y="758.5" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M553 758.5 L561 751.5 L569 758.5 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="571" y="769" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="571" y="758.5" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="571" y="748" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M569 748 L577 741 L585 748 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<text x="608" y="764.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2.27</text>
+<text x="657" y="764.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">13.12(6.56)</text>
+<text x="715" y="764.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7.63(3.81)</text>
+<text x="773" y="764.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5.66(2.83)</text>
+<text x="831" y="764.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4.89(2.44)</text>
+<text x="872.4" y="764.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.98</text>
+<text x="897.2" y="764.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2.11</text>
+<text x="922" y="764.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.83</text>
+<text x="946.8" y="764.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.67</text>
+<text x="971.6" y="764.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.51</text>
+<line x1="538" y1="783.5" x2="984" y2="783.5" stroke="#D9D2C7" stroke-width="0.8"/>
+<rect x="547" y="813" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="547" y="802.5" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M545 802.5 L553 795.5 L561 802.5 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="563" y="813" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="563" y="802.5" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="563" y="792" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M561 792 L569 785 L577 792 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<text x="608" y="808.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4.66</text>
+<text x="657" y="808.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">NP(15.14)</text>
+<text x="715" y="808.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">17.59(8.79)</text>
+<text x="773" y="808.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">13.04(6.52)</text>
+<text x="831" y="808.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10.57(5.28)</text>
+<text x="872.4" y="808.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8.18</text>
+<text x="897.2" y="808.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4.34</text>
+<text x="922" y="808.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.76</text>
+<text x="946.8" y="808.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.44</text>
+<text x="971.6" y="808.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3.11</text>
+<line x1="538" y1="827.5" x2="984" y2="827.5" stroke="#D9D2C7" stroke-width="0.8"/>
+<rect x="555" y="857" width="12" height="10.5" fill="#F29BC2" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="555" y="846.5" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="555" y="836" width="12" height="10.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M553 836 L561 829 L569 836 Z" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8"/>
+<text x="608" y="852.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7.05</text>
+<text x="657" y="852.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">NP(NP)</text>
+<text x="715" y="852.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">NP(13.66)</text>
+<text x="773" y="852.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">20.27(10.13)</text>
+<text x="831" y="852.5" font-size="9" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">16.49(8.24)</text>
+<text x="872.4" y="852.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">12.37</text>
+<text x="897.2" y="852.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6.56</text>
+<text x="922" y="852.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5.69</text>
+<text x="946.8" y="852.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5.19</text>
+<text x="971.6" y="852.5" font-size="7.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4.70</text>
+<line x1="538" y1="871.5" x2="984" y2="871.5" stroke="#1A1512" stroke-width="1.1"/>
+<line x1="588" y1="613.5" x2="588" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="628" y1="613.5" x2="628" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="686" y1="613.5" x2="686" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="744" y1="613.5" x2="744" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="802" y1="613.5" x2="802" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="860" y1="613.5" x2="860" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="884.8" y1="613.5" x2="884.8" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="909.6" y1="613.5" x2="909.6" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="934.4" y1="613.5" x2="934.4" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="959.2" y1="613.5" x2="959.2" y2="871.5" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="538" y="883.5" font-size="9" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Notes to Table 9.23.13.11.-D.:</text>
+<text x="538" y="894.5" font-size="9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(1) See Sentence 9.23.3.5.(3) for a description of framing types and fastening requirements.</text>
+<text x="538" y="905.5" font-size="9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(2) NP = not permitted. Values within round brackets are permitted for braced wall panels</text>
+<text x="538" y="916.5" font-size="9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">with gypsum board installed on both sides.</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">This Article applies to buildings where</text>
+<text x="1092" y="243.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(a) the seismic design parameter, Smax, is not greater than 0.47,</text>
+<text x="1092" y="260.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(b) the 1-in-50-year hourly wind pressure (HWP) is not greater than</text>
+<text x="1092" y="277.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">0.60 kPa, (c) the specified roof snow load, as calculated in</text>
+<text x="1092" y="294.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">accordance with Article 9.4.2.2, is not greater than 2 kPa, (d) the</text>
+<text x="1092" y="311.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">plan dimensions of the building are each not greater than 21.2 m,</text>
+<text x="1092" y="328.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(e) the building is located in rough terrain, as described in Note</text>
+<text x="1092" y="345.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">A-9.23.13.7.(3) and (4), (f) the greatest eave-to-ridge height of</text>
+<text x="1092" y="362.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">the roof is not greater than 3 m, (g) the braced wall panels are</text>
+<text x="1092" y="379.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">constructed with gypsum board on at least one side, (h) the braced</text>
+<text x="1092" y="396.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">wall bands are continuously sheathed, and (i) the building is of</text>
+<text x="1092" y="413.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">normal-weight construction, as defined in Clause 9.23.13.2.(3)(a),</text>
+<text x="1092" y="430.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">except as provided in Sentence (4).</text>
+<text x="1092" y="448.55" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.23.13.11.(1)</text>
+<circle cx="1068" cy="473.425" r="13" fill="#B4552D"/>
+<text x="1068" y="473.925" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="479.425" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Except as provided in Sentence (3), the minimum total length</text>
+<text x="1092" y="496.975" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">of all braced wall panels in each direction is determined in</text>
+<text x="1092" y="514.525" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">accordance with</text>
+<text x="1092" y="532.075" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(a) Table 9.23.13.11-A where Smax is not greater than 0.3 and HWP</text>
+<text x="1092" y="549.075" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">is not greater than 0.5 kPa, or (b) Table 9.23.13.11-B.</text>
+<text x="1092" y="567.075" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.23.13.11.(2)</text>
+<circle cx="1068" cy="591.95" r="13" fill="#B4552D"/>
+<text x="1068" y="592.45" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="597.95" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Except as provided in Sentence (4), the minimum total length</text>
+<text x="1092" y="615.5" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">of all braced wall panels in each braced wall band in the</text>
+<text x="1092" y="633.05" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">direction perpendicular to a single building face partially</text>
+<text x="1092" y="650.6" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">clad with masonry veneer is determined in accordance with</text>
+<text x="1092" y="668.15" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(a) Table 9.23.13.11-C where Smax is not greater than 0.3 and HWP</text>
+<text x="1092" y="685.15" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">is not greater than 0.50 kPa, or (b) Table 9.23.13.11-D</text>
+<text x="1092" y="703.15" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.23.13.11.(3)</text>
+<circle cx="1068" cy="728.025" r="13" fill="#B4552D"/>
+<text x="1068" y="728.525" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="734.025" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Wall portions clad with masonry veneer that are located both</text>
+<text x="1092" y="751.575" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">perpendicular to a braced wall band and within a braced wall</text>
+<text x="1092" y="769.125" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">band are permitted to be considered as normal-weight</text>
+<text x="1092" y="786.675" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">construction.</text>
+<text x="1092" y="805.225" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.23.13.11.(4)</text>
+<circle cx="1068" cy="830.1" r="13" fill="#B4552D"/>
+<text x="1068" y="830.6" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="836.1" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Bracing to resist lateral loads is designed and constructed in</text>
+<text x="1092" y="853.65" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">accordance with Articles A-9.23.13.4. to 9.23.13.6 and</text>
+<text x="1092" y="871.2" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">A-9.23.13.8. to 9.23.13.10.</text>
+<text x="1092" y="889.75" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.23.13.11.(5)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Tables as printed, storey icons redrawn. In Tables -A and -B the row 2 icons repeat row 1, as printed. Also as printed: “Masonary”.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.23.13.11. (page 9-214)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

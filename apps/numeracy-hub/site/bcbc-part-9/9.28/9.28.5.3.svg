@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.28.5.3 Mixing">
+<title>BCBC 2024 · 9.28.5.3 Mixing</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.28 STUCCO</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.28.5.3</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Mixing</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="946" height="408" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Mixing, (1)</text>
+<polygon points="114.3,392.0 223.4,455.0 223.4,420.0 114.3,357.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="296.1,413.0 223.4,455.0 223.4,420.0 296.1,378.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="187.0,315.0 296.1,378.0 223.4,420.0 114.3,357.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="187.0,320.6 286.4,378.0 223.4,414.4 124.0,357.0" fill="#E9E6DD" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="179.3" y1="355.1" x2="183.0" y2="357.2" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="188.0" y1="363.8" x2="191.6" y2="365.9" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="239.6" y1="360.5" x2="243.3" y2="362.6" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="143.5" y1="352.5" x2="147.1" y2="354.6" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="197.8" y1="346.7" x2="201.4" y2="348.8" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="251.2" y1="392.1" x2="254.9" y2="394.2" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="236.6" y1="384.1" x2="240.3" y2="386.2" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="236.3" y1="363.8" x2="239.9" y2="365.9" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="197.7" y1="385.7" x2="201.3" y2="387.8" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="194.4" y1="376.0" x2="198.0" y2="378.1" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="243.8" y1="362.8" x2="247.5" y2="364.9" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="223.5" y1="383.5" x2="227.1" y2="385.6" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="212.4" y1="342.6" x2="216.0" y2="344.7" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="239.4" y1="385.5" x2="243.1" y2="387.6" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="204.6" y1="390.4" x2="208.2" y2="392.5" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="201.9" y1="391.4" x2="205.6" y2="393.5" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="179.7" y1="371.2" x2="183.3" y2="373.3" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="177.0" y1="377.9" x2="180.6" y2="380.0" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="260.7" y1="374.6" x2="264.3" y2="376.7" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="187.6" y1="339.8" x2="191.3" y2="341.9" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="250.4" y1="389.5" x2="254.0" y2="391.6" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="227.2" y1="367.8" x2="230.8" y2="369.9" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="211.9" y1="364.2" x2="215.6" y2="366.3" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="187.3" y1="362.3" x2="190.9" y2="364.4" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="191.2" y1="384.2" x2="194.8" y2="386.3" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="198.6" y1="390.0" x2="202.3" y2="392.1" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="211.0" y1="400.9" x2="214.6" y2="403.0" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="238.5" y1="365.9" x2="242.2" y2="368.0" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="212.8" y1="400.4" x2="216.4" y2="402.5" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="237.8" y1="390.5" x2="241.4" y2="392.6" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="239.8" y1="369.5" x2="243.4" y2="371.6" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="231.0" y1="386.8" x2="234.7" y2="388.9" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="209.2" y1="342.8" x2="212.8" y2="344.9" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="210.8" y1="400.8" x2="214.4" y2="402.9" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="152.2" y1="355.3" x2="155.9" y2="357.4" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="215.8" y1="352.0" x2="219.4" y2="354.1" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="172.4" y1="365.0" x2="176.0" y2="367.1" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="262.9" y1="372.6" x2="266.6" y2="374.7" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="239.7" y1="359.3" x2="243.4" y2="361.4" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="233.8" y1="373.5" x2="237.4" y2="375.6" stroke="#9AA1A8" stroke-width="1.4" stroke-linecap="round"/>
+<text x="95" y="480" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">1  Dry materials mixed</text>
+<text x="95" y="497" font-size="12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">thoroughly (1)</text>
+<line x1="305" y1="385" x2="380" y2="385" stroke="#1A1512" stroke-width="2"/>
+<polygon points="380.0,385.0 369.9,389.3 369.9,380.7" fill="#1A1512"/>
+<polygon points="448.9,346.5 448.5,349.1 447.4,351.6 445.5,353.9 442.9,356.0 439.7,357.9 436.1,359.4 432.0,360.5 427.7,361.1 423.2,361.3 418.7,361.1 414.4,360.5 410.3,359.4 406.7,357.9 403.5,356.0 400.9,353.9 399.0,351.6 397.9,349.1 397.5,346.5 397.5,301.7 397.9,304.3 399.0,306.8 400.9,309.1 403.5,311.2 406.7,313.1 410.3,314.6 414.4,315.7 418.7,316.3 423.2,316.5 427.7,316.3 432.0,315.7 436.1,314.6 439.7,313.1 442.9,311.2 445.5,309.1 447.4,306.8 448.5,304.3 448.9,301.7" fill="#C9D0D6" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="441.4,312.2 437.9,313.9 434.1,315.2 429.8,316.0 425.4,316.5 421.0,316.5 416.5,316.0 412.3,315.2 408.4,313.9 405.0,312.2 402.1,310.2 399.9,308.0 398.3,305.5 397.6,303.0 397.6,300.4 398.3,297.9 399.9,295.4 402.1,293.2 405.0,291.2 408.4,289.5 412.3,288.2 416.5,287.4 421.0,286.9 425.4,286.9 429.8,287.4 434.1,288.2 437.9,289.5 441.4,291.2 444.3,293.2 446.5,295.4 448.0,297.9 448.8,300.4 448.8,303.0 448.0,305.5 446.5,308.0 444.3,310.2" fill="#CFE6F2" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="429.3,392.0 538.4,455.0 538.4,420.0 429.3,357.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="611.1,413.0 538.4,455.0 538.4,420.0 611.1,378.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="502.0,315.0 611.1,378.0 538.4,420.0 429.3,357.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="502.0,320.6 601.4,378.0 538.4,414.4 439.0,357.0" fill="#A9A398" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="410" y="480" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">2  Water added, then</text>
+<text x="410" y="497" font-size="12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">mixed thoroughly again (1)</text>
+<line x1="620" y1="385" x2="695" y2="385" stroke="#1A1512" stroke-width="2"/>
+<polygon points="695.0,385.0 684.9,389.3 684.9,380.7" fill="#1A1512"/>
+<polygon points="774.9,357.0 884.0,420.0 884.0,308.0 774.9,245.0" fill="#D2B177" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="896.1,413.0 884.0,420.0 884.0,308.0 896.1,301.0" fill="#BE9C62" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="787.0,238.0 896.1,301.0 884.0,308.0 774.9,245.0" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="772.9,358.1 836.0,394.5 836.0,282.5 772.9,246.1" fill="#D3CDC1" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="837.9,393.4 836.0,394.5 836.0,282.5 837.9,281.4" fill="#C3BCAE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="774.9,245.0 837.9,281.4 836.0,282.5 772.9,246.1" fill="#E2DDD2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="725" y="480" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">3  Stucco applied, not later</text>
+<text x="725" y="497" font-size="12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">than 3 h after the initial</text>
+<text x="725" y="514" font-size="12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">mixing (2)</text>
+<text x="56" y="548" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Pictograms, schematic</text>
+<rect x="42" y="572" width="946" height="346" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="592.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="592.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="82" y="597" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Time from the initial mixing, (2)</text>
+<rect x="110.0" y="720.0" width="450.0" height="40.0" fill="#D7EBDD" stroke="#1A1512" stroke-width="1"/>
+<rect x="560.0" y="720.0" width="300.0" height="40.0" fill="#F6D6D2" stroke="#1A1512" stroke-width="1"/>
+<path d="M327.0 742.0 l5.3 5.3 l10.6 -12.0" fill="none" stroke="#2E7D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="703" y1="733" x2="717" y2="747" stroke="#B4552D" stroke-width="3.5"/>
+<line x1="703" y1="747" x2="717" y2="733" stroke="#B4552D" stroke-width="3.5"/>
+<line x1="110" y1="760" x2="110" y2="770" stroke="#1A1512" stroke-width="1.2"/>
+<text x="110" y="788" font-size="12.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">0 h</text>
+<line x1="260" y1="760" x2="260" y2="770" stroke="#1A1512" stroke-width="1.2"/>
+<text x="260" y="788" font-size="12.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">1 h</text>
+<line x1="410" y1="760" x2="410" y2="770" stroke="#1A1512" stroke-width="1.2"/>
+<text x="410" y="788" font-size="12.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">2 h</text>
+<line x1="560" y1="760" x2="560" y2="770" stroke="#1A1512" stroke-width="1.2"/>
+<text x="560" y="788" font-size="12.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">3 h</text>
+<line x1="710" y1="760" x2="710" y2="770" stroke="#1A1512" stroke-width="1.2"/>
+<text x="710" y="788" font-size="12.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">4 h</text>
+<line x1="860" y1="760" x2="860" y2="770" stroke="#1A1512" stroke-width="1.2"/>
+<text x="860" y="788" font-size="12.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">5 h</text>
+<line x1="110" y1="690" x2="110" y2="760" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="560" y1="690" x2="560" y2="770" stroke="#B4552D" stroke-width="2.4"/>
+<text x="110" y="682" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Initial mixing</text>
+<text x="568" y="682" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Stucco applied not later than 3 h after (2)</text>
+<text x="335" y="820" font-size="12" font-weight="800" fill="#2E7D4F" text-anchor="middle" class="fb">Apply in this period</text>
+<text x="710" y="820" font-size="12" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">Too late to apply</text>
+<text x="56" y="906" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Bar to scale in hours</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Materials are thoroughly mixed before and</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">after water is added.</text>
+<text x="1092" y="273.8" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.28.5.3.(1)</text>
+<circle cx="1068" cy="310.15" r="13" fill="#B4552D"/>
+<text x="1068" y="310.65" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="316.15" font-size="18" font-weight="600" fill="#1A1512" class="fb">Stucco is applied not later than 3 h after the</text>
+<text x="1092" y="339.55" font-size="18" font-weight="600" fill="#1A1512" class="fb">initial mixing.</text>
+<text x="1092" y="363.95" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.28.5.3.(2)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Mixing box, pail and wall are pictograms. B starts at the initial mixing, as the Article words it.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.28.5.3. (page 9-272)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

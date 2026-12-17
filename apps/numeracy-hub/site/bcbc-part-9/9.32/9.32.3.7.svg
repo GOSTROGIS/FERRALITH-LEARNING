@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.32.3.7 Heated Crawl Space Ventilation">
+<title>BCBC 2024 · 9.32.3.7 Heated Crawl Space Ventilation</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.32 VENTILATION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.32.3.7</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Heated Crawl Space Ventilation</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="306" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Forced-air, no return from it, (1)</text>
+<rect x="76.0" y="280.0" width="248.0" height="60.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="76.0" y="340.0" width="248.0" height="16.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="60.0" y="340.0" width="16.0" height="110.0" fill="#D5D3CF" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="324.0" y="340.0" width="16.0" height="110.0" fill="#D5D3CF" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="76.0" y="436.0" width="248.0" height="14.0" fill="#E9E1D3" stroke="#1A1512" stroke-width="1"/>
+<line x1="40" y1="380" x2="60" y2="380" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="340" y1="380" x2="360" y2="380" stroke="#1A1512" stroke-width="1.6"/>
+<text x="146" y="296" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Floor space above</text>
+<text x="86" y="426" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Heated crawl space</text>
+<rect x="266.0" y="284.0" width="34.0" height="50.0" fill="#D9D6D0" stroke="#1A1512" stroke-width="1.2"/>
+<circle cx="283.0" cy="315.0" r="9.0" fill="#FFFFFF" stroke="#5C554E" stroke-width="1.6"/>
+<path d="M283.0 315.0 Q278.4 308.3 283.0 307.8" fill="none" stroke="#5C554E" stroke-width="1.6"/>
+<path d="M283.0 315.0 Q279.5 322.3 276.8 318.6" fill="none" stroke="#5C554E" stroke-width="1.6"/>
+<path d="M283.0 315.0 Q291.1 314.4 289.2 318.6" fill="none" stroke="#5C554E" stroke-width="1.6"/>
+<path d="M283.0 340.0 L283.0 390.0 L196.0 390.0" fill="none" stroke="#1A1512" stroke-width="9.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M283.0 340.0 L283.0 390.0 L196.0 390.0" fill="none" stroke="#DCEBF6" stroke-width="7" stroke-linejoin="round" stroke-linecap="butt"/>
+<circle cx="190.0" cy="390.0" r="6.0" fill="#FFFFFF" stroke="#2E86C1" stroke-width="1.6"/>
+<circle cx="190.0" cy="390.0" r="2.2" fill="#2E86C1"/>
+<rect x="116.0" y="338.0" width="34.0" height="20.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="122" y1="340" x2="122" y2="356" stroke="#1A1512" stroke-width="1"/>
+<line x1="129" y1="340" x2="129" y2="356" stroke="#1A1512" stroke-width="1"/>
+<line x1="136" y1="340" x2="136" y2="356" stroke="#1A1512" stroke-width="1"/>
+<line x1="143" y1="340" x2="143" y2="356" stroke="#1A1512" stroke-width="1"/>
+<line x1="133" y1="412" x2="133" y2="334" stroke="#5C554E" stroke-width="1.8"/>
+<polygon points="133.0,334.0 137.3,344.1 128.7,344.1" fill="#5C554E"/>
+<line x1="133" y1="338" x2="56" y2="247.9" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="133.0" cy="338.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="60" y="212" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">At least one air-transfer</text>
+<text x="60" y="226.95" font-size="10.58" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">grille to the floor</text>
+<text x="60" y="241.9" font-size="10.58" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">space above (1)</text>
+<line x1="194" y1="462.5" x2="283" y2="370" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="283.0" cy="370.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="194" y="476" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Heated by forced air,</text>
+<text x="194" y="490.95" font-size="10.58" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">no return from the</text>
+<text x="194" y="505.9" font-size="10.58" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">crawl space</text>
+<text x="56" y="517" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Section, schematic</text>
+<rect x="362" y="152" width="306" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="382.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="382.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="402" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Other heat: grille and system, (2)(a)</text>
+<rect x="396.0" y="280.0" width="248.0" height="60.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="396.0" y="340.0" width="248.0" height="16.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="380.0" y="340.0" width="16.0" height="110.0" fill="#D5D3CF" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="644.0" y="340.0" width="16.0" height="110.0" fill="#D5D3CF" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="396.0" y="436.0" width="248.0" height="14.0" fill="#E9E1D3" stroke="#1A1512" stroke-width="1"/>
+<line x1="360" y1="380" x2="380" y2="380" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="660" y1="380" x2="680" y2="380" stroke="#1A1512" stroke-width="1.6"/>
+<text x="534" y="296" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Floor space above</text>
+<text x="406" y="426" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Heated crawl space</text>
+<rect x="566.0" y="416.0" width="60.0" height="16.0" fill="#F3D9D5" stroke="#1A1512" stroke-width="1"/>
+<line x1="572" y1="418" x2="572" y2="430" stroke="#B4552D" stroke-width="1"/>
+<line x1="583" y1="418" x2="583" y2="430" stroke="#B4552D" stroke-width="1"/>
+<line x1="594" y1="418" x2="594" y2="430" stroke="#B4552D" stroke-width="1"/>
+<line x1="605" y1="418" x2="605" y2="430" stroke="#B4552D" stroke-width="1"/>
+<line x1="616" y1="418" x2="616" y2="430" stroke="#B4552D" stroke-width="1"/>
+<rect x="436.0" y="338.0" width="34.0" height="20.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="442" y1="340" x2="442" y2="356" stroke="#1A1512" stroke-width="1"/>
+<line x1="449" y1="340" x2="449" y2="356" stroke="#1A1512" stroke-width="1"/>
+<line x1="456" y1="340" x2="456" y2="356" stroke="#1A1512" stroke-width="1"/>
+<line x1="463" y1="340" x2="463" y2="356" stroke="#1A1512" stroke-width="1"/>
+<line x1="453" y1="412" x2="453" y2="334" stroke="#5C554E" stroke-width="1.8"/>
+<polygon points="453.0,334.0 457.3,344.1 448.7,344.1" fill="#5C554E"/>
+<path d="M526.0 380.0 L526.0 280.0" fill="none" stroke="#1A1512" stroke-width="9.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M526.0 380.0 L526.0 280.0" fill="none" stroke="#E8E1F1" stroke-width="7" stroke-linejoin="round" stroke-linecap="butt"/>
+<circle cx="526.0" cy="386.0" r="6.0" fill="#FFFFFF" stroke="#7D5BA6" stroke-width="1.6"/>
+<line x1="522.304" y1="383" x2="529.696" y2="383" stroke="#7D5BA6" stroke-width="1"/>
+<line x1="521.5" y1="386" x2="530.5" y2="386" stroke="#7D5BA6" stroke-width="1"/>
+<line x1="522.304" y1="389" x2="529.696" y2="389" stroke="#7D5BA6" stroke-width="1"/>
+<line x1="453" y1="338" x2="376" y2="232.95" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="453.0" cy="338.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="380" y="212" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">One air-transfer grille</text>
+<text x="380" y="226.95" font-size="10.58" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">(2)(a)(i)</text>
+<line x1="526" y1="284" x2="510" y2="247.9" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="526.0" cy="284.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="514" y="212" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Principal ventilation</text>
+<text x="514" y="226.95" font-size="10.58" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">system: supply outlet or</text>
+<text x="514" y="241.9" font-size="10.58" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">exhaust inlet (2)(a)(ii)</text>
+<line x1="596" y1="416" x2="546" y2="492" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="596.0" cy="416.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="550" y="486" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Heater, example</text>
+<text x="376" y="517" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Section, schematic. Exhaust inlet shown</text>
+<rect x="682" y="152" width="306" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="702.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="702.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="722" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">2 grilles per 30 m², (2)(b)</text>
+<rect x="720.0" y="240.0" width="240.0" height="144.0" fill="#E9E1D3" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="840" y1="240" x2="840" y2="384" stroke="#5C554E" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="758.4" y="278.4" width="26.0" height="14.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="764.4" y1="280.4" x2="764.4" y2="290.4" stroke="#1A1512" stroke-width="1"/>
+<line x1="771.4" y1="280.4" x2="771.4" y2="290.4" stroke="#1A1512" stroke-width="1"/>
+<line x1="778.4" y1="280.4" x2="778.4" y2="290.4" stroke="#1A1512" stroke-width="1"/>
+<rect x="758.4" y="336.0" width="26.0" height="14.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="764.4" y1="338" x2="764.4" y2="348" stroke="#1A1512" stroke-width="1"/>
+<line x1="771.4" y1="338" x2="771.4" y2="348" stroke="#1A1512" stroke-width="1"/>
+<line x1="778.4" y1="338" x2="778.4" y2="348" stroke="#1A1512" stroke-width="1"/>
+<rect x="878.4" y="278.4" width="26.0" height="14.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="884.4" y1="280.4" x2="884.4" y2="290.4" stroke="#1A1512" stroke-width="1"/>
+<line x1="891.4" y1="280.4" x2="891.4" y2="290.4" stroke="#1A1512" stroke-width="1"/>
+<line x1="898.4" y1="280.4" x2="898.4" y2="290.4" stroke="#1A1512" stroke-width="1"/>
+<rect x="878.4" y="336.0" width="26.0" height="14.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="884.4" y1="338" x2="884.4" y2="348" stroke="#1A1512" stroke-width="1"/>
+<line x1="891.4" y1="338" x2="891.4" y2="348" stroke="#1A1512" stroke-width="1"/>
+<line x1="898.4" y1="338" x2="898.4" y2="348" stroke="#1A1512" stroke-width="1"/>
+<text x="780" y="316" font-size="12" font-weight="800" fill="#5C554E" text-anchor="middle" class="fb">30 m²</text>
+<text x="900" y="316" font-size="12" font-weight="800" fill="#5C554E" text-anchor="middle" class="fb">30 m²</text>
+<line x1="720" y1="400" x2="960" y2="400" stroke="#B4552D" stroke-width="0.9" stroke-dasharray="4 3"/>
+<polygon points="720.0,400.0 727.0,396.5 727.0,403.5" fill="#B4552D" stroke="#B4552D" stroke-width="0.5"/>
+<polygon points="960.0,400.0 953.0,396.5 953.0,403.5" fill="#B4552D" stroke="#B4552D" stroke-width="0.5"/>
+<text x="840" y="418" font-size="12" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">10.0 m (32′-9¾″)</text>
+<line x1="706" y1="240" x2="706" y2="384" stroke="#B4552D" stroke-width="0.9" stroke-dasharray="4 3"/>
+<polygon points="706.0,240.0 702.5,247.0 709.5,247.0" fill="#B4552D" stroke="#B4552D" stroke-width="0.5"/>
+<polygon points="706.0,384.0 702.5,377.0 709.5,377.0" fill="#B4552D" stroke="#B4552D" stroke-width="0.5"/>
+<text x="700.0" y="312.0" font-size="12" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb" transform="rotate(-90 700.0 312.0)">6.0 m (19′-8¼″)</text>
+<text x="704" y="448" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Example: 60 m² of crawl space, 60 ÷ 30 × 2 =</text>
+<text x="704" y="464.8" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">4 air-transfer grilles to the floor space</text>
+<text x="704" y="481.6" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">above.</text>
+<text x="696" y="517" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Plan, example, computed</text>
+<rect x="42" y="541" width="306" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="561.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="561.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">D</text>
+<text x="82" y="566" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Grille and exhaust fan, (2)(c) and (4)</text>
+<rect x="76.0" y="649.0" width="226.0" height="60.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="76.0" y="709.0" width="226.0" height="16.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="60.0" y="709.0" width="16.0" height="110.0" fill="#D5D3CF" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="302.0" y="709.0" width="16.0" height="110.0" fill="#D5D3CF" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="76.0" y="805.0" width="226.0" height="14.0" fill="#E9E1D3" stroke="#1A1512" stroke-width="1"/>
+<line x1="40" y1="749" x2="60" y2="749" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="318" y1="749" x2="338" y2="749" stroke="#1A1512" stroke-width="1.6"/>
+<text x="86" y="795" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Heated crawl space</text>
+<rect x="116.0" y="707.0" width="34.0" height="20.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="122" y1="709" x2="122" y2="725" stroke="#1A1512" stroke-width="1"/>
+<line x1="129" y1="709" x2="129" y2="725" stroke="#1A1512" stroke-width="1"/>
+<line x1="136" y1="709" x2="136" y2="725" stroke="#1A1512" stroke-width="1"/>
+<line x1="143" y1="709" x2="143" y2="725" stroke="#1A1512" stroke-width="1"/>
+<line x1="133" y1="781" x2="133" y2="703" stroke="#5C554E" stroke-width="1.8"/>
+<polygon points="133.0,703.0 137.3,713.1 128.7,713.1" fill="#5C554E"/>
+<circle cx="276.0" cy="761.0" r="11.0" fill="#FFFFFF" stroke="#7D5BA6" stroke-width="1.6"/>
+<path d="M276.0 761.0 Q270.4 752.8 276.0 752.2" fill="none" stroke="#7D5BA6" stroke-width="1.6"/>
+<path d="M276.0 761.0 Q271.7 769.9 268.4 765.4" fill="none" stroke="#7D5BA6" stroke-width="1.6"/>
+<path d="M276.0 761.0 Q285.9 760.2 283.6 765.4" fill="none" stroke="#7D5BA6" stroke-width="1.6"/>
+<line x1="287" y1="761" x2="320" y2="761" stroke="#7D5BA6" stroke-width="3"/>
+<line x1="316" y1="761" x2="340" y2="761" stroke="#7D5BA6" stroke-width="2.4"/>
+<polygon points="340.0,761.0 329.9,765.3 329.9,756.7" fill="#7D5BA6"/>
+<rect x="206.0" y="739.0" width="22.0" height="28.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.2"/>
+<text x="217" y="757" font-size="11" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">%</text>
+<line x1="228" y1="753" x2="265" y2="759" stroke="#B4552D" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="133" y1="707" x2="56" y2="621.95" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="133.0" cy="707.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="60" y="601" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">One air-transfer grille</text>
+<text x="60" y="615.95" font-size="10.58" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">(2)(c)(i)</text>
+<line x1="276" y1="750" x2="200" y2="636.9" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="276.0" cy="750.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="204" y="601" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Dedicated exhaust fan</text>
+<text x="204" y="615.95" font-size="10.58" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">to the outdoors, at</text>
+<text x="204" y="630.9" font-size="10.58" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">least 23 L/s (49 cfm) (4)(a)</text>
+<text x="64" y="839" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Controlled by a humidity control device, or</text>
+<text x="64" y="855.1" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">an adjustable timer giving not less than 8</text>
+<text x="64" y="871.2" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">total hours of ventilation per 24 hour period</text>
+<text x="64" y="887.3" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">(4)(b)</text>
+<text x="56" y="906" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Section, schematic. %: humidity control</text>
+<rect x="362" y="541" width="306" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="382.0" cy="561.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="382.0" y="561.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">E</text>
+<text x="402" y="566" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Compartments, (5)</text>
+<rect x="400.0" y="629.0" width="144.0" height="144.0" fill="#E9E1D3" stroke="#1A1512" stroke-width="1.6"/>
+<rect x="544.0" y="629.0" width="96.0" height="144.0" fill="#F1ECE2" stroke="#1A1512" stroke-width="1.6"/>
+<rect x="540.0" y="629.0" width="8.0" height="144.0" fill="#D5D3CF" stroke="#1A1512" stroke-width="1"/>
+<text x="472" y="697" font-size="12" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">Heated</text>
+<text x="472" y="713" font-size="12" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">compartment</text>
+<text x="592" y="697" font-size="12" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">Heated</text>
+<text x="592" y="713" font-size="12" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">compartment</text>
+<rect x="452.8" y="734.6" width="26.0" height="14.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="458.8" y1="736.6" x2="458.8" y2="746.6" stroke="#1A1512" stroke-width="1"/>
+<line x1="465.8" y1="736.6" x2="465.8" y2="746.6" stroke="#1A1512" stroke-width="1"/>
+<line x1="472.8" y1="736.6" x2="472.8" y2="746.6" stroke="#1A1512" stroke-width="1"/>
+<rect x="577.6" y="734.6" width="26.0" height="14.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="583.6" y1="736.6" x2="583.6" y2="746.6" stroke="#1A1512" stroke-width="1"/>
+<line x1="590.6" y1="736.6" x2="590.6" y2="746.6" stroke="#1A1512" stroke-width="1"/>
+<line x1="597.6" y1="736.6" x2="597.6" y2="746.6" stroke="#1A1512" stroke-width="1"/>
+<text x="384" y="809" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Each heated compartment conforms to Sentence</text>
+<text x="384" y="825.8" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(1) or (2) on its own.</text>
+<text x="376" y="906" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Plan, schematic. Divider: a wall, example</text>
+<rect x="682" y="541" width="306" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="702.0" cy="561.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="702.0" y="561.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">F</text>
+<text x="722" y="566" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Grille vent area, (3), computed</text>
+<text x="704" y="609" font-size="13" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">60 m² crawl space</text>
+<text x="704" y="631" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">0.83 × 60 = 49.8 cm²</text>
+<text x="704" y="651" font-size="12.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Greater of 25 and 49.8:</text>
+<text x="704" y="673" font-size="14" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">49.8 cm² (7.7 in²)</text>
+<text x="704" y="719" font-size="13" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">24 m² crawl space</text>
+<text x="704" y="741" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">0.83 × 24 = 19.92 cm²</text>
+<text x="704" y="761" font-size="12.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Greater of 25 and 19.92:</text>
+<text x="704" y="783" font-size="14" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">25 cm² (3.9 in²)</text>
+<text x="704" y="833" font-size="12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Unobstructed vent area of each air-transfer</text>
+<text x="704" y="849.8" font-size="12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">grille required by Sentence (1) or (2).</text>
+<text x="696" y="906" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Computed. Crawl space areas are examples</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="14" font-weight="600" fill="#1A1512" class="fb">Where a crawl space is heated by a ducted forced-air heating</text>
+<text x="1092" y="244.2" font-size="14" font-weight="600" fill="#1A1512" class="fb">system that does not draw air from the crawl space to the</text>
+<text x="1092" y="262.4" font-size="14" font-weight="600" fill="#1A1512" class="fb">furnace through the return air plenum, the crawl space is</text>
+<text x="1092" y="280.6" font-size="14" font-weight="600" fill="#1A1512" class="fb">connected to the floor space above the crawl space by at</text>
+<text x="1092" y="298.8" font-size="14" font-weight="600" fill="#1A1512" class="fb">least one air-transfer grille.</text>
+<text x="1092" y="318" font-size="11.18" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.7.(1)</text>
+<circle cx="1068" cy="344.15" r="13" fill="#B4552D"/>
+<text x="1068" y="344.65" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="350.15" font-size="14" font-weight="600" fill="#1A1512" class="fb">Where a crawl space is heated other than by a ducted</text>
+<text x="1092" y="368.35" font-size="14" font-weight="600" fill="#1A1512" class="fb">forced-air heating system, the crawl space is</text>
+<text x="1092" y="386.55" font-size="13" font-weight="400" fill="#5C554E" class="fb">(a) connected to (i) the floor space above the crawl space by at</text>
+<text x="1092" y="404.23" font-size="13" font-weight="400" fill="#5C554E" class="fb">least one air-transfer grille, and (ii) the principal</text>
+<text x="1092" y="421.91" font-size="13" font-weight="400" fill="#5C554E" class="fb">ventilation system by a supply air outlet or an exhaust air</text>
+<text x="1092" y="439.59" font-size="13" font-weight="400" fill="#5C554E" class="fb">inlet, (b) connected to the floor space above the crawl space by</text>
+<text x="1092" y="457.27" font-size="13" font-weight="400" fill="#5C554E" class="fb">at least 2 air-transfer grilles for every 30 m² (323 ft²) of</text>
+<text x="1092" y="474.95" font-size="13" font-weight="400" fill="#5C554E" class="fb">crawl space area, or (c) connected to (i) the floor space above</text>
+<text x="1092" y="492.63" font-size="13" font-weight="400" fill="#5C554E" class="fb">the crawl space by at least one air-transfer grille, and (ii)</text>
+<text x="1092" y="510.31" font-size="13" font-weight="400" fill="#5C554E" class="fb">the outdoors by a dedicated exhaust fan that complies with</text>
+<text x="1092" y="527.99" font-size="13" font-weight="400" fill="#5C554E" class="fb">Sentence (4).</text>
+<text x="1092" y="546.67" font-size="11.18" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.7.(2)</text>
+<circle cx="1068" cy="572.82" r="13" fill="#B4552D"/>
+<text x="1068" y="573.32" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="578.82" font-size="14" font-weight="600" fill="#1A1512" class="fb">An air-transfer grille required by Sentence (1) or (2) has</text>
+<text x="1092" y="597.02" font-size="14" font-weight="600" fill="#1A1512" class="fb">an unobstructed vent area of the greater of</text>
+<text x="1092" y="615.22" font-size="13" font-weight="400" fill="#5C554E" class="fb">(a) 25 cm² (3.9 in²), and (b) 0.83 cm² for every m² of crawl</text>
+<text x="1092" y="632.9" font-size="13" font-weight="400" fill="#5C554E" class="fb">space area (0.012 in² per ft²).</text>
+<text x="1092" y="651.58" font-size="11.18" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.7.(3)</text>
+<circle cx="1068" cy="677.73" r="13" fill="#B4552D"/>
+<text x="1068" y="678.23" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="683.73" font-size="14" font-weight="600" fill="#1A1512" class="fb">Where a dedicated exhaust fan is installed in accordance</text>
+<text x="1092" y="701.93" font-size="14" font-weight="600" fill="#1A1512" class="fb">with Subclause (2)(c)(ii), the dedicated exhaust fan</text>
+<text x="1092" y="720.13" font-size="13" font-weight="400" fill="#5C554E" class="fb">(a) provides an air-flow rate of at least 23 L/s (49 cfm), and</text>
+<text x="1092" y="737.81" font-size="13" font-weight="400" fill="#5C554E" class="fb">(b) is controlled by (i) a humidity control device, or (ii) an</text>
+<text x="1092" y="755.49" font-size="13" font-weight="400" fill="#5C554E" class="fb">adjustable time control device that is capable of providing not</text>
+<text x="1092" y="773.17" font-size="13" font-weight="400" fill="#5C554E" class="fb">less than 8 total hours of ventilation per 24 hour period.</text>
+<text x="1092" y="791.85" font-size="11.18" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.7.(4)</text>
+<circle cx="1068" cy="818" r="13" fill="#B4552D"/>
+<text x="1068" y="818.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="824" font-size="14" font-weight="600" fill="#1A1512" class="fb">Where a crawl space is divided into 2 or more compartments,</text>
+<text x="1092" y="842.2" font-size="14" font-weight="600" fill="#1A1512" class="fb">each heated compartment conforms to Sentence (1) or (2).</text>
+<text x="1092" y="861.4" font-size="11.18" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.7.(5)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">C and F are computed for example areas, 60 m² gives a whole number of 30 m² units. Schematic.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.32.3.7. (page 9-293)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

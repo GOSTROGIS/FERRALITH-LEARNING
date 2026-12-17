@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.3.2.8 Undersized Lumber">
+<title>BCBC 2024 · 9.3.2.8 Undersized Lumber</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.3 MATERIALS, SYSTEMS AND EQUIPMENT</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.3.2.8</text>
+<text x="246.32" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Undersized Lumber</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><path d="M444.9 438.8 L800.0 643.9 L595.1 762.2 L240.0 557.1 Z" fill="#EEE8DC" fill-rule="evenodd" stroke="#D5CCBC" stroke-width="1"/>
+<polygon points="418.2,477.9 438.7,489.7 438.7,418.7 418.2,406.9" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="462.0,476.3 438.7,489.7 438.7,418.7 462.0,405.3" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="441.5,393.5 462.0,405.3 438.7,418.7 418.2,406.9" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="698.2,639.5 718.7,651.4 718.7,580.4 698.2,568.6" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="742.0,638.0 718.7,651.4 718.7,580.4 742.0,567.0" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="721.5,555.2 742.0,567.0 718.7,580.4 698.2,568.6" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="432.0,402.9 725.7,572.4 725.7,553.9 432.0,384.3" fill="#DDB683" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="728.3,570.9 725.7,572.4 725.7,553.9 728.3,552.4" fill="#C99E68" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="434.6,382.8 728.3,552.4 725.7,553.9 432.0,384.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<line x1="438.9" y1="406.8" x2="438.9" y2="429.4" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="718.9" y1="568.5" x2="718.9" y2="591.0" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="438.9" y1="426.5" x2="718.9" y2="588.2" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="433.9" y1="431.5" x2="443.9" y2="421.5" stroke="#1A1512" stroke-width="2"/>
+<line x1="713.9" y1="593.2" x2="723.9" y2="583.2" stroke="#1A1512" stroke-width="2"/>
+<text x="578.9" y="499.4" font-size="17" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D"></tspan></text>
+<line x1="725.7" y1="572.4" x2="702.8" y2="585.7" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="725.7" y1="553.9" x2="702.8" y2="567.1" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="705.2" y1="584.2" x2="705.2" y2="565.7" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="700.2" y1="589.2" x2="710.2" y2="579.2" stroke="#1A1512" stroke-width="2"/>
+<line x1="700.2" y1="570.7" x2="710.2" y2="560.7" stroke="#1A1512" stroke-width="2"/>
+<text x="697.2" y="581.0" font-size="14" font-weight="500" fill="#1A1512" text-anchor="end" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">235 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="11.48"> (9¼″)</tspan></text>
+<polygon points="295.3,548.8 315.8,560.7 315.8,489.7 295.3,477.9" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="339.0,547.3 315.8,560.7 315.8,489.7 339.0,476.3" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="318.5,464.5 339.0,476.3 315.8,489.7 295.3,477.9" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="561.7,702.6 582.1,714.4 582.1,643.5 561.7,631.6" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="605.4,701.0 582.1,714.4 582.1,643.5 605.4,630.1" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="584.9,618.2 605.4,630.1 582.1,643.5 561.7,631.6" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="309.1,473.8 589.1,635.5 589.1,617.9 309.1,456.2" fill="#DDB683" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="591.7,634.0 589.1,635.5 589.1,617.9 591.7,616.4" fill="#C99E68" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="311.7,454.7 591.7,616.4 589.1,617.9 309.1,456.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<line x1="315.9" y1="477.8" x2="315.9" y2="500.3" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="582.3" y1="631.6" x2="582.3" y2="654.1" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="315.9" y1="497.5" x2="582.3" y2="651.3" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="310.9" y1="502.5" x2="320.9" y2="492.5" stroke="#1A1512" stroke-width="2"/>
+<line x1="577.3" y1="656.3" x2="587.3" y2="646.3" stroke="#1A1512" stroke-width="2"/>
+<text x="449.1" y="566.4" font-size="17" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D"></tspan></text>
+<line x1="589.1" y1="635.5" x2="566.2" y2="648.8" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="589.1" y1="617.9" x2="566.2" y2="631.2" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="568.6" y1="647.3" x2="568.6" y2="629.7" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="563.6" y1="652.3" x2="573.6" y2="642.3" stroke="#1A1512" stroke-width="2"/>
+<line x1="563.6" y1="634.7" x2="573.6" y2="624.7" stroke="#1A1512" stroke-width="2"/>
+<text x="560.6" y="644.5" font-size="14" font-weight="500" fill="#1A1512" text-anchor="end" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">223.25 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="11.48"> (8 13/16″)</tspan></text>
+<text x="592.5" y="505.2" font-size="15" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb h">span from the Span Tables</text>
+<text x="455.9" y="600.3" font-size="15" font-weight="700" fill="#B4552D" text-anchor="middle" class="fb h">that span × 0.95</text>
+<circle cx="387.6" cy="501.6" r="3.2" fill="#1A1512"/>
+<path d="M387.6 501.6 L347.6 361.6" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="347.6" cy="361.6" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="347.6" y="362.1" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="327.6" y="366.6" font-size="15" font-weight="600" fill="#1A1512" text-anchor="end" class="fb h">Undersized up to 5%</text>
+<text x="327.6" y="384.9" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="end" class="fb h">reduce the span 5%</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Joists, rafters, lintels and beams up to 5%</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">less than the actual Canadian standard sizes</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">may be used where the allowable spans for the</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">grade and species are reduced 5% from the Span</text>
+<text x="1092" y="319.6" font-size="18" font-weight="600" fill="#1A1512" class="fb">Tables for full size members.</text>
+<text x="1092" y="344" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.3.2.8.(1)</text>
+<text x="1092" y="386.35" font-size="18" font-weight="600" fill="#1A1512" class="fb">What the Note adds</text>
+<text x="1092" y="409.75" font-size="17" font-weight="400" fill="#5C554E" class="fb">The grade stamp shows the reduced size, which may</text>
+<text x="1092" y="432.87" font-size="17" font-weight="400" fill="#5C554E" class="fb">not be less than 95% of the standard size. The</text>
+<text x="1092" y="455.99" font-size="17" font-weight="400" fill="#5C554E" class="fb">spans are reduced a full 5% even if the undersize</text>
+<text x="1092" y="479.11" font-size="17" font-weight="400" fill="#5C554E" class="fb">is less than 5%.</text>
+<text x="1092" y="503.23" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">Note A-9.3.2.8.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: a 38 × 235 joist and the same joist 5% shallower (223.25 mm). The two spans are drawn to scale, the span value comes from the tables.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.3.2.8. (page 9-12), with Note A-9.3.2.8.(1)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

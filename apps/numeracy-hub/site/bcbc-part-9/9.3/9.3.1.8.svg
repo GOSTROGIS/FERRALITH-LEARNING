@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.3.1.8 Admixtures">
+<title>BCBC 2024 · 9.3.1.8 Admixtures</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.3 MATERIALS, SYSTEMS AND EQUIPMENT</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.3.1.8</text>
+<text x="246.32" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Admixtures</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><path d="M456.7 439.7 L710.0 586.0 L563.3 670.7 L310.0 524.4 Z" fill="#EEE8DC" fill-rule="evenodd" stroke="#D5CCBC" stroke-width="1"/>
+<polygon points="416.7,501.3 467.3,530.6 467.3,456.7 416.7,427.4" fill="#F1EEEA" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="507.3,507.5 467.3,530.6 467.3,456.7 507.3,433.6" fill="#E4E0DA" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="456.7,404.3 507.3,433.6 467.3,456.7 416.7,427.4" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="494.5,432.0 494.4,432.9 494.0,433.7 493.3,434.5 492.5,435.2 491.5,435.8 490.2,436.3 488.9,436.6 487.5,436.9 486.0,436.9 484.5,436.9 483.1,436.6 481.8,436.3 480.5,435.8 479.5,435.2 478.7,434.5 478.0,433.7 477.6,432.9 477.5,432.0 477.5,424.3 477.6,425.2 478.0,426.0 478.7,426.8 479.5,427.5 480.5,428.1 481.8,428.6 483.1,428.9 484.5,429.2 486.0,429.2 487.5,429.2 488.9,428.9 490.2,428.6 491.5,428.1 492.5,427.5 493.3,426.8 494.0,426.0 494.4,425.2 494.5,424.3" fill="#DDDDDD" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="492.0,427.8 490.9,428.4 489.6,428.8 488.2,429.1 486.7,429.2 485.3,429.2 483.8,429.1 482.4,428.8 481.1,428.4 480.0,427.8 479.0,427.1 478.3,426.4 477.8,425.6 477.5,424.8 477.5,423.9 477.8,423.1 478.3,422.3 479.0,421.5 480.0,420.9 481.1,420.3 482.4,419.9 483.8,419.6 485.3,419.5 486.7,419.5 488.2,419.6 489.6,419.9 490.9,420.3 492.0,420.9 493.0,421.5 493.7,422.3 494.2,423.1 494.5,423.9 494.5,424.8 494.2,425.6 493.7,426.4 493.0,427.1" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="440.7,419.7 456.7,429.0 456.7,419.7 440.7,410.5" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="462.0,425.9 456.7,429.0 456.7,419.7 462.0,416.6" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="446.0,407.4 462.0,416.6 456.7,419.7 440.7,410.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="510.0,601.4 560.7,630.6 560.7,556.7 510.0,527.5" fill="#FFD873" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="600.7,607.6 560.7,630.6 560.7,556.7 600.7,533.7" fill="#F4C548" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="550.0,504.4 600.7,533.7 560.7,556.7 510.0,527.5" fill="#FFE7A3" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="587.8,532.1 587.7,533.0 587.3,533.8 586.7,534.6 585.8,535.3 584.8,535.9 583.6,536.4 582.2,536.7 580.8,536.9 579.3,537.0 577.9,536.9 576.4,536.7 575.1,536.4 573.9,535.9 572.8,535.3 572.0,534.6 571.4,533.8 571.0,533.0 570.8,532.1 570.8,524.4 571.0,525.3 571.4,526.1 572.0,526.9 572.8,527.6 573.9,528.2 575.1,528.7 576.4,529.0 577.9,529.2 579.3,529.3 580.8,529.2 582.2,529.0 583.6,528.7 584.8,528.2 585.8,527.6 586.7,526.9 587.3,526.1 587.7,525.3 587.8,524.4" fill="#DDDDDD" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="585.3,527.9 584.2,528.4 582.9,528.9 581.5,529.1 580.1,529.3 578.6,529.3 577.1,529.1 575.7,528.9 574.5,528.4 573.3,527.9 572.4,527.2 571.6,526.5 571.1,525.7 570.9,524.8 570.9,524.0 571.1,523.1 571.6,522.3 572.4,521.6 573.3,520.9 574.5,520.4 575.7,520.0 577.1,519.7 578.6,519.5 580.1,519.5 581.5,519.7 582.9,520.0 584.2,520.4 585.3,520.9 586.3,521.6 587.0,522.3 587.5,523.1 587.8,524.0 587.8,524.8 587.5,525.7 587.0,526.5 586.3,527.2" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="534.0,519.8 550.0,529.0 550.0,519.8 534.0,510.6" fill="#FFD873" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="555.3,526.0 550.0,529.0 550.0,519.8 555.3,516.7" fill="#F4C548" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="539.3,507.5 555.3,516.7 550.0,519.8 534.0,510.6" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<circle cx="442.0" cy="469.8" r="3.2" fill="#1A1512"/>
+<path d="M442.0 469.8 L362.0 559.8" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="362.0" cy="559.8" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="362.0" y="560.3" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="342.0" y="564.8" font-size="15" font-weight="600" fill="#1A1512" text-anchor="end" class="fb h">Air-entraining admixture</text>
+<text x="342.0" y="583.1" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="end" class="fb h">ASTM C260</text>
+<circle cx="580.7" cy="572.9" r="3.2" fill="#1A1512"/>
+<path d="M580.7 572.9 L650.7 652.9" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="650.7" cy="652.9" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="650.7" y="653.4" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="670.7" y="657.9" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Chemical admixture</text>
+<text x="670.7" y="676.2" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">ASTM C494/C494M</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Admixtures conform to ASTM C260, “Standard</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">Specification for Air-Entraining Admixtures</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">for Concrete,” or ASTM C494/C494M, “Standard</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">Specification for Chemical Admixtures for</text>
+<text x="1092" y="319.6" font-size="18" font-weight="600" fill="#1A1512" class="fb">Concrete,” as applicable.</text>
+<text x="1092" y="344" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.3.1.8.(1)</text>
+<text x="1092" y="386.35" font-size="18" font-weight="600" fill="#1A1512" class="fb">Where air entrainment is required</text>
+<text x="1092" y="409.75" font-size="17" font-weight="400" fill="#5C554E" class="fb">Site-batched concrete for garage and carport</text>
+<text x="1092" y="432.87" font-size="17" font-weight="400" fill="#5C554E" class="fb">floors and exterior steps: 5 to 8%.</text>
+<text x="1092" y="456.99" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.3.1.6.(2)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: two admixture containers. Container shapes are illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.3.1.8. (page 9-10)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

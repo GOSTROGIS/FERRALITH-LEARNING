@@ -1,0 +1,28 @@
+{
+ "name": "Numeracy Hub \u00b7 Ferralith Learning",
+ "short_name": "Numeracy Hub",
+ "description": "Trades math practice with worked calculator keys, shapes, plates, the HVAC/R Lab and the CNC workshop.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#07081a",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

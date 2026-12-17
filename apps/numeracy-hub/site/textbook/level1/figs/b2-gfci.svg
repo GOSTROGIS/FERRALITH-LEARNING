@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340"><title>A ground fault circuit interrupter compares the current going out and coming back</title><defs><marker id="arr1D5E2C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1D5E2C"/></marker></defs><rect width="720" height="340" fill="#FFFFFF"/>
+<text x="360" y="32" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">How a GFCI protects you</text>
+<rect x="40" y="80" width="200" height="200" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="140" y="110" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1A1512">GFCI</text>
+<circle cx="140" cy="190" r="40" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="140" y="195" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">sensor</text>
+<line x1="100" y1="170" x2="600" y2="170" stroke="#C25A2C" stroke-width="4"/>
+<line x1="100" y1="210" x2="600" y2="210" stroke="#16338C" stroke-width="4"/>
+<text x="380" y="160" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#C25A2C">hot: 5.000 A out</text>
+<text x="380" y="232" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#16338C">neutral: 4.994 A back</text>
+<rect x="600" y="150" width="80" height="80" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="640" y="196" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">drill</text>
+<path d="M 520 210 C 520 250 500 280 470 296" stroke="#1D5E2C" stroke-width="3" fill="none" stroke-dasharray="6 4" marker-end="url(#arr1D5E2C)"/>
+<text x="440" y="318" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1D5E2C">6 mA leaking through a person to ground</text>
+<text x="40" y="306" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Difference above about 5 mA:</text>
+<text x="40" y="324" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">trips in a fraction of a second.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Micron gauge readings after isolating the pump: tight dry, moisture, and leak</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Reading a standing vacuum (decay) test</text>
+<line x1="90" y1="340" x2="670" y2="340" stroke="#1A1512" stroke-width="2"/>
+<line x1="90" y1="340" x2="90" y2="70" stroke="#1A1512" stroke-width="2"/>
+<text x="380.0" y="380" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1A1512">time after the pump is isolated, minutes</text>
+<text x="30" y="200" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1A1512">microns</text>
+<line x1="85" y1="286.0" x2="670" y2="286.0" stroke="#E5E0DA" stroke-width="1"/>
+<text x="80" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#625D58">500</text>
+<line x1="85" y1="232.0" x2="670" y2="232.0" stroke="#E5E0DA" stroke-width="1"/>
+<text x="80" y="237.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#625D58">1000</text>
+<line x1="85" y1="178.0" x2="670" y2="178.0" stroke="#E5E0DA" stroke-width="1"/>
+<text x="80" y="183.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#625D58">1500</text>
+<line x1="85" y1="124.0" x2="670" y2="124.0" stroke="#E5E0DA" stroke-width="1"/>
+<text x="80" y="129.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#625D58">2000</text>
+<line x1="85" y1="70.0" x2="670" y2="70.0" stroke="#E5E0DA" stroke-width="1"/>
+<text x="80" y="75.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#625D58">2500</text>
+<text x="90.0" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">0</text>
+<text x="283.3333333333333" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">5</text>
+<text x="476.66666666666663" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">10</text>
+<text x="670.0" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">15</text>
+<path d="M 90.0 296.8 L 167.3 293.6 L 283.3 291.4 L 476.7 290.3 L 670.0 289.8" stroke="#1D5E2C" stroke-width="3" fill="none"/>
+<path d="M 90.0 296.8 L 128.7 264.4 L 206.0 232.0 L 322.0 215.8 L 476.7 210.4 L 670.0 209.3" stroke="#FFBC00" stroke-width="3" fill="none"/>
+<path d="M 90.0 296.8 L 206.0 253.6 L 322.0 210.4 L 438.0 167.2 L 554.0 124.0 L 670.0 80.8" stroke="#C25A2C" stroke-width="3" fill="none"/>
+<text x="600" y="300" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1D5E2C">tight and dry: levels off</text>
+<text x="560" y="190" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#BF8D00">moisture: rises, then levels</text>
+<text x="470" y="100" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#C25A2C">leak: keeps rising</text>
+</svg>

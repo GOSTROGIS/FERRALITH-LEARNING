@@ -1,0 +1,653 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.23.14.8 Ridge Support">
+<title>BCBC 2024 · 9.23.14.8 Ridge Support</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.23 WOOD-FRAME CONSTRUCTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.23.14.8</text>
+<text x="297.84" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Ridge Support</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="183.7,259.9 108.6,216.5 111.2,218.0 186.3,261.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="108.6,216.5 108.6,196.0 111.2,197.5 111.2,218.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="108.6,196.0 183.7,239.4 186.3,240.9 111.2,197.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="186.3,261.4 111.2,218.0 111.2,197.5 186.3,240.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="224.8,283.6 149.6,240.2 152.2,241.7 227.3,285.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="149.6,240.2 149.6,219.7 152.2,221.2 152.2,241.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="149.6,219.7 224.8,263.1 227.3,264.6 152.2,221.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="227.3,285.1 152.2,241.7 152.2,221.2 227.3,264.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="105.5,292.8 108.1,294.3 108.1,229.3 105.5,227.8" fill="#FFD873" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="114.2,290.8 108.1,294.3 108.1,229.3 114.2,225.8" fill="#F4C548" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="111.6,224.3 114.2,225.8 108.1,229.3 105.5,227.8" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="132.9,308.6 135.5,310.1 135.5,245.1 132.9,243.6" fill="#FFD873" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="141.5,306.6 135.5,310.1 135.5,245.1 141.5,241.6" fill="#F4C548" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="138.9,240.1 141.5,241.6 135.5,245.1 132.9,243.6" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="146.5,316.5 149.1,318.0 149.1,253.0 146.5,251.5" fill="#FFD873" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="155.2,314.5 149.1,318.0 149.1,253.0 155.2,249.5" fill="#F4C548" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="152.6,248.0 155.2,249.5 149.1,253.0 146.5,251.5" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="105.5,227.8 149.1,253.0 149.1,250.0 105.5,224.8" fill="#FFD873" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="155.2,249.5 149.1,253.0 149.1,250.0 155.2,246.5" fill="#F4C548" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="111.6,221.3 155.2,246.5 149.1,250.0 105.5,224.8" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="105.5,224.8 149.1,250.0 149.1,247.0 105.5,221.8" fill="#FFD873" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="155.2,246.5 149.1,250.0 149.1,247.0 155.2,243.5" fill="#F4C548" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="111.6,218.3 155.2,243.5 149.1,247.0 105.5,221.8" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="84.7,258.0 84.7,237.4 87.2,238.9 87.2,259.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="84.7,237.4 108.6,196.0 111.2,197.5 87.2,238.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="111.2,218.0 87.2,259.5 87.2,238.9 111.2,197.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="125.7,281.6 125.7,261.1 128.3,262.6 128.3,283.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="125.7,261.1 149.6,219.7 152.2,221.2 128.3,262.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="152.2,241.7 128.3,283.1 128.3,262.6 152.2,221.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="58.0" y="337.0" font-size="11.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Loadbearing wall from the</text>
+<text x="58.0" y="351.4" font-size="10.35" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">ridge to suitable bearing, (1)(a)</text><rect x="42" y="152" width="226" height="224" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Loadbearing wall</text><polygon points="300.0,307.5 307.9,312.1 307.9,240.4 300.0,235.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="314.6,308.2 307.9,312.1 307.9,240.4 314.6,236.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="306.7,231.9 314.6,236.5 307.9,240.4 300.0,235.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="435.4,282.2 337.9,225.8 341.2,227.8 438.8,284.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="337.9,225.8 337.9,199.2 341.2,201.1 341.2,227.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="337.9,199.2 435.4,255.5 438.8,257.4 341.2,201.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="438.8,284.1 341.2,227.8 341.2,201.1 438.8,257.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="488.6,312.9 391.1,256.6 394.4,258.5 492.0,314.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="391.1,256.6 391.1,229.9 394.4,231.8 394.4,258.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="391.1,229.9 488.6,286.2 492.0,288.2 394.4,231.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="492.0,314.8 394.4,258.5 394.4,231.8 492.0,288.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="300.0,235.8 405.4,296.7 405.4,272.6 300.0,211.7" fill="#FFD873" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="412.2,292.8 405.4,296.7 405.4,272.6 412.2,268.7" fill="#F4C548" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="306.7,207.9 412.2,268.7 405.4,272.6 300.0,211.7" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="306.8,279.6 306.8,252.9 310.2,254.9 310.2,281.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="306.8,252.9 337.9,199.2 341.2,201.1 310.2,254.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="341.2,227.8 310.2,281.5 310.2,254.9 341.2,201.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="360.0,310.3 360.0,283.7 363.4,285.6 363.4,312.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="360.0,283.7 391.1,229.9 394.4,231.8 363.4,285.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="394.4,258.5 363.4,312.3 363.4,285.6 394.4,231.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="298.0" y="337.0" font-size="11.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Ridge beam with 89 mm or more</text>
+<text x="298.0" y="351.4" font-size="10.35" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">of bearing, (1)(b)(2)</text><rect x="282" y="152" width="226" height="224" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="302.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="302.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="322" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Ridge beam</text><polygon points="625.8,245.3 567.8,211.8 569.8,213.0 627.8,246.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="567.8,211.8 567.8,196.0 569.8,197.2 569.8,213.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="567.8,196.0 625.8,229.5 627.8,230.6 569.8,197.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="627.8,246.5 569.8,213.0 569.8,197.2 627.8,230.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="657.4,263.6 599.4,230.1 601.4,231.3 659.4,264.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="599.4,230.1 599.4,214.3 601.4,215.4 601.4,231.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="599.4,214.3 657.4,247.7 659.4,248.9 601.4,215.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="659.4,264.7 601.4,231.3 601.4,215.4 659.4,248.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="689.0,281.8 631.0,248.4 633.0,249.5 691.0,283.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="631.0,248.4 631.0,232.5 633.0,233.7 633.0,249.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="631.0,232.5 689.0,266.0 691.0,267.2 633.0,233.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="691.0,283.0 633.0,249.5 633.0,233.7 691.0,267.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="720.7,300.1 662.7,266.6 664.7,267.8 722.7,301.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="662.7,266.6 662.7,250.8 664.7,251.9 664.7,267.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="662.7,250.8 720.7,284.3 722.7,285.4 664.7,251.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="722.7,301.2 664.7,267.8 664.7,251.9 722.7,285.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="580.2,278.5 584.9,281.3 584.9,232.6 580.2,229.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="586.9,280.1 584.9,281.3 584.9,232.6 586.9,231.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="582.2,228.7 586.9,231.4 584.9,232.6 580.2,229.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="643.5,315.1 648.2,317.8 648.2,269.1 643.5,266.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="650.2,316.6 648.2,317.8 648.2,269.1 650.2,267.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="645.5,265.2 650.2,267.9 648.2,269.1 643.5,266.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="561.5,219.1 668.9,281.1 668.9,272.5 561.5,210.5" fill="#FFD873" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="670.9,279.9 668.9,281.1 668.9,272.5 670.9,271.4" fill="#F4C548" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="563.5,209.4 670.9,271.4 668.9,272.5 561.5,210.5" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="549.3,243.8 549.3,228.0 551.3,229.1 551.3,244.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="549.3,228.0 567.8,196.0 569.8,197.2 551.3,229.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="569.8,213.0 551.3,244.9 551.3,229.1 569.8,197.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="581.0,262.1 581.0,246.2 583.0,247.4 583.0,263.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="581.0,246.2 599.4,214.3 601.4,215.4 583.0,247.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="601.4,231.3 583.0,263.2 583.0,247.4 601.4,215.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="612.6,280.3 612.6,264.5 614.6,265.6 614.6,281.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="612.6,264.5 631.0,232.5 633.0,233.7 614.6,265.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="633.0,249.5 614.6,281.5 614.6,265.6 633.0,233.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="644.2,298.6 644.2,282.7 646.2,283.9 646.2,299.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="644.2,282.7 662.7,250.8 664.7,251.9 646.2,283.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="664.7,267.8 646.2,299.7 646.2,283.9 664.7,251.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="582.6" y1="259.2" x2="582.6" y2="281.5" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="645.8" y1="295.7" x2="645.8" y2="318.0" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="582.6" y1="279.3" x2="645.8" y2="315.8" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="577.6" y1="284.3" x2="587.6" y2="274.3" stroke="#1A1512" stroke-width="2"/>
+<line x1="640.8" y1="320.8" x2="650.8" y2="310.8" stroke="#1A1512" stroke-width="2"/>
+<text x="614.2" y="313.5" font-size="11" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fb" font-weight="700" fill="#B4552D">1.2 m or less</tspan></text>
+<text x="538.0" y="337.0" font-size="11.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">38 × 140 beam on 38 × 89 members</text>
+<text x="538.0" y="351.4" font-size="10.35" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">at 1.2 m or less, (3)</text><rect x="522" y="152" width="226" height="224" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="562" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Beam on posts</text><polygon points="916.2,244.1 917.3,244.7 917.3,237.3 916.2,236.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="919.9,243.2 917.3,244.7 917.3,237.3 919.9,235.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="918.8,235.1 919.9,235.8 917.3,237.3 916.2,236.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="927.8,250.8 928.9,251.4 928.9,243.9 927.8,243.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="931.5,249.9 928.9,251.4 928.9,243.9 931.5,242.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="930.4,241.8 931.5,242.4 928.9,243.9 927.8,243.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="934.7,254.8 935.8,255.4 935.8,247.9 934.7,247.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="938.4,253.9 935.8,255.4 935.8,247.9 938.4,246.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="937.3,245.8 938.4,246.4 935.8,247.9 934.7,247.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="916.2,236.6 935.8,247.9 935.8,246.6 916.2,235.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="938.4,246.4 935.8,247.9 935.8,246.6 938.4,245.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="918.8,233.9 938.4,245.2 935.8,246.6 916.2,235.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="916.2,235.4 935.8,246.6 935.8,245.4 916.2,234.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="938.4,245.2 935.8,246.6 935.8,245.4 938.4,243.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="918.8,232.6 938.4,243.9 935.8,245.4 916.2,234.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="814.7,302.7 815.8,303.3 815.8,295.9 814.7,295.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="818.4,301.9 815.8,303.3 815.8,295.9 818.4,294.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="817.3,293.7 818.4,294.4 815.8,295.9 814.7,295.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="826.3,309.4 827.4,310.0 827.4,302.5 826.3,301.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="830.0,308.5 827.4,310.0 827.4,302.5 830.0,301.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="828.9,300.4 830.0,301.1 827.4,302.5 826.3,301.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="833.2,313.4 834.3,314.0 834.3,306.5 833.2,305.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="836.9,312.5 834.3,314.0 834.3,306.5 836.9,305.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="835.8,304.4 836.9,305.0 834.3,306.5 833.2,305.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="814.7,295.2 834.3,306.5 834.3,305.2 814.7,294.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="836.9,305.0 834.3,306.5 834.3,305.2 836.9,303.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="817.3,292.5 836.9,303.8 834.3,305.2 814.7,294.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="814.7,294.0 834.3,305.2 834.3,304.0 814.7,292.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="836.9,303.8 834.3,305.2 834.3,304.0 836.9,302.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="817.3,291.2 836.9,302.5 834.3,304.0 814.7,292.7" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="926.0,238.9 918.8,234.7 919.9,235.4 927.1,239.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="918.8,234.7 918.8,232.6 919.9,233.2 919.9,235.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="917.0,233.7 866.8,204.7 867.9,205.3 918.1,234.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="866.8,204.7 866.8,196.0 867.9,196.6 867.9,205.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="866.8,196.0 926.0,230.2 927.1,230.9 867.9,196.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="927.1,239.5 919.9,235.4 919.9,233.2 918.1,234.3 867.9,205.3 867.9,196.6 927.1,230.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="807.5,298.7 866.8,196.0 867.9,196.6 808.6,299.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="807.5,307.3 807.5,298.7 808.6,299.3 808.6,308.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="808.6,299.3 867.9,196.6 867.9,205.3 817.7,292.3 815.8,293.3 815.8,295.5 808.6,308.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="815.8,293.3 816.9,294.0 816.9,289.3 815.8,288.7" fill="#FFD873" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="921.0,233.9 816.9,294.0 816.9,289.3 921.0,229.2" fill="#F4C548" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="919.9,228.6 921.0,229.2 816.9,289.3 815.8,288.7" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="917.0,233.9 917.0,233.7 917.1,233.5 917.2,233.4 917.3,233.3 917.5,233.3 917.6,233.4 917.6,233.5 917.6,233.7 917.5,233.9 917.3,234.0 917.2,234.1 917.1,234.1 917.0,234.0" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="820.4,289.6 820.4,289.5 820.5,289.3 820.6,289.1 820.8,289.1 820.9,289.1 821.0,289.1 821.0,289.3 821.0,289.5 820.9,289.6 820.8,289.8 820.6,289.9 820.5,289.9 820.4,289.8" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="913.2,236.1 913.2,235.9 913.3,235.7 913.4,235.6 913.6,235.5 913.7,235.5 913.8,235.6 913.8,235.7 913.8,235.9 913.7,236.1 913.6,236.2 913.4,236.3 913.3,236.3 913.2,236.2" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="824.1,287.5 824.2,287.3 824.3,287.1 824.4,287.0 824.5,286.9 824.7,286.9 824.7,287.0 824.8,287.1 824.7,287.3 824.7,287.5 824.5,287.6 824.4,287.7 824.3,287.7 824.2,287.6" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="909.4,238.2 909.5,238.1 909.6,237.9 909.7,237.7 909.8,237.6 910.0,237.6 910.0,237.7 910.1,237.9 910.0,238.0 910.0,238.2 909.8,238.4 909.7,238.4 909.6,238.5 909.5,238.4" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="827.9,285.3 827.9,285.1 828.0,285.0 828.2,284.8 828.3,284.7 828.4,284.7 828.5,284.8 828.5,284.9 828.5,285.1 828.4,285.3 828.3,285.4 828.2,285.5 828.0,285.5 827.9,285.4" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="943.4,248.9 936.2,244.8 937.3,245.4 944.5,249.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="936.2,244.8 936.2,242.6 937.3,243.2 937.3,245.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="934.3,243.7 884.1,214.7 885.2,215.3 935.4,244.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="884.1,214.7 884.1,206.0 885.2,206.7 885.2,215.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="884.1,206.0 943.4,240.2 944.5,240.9 885.2,206.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="944.5,249.6 937.3,245.4 937.3,243.2 935.4,244.3 885.2,215.3 885.2,206.7 944.5,240.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="824.9,308.7 884.1,206.0 885.2,206.7 826.0,309.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="824.9,317.4 824.9,308.7 826.0,309.3 826.0,318.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="826.0,309.3 885.2,206.7 885.2,215.3 835.0,302.3 833.2,303.3 833.2,305.5 826.0,318.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="833.2,303.3 834.3,304.0 834.3,299.3 833.2,298.7" fill="#FFD873" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="938.4,243.9 834.3,304.0 834.3,299.3 938.4,239.2" fill="#F4C548" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="937.3,238.6 938.4,239.2 834.3,299.3 833.2,298.7" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="934.3,243.9 934.3,243.7 934.4,243.6 934.6,243.4 934.7,243.3 934.8,243.3 934.9,243.4 934.9,243.5 934.9,243.7 934.8,243.9 934.7,244.0 934.6,244.1 934.4,244.1 934.3,244.0" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="837.7,299.7 837.8,299.5 837.9,299.3 838.0,299.2 838.1,299.1 838.2,299.1 838.3,299.2 838.4,299.3 838.3,299.5 838.2,299.7 838.1,299.8 838.0,299.9 837.9,299.9 837.8,299.8" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="930.5,246.1 930.6,245.9 930.7,245.7 930.8,245.6 930.9,245.5 931.1,245.5 931.1,245.6 931.2,245.7 931.1,245.9 931.1,246.1 930.9,246.2 930.8,246.3 930.7,246.3 930.6,246.2" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="841.5,297.5 841.5,297.3 841.6,297.1 841.7,297.0 841.9,296.9 842.0,296.9 842.1,297.0 842.1,297.1 842.1,297.3 842.0,297.5 841.9,297.6 841.7,297.7 841.6,297.7 841.5,297.6" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="926.8,248.2 926.8,248.1 926.9,247.9 927.0,247.7 927.2,247.7 927.3,247.7 927.4,247.7 927.4,247.9 927.4,248.1 927.3,248.2 927.2,248.4 927.0,248.5 926.9,248.5 926.8,248.4" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="845.3,295.3 845.3,295.1 845.4,295.0 845.5,294.8 845.6,294.7 845.8,294.7 845.9,294.8 845.9,295.0 845.9,295.1 845.8,295.3 845.6,295.5 845.5,295.5 845.4,295.5 845.3,295.5" fill="#1A1512" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<text x="778.0" y="337.0" font-size="11.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Slope 1 in 3 or steeper: rafter bases</text>
+<text x="778.0" y="351.4" font-size="10.35" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">tied by nailed ceiling joists, (4)(5)(6)</text><rect x="762" y="152" width="226" height="224" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="782.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="782.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">D</text>
+<text x="802" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Tied, no ridge support</text><rect x="42" y="394" width="952" height="534" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="518" y="414" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">Table 9.23.14.8. Rafter-to-Joist Nailing (Unsupported Ridge)</text>
+<text x="518" y="428" font-size="9.5" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">Forming Part of Sentences 9.23.14.8.(5) and (8)</text>
+<line x1="53" y1="436" x2="983" y2="436" stroke="#1A1512" stroke-width="1.1"/>
+<text x="596" y="448" font-size="9.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Minimum Number of Nails Not Less Than 76 mm Long and 3.66 mm in Diameter (1) (2) (3) (4)</text>
+<line x1="209" y1="453" x2="983" y2="453" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="305.75" y="464" font-size="9" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Building Width up to 4 m</text>
+<text x="305.75" y="476" font-size="8.5" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">Specified Roof Snow Load, kPa</text>
+<text x="241.25" y="494" font-size="9" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">1.0</text>
+<text x="305.75" y="494" font-size="9" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">1.5</text>
+<text x="370.25" y="494" font-size="9" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">2.0</text>
+<text x="499.25" y="464" font-size="9" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Building Width up to 6 m</text>
+<text x="499.25" y="476" font-size="8.5" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">Specified Roof Snow Load, kPa</text>
+<text x="434.75" y="494" font-size="9" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">1.0</text>
+<text x="499.25" y="494" font-size="9" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">1.5</text>
+<text x="563.75" y="494" font-size="9" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">2.0</text>
+<text x="692.75" y="464" font-size="9" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Building Width up to 8 m</text>
+<text x="692.75" y="476" font-size="8.5" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">Specified Roof Snow Load, kPa</text>
+<text x="628.25" y="494" font-size="9" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">1.0</text>
+<text x="692.75" y="494" font-size="9" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">1.5</text>
+<text x="757.25" y="494" font-size="9" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">2.0</text>
+<text x="886.25" y="464" font-size="9" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Building Width up to 10 m</text>
+<text x="886.25" y="476" font-size="8.5" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">Specified Roof Snow Load, kPa</text>
+<text x="821.75" y="494" font-size="9" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">1.0</text>
+<text x="886.25" y="494" font-size="9" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">1.5</text>
+<text x="950.75" y="494" font-size="9" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">2.0</text>
+<line x1="209" y1="481" x2="983" y2="481" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="92" y="470.5" font-size="9.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Roof Slope</text>
+<text x="170" y="464.5" font-size="9.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Rafter</text>
+<text x="170" y="476.5" font-size="9.5" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Spacing, mm</text>
+<line x1="53" y1="499" x2="983" y2="499" stroke="#1A1512" stroke-width="1.1"/>
+<text x="92" y="521.4" font-size="9.6" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">1 in 3</text>
+<text x="170" y="508.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">300</text>
+<text x="241.25" y="508.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="305.75" y="508.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="370.25" y="508.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="434.75" y="508.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="499.25" y="508.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="563.75" y="508.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="628.25" y="508.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="692.75" y="508.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="757.25" y="508.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10</text>
+<text x="821.75" y="508.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="886.25" y="508.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10</text>
+<text x="950.75" y="507.8" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<line x1="131" y1="511.6" x2="983" y2="511.6" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="170" y="521.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="241.25" y="521.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="305.75" y="521.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="370.25" y="521.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="434.75" y="521.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="499.25" y="521.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="563.75" y="521.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10</text>
+<text x="628.25" y="521.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="692.75" y="521.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10</text>
+<text x="757.25" y="520.4" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="821.75" y="521.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10</text>
+<text x="886.25" y="520.4" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="950.75" y="520.4" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<line x1="131" y1="524.2" x2="983" y2="524.2" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="170" y="534" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="241.25" y="534" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="305.75" y="534" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="370.25" y="534" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10</text>
+<text x="434.75" y="534" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9</text>
+<text x="499.25" y="533" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="563.75" y="533" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="628.25" y="533" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="692.75" y="533" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="757.25" y="533" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="821.75" y="533" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="886.25" y="533" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="950.75" y="533" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<line x1="53" y1="536.8" x2="983" y2="536.8" stroke="#5C554E" stroke-width="0.9"/>
+<text x="92" y="559.2" font-size="9.6" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">1 in 2.4</text>
+<text x="170" y="546.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">300</text>
+<text x="241.25" y="546.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="305.75" y="546.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="370.25" y="546.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="434.75" y="546.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="499.25" y="546.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="563.75" y="546.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="628.25" y="546.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="692.75" y="546.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="757.25" y="546.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="821.75" y="546.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="886.25" y="546.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="950.75" y="546.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10</text>
+<line x1="131" y1="549.4" x2="983" y2="549.4" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="170" y="559.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="241.25" y="559.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="305.75" y="559.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="370.25" y="559.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="434.75" y="559.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="499.25" y="559.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="563.75" y="559.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="628.25" y="559.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="692.75" y="559.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="757.25" y="559.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10</text>
+<text x="821.75" y="559.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="886.25" y="559.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10</text>
+<text x="950.75" y="558.2" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<line x1="131" y1="562" x2="983" y2="562" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="170" y="571.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="241.25" y="571.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="305.75" y="571.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="370.25" y="571.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="434.75" y="571.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="499.25" y="571.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9</text>
+<text x="563.75" y="570.8" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="628.25" y="571.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9</text>
+<text x="692.75" y="570.8" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="757.25" y="570.8" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="821.75" y="570.8" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="886.25" y="570.8" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="950.75" y="570.8" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<line x1="53" y1="574.6" x2="983" y2="574.6" stroke="#5C554E" stroke-width="0.9"/>
+<text x="92" y="597" font-size="9.6" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">1 in 2</text>
+<text x="170" y="584.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">300</text>
+<text x="241.25" y="584.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="305.75" y="584.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="370.25" y="584.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="434.75" y="584.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="499.25" y="584.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="563.75" y="584.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="628.25" y="584.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="692.75" y="584.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="757.25" y="584.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="821.75" y="584.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="886.25" y="584.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="950.75" y="584.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<line x1="131" y1="587.2" x2="983" y2="587.2" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="170" y="597" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="241.25" y="597" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="305.75" y="597" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="370.25" y="597" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="434.75" y="597" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="499.25" y="597" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="563.75" y="597" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="628.25" y="597" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="692.75" y="597" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="757.25" y="597" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9</text>
+<text x="821.75" y="597" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="886.25" y="597" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9</text>
+<text x="950.75" y="596" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<line x1="131" y1="599.8" x2="983" y2="599.8" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="170" y="609.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="241.25" y="609.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="305.75" y="609.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="370.25" y="609.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="434.75" y="609.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="499.25" y="609.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="563.75" y="609.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10</text>
+<text x="628.25" y="609.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="692.75" y="609.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10</text>
+<text x="757.25" y="608.6" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="821.75" y="609.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10</text>
+<text x="886.25" y="608.6" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="950.75" y="608.6" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<line x1="53" y1="612.4" x2="983" y2="612.4" stroke="#5C554E" stroke-width="0.9"/>
+<text x="92" y="634.8" font-size="9.6" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">1 in 1.71</text>
+<text x="170" y="622.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">300</text>
+<text x="241.25" y="622.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="305.75" y="622.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="370.25" y="622.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="434.75" y="622.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="499.25" y="622.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="563.75" y="622.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="628.25" y="622.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="692.75" y="622.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="757.25" y="622.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="821.75" y="622.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="886.25" y="622.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="950.75" y="622.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<line x1="131" y1="625" x2="983" y2="625" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="170" y="634.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="241.25" y="634.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="305.75" y="634.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="370.25" y="634.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="434.75" y="634.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="499.25" y="634.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="563.75" y="634.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="628.25" y="634.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="692.75" y="634.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="757.25" y="634.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="821.75" y="634.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="886.25" y="634.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="950.75" y="634.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9</text>
+<line x1="131" y1="637.6" x2="983" y2="637.6" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="170" y="647.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="241.25" y="647.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="305.75" y="647.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="370.25" y="647.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="434.75" y="647.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="499.25" y="647.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="563.75" y="647.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="628.25" y="647.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="692.75" y="647.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9</text>
+<text x="757.25" y="646.4" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="821.75" y="647.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="886.25" y="646.4" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<text x="950.75" y="646.4" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<line x1="53" y1="650.2" x2="983" y2="650.2" stroke="#5C554E" stroke-width="0.9"/>
+<text x="92" y="672.6" font-size="9.6" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">1 in 1.5</text>
+<text x="170" y="660" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">300</text>
+<text x="241.25" y="660" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="305.75" y="660" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="370.25" y="660" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="434.75" y="660" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="499.25" y="660" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="563.75" y="660" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="628.25" y="660" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="692.75" y="660" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="757.25" y="660" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="821.75" y="660" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="886.25" y="660" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="950.75" y="660" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<line x1="131" y1="662.8" x2="983" y2="662.8" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="170" y="672.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="241.25" y="672.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="305.75" y="672.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="370.25" y="672.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="434.75" y="672.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="499.25" y="672.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="563.75" y="672.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="628.25" y="672.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="692.75" y="672.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="757.25" y="672.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="821.75" y="672.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="886.25" y="672.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="950.75" y="672.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<line x1="131" y1="675.4" x2="983" y2="675.4" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="170" y="685.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="241.25" y="685.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="305.75" y="685.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="370.25" y="685.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="434.75" y="685.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="499.25" y="685.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="563.75" y="685.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="628.25" y="685.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="692.75" y="685.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="757.25" y="685.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10</text>
+<text x="821.75" y="685.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="886.25" y="685.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10</text>
+<text x="950.75" y="684.2" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<line x1="53" y1="688" x2="983" y2="688" stroke="#5C554E" stroke-width="0.9"/>
+<text x="92" y="710.4" font-size="9.6" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">1 in 1.33</text>
+<text x="170" y="697.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">300</text>
+<text x="241.25" y="697.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="305.75" y="697.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="370.25" y="697.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="434.75" y="697.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="499.25" y="697.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="563.75" y="697.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="628.25" y="697.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="692.75" y="697.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="757.25" y="697.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="821.75" y="697.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="886.25" y="697.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="950.75" y="697.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<line x1="131" y1="700.6" x2="983" y2="700.6" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="170" y="710.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="241.25" y="710.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="305.75" y="710.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="370.25" y="710.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="434.75" y="710.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="499.25" y="710.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="563.75" y="710.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="628.25" y="710.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="692.75" y="710.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="757.25" y="710.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="821.75" y="710.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="886.25" y="710.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="950.75" y="710.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<line x1="131" y1="713.2" x2="983" y2="713.2" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="170" y="723" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="241.25" y="723" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="305.75" y="723" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="370.25" y="723" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="434.75" y="723" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="499.25" y="723" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="563.75" y="723" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="628.25" y="723" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="692.75" y="723" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="757.25" y="723" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9</text>
+<text x="821.75" y="723" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="886.25" y="723" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9</text>
+<text x="950.75" y="722" font-size="7.488" font-weight="600" fill="#5C554E" text-anchor="middle" class="fb">(5)</text>
+<line x1="53" y1="725.8" x2="983" y2="725.8" stroke="#5C554E" stroke-width="0.9"/>
+<text x="92" y="748.2" font-size="9.6" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">1 in 1.2</text>
+<text x="170" y="735.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">300</text>
+<text x="241.25" y="735.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="305.75" y="735.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="370.25" y="735.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="434.75" y="735.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="499.25" y="735.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="563.75" y="735.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="628.25" y="735.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="692.75" y="735.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="757.25" y="735.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="821.75" y="735.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="886.25" y="735.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="950.75" y="735.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<line x1="131" y1="738.4" x2="983" y2="738.4" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="170" y="748.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="241.25" y="748.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="305.75" y="748.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="370.25" y="748.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="434.75" y="748.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="499.25" y="748.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="563.75" y="748.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="628.25" y="748.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="692.75" y="748.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="757.25" y="748.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="821.75" y="748.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="886.25" y="748.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="950.75" y="748.2" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<line x1="131" y1="751" x2="983" y2="751" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="170" y="760.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="241.25" y="760.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="305.75" y="760.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="370.25" y="760.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="434.75" y="760.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="499.25" y="760.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="563.75" y="760.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="628.25" y="760.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="692.75" y="760.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="757.25" y="760.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="821.75" y="760.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<text x="886.25" y="760.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="950.75" y="760.8" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10</text>
+<line x1="53" y1="763.6" x2="983" y2="763.6" stroke="#5C554E" stroke-width="0.9"/>
+<text x="92" y="786" font-size="9.6" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">1 in 1</text>
+<text x="170" y="773.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">300</text>
+<text x="241.25" y="773.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="305.75" y="773.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="370.25" y="773.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="434.75" y="773.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="499.25" y="773.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="563.75" y="773.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="628.25" y="773.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="692.75" y="773.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="757.25" y="773.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="821.75" y="773.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="886.25" y="773.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="950.75" y="773.4" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<line x1="131" y1="776.2" x2="983" y2="776.2" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="170" y="786" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="241.25" y="786" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="305.75" y="786" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="370.25" y="786" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="434.75" y="786" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="499.25" y="786" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="563.75" y="786" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="628.25" y="786" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="692.75" y="786" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="757.25" y="786" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="821.75" y="786" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="886.25" y="786" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="950.75" y="786" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<line x1="131" y1="788.8" x2="983" y2="788.8" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="170" y="798.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="241.25" y="798.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2</text>
+<text x="305.75" y="798.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="370.25" y="798.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="434.75" y="798.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">3</text>
+<text x="499.25" y="798.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="563.75" y="798.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="628.25" y="798.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">4</text>
+<text x="692.75" y="798.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="757.25" y="798.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="821.75" y="798.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">5</text>
+<text x="886.25" y="798.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7</text>
+<text x="950.75" y="798.6" font-size="9.6" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<line x1="53" y1="801.4" x2="983" y2="801.4" stroke="#1A1512" stroke-width="0.9"/>
+<line x1="131" y1="436" x2="131" y2="801.4" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="209" y1="436" x2="209" y2="801.4" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="273.5" y1="481" x2="273.5" y2="801.4" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="338" y1="481" x2="338" y2="801.4" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="402.5" y1="453" x2="402.5" y2="801.4" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="467" y1="481" x2="467" y2="801.4" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="531.5" y1="481" x2="531.5" y2="801.4" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="596" y1="453" x2="596" y2="801.4" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="660.5" y1="481" x2="660.5" y2="801.4" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="725" y1="481" x2="725" y2="801.4" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="789.5" y1="453" x2="789.5" y2="801.4" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="854" y1="481" x2="854" y2="801.4" stroke="#D9D2C7" stroke-width="0.6"/>
+<line x1="918.5" y1="481" x2="918.5" y2="801.4" stroke="#D9D2C7" stroke-width="0.6"/>
+<text x="53" y="814.4" font-size="9" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Notes to Table 9.23.14.8.:</text>
+<text x="53" y="825.9" font-size="8.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(1) Nails with a diameter less than 3.66 mm are permitted to be used, provided the minimum number of nails stated in the Table is modified as follows:</text>
+<text x="67" y="836.5" font-size="8.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">• For a nail diameter greater than or equal to 2.86 mm and less than 3.25 mm, add 3 nails to the minimum number of nails, up to a maximum of 10 nails.</text>
+<text x="67" y="847.1" font-size="8.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">• For a nail diameter greater than or equal to 3.25 mm and less than 3.66 mm, add 2 nails to the minimum number of nails, up to a maximum of 10 nails.</text>
+<text x="53" y="857.7" font-size="8.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">Where more than 10 nails are required, the connections between the rafters and the ceiling joists shall be designed in accordance with Clause 9.4.1.1.(1)(b) or (c).</text>
+<text x="53" y="868.3" font-size="8.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(2) The minimum number of nails stated in the Table is applicable to Spruce-Pine-Fir, Douglas Fir-Larch and Hem-Fir members. For Northern Species members, add 2 nails to the minimum number of nails,</text>
+<text x="53" y="878.9" font-size="8.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">up to a maximum of 10 nails. Where more than 10 nails are required, the connections between the rafters and the ceiling joists shall be designed in accordance with Clause 9.4.1.1.(1)(b) or (c).</text>
+<text x="53" y="889.5" font-size="8.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(3) To accommodate nail spacing, not less than 38 mm × 140 mm joists shall be used where 6 or more nails are required, and not less than 38 mm × 184 mm joists shall be used where 8 or more nails are</text>
+<text x="53" y="900.1" font-size="8.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">required.</text>
+<text x="53" y="910.7" font-size="8.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(4) The minimum number of nails in the Table is applicable for a maximum roof dead load of 0.5 kPa.</text>
+<text x="53" y="921.3" font-size="8.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">(5) The connections between the rafters and the ceiling joists shall be designed in accordance with Clause 9.4.1.1.(1)(b) or (c).</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Except as provided in Sentence (4), roof rafters and joists are supported</text>
+<text x="1092" y="240.95" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">at the ridge of the roof by</text>
+<text x="1092" y="255.9" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(a) a loadbearing wall extending from the ridge to suitable bearing, or (b) a</text>
+<text x="1092" y="270.18" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">ridge beam supported by not less than 89 mm length of bearing.</text>
+<text x="1092" y="285.46" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.23.14.8.(1)</text>
+<circle cx="1068" cy="305.235" r="13" fill="#B4552D"/>
+<text x="1068" y="305.735" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="311.235" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Except as provided in Sentence (3), the ridge beam referred to in</text>
+<text x="1092" y="326.185" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Sentence (1) conforms to the sizes and spans shown in Span Table</text>
+<text x="1092" y="341.135" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">9.23.4.2.-L, provided</text>
+<text x="1092" y="356.085" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(a) the supported rafter or joist length does not exceed 4.9 m, and (b) the roof</text>
+<text x="1092" y="370.365" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">does not support any concentrated loads.</text>
+<text x="1092" y="385.645" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.23.14.8.(2)</text>
+<circle cx="1068" cy="405.42" r="13" fill="#B4552D"/>
+<text x="1068" y="405.92" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="411.42" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">The ridge beam referred to in Sentence (1) need not comply with Sentence</text>
+<text x="1092" y="426.37" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">(2) where</text>
+<text x="1092" y="441.32" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(a) the beam is of not less than 38 mm by 140 mm material, and (b) the beam is</text>
+<text x="1092" y="455.6" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">supported at intervals not exceeding 1.2 m by not less than 38 mm by 89 mm</text>
+<text x="1092" y="469.88" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">members extending vertically from the ridge to suitable bearing.</text>
+<text x="1092" y="485.16" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.23.14.8.(3)</text>
+<circle cx="1068" cy="504.935" r="13" fill="#B4552D"/>
+<text x="1068" y="505.435" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="510.935" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Where the roof slope is 1 in 3 or steeper, ridge support need not be</text>
+<text x="1092" y="525.885" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">provided when the lower ends of the rafters are adequately tied to</text>
+<text x="1092" y="540.835" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">prevent outward movement.</text>
+<text x="1092" y="556.785" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.23.14.8.(4)</text>
+<circle cx="1068" cy="576.56" r="13" fill="#B4552D"/>
+<text x="1068" y="577.06" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="582.56" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Ties required in Sentence (4) are permitted to consist of tie rods or</text>
+<text x="1092" y="597.51" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">ceiling joists forming a continuous tie for opposing rafters and nailed</text>
+<text x="1092" y="612.46" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">in accordance with Table 9.23.14.8.</text>
+<text x="1092" y="628.41" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.23.14.8.(5)</text>
+<circle cx="1068" cy="648.185" r="13" fill="#B4552D"/>
+<text x="1068" y="648.685" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">6</text>
+<text x="1092" y="654.185" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Except as permitted in Sentence (7), ceiling joists referred to in</text>
+<text x="1092" y="669.135" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Sentence (5) are tied to the base of every rafter.</text>
+<text x="1092" y="685.085" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.23.14.8.(6)</text>
+<circle cx="1068" cy="704.86" r="13" fill="#B4552D"/>
+<text x="1068" y="705.36" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">7</text>
+<text x="1092" y="710.86" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Where ceiling joists referred to in Sentence (5) are raised above the</text>
+<text x="1092" y="725.81" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">base of the rafters, the connections between the rafters and the ceiling</text>
+<text x="1092" y="740.76" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">joists are designed in accordance with Clause 9.4.1.1.(1)(b) or (c).</text>
+<text x="1092" y="756.71" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.23.14.8.(7)</text>
+<circle cx="1068" cy="776.485" r="13" fill="#B4552D"/>
+<text x="1068" y="776.985" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">8</text>
+<text x="1092" y="782.485" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Ceiling joists referred to in Sentence (5) that are spliced to make a</text>
+<text x="1092" y="797.435" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">continuous joist are fastened together at each splice with at least one</text>
+<text x="1092" y="812.385" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">more nail than required for the rafter-to-joist connection shown in Table</text>
+<text x="1092" y="827.335" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">9.23.14.8.</text>
+<text x="1092" y="843.285" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.23.14.8.(8)</text>
+<circle cx="1068" cy="863.06" r="13" fill="#B4552D"/>
+<text x="1068" y="863.56" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">9</text>
+<text x="1092" y="869.06" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Members referred to in Sentences (6) and (8) are permitted to be fastened</text>
+<text x="1092" y="884.01" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">together either directly or through a gusset plate.</text>
+<text x="1092" y="899.96" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.23.14.8.(9)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Table as printed, the 1 in 2.4 rows joined across the page break. Drawn at a slope of 1 in 1. Sizes are illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.23.14.8. (page 9-220)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

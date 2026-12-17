@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.30.2.2 Materials and Thickness">
+<title>BCBC 2024 · 9.30.2.2 Materials and Thickness</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.30 FLOORING</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.30.2.2</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Materials and Thickness</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="472" height="776" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="174" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">UNDERLAY CONFORMS TO ONE OF, (1)</text>
+<text x="64" y="204" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(a) ANSI A208.1</text>
+<text x="64" y="224.8" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">"Particleboard"</text>
+<text x="64" y="255.65" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(b) CAN/CGSB-11.3-M</text>
+<text x="64" y="276.45" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">"Hardboard"</text>
+<text x="64" y="307.3" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(c) ANSI/HPVA HP-1</text>
+<text x="64" y="328.1" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">"American National Standard for Hardwood and Decorative</text>
+<text x="64" y="346.95" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Plywood"</text>
+<text x="64" y="377.8" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(d) CSA O121</text>
+<text x="64" y="398.6" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">"Douglas fir plywood"</text>
+<text x="64" y="429.45" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(e) CSA O151</text>
+<text x="64" y="450.25" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">"Canadian softwood plywood"</text>
+<text x="64" y="481.1" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(f) CSA O153</text>
+<text x="64" y="501.9" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">"Poplar plywood"</text>
+<text x="64" y="532.75" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(g) CSA O437.0</text>
+<text x="64" y="553.55" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">"OSB and Waferboard"</text>
+<rect x="522" y="152" width="466" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="562" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Minimum thickness, (1)</text>
+<rect x="570.0" y="270.0" width="240.0" height="48.0" fill="#D9C29A" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="570.0" y="318.0" width="240.0" height="80.0" fill="#E7CB92" stroke="#1A1512" stroke-width="1"/>
+<text x="582" y="299" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Panel-type underlay</text>
+<text x="582" y="348" font-size="12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Subfloor, cut</text>
+<line x1="814" y1="270" x2="844" y2="270" stroke="#5C554E" stroke-width="0.7" stroke-dasharray="4 3"/>
+<line x1="814" y1="318" x2="844" y2="318" stroke="#5C554E" stroke-width="0.7" stroke-dasharray="4 3"/>
+<line x1="836" y1="270" x2="836" y2="318" stroke="#1A1512" stroke-width="1.3"/>
+<line x1="832" y1="274" x2="840" y2="266" stroke="#1A1512" stroke-width="2"/>
+<line x1="827" y1="270" x2="845" y2="270" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="832" y1="322" x2="840" y2="314" stroke="#1A1512" stroke-width="2"/>
+<line x1="827" y1="318" x2="845" y2="318" stroke="#5C554E" stroke-width="0.8"/>
+<text x="850" y="290" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">6 mm (0.236″)</text>
+<text x="850" y="306" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">or thicker (1)</text>
+<text x="536" y="517" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Drawn 8 times actual</text>
+<rect x="522" y="541" width="466" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="561.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="561.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="562" y="566" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Under ceramic tile with adhesive, (2)</text>
+<rect x="570.0" y="651.0" width="14.0" height="36.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="678.0" y="651.0" width="14.0" height="36.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="786.0" y="651.0" width="14.0" height="36.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="894.0" y="651.0" width="14.0" height="36.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="554.0" y="643.0" width="380.0" height="8.0" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="554.0" y="637.0" width="380.0" height="6.0" fill="#D9C29A" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="554.0" y="635.0" width="380.0" height="2.0" fill="#F1EBCF" stroke="#1A1512" stroke-width="0.5"/>
+<rect x="554.0" y="629.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="585.0" y="629.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="616.0" y="629.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="647.0" y="629.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="678.0" y="629.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="709.0" y="629.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="740.0" y="629.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="771.0" y="629.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="802.0" y="629.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="833.0" y="629.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="864.0" y="629.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="895.0" y="629.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="926.0" y="629.0" width="8.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<line x1="577" y1="701" x2="685" y2="701" stroke="#1A1512" stroke-width="1.3"/>
+<line x1="573" y1="705" x2="581" y2="697" stroke="#1A1512" stroke-width="2"/>
+<line x1="577" y1="692" x2="577" y2="710" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="681" y1="705" x2="689" y2="697" stroke="#1A1512" stroke-width="2"/>
+<line x1="685" y1="692" x2="685" y2="710" stroke="#5C554E" stroke-width="0.8"/>
+<text x="554" y="721" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Supports up to 300 mm (11 13/16″) o.c.</text>
+<text x="554" y="609" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(a) Underlay 6 mm (0.236″) or thicker</text>
+<rect x="570.0" y="795.0" width="14.0" height="36.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="714.0" y="795.0" width="14.0" height="36.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="858.0" y="795.0" width="14.0" height="36.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="554.0" y="787.0" width="344.0" height="8.0" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="554.0" y="777.0" width="344.0" height="10.0" fill="#D9C29A" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="554.0" y="775.0" width="344.0" height="2.0" fill="#F1EBCF" stroke="#1A1512" stroke-width="0.5"/>
+<rect x="554.0" y="769.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="585.0" y="769.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="616.0" y="769.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="647.0" y="769.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="678.0" y="769.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="709.0" y="769.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="740.0" y="769.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="771.0" y="769.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="802.0" y="769.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="833.0" y="769.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="864.0" y="769.0" width="30.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="895.0" y="769.0" width="3.0" height="6.0" fill="#D9E8F0" stroke="#1A1512" stroke-width="0.6"/>
+<line x1="577" y1="845" x2="721" y2="845" stroke="#1A1512" stroke-width="1.3"/>
+<line x1="573" y1="849" x2="581" y2="841" stroke="#1A1512" stroke-width="2"/>
+<line x1="577" y1="836" x2="577" y2="854" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="717" y1="849" x2="725" y2="841" stroke="#1A1512" stroke-width="2"/>
+<line x1="721" y1="836" x2="721" y2="854" stroke="#5C554E" stroke-width="0.8"/>
+<text x="554" y="865" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Supports wider than 300 mm o.c.</text>
+<text x="554" y="753" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(b) Underlay 11 mm (7/16″) or thicker</text>
+<text x="536" y="891.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Schematic, thickness not to scale. (b) drawn</text>
+<text x="536" y="906" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">at 400 mm o.c. as an example</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Panel-type underlay is not less than 6 mm</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">(0.236″) thick and conforms to</text>
+<text x="1092" y="272.8" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) ANSI A208.1, "Particleboard," (b)</text>
+<text x="1092" y="295.92" font-size="17" font-weight="400" fill="#5C554E" class="fb">CAN/CGSB-11.3-M, "Hardboard," (c) ANSI/HPVA HP-1,</text>
+<text x="1092" y="319.04" font-size="17" font-weight="400" fill="#5C554E" class="fb">"American National Standard for Hardwood and</text>
+<text x="1092" y="342.16" font-size="17" font-weight="400" fill="#5C554E" class="fb">Decorative Plywood" (d) CSA O121, "Douglas fir</text>
+<text x="1092" y="365.28" font-size="17" font-weight="400" fill="#5C554E" class="fb">plywood" (e) CSA O151, "Canadian softwood</text>
+<text x="1092" y="388.4" font-size="17" font-weight="400" fill="#5C554E" class="fb">plywood" (f) CSA O153, "Poplar plywood" or (g)</text>
+<text x="1092" y="411.52" font-size="17" font-weight="400" fill="#5C554E" class="fb">CSA O437.0, "OSB and Waferboard."</text>
+<text x="1092" y="435.64" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.30.2.2.(1)</text>
+<circle cx="1068" cy="471.99" r="13" fill="#B4552D"/>
+<text x="1068" y="472.49" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="477.99" font-size="18" font-weight="600" fill="#1A1512" class="fb">Panel-type underlay under ceramic tile applied</text>
+<text x="1092" y="501.39" font-size="18" font-weight="600" fill="#1A1512" class="fb">with adhesive is not less than</text>
+<text x="1092" y="524.79" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) 6 mm (0.236″) thick where the supports are</text>
+<text x="1092" y="547.91" font-size="17" font-weight="400" fill="#5C554E" class="fb">spaced up to 300 mm (11 13/16″) o.c., and (b) 11</text>
+<text x="1092" y="571.03" font-size="17" font-weight="400" fill="#5C554E" class="fb">mm (7/16″) thick where the supports are spaced</text>
+<text x="1092" y="594.15" font-size="17" font-weight="400" fill="#5C554E" class="fb">wider than 300 mm o.c.</text>
+<text x="1092" y="618.27" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.30.2.2.(2)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">B drawn 8 times actual. C is schematic. Thicknesses under 10 mm in decimal inches. List punctuation as printed.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.30.2.2. (page 9-282)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

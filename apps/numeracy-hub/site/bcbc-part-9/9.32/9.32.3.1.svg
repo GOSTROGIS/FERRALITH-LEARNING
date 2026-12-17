@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.32.3.1 Required Ventilation">
+<title>BCBC 2024 · 9.32.3.1 Required Ventilation</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.32 VENTILATION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.32.3.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Required Ventilation</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="946" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Every dwelling unit supplied with electrical power, (1)</text>
+<polygon points="70.0,202.0 79.6,202.0 74.8,212.4 81.2,212.4 68.4,229.2 72.4,216.4 66.0,216.4" fill="#FFBC00" stroke="#1A1512" stroke-width="1"/>
+<text x="92" y="222" font-size="15" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">A mechanical ventilation system that conforms to (a), (b) or (c):</text>
+<polygon points="72.0,254.0 118.0,254.0 134.0,270.0 134.0,334.0 72.0,334.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.3"/>
+<polygon points="118.0,254.0 118.0,270.0 134.0,270.0" fill="#E4DED8" stroke="#1A1512" stroke-width="1"/>
+<line x1="81" y1="282" x2="124" y2="282" stroke="#B9B2AA" stroke-width="1.4"/>
+<line x1="81" y1="291" x2="124" y2="291" stroke="#B9B2AA" stroke-width="1.4"/>
+<line x1="81" y1="300" x2="124" y2="300" stroke="#B9B2AA" stroke-width="1.4"/>
+<line x1="81" y1="309" x2="124" y2="309" stroke="#B9B2AA" stroke-width="1.4"/>
+<line x1="81" y1="318" x2="110" y2="318" stroke="#B9B2AA" stroke-width="1.4"/>
+<text x="97" y="274" font-size="10" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">F326</text>
+<polygon points="388.0,254.0 434.0,254.0 450.0,270.0 450.0,334.0 388.0,334.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.3"/>
+<polygon points="434.0,254.0 434.0,270.0 450.0,270.0" fill="#E4DED8" stroke="#1A1512" stroke-width="1"/>
+<line x1="397" y1="282" x2="440" y2="282" stroke="#B9B2AA" stroke-width="1.4"/>
+<line x1="397" y1="291" x2="440" y2="291" stroke="#B9B2AA" stroke-width="1.4"/>
+<line x1="397" y1="300" x2="440" y2="300" stroke="#B9B2AA" stroke-width="1.4"/>
+<line x1="397" y1="309" x2="440" y2="309" stroke="#B9B2AA" stroke-width="1.4"/>
+<line x1="397" y1="318" x2="426" y2="318" stroke="#B9B2AA" stroke-width="1.4"/>
+<text x="413" y="274" font-size="10" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb">9.32.3.</text>
+<rect x="706.0" y="294.0" width="66.0" height="40.0" fill="#E3ECF7" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="706.0" y="254.0" width="66.0" height="40.0" fill="#DCEFE2" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="752.0" y="294.0" width="20.0" height="40.0" fill="#ECEAE5" stroke="#1A1512" stroke-width="1"/>
+<polygon points="699.0,254.0 739.0,230.0 779.0,254.0" fill="#B8B2A8" stroke="#1A1512" stroke-width="1.2"/>
+<path d="M762.0 328.0 L762.0 274.0 L720.0 274.0" fill="none" stroke="#1A1512" stroke-width="7.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M762.0 312.0 L720.0 312.0" fill="none" stroke="#1A1512" stroke-width="7.4" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M762.0 328.0 L762.0 274.0 L720.0 274.0" fill="none" stroke="#DCEBF6" stroke-width="5" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M762.0 312.0 L720.0 312.0" fill="none" stroke="#DCEBF6" stroke-width="5" stroke-linejoin="round" stroke-linecap="butt"/>
+<line x1="692" y1="334" x2="786" y2="334" stroke="#1A1512" stroke-width="1.4"/>
+<text x="156" y="276" font-size="20" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">(a)</text>
+<text x="156" y="300" font-size="13" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">CAN/CSA-F326-M, "Residential</text>
+<text x="156" y="317" font-size="13" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Mechanical Ventilation Systems,"</text>
+<text x="472" y="276" font-size="20" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">(b)</text>
+<text x="472" y="300" font-size="13" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">This Subsection,</text>
+<text x="472" y="317" font-size="13" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Subsection 9.32.3.</text>
+<text x="788" y="276" font-size="20" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">(c)</text>
+<text x="788" y="300" font-size="13" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Ducted systems serving more</text>
+<text x="788" y="317" font-size="13" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">than one dwelling unit</text>
+<text x="72" y="378" font-size="12.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">A performance standard. Note</text>
+<text x="72" y="395.5" font-size="12.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">A-9.32.3.1.(1) calls this the performance</text>
+<text x="72" y="413" font-size="12.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">approach, Clause (1)(a).</text>
+<text x="388" y="378" font-size="12.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">The prescriptively described systems of</text>
+<text x="388" y="395.5" font-size="12.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">this Subsection. Note A-9.32.3.1.(1) calls</text>
+<text x="388" y="413" font-size="12.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">this the prescriptive approach, Clause</text>
+<text x="388" y="430.5" font-size="12.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">(1)(b).</text>
+<text x="704" y="378" font-size="12.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">In a house with a secondary suite</text>
+<text x="704" y="395.5" font-size="12.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">including their common spaces, the</text>
+<text x="704" y="413" font-size="12.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">mechanical ventilation system complies</text>
+<text x="704" y="430.5" font-size="12.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">with this Subsection or Part 6.</text>
+<line x1="368" y1="248" x2="368" y2="470" stroke="#E4DED8" stroke-width="1"/>
+<line x1="684" y1="248" x2="684" y2="470" stroke="#E4DED8" stroke-width="1"/>
+<text x="56" y="517" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Pictograms. Green and blue: the two dwelling units, grey: common space</text>
+<rect x="42" y="541" width="466" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="561.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="561.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="82" y="566" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Supplied with electrical power, (1)</text>
+<rect x="100.0" y="689.0" width="150.0" height="100.0" fill="#DCEFE2" stroke="#1A1512" stroke-width="1.4"/>
+<polygon points="88.0,689.0 175.0,641.0 262.0,689.0" fill="#B8B2A8" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="70" y1="789" x2="280" y2="789" stroke="#1A1512" stroke-width="1.4"/>
+<line x1="236" y1="689" x2="236" y2="639" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="236" y1="643" x2="276" y2="623" stroke="#5C554E" stroke-width="1"/>
+<rect x="226.0" y="719.0" width="20.0" height="22.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.2"/>
+<polygon points="160.0,707.0 174.4,707.0 167.2,722.6 176.8,722.6 157.6,747.8 163.6,728.6 154.0,728.6" fill="#FFBC00" stroke="#1A1512" stroke-width="1"/>
+<rect x="330.0" y="689.0" width="150.0" height="100.0" fill="#F1EFEB" stroke="#1A1512" stroke-width="1.4"/>
+<polygon points="318.0,689.0 405.0,641.0 492.0,689.0" fill="#B8B2A8" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="300" y1="789" x2="510" y2="789" stroke="#1A1512" stroke-width="1.4"/>
+<text x="70" y="823" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Supplied with electrical power:</text>
+<text x="70" y="840.5" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">a mechanical ventilation system</text>
+<text x="70" y="858" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">is required by (1)</text>
+<text x="302" y="823" font-size="12.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Not supplied with electrical</text>
+<text x="302" y="840.5" font-size="12.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">power: not covered by (1)</text>
+<text x="56" y="906" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Pictograms. Bolt and meter: electrical service</text>
+<rect x="522" y="541" width="476" height="387" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="536" y="563" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">NOTE A-9.32.3.1.(1)</text>
+<text x="544" y="593" font-size="13" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Performance approach</text>
+<text x="544" y="612.2" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">"CAN/CSA-F326-M, "Residential Mechanical Ventilation Systems," is a</text>
+<text x="544" y="629.6" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">comprehensive performance standard. It gives experienced</text>
+<text x="544" y="647" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">ventilation system designers the flexibility to design a variety of</text>
+<text x="544" y="664.4" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">residential ventilation systems that satisfy those requirements."</text>
+<text x="544" y="693.8" font-size="13" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Prescriptive approach</text>
+<text x="544" y="713" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">"The prescriptively described systems are intended to provide a</text>
+<text x="544" y="730.4" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">level of performance approaching that provided by systems complying</text>
+<text x="544" y="747.8" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">with CAN/CSA-F326-M ... They are included in the British Columbia</text>
+<text x="544" y="765.2" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Building Code for use by those less experienced in ventilation</text>
+<text x="544" y="782.6" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">system design."</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Every dwelling unit that is supplied with</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">electrical power is provided by a mechanical</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">ventilation system that conforms to</text>
+<text x="1092" y="296.2" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) CAN/CSA-F326-M, "Residential Mechanical</text>
+<text x="1092" y="319.32" font-size="17" font-weight="400" fill="#5C554E" class="fb">Ventilation Systems," (b) this Subsection, or (c)</text>
+<text x="1092" y="342.44" font-size="17" font-weight="400" fill="#5C554E" class="fb">for ducted mechanical ventilation systems serving</text>
+<text x="1092" y="365.56" font-size="17" font-weight="400" fill="#5C554E" class="fb">more than one dwelling unit in a house with a</text>
+<text x="1092" y="388.68" font-size="17" font-weight="400" fill="#5C554E" class="fb">secondary suite including their common spaces,</text>
+<text x="1092" y="411.8" font-size="17" font-weight="400" fill="#5C554E" class="fb">the mechanical ventilation system complies with</text>
+<text x="1092" y="434.92" font-size="17" font-weight="400" fill="#5C554E" class="fb">this Subsection or Part 6. (See Note</text>
+<text x="1092" y="458.04" font-size="17" font-weight="400" fill="#5C554E" class="fb">A-9.32.3.1.(1).)</text>
+<text x="1092" y="482.16" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.1.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Subsection 9.32.3. heading carries "(See Note A-9.32.3.)". Pictograms are schematic.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.32.3.1. (page 9-289)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

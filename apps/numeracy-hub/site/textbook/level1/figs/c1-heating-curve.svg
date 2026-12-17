@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420"><title>Heating curve of water: sensible heat raises temperature, latent heat changes state</title><rect width="720" height="420" fill="#FFFFFF"/>
+<text x="360" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Sensible and latent heat for 1 kg of water</text>
+<line x1="90" y1="360" x2="680" y2="360" stroke="#1A1512" stroke-width="2"/>
+<line x1="90" y1="360" x2="90" y2="100" stroke="#1A1512" stroke-width="2"/>
+<text x="380" y="400" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1A1512">heat added, kJ</text>
+<text x="90" y="92" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1A1512">°C</text>
+<line x1="90.0" y1="323.0769230769231" x2="93.93051568840939" y2="306.15384615384613" stroke="#16338C" stroke-width="4"/>
+<line x1="93.93051568840939" y1="306.15384615384613" x2="156.7435415223201" y2="306.15384615384613" stroke="#C25A2C" stroke-width="4"/>
+<line x1="156.7435415223201" y1="306.15384615384613" x2="235.54191824210628" y2="136.9230769230769" stroke="#16338C" stroke-width="4"/>
+<line x1="235.54191824210628" y1="136.9230769230769" x2="660.0" y2="136.9230769230769" stroke="#C25A2C" stroke-width="4"/>
+<text x="82" y="328.0769230769231" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#625D58">-10</text>
+<text x="82" y="311.15384615384613" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#625D58">0</text>
+<text x="82" y="141.9230769230769" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#625D58">100</text>
+<text x="101.2837770959121" y="324.15384615384613" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#C25A2C">melting: 334 kJ latent</text>
+<text x="202.83777095912103" y="221.53846153846155" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#16338C">water warms: 419 kJ sensible</text>
+<text x="447.31960803721665" y="124.9230769230769" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#C25A2C">boiling: 2257 kJ latent</text>
+<text x="101.64188854795606" y="357.0769230769231" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#16338C">ice warms</text>
+<text x="380" y="60" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#625D58">Flat lines: temperature does not change while the state changes.</text>
+</svg>

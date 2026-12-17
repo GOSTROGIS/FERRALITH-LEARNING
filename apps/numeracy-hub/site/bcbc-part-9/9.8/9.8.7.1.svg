@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.8.7.1 Required Handrails">
+<title>BCBC 2024 · 9.8.7.1 Required Handrails</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.8 STAIRS, RAMPS, LANDINGS, HANDRAILS AND GUARDS</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.8.7.1</text>
+<text x="246.32" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Required Handrails</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="260.0,616.9 624.8,827.5 624.8,826.6 260.0,616.0" fill="#D1A86F" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="780.0,737.9 624.8,827.5 624.8,826.6 780.0,737.0" fill="#BE955C" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="415.2,526.4 780.0,737.0 624.8,826.6 260.0,616.0" fill="#E2BC86" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="439.3,598.6 493.6,629.9 493.6,573.5 439.3,542.1" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="536.3,605.3 493.6,629.9 493.6,573.5 536.3,548.8" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="482.0,517.5 536.3,548.8 493.6,573.5 439.3,542.1" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="493.6,629.9 504.5,636.2 504.5,587.8 493.6,581.5" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="543.3,613.8 504.5,636.2 504.5,587.8 543.3,565.4" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="532.4,559.1 543.3,565.4 504.5,587.8 493.6,581.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="504.5,636.2 515.3,642.5 515.3,602.1 504.5,595.9" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="554.1,620.1 515.3,642.5 515.3,602.1 554.1,579.7" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="543.3,573.5 554.1,579.7 515.3,602.1 504.5,595.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="515.3,642.5 526.2,648.8 526.2,616.5 515.3,610.2" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="565.0,626.3 526.2,648.8 526.2,616.5 565.0,594.1" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="554.1,587.8 565.0,594.1 526.2,616.5 515.3,610.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="526.2,648.8 537.1,655.0 537.1,630.8 526.2,624.6" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="575.9,632.6 537.1,655.0 537.1,630.8 575.9,608.4" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="565.0,602.1 575.9,608.4 537.1,630.8 526.2,624.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="537.1,655.0 547.9,661.3 547.9,645.2 537.1,638.9" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="586.7,638.9 547.9,661.3 547.9,645.2 586.7,622.8" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="575.9,616.5 586.7,622.8 547.9,645.2 537.1,638.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="547.9,661.3 558.8,667.6 558.8,659.5 547.9,653.2" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="597.6,645.2 558.8,667.6 558.8,659.5 597.6,637.1" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="586.7,630.8 597.6,637.1 558.8,659.5 547.9,653.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="556.5,665.3 558.0,666.2 558.0,625.9 556.5,625.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="559.6,665.3 558.0,666.2 558.0,625.9 559.6,625.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="558.0,624.1 559.6,625.0 558.0,625.9 556.5,625.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="495.9,573.9 497.5,574.8 497.5,534.5 495.9,533.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="499.0,573.9 497.5,574.8 497.5,534.5 499.0,533.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="497.5,532.7 499.0,533.6 497.5,534.5 495.9,533.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M560.4 626.3 L495.2 532.2" fill="none" stroke="#8A5A2B" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="586.7,701.6 641.1,733.0 641.1,676.5 586.7,645.2" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="699.3,699.4 641.1,733.0 641.1,676.5 699.3,642.9" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="645.0,611.6 699.3,642.9 641.1,676.5 586.7,645.2" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="641.1,733.0 651.9,739.3 651.9,690.9 641.1,684.6" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="706.3,707.9 651.9,739.3 651.9,690.9 706.3,659.5" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="695.4,653.2 706.3,659.5 651.9,690.9 641.1,684.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="651.9,739.3 662.8,745.5 662.8,705.2 651.9,698.9" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="717.1,714.2 662.8,745.5 662.8,705.2 717.1,673.8" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="706.3,667.6 717.1,673.8 662.8,705.2 651.9,698.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="662.8,745.5 673.7,751.8 673.7,719.5 662.8,713.3" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="728.0,720.4 673.7,751.8 673.7,719.5 728.0,688.2" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="717.1,681.9 728.0,688.2 673.7,719.5 662.8,713.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="673.7,751.8 684.5,758.1 684.5,733.9 673.7,727.6" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="738.9,726.7 684.5,758.1 684.5,733.9 738.9,702.5" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="728.0,696.2 738.9,702.5 684.5,733.9 673.7,727.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="684.5,758.1 695.4,764.4 695.4,748.2 684.5,742.0" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="749.7,733.0 695.4,764.4 695.4,748.2 749.7,716.9" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="738.9,710.6 749.7,716.9 695.4,748.2 684.5,742.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="695.4,764.4 706.3,770.6 706.3,762.6 695.4,756.3" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="760.6,739.3 706.3,770.6 706.3,762.6 760.6,731.2" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="749.7,724.9 760.6,731.2 706.3,762.6 695.4,756.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="703.9,768.4 705.5,769.3 705.5,729.0 703.9,728.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="707.0,768.4 705.5,769.3 705.5,729.0 707.0,728.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="705.5,727.2 707.0,728.1 705.5,729.0 703.9,728.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="643.4,677.0 645.0,677.9 645.0,637.5 643.4,636.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="646.5,677.0 645.0,677.9 645.0,637.5 646.5,636.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="645.0,635.8 646.5,636.7 645.0,637.5 643.4,636.7" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M707.8 729.4 L642.6 635.3" fill="none" stroke="#8A5A2B" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="755.2,738.8 756.7,739.7 756.7,699.4 755.2,698.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="758.3,738.8 756.7,739.7 756.7,699.4 758.3,698.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="756.7,697.6 758.3,698.5 756.7,699.4 755.2,698.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="694.6,647.4 696.2,648.3 696.2,608.0 694.6,607.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="697.7,647.4 696.2,648.3 696.2,608.0 697.7,607.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="696.2,606.2 697.7,607.1 696.2,608.0 694.6,607.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M759.0 699.8 L693.9 605.7" fill="none" stroke="#8A5A2B" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="504.5" cy="555.5" r="3.2" fill="#1A1512"/>
+<path d="M504.5 555.5 L464.5 405.5" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="464.5" cy="405.5" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="464.5" y="406.0" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="444.5" y="410.5" font-size="15" font-weight="600" fill="#1A1512" text-anchor="end" class="fb h">Stair under 1 100 mm wide,</text>
+<text x="444.5" y="428.8" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="end" class="fb h">outside a dwelling unit:</text>
+<text x="444.5" y="447.1" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="end" class="fb h">one side</text>
+<circle cx="648.1" cy="656.4" r="3.2" fill="#1A1512"/>
+<path d="M648.1 656.4 L798.1 526.4" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="798.1" cy="526.4" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="798.1" y="526.9" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="818.1" y="531.4" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Stair 1 100 mm or wider,</text>
+<text x="818.1" y="549.7" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">outside a dwelling unit:</text>
+<text x="818.1" y="568.0" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">both sides</text>
+<rect x="50" y="160" width="940" height="168" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="64" y="182" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">TABLE 9.8.7.1. NUMBER OF SIDES REQUIRED TO HAVE A HANDRAIL</text>
+<text x="66" y="216" font-size="12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Location</text>
+<text x="66" y="232" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb"></text>
+<text x="316" y="216" font-size="12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Stairs &lt; 1 100 mm</text>
+<text x="316" y="232" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Straight</text>
+<text x="441" y="216" font-size="12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb"></text>
+<text x="441" y="232" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Curved</text>
+<text x="536" y="216" font-size="12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Stairs ≥ 1 100 mm</text>
+<text x="536" y="232" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">All</text>
+<text x="686" y="216" font-size="12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Ramps &lt; 1 100 mm</text>
+<text x="686" y="232" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Straight or curved</text>
+<text x="841" y="216" font-size="12" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Ramps ≥ 1 100 mm</text>
+<text x="841" y="232" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">All</text>
+<line x1="66" y1="240" x2="974" y2="240" stroke="#1A1512"/>
+<text x="66" y="260" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Within a dwelling unit or a</text>
+<text x="316" y="260" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">1</text>
+<text x="441" y="260" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">1</text>
+<text x="536" y="260" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">1</text>
+<text x="686" y="260" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">1</text>
+<text x="841" y="260" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">2</text>
+<text x="66" y="282" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">house with a secondary suite</text>
+<text x="316" y="282" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb"></text>
+<text x="441" y="282" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb"></text>
+<text x="536" y="282" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb"></text>
+<text x="686" y="282" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb"></text>
+<text x="841" y="282" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb"></text>
+<text x="66" y="312" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">All other locations</text>
+<text x="316" y="312" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">1</text>
+<text x="441" y="312" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">2</text>
+<text x="536" y="312" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">2</text>
+<text x="686" y="312" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">2</text>
+<text x="841" y="312" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">2</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="17" font-weight="600" fill="#1A1512" class="fb">Handrails are installed on stairs and ramps in</text>
+<text x="1092" y="248.1" font-size="17" font-weight="600" fill="#1A1512" class="fb">accordance with Table 9.8.7.1.</text>
+<text x="1092" y="270.2" font-size="16" font-weight="400" fill="#5C554E" class="fb">Except as provided in Sentences (2) to (4).</text>
+<text x="1092" y="292.96" font-size="13.76" font-weight="600" fill="#7F3A1E" class="fm">9.8.7.1.(1)</text>
+<circle cx="1068" cy="326.76" r="13" fill="#B4552D"/>
+<text x="1068" y="327.26" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="332.76" font-size="17" font-weight="600" fill="#1A1512" class="fb">At least one handrail is not more than 750 mm</text>
+<text x="1092" y="354.86" font-size="17" font-weight="600" fill="#1A1512" class="fb">(29½″) from the natural path of travel</text>
+<text x="1092" y="376.96" font-size="16" font-weight="400" fill="#5C554E" class="fb">Except where a stair or ramp serves not more than</text>
+<text x="1092" y="398.72" font-size="16" font-weight="400" fill="#5C554E" class="fb">two dwelling units. Handrails relate to the required</text>
+<text x="1092" y="420.48" font-size="16" font-weight="400" fill="#5C554E" class="fb">width, regardless of the actual width.</text>
+<text x="1092" y="443.24" font-size="13.76" font-weight="600" fill="#7F3A1E" class="fm">9.8.7.1.(2) · Note A-9.8.7.1.(2)</text>
+<circle cx="1068" cy="477.04" r="13" fill="#B4552D"/>
+<text x="1068" y="477.54" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="483.04" font-size="17" font-weight="600" fill="#1A1512" class="fb">No handrail needed, serving a single dwelling</text>
+<text x="1092" y="505.14" font-size="17" font-weight="600" fill="#1A1512" class="fb">unit or a house with a secondary suite, for</text>
+<text x="1092" y="527.24" font-size="16" font-weight="400" fill="#5C554E" class="fb">interior stairs with not more than 2 risers,</text>
+<text x="1092" y="549" font-size="16" font-weight="400" fill="#5C554E" class="fb">exterior stairs with not more than 3 risers, or</text>
+<text x="1092" y="570.76" font-size="16" font-weight="400" fill="#5C554E" class="fb">ramps rising not more than 400 mm (15¾″).</text>
+<text x="1092" y="593.52" font-size="13.76" font-weight="600" fill="#7F3A1E" class="fm">9.8.7.1.(3)</text>
+<circle cx="1068" cy="627.32" r="13" fill="#B4552D"/>
+<text x="1068" y="627.82" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="633.32" font-size="17" font-weight="600" fill="#1A1512" class="fb">Only one handrail on exterior stairs with more</text>
+<text x="1092" y="655.42" font-size="17" font-weight="600" fill="#1A1512" class="fb">than 3 risers serving not more than one dwelling</text>
+<text x="1092" y="677.52" font-size="17" font-weight="600" fill="#1A1512" class="fb">unit or a house with a secondary suite</text>
+<text x="1092" y="700.62" font-size="13.76" font-weight="600" fill="#7F3A1E" class="fm">9.8.7.1.(4)</text>
+<circle cx="1068" cy="734.42" r="13" fill="#B4552D"/>
+<text x="1068" y="734.92" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="740.42" font-size="17" font-weight="600" fill="#1A1512" class="fb">Within a dwelling unit, a flight of tapered</text>
+<text x="1092" y="762.52" font-size="17" font-weight="600" fill="#1A1512" class="fb">treads, or tapered and rectangular treads, has</text>
+<text x="1092" y="784.62" font-size="17" font-weight="600" fill="#1A1512" class="fb">one handrail along the narrow end of the treads</text>
+<text x="1092" y="806.72" font-size="16" font-weight="400" fill="#5C554E" class="fb">Except for stairs with winders.</text>
+<text x="1092" y="829.48" font-size="13.76" font-weight="600" fill="#7F3A1E" class="fm">9.8.7.1.(5)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: two stairs outside a dwelling unit, under and over 1 100 mm wide. Handrail heights are illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.8.7.1. (page 9-35), with Note A-9.8.7.1.(2).</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.26.2.1 Material Standards">
+<title>BCBC 2024 · 9.26.2.1 Material Standards</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.26 ROOFING</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.26.2.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Material Standards</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="150" width="952" height="128" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="172" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">TABLE 9.26.2.1.-A MATERIALS FOR PREPARATION OF THE SUBSTRATE FOR ROOFING</text>
+<text x="56" y="190" font-size="12" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Forming Part of Sentence 9.26.2.1.(1)</text>
+<text x="145" y="213" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Type of Material</text>
+<text x="603" y="213" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Standards</text>
+<line x1="60" y1="222" x2="976" y2="222" stroke="#1A1512" stroke-width="1.2"/>
+<text x="239" y="237.5" font-size="11.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CAN/CGSB-51.32-M, "Sheathing, Membrane, Breather Type"</text>
+<text x="69" y="237.39" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Sheathing membranes</text>
+<line x1="60" y1="244.5" x2="976" y2="244.5" stroke="#D9D2C7" stroke-width="1.1"/>
+<text x="239" y="260" font-size="11.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CGSB 37-GP-9Ma, "Primer, Asphalt, Unfilled, for Asphalt Roofing, Dampproofing and Waterproofing"</text>
+<text x="69" y="259.89" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Primers</text>
+<line x1="60" y1="267" x2="976" y2="267" stroke="#D9D2C7" stroke-width="1.1"/>
+<line x1="230" y1="222" x2="230" y2="267" stroke="#D9D2C7" stroke-width="0.8"/>
+<rect x="42" y="288" width="952" height="640" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="310" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">TABLE 9.26.2.1.-B ROOFING MATERIALS</text>
+<text x="56" y="328" font-size="12" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Forming Part of Sentence 9.26.2.1.(2)</text>
+<text x="145" y="351" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Types of Roof Covering</text>
+<text x="603" y="351" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Standards</text>
+<line x1="60" y1="360" x2="976" y2="360" stroke="#1A1512" stroke-width="1.2"/>
+<text x="239" y="374.8" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">ASTM D3019/D3019M, "Standard Specification for Lap Cement Used with Asphalt Roll Roofing, Non-Fibered, and Fibered" (1)</text>
+<line x1="230" y1="381.3" x2="976" y2="381.3" stroke="#D9D2C7" stroke-width="0.7"/>
+<text x="239" y="396.1" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">ASTM D4479/D4479M, "Standard Specification for Asphalt Roof Coatings – Asbestos-Free"</text>
+<line x1="230" y1="402.6" x2="976" y2="402.6" stroke="#D9D2C7" stroke-width="0.7"/>
+<text x="239" y="417.4" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CAN/CGSB-37.50-M, "Hot-Applied, Rubberized Asphalt for Roofing and Waterproofing"</text>
+<line x1="230" y1="423.9" x2="976" y2="423.9" stroke="#D9D2C7" stroke-width="0.7"/>
+<text x="239" y="438.7" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CGSB 37-GP-56M, "Membrane, Modified, Bituminous, Prefabricated, and Reinforced for Roofing"</text>
+<line x1="230" y1="445.2" x2="976" y2="445.2" stroke="#D9D2C7" stroke-width="0.7"/>
+<text x="239" y="460" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CAN/CSA-A123.2, "Asphalt-Coated Roofing Sheets"</text>
+<line x1="230" y1="466.5" x2="976" y2="466.5" stroke="#D9D2C7" stroke-width="0.7"/>
+<text x="239" y="481.3" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CSA A123.3, "Asphalt Saturated Organic Roofing Felt"</text>
+<line x1="230" y1="487.8" x2="976" y2="487.8" stroke="#D9D2C7" stroke-width="0.7"/>
+<text x="239" y="502.6" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CAN/CSA-A123.4, "Asphalt for Constructing Built-Up Roof Coverings and Waterproofing Systems"</text>
+<line x1="230" y1="509.1" x2="976" y2="509.1" stroke="#D9D2C7" stroke-width="0.7"/>
+<text x="239" y="523.9" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CSA A123.17, "Asphalt Glass Felt Used in Roofing and Waterproofing"</text>
+<line x1="230" y1="530.4" x2="976" y2="530.4" stroke="#D9D2C7" stroke-width="0.7"/>
+<text x="239" y="545.2" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CSA A123.23, "Product specification for polymer-modified bitumen sheet, prefabricated and reinforced"</text>
+<text x="69" y="459.918" font-size="11.3" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Built-up roofing (BUR)</text>
+<line x1="60" y1="551.7" x2="976" y2="551.7" stroke="#D9D2C7" stroke-width="1.1"/>
+<text x="239" y="566.5" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">ASTM D4637/D4637M, "Standard Specification for EPDM Sheet Used In Single-Ply Roof Membrane"</text>
+<line x1="230" y1="573" x2="976" y2="573" stroke="#D9D2C7" stroke-width="0.7"/>
+<text x="239" y="587.8" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">ASTM D4811/D4811M, "Standard Specification for Nonvulcanized (Uncured) Rubber Sheet Used as Roof Flashing"</text>
+<line x1="230" y1="594.3" x2="976" y2="594.3" stroke="#D9D2C7" stroke-width="0.7"/>
+<text x="239" y="609.1" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">ASTM D6878/D6878M, "Standard Specification for Thermoplastic Polyolefin Based Sheet Roofing"</text>
+<line x1="230" y1="615.6" x2="976" y2="615.6" stroke="#D9D2C7" stroke-width="0.7"/>
+<text x="239" y="630.4" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CAN/CGSB-37.54, "Polyvinyl Chloride Roofing and Waterproofing Membrane"</text>
+<line x1="230" y1="636.9" x2="976" y2="636.9" stroke="#D9D2C7" stroke-width="0.7"/>
+<text x="239" y="651.7" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CAN/CGSB-37.58-M, "Membrane, Elastomeric, Cold-Applied Liquid, for Non-Exposed Use in Roofing and Waterproofing"</text>
+<text x="69" y="609.018" font-size="11.3" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Single-ply membranes</text>
+<line x1="60" y1="658.2" x2="976" y2="658.2" stroke="#D9D2C7" stroke-width="1.1"/>
+<text x="239" y="673" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CSA A123.5, "Asphalt shingles made from glass felt and surfaced with mineral granules"</text>
+<line x1="230" y1="679.5" x2="976" y2="679.5" stroke="#D9D2C7" stroke-width="0.7"/>
+<text x="239" y="694.3" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CAN/CSA-A220 Series, "Concrete Roof Tiles"</text>
+<line x1="230" y1="700.8" x2="976" y2="700.8" stroke="#D9D2C7" stroke-width="0.7"/>
+<text x="239" y="715.6" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CSA O118.1, "Western Red Cedar Shakes and Shingles"</text>
+<line x1="230" y1="722.1" x2="976" y2="722.1" stroke="#D9D2C7" stroke-width="0.7"/>
+<text x="239" y="736.9" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CSA O118.2, "Eastern White Cedar Shingles"</text>
+<text x="69" y="697.868" font-size="11.3" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Shingles, shakes, tiles,</text>
+<text x="69" y="711.868" font-size="11.3" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">panels</text>
+<line x1="60" y1="743.4" x2="976" y2="743.4" stroke="#D9D2C7" stroke-width="1.1"/>
+<text x="239" y="758.2" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CAN/CSA-A123.16, "Asphalt-coated glass-base sheets"</text>
+<line x1="230" y1="764.7" x2="976" y2="764.7" stroke="#D9D2C7" stroke-width="0.7"/>
+<text x="239" y="779.5" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">CSA A123.22, "Self-Adhering Polymer Modified Bituminous Sheet Materials Used as Steep Roofing Underlayment for Ice Dam</text>
+<text x="239" y="793.5" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Protection"</text>
+<text x="69" y="775.768" font-size="11.3" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Eave protection</text>
+<line x1="60" y1="800" x2="976" y2="800" stroke="#D9D2C7" stroke-width="1.1"/>
+<text x="239" y="814.8" font-size="11.3" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">ASTM D4811/D4811M, "Standard Specification for Nonvulcanized (Uncured) Rubber Sheet Used as Roof Flashing"</text>
+<text x="69" y="814.718" font-size="11.3" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Flashing</text>
+<line x1="60" y1="821.3" x2="976" y2="821.3" stroke="#D9D2C7" stroke-width="1.1"/>
+<line x1="230" y1="360" x2="230" y2="821.3" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="60" y="843.3" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Notes to Table 9.26.2.1.-B:</text>
+<text x="60" y="861.3" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">(1) For the purpose of this Subsection, ASTM D3019/D3019M shall only apply to the non-fibered and non-asbestos-fibered types (I and III) of asphalt</text>
+<text x="60" y="876.3" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">roll roofing.</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Materials used for the preparation of the</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">substrate for roofing conform to the</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">requirements of the applicable standards in</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">Table 9.26.2.1.-A.</text>
+<text x="1092" y="320.6" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.26.2.1.(1)</text>
+<circle cx="1068" cy="356.95" r="13" fill="#B4552D"/>
+<text x="1068" y="357.45" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="362.95" font-size="18" font-weight="600" fill="#1A1512" class="fb">Roofing materials conform to the requirements</text>
+<text x="1092" y="386.35" font-size="18" font-weight="600" fill="#1A1512" class="fb">of the applicable standards in Table</text>
+<text x="1092" y="409.75" font-size="18" font-weight="600" fill="#1A1512" class="fb">9.26.2.1.-B.</text>
+<text x="1092" y="434.15" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.26.2.1.(2)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Tables reproduced as printed, the note reference (1) shown in line. ASTM D4811/D4811M is listed under both Single-ply membranes and Flashing, as printed.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.26.2.1. (page 9-239)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

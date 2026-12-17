@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470"><title>Air to air heat pump in heating mode</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C25A2C"/></marker></defs><rect width="720" height="470" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Heat pump: heating mode</text>
+<rect x="40" y="90" width="150" height="310" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="115" y="80" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">INDOOR COIL</text>
+<text x="115" y="425" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#C25A2C">condenser</text>
+<rect x="530" y="90" width="150" height="310" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="605" y="80" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">OUTDOOR COIL</text>
+<text x="605" y="425" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#16338C">evaporator</text>
+<line x1="60" y1="110" x2="170" y2="110" stroke="#625D58" stroke-width="1"/>
+<line x1="550" y1="110" x2="660" y2="110" stroke="#625D58" stroke-width="1"/>
+<line x1="60" y1="146" x2="170" y2="146" stroke="#625D58" stroke-width="1"/>
+<line x1="550" y1="146" x2="660" y2="146" stroke="#625D58" stroke-width="1"/>
+<line x1="60" y1="182" x2="170" y2="182" stroke="#625D58" stroke-width="1"/>
+<line x1="550" y1="182" x2="660" y2="182" stroke="#625D58" stroke-width="1"/>
+<line x1="60" y1="218" x2="170" y2="218" stroke="#625D58" stroke-width="1"/>
+<line x1="550" y1="218" x2="660" y2="218" stroke="#625D58" stroke-width="1"/>
+<line x1="60" y1="254" x2="170" y2="254" stroke="#625D58" stroke-width="1"/>
+<line x1="550" y1="254" x2="660" y2="254" stroke="#625D58" stroke-width="1"/>
+<line x1="60" y1="290" x2="170" y2="290" stroke="#625D58" stroke-width="1"/>
+<line x1="550" y1="290" x2="660" y2="290" stroke="#625D58" stroke-width="1"/>
+<line x1="60" y1="326" x2="170" y2="326" stroke="#625D58" stroke-width="1"/>
+<line x1="550" y1="326" x2="660" y2="326" stroke="#625D58" stroke-width="1"/>
+<line x1="60" y1="362" x2="170" y2="362" stroke="#625D58" stroke-width="1"/>
+<line x1="550" y1="362" x2="660" y2="362" stroke="#625D58" stroke-width="1"/>
+<circle cx="360" cy="266" r="36" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="360" y="271" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">COMP</text>
+<rect x="300" y="150" width="120" height="50" rx="8" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="360" y="180" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">4-way valve</text>
+<path d="M 380 236 L 380 200" stroke="#C25A2C" stroke-width="5" fill="none"/>
+<path d="M 340 236 L 340 200" stroke="#16338C" stroke-width="5" fill="none"/>
+<text x="392" y="224" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#C25A2C">discharge</text>
+<text x="328" y="224" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#16338C">suction</text>
+<path d="M 400 150 L 400 120 L 190 120" stroke="#C25A2C" stroke-width="5" fill="none"/>
+<path d="M 400 120 L 196 120" stroke="#C25A2C" stroke-width="5" fill="none" marker-end="url(#arrD2181F)"/>
+<path d="M 530 135 L 320 135 L 320 150" stroke="#16338C" stroke-width="5" fill="none" marker-end="url(#arr16338C)"/>
+<path d="M 190 370 L 430 370" stroke="#C25A2C" stroke-width="5" fill="none" stroke-dasharray="14 6"/>
+<path d="M 470 370 L 524 370" stroke="#16338C" stroke-width="5" fill="none" stroke-dasharray="10 5" marker-end="url(#arr16338C)"/>
+<path d="M 430 370 L 470 370" stroke="#C25A2C" stroke-width="5" fill="none" stroke-dasharray="14 6"/>
+<rect x="230" y="356" width="40" height="28" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="250" y="402" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">indoor metering</text>
+<rect x="430" y="356" width="40" height="28" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="450" y="402" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">outdoor metering</text>
+<path d="M 220 370 L 220 330 L 280 330 L 280 370" stroke="#625D58" stroke-width="2" fill="none"/>
+<text x="250" y="322" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">check valve open, bypasses</text>
+</svg>

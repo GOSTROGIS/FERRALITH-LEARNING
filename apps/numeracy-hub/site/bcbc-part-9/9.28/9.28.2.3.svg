@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.28.2.3 Water">
+<title>BCBC 2024 · 9.28.2.3 Water</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.28 STUCCO</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.28.2.3</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Water</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="161.9,486.2 161.1,491.3 158.8,496.2 155.1,500.9 150.0,505.1 143.7,508.7 136.4,511.6 128.4,513.8 119.8,515.1 110.9,515.6 102.1,515.1 93.5,513.8 85.5,511.6 78.2,508.7 71.9,505.1 66.8,500.9 63.1,496.2 60.8,491.3 60.0,486.2 60.0,383.4 60.8,388.5 63.1,393.4 66.8,398.1 71.9,402.3 78.2,405.9 85.5,408.9 93.5,411.0 102.1,412.4 110.9,412.8 119.8,412.4 128.4,411.0 136.4,408.9 143.7,405.9 150.0,402.3 155.1,398.1 158.8,393.4 161.1,388.5 161.9,383.4" fill="#C9D0D6" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="147.0,404.2 140.2,407.5 132.5,410.0 124.1,411.8 115.4,412.7 106.5,412.7 97.8,411.8 89.4,410.0 81.7,407.5 74.9,404.2 69.2,400.3 64.8,395.8 61.7,391.0 60.2,386.0 60.2,380.8 61.7,375.8 64.8,371.0 69.2,366.5 74.9,362.6 81.7,359.3 89.4,356.7 97.8,355.0 106.5,354.1 115.4,354.1 124.1,355.0 132.5,356.7 140.2,359.3 147.0,362.6 152.7,366.5 157.1,371.0 160.2,375.8 161.7,380.8 161.7,386.0 160.2,391.0 157.1,395.8 152.7,400.3" fill="#E1E6EA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="158.9,390.7 158.2,395.5 156.0,400.2 152.5,404.6 147.7,408.5 141.8,411.9 134.9,414.7 127.3,416.7 119.3,418.0 110.9,418.4 102.6,418.0 94.5,416.7 87.0,414.7 80.1,411.9 74.2,408.5 69.4,404.6 65.9,400.2 63.7,395.5 63.0,390.7 63.0,390.2 63.7,395.0 65.9,399.7 69.4,404.1 74.2,408.0 80.1,411.4 87.0,414.2 94.5,416.3 102.6,417.5 110.9,417.9 119.3,417.5 127.3,416.3 134.9,414.2 141.8,411.4 147.7,408.0 152.5,404.1 156.0,399.7 158.2,395.0 158.9,390.2" fill="#B5D7EA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="144.9,409.8 138.4,412.9 131.2,415.3 123.4,417.0 115.1,417.8 106.8,417.8 98.5,417.0 90.7,415.3 83.4,412.9 77.0,409.8 71.7,406.1 67.5,401.9 64.6,397.4 63.2,392.7 63.2,387.8 64.6,383.1 67.5,378.5 71.7,374.4 77.0,370.7 83.4,367.6 90.7,365.2 98.5,363.5 106.8,362.7 115.1,362.7 123.4,363.5 131.2,365.2 138.4,367.6 144.9,370.7 150.2,374.4 154.4,378.5 157.3,383.1 158.7,387.8 158.7,392.7 157.3,397.4 154.4,401.9 150.2,406.1" fill="#CFE6F2" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="132.1,571.8 322.9,681.9 322.9,618.3 132.1,508.2" fill="#7F868C" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="450.0,608.5 322.9,681.9 322.9,618.3 450.0,544.9" fill="#6C7379" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="259.3,434.8 450.0,544.9 322.9,618.3 132.1,508.2" fill="#9AA1A7" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="149.1,513.1 322.9,613.4 322.9,612.9 149.1,512.6" fill="#C6C0B4" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="433.0,549.8 322.9,613.4 322.9,612.9 433.0,549.3" fill="#B5AEA1" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<polygon points="259.3,449.0 433.0,549.3 322.9,612.9 149.1,512.6" fill="#D6D1C7" stroke="#1A1512" stroke-width="0.4" stroke-linejoin="round"/>
+<circle cx="110.9" cy="390.2" r="3.2" fill="#1A1512"/>
+<path d="M110.9 390.2 L450.0 230.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="450.0" cy="230.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="450.0" y="230.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="470.0" y="235.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Clean water, free of</text>
+<text x="470.0" y="250.2" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">significant amounts of</text>
+<text x="470.0" y="265.5" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">deleterious material (1)</text>
+<circle cx="291.1" cy="530.9" r="3.2" fill="#1A1512"/>
+<path d="M291.1 530.9 L450.0 310.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="450.0" cy="310.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="450.0" y="310.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="470.0" y="315.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Stucco mix</text>
+<text x="62.0" y="877.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Water for stucco, pictogram, (1)</text><rect x="42" y="152" width="586" height="766" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Water for mixing</text><rect x="652" y="152" width="342" height="776" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="666" y="174" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">STUCCO MATERIALS, SUBSECTION 9.28.2.</text>
+<text x="674" y="204" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Portland cement</text>
+<text x="674" y="224.8" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Article 9.28.2.1.</text>
+<text x="674" y="255.65" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Aggregate</text>
+<text x="674" y="276.45" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Article 9.28.2.2.</text>
+<text x="674" y="307.3" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Water</text>
+<text x="674" y="328.1" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">This Article.</text>
+<text x="674" y="358.95" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Mixing</text>
+<text x="674" y="379.75" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Article 9.28.5.3.</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Water is clean and free of significant amounts</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">of deleterious material.</text>
+<text x="1092" y="273.8" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.28.2.3.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Pail and mixing box are a pictogram only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.28.2.3. (page 9-270)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

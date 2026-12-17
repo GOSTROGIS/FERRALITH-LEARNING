@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460"><title>A simple piping run shown in plan, elevation and isometric</title><rect width="720" height="460" fill="#FFFFFF"/>
+<text x="360" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Orthographic views and the isometric</text>
+<rect x="20" y="50" width="300" height="180" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="170" y="74" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">PLAN (looking down)</text>
+<line x1="50" y1="180" x2="180" y2="180" stroke="#16338C" stroke-width="6"/>
+<line x1="180" y1="180" x2="180" y2="100" stroke="#16338C" stroke-width="6"/>
+<circle cx="180" cy="180" r="7" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<text x="115" y="202" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">A to B</text>
+<text x="196" y="140" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">B to C</text>
+<circle cx="180" cy="100" r="9" fill="#FFFFFF" stroke="#16338C" stroke-width="3"/>
+<text x="200" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">riser up at C to D</text>
+<rect x="20" y="250" width="300" height="190" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="170" y="274" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">FRONT ELEVATION</text>
+<line x1="50" y1="400" x2="180" y2="400" stroke="#16338C" stroke-width="6"/>
+<line x1="180" y1="400" x2="180" y2="300" stroke="#16338C" stroke-width="6"/>
+<text x="115" y="422" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">A to B</text>
+<text x="196" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">riser</text>
+<rect x="340" y="50" width="360" height="390" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="520" y="74" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">ISOMETRIC</text>
+<line x1="420.0" y1="290.0" x2="549.9038105676658" y2="365.0" stroke="#16338C" stroke-width="6"/>
+<line x1="549.9038105676658" y1="365.0" x2="645.1666049839541" y2="310.0" stroke="#16338C" stroke-width="6"/>
+<line x1="645.1666049839541" y1="310.0" x2="645.1666049839541" y2="190.0" stroke="#16338C" stroke-width="6"/>
+<circle cx="549.9038105676658" cy="365.0" r="7" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<circle cx="645.1666049839541" cy="310.0" r="7" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<text x="412.0" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" font-weight="bold" fill="#1A1512">A</text>
+<text x="559.9038105676658" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">B</text>
+<text x="655.1666049839541" y="314.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">C</text>
+<text x="655.1666049839541" y="190.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">D</text>
+<text x="360" y="100" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">Axes are drawn at 30 degrees. Vertical</text>
+<text x="360" y="117" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">stays vertical. Lengths are true scale.</text>
+</svg>

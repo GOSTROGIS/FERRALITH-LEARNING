@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.16.4.4 Bond Break">
+<title>BCBC 2024 · 9.16.4.4 Bond Break</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.16 FLOORS-ON-GROUND</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.16.4.4</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Bond Break</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="474.9,474.9 474.9,426.8 391.6,474.9 391.6,523.0" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="474.9,426.8 258.4,301.8 175.1,349.9 391.6,474.9" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="175.1,398.0 391.6,523.0 391.6,474.9 175.1,349.9" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="300.0,325.8 300.0,287.4 216.7,335.5 216.7,373.9" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="300.0,287.4 258.4,263.3 175.1,311.4 216.7,335.5" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="175.1,349.9 216.7,373.9 216.7,335.5 175.1,311.4" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="325.0,301.8 325.0,234.5 241.7,282.6 241.7,349.9" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="325.0,234.5 258.4,196.0 175.1,244.1 241.7,282.6" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="175.1,311.4 241.7,349.9 241.7,282.6 175.1,244.1" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="474.9,426.8 474.9,407.6 391.6,455.7 391.6,474.9" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="474.9,407.6 383.3,354.7 300.0,402.8 391.6,455.7" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="300.0,422.0 391.6,474.9 391.6,455.7 300.0,402.8" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="383.3,373.9 383.3,335.5 300.0,383.5 300.0,422.0" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="383.3,335.5 300.0,287.4 216.7,335.5 300.0,383.5" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="216.7,373.9 300.0,422.0 300.0,383.5 216.7,335.5" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="358.3,321.0 358.3,224.9 275.0,272.9 275.0,369.1" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="358.3,224.9 325.0,205.6 241.7,253.7 275.0,272.9" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="241.7,349.9 275.0,369.1 275.0,272.9 241.7,253.7" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="474.9,407.6 474.9,388.4 391.6,436.4 391.6,455.7" fill="#9A948A" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="474.9,388.4 383.3,335.5 300.0,383.5 391.6,436.4" fill="#C6C1B8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="300.0,402.8 391.6,455.7 391.6,436.4 300.0,383.5" fill="#B0AAA0" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="383.3,335.5 383.3,330.6 300.0,378.7 300.0,383.5" fill="#DE7E8B" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="383.3,330.6 358.3,316.2 275.0,364.3 300.0,378.7" fill="#F6C4CA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="275.0,369.1 300.0,383.5 300.0,378.7 275.0,364.3" fill="#EC9EA8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="474.9,383.5 474.9,364.3 391.6,412.4 391.6,431.6" fill="#ADA79F" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="474.9,364.3 358.3,297.0 275.0,345.1 391.6,412.4" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="275.0,364.3 391.6,431.6 391.6,412.4 275.0,345.1" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<circle cx="287.5" cy="374.0" r="3.2" fill="#1A1512"/>
+<path d="M287.5 374.0 L640.0 374.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="374.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="374.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="660.0" y="379.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Bond-breaking material between</text>
+<text x="660.0" y="396.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">the slab and the footing (pink)</text><rect x="42" y="152" width="954" height="379" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="84" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Slab on a footing</text><polygon points="513.8,856.6 513.8,799.3 414.4,856.6 414.4,914.0" fill="#7F7970" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="513.8,799.3 434.3,753.4 334.9,810.7 414.4,856.6" fill="#A9A39A" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="434.3,753.4 414.4,718.9 315.1,776.3 334.9,810.7" fill="#7F7970" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="414.4,718.9 334.9,673.1 235.6,730.4 315.1,776.3" fill="#A9A39A" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="334.9,673.1 315.1,684.5 215.7,741.9 235.6,730.4" fill="#7F7970" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="315.1,684.5 235.6,638.6 136.2,696.0 215.7,741.9" fill="#A9A39A" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="136.2,753.4 414.4,914.0 414.4,856.6 334.9,810.7 315.1,776.3 235.6,730.4 215.7,741.9 136.2,696.0" fill="#948E85" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="315.1,684.5 315.1,661.6 215.7,718.9 215.7,741.9" fill="#9A948A" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="315.1,661.6 235.6,615.7 136.2,673.1 215.7,718.9" fill="#C6C1B8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="136.2,696.0 215.7,741.9 215.7,718.9 136.2,673.1" fill="#B0AAA0" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="513.8,799.3 513.8,776.3 414.4,833.7 414.4,856.6" fill="#9A948A" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="513.8,776.3 434.3,730.4 334.9,787.8 414.4,833.7" fill="#C6C1B8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="334.9,810.7 414.4,856.6 414.4,833.7 334.9,787.8" fill="#B0AAA0" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="434.3,730.4 434.3,724.7 334.9,782.1 334.9,787.8" fill="#DE7E8B" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="434.3,724.7 315.1,655.8 215.7,713.2 334.9,782.1" fill="#F6C4CA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="215.7,718.9 334.9,787.8 334.9,782.1 215.7,713.2" fill="#EC9EA8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="513.8,770.6 513.8,747.6 414.4,805.0 414.4,827.9" fill="#ADA79F" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="513.8,747.6 235.6,587.0 136.2,644.4 414.4,805.0" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="136.2,667.3 414.4,827.9 414.4,805.0 136.2,644.4" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<circle cx="275.3" cy="750.6" r="3.2" fill="#1A1512"/>
+<path d="M275.3 750.6 L640.0 750.6" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="750.6" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="751.1" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="660.0" y="755.6" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Bond-breaking material between</text>
+<text x="660.0" y="772.7" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">the slab and rock (pink)</text><rect x="42" y="543" width="954" height="379" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="563.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="563.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="84" y="568" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Slab on rock</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">A bond-breaking material is placed between the</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">slab and footings or rock</text>
+<text x="1092" y="273.8" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.16.4.4.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: bond break in pink, thickness exaggerated. Sizes are illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.16.4.4. (page 9-130)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

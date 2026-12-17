@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Pressure reducing valve station</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="26" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Pressure reducing valve station</text>
+<line x1="20" y1="190" x2="470" y2="190" stroke="#1A1512" stroke-width="6"/>
+<line x1="70" y1="190" x2="70" y2="110" stroke="#1A1512" stroke-width="6"/>
+<line x1="70" y1="110" x2="400" y2="110" stroke="#1A1512" stroke-width="6"/>
+<line x1="400" y1="110" x2="400" y2="190" stroke="#1A1512" stroke-width="6"/>
+<polygon points="106,178 134,202 134,178 106,202" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<line x1="120" y1="190" x2="120" y2="166" stroke="#1A1512" stroke-width="2"/>
+<line x1="112" y1="166" x2="128" y2="166" stroke="#1A1512" stroke-width="2"/>
+<text x="120" y="224" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">gate</text>
+<polygon points="336,178 364,202 364,178 336,202" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<line x1="350" y1="190" x2="350" y2="166" stroke="#1A1512" stroke-width="2"/>
+<line x1="342" y1="166" x2="358" y2="166" stroke="#1A1512" stroke-width="2"/>
+<text x="350" y="224" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">gate</text>
+<circle cx="235" cy="110" r="12" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<circle cx="235" cy="110" r="4" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<text x="235" y="88" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#16338C">globe bypass (throttles by hand)</text>
+<rect x="205" y="172" width="60" height="36" rx="6" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="215" y="132" width="40" height="40" rx="4" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<text x="235" y="230" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#C25A2C">PRV</text>
+<line x1="420" y1="190" x2="420" y2="150" stroke="#1A1512" stroke-width="3"/>
+<circle cx="420" cy="136" r="14" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<line x1="420" y1="136" x2="428" y2="128" stroke="#C25A2C" stroke-width="2"/>
+<text x="420" y="114" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">gauge</text>
+<line x1="450" y1="190" x2="450" y2="230" stroke="#1A1512" stroke-width="3"/>
+<rect x="440" y="230" width="20" height="26" rx="3" fill="#C25A2C" stroke="#1A1512" stroke-width="2"/>
+<text x="450" y="272" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#C25A2C">relief valve</text>
+<text x="22" y="210" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">high pressure in</text>
+<text x="470" y="180" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1A1512">low out</text>
+<text x="240" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">gauge and relief always on the low pressure side</text>
+<line x1="500" y1="60" x2="500" y2="370" stroke="#625D58" stroke-width="1"/>
+<rect x="540" y="150" width="140" height="10" rx="3" fill="#16338C" stroke="#1A1512" stroke-width="2"/>
+<text x="600" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#16338C">diaphragm</text>
+<line x1="590" y1="80" x2="630" y2="87" stroke="#1A1512" stroke-width="2"/>
+<line x1="590" y1="94" x2="630" y2="101" stroke="#1A1512" stroke-width="2"/>
+<line x1="590" y1="108" x2="630" y2="115" stroke="#1A1512" stroke-width="2"/>
+<line x1="590" y1="122" x2="630" y2="129" stroke="#1A1512" stroke-width="2"/>
+<line x1="590" y1="136" x2="630" y2="143" stroke="#1A1512" stroke-width="2"/>
+<text x="644" y="100" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#1A1512">spring</text>
+<line x1="560" y1="70" x2="560" y2="140" stroke="#C25A2C" stroke-width="3"/>
+<polygon points="554,132 566,132 560,146" fill="#C25A2C" stroke="#C25A2C" stroke-width="2"/>
+<text x="552" y="70" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="bold" fill="#C25A2C">F down</text>
+<line x1="660" y1="236" x2="660" y2="166" stroke="#16338C" stroke-width="3"/>
+<polygon points="654,174 666,174 660,160" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<text x="668" y="236" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#16338C">P x A up</text>
+<text x="610" y="270" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">balanced when P x A = F</text>
+<text x="610" y="292" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">A = π x 2 x 2 = 12.57 sq in</text>
+<text x="610" y="312" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#16338C">750 ÷ 12.57 = 59.7 psi</text>
+<text x="610" y="334" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">screw down: more F, more P</text>
+<text x="360" y="394" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">After PE 4th Class Part A Book 2, chapter 50. Values illustrative.</text>
+</svg>

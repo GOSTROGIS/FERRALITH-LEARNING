@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360"><title>A pipe passing through a fire rated wall with a sleeve and firestop sealant</title><rect width="720" height="360" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Penetrating a fire separation</text>
+<rect x="300" y="66" width="120" height="264" rx="0" fill="#E5E0DA" stroke="#1A1512" stroke-width="2"/>
+<text x="360" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">fire rated wall</text>
+<rect x="300" y="168" width="120" height="44" rx="0" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<rect x="60" y="176" width="600" height="28" rx="0" fill="#E9A66B" stroke="#1A1512" stroke-width="2"/>
+<rect x="300" y="168" width="12" height="44" rx="0" fill="#C25A2C" stroke="#1A1512" stroke-width="2"/>
+<rect x="408" y="168" width="12" height="44" rx="0" fill="#C25A2C" stroke="#1A1512" stroke-width="2"/>
+<line x1="306" y1="168" x2="40" y2="116" stroke="#625D58" stroke-width="1.2"/>
+<circle cx="306" cy="168" r="2.5" fill="#625D58" stroke="#625D58" stroke-width="1"/>
+<text x="44" y="120" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">firestop sealant at each face</text>
+<line x1="360" y1="170" x2="470" y2="106" stroke="#625D58" stroke-width="1.2"/>
+<circle cx="360" cy="170" r="2.5" fill="#625D58" stroke="#625D58" stroke-width="1"/>
+<text x="474" y="110" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">sleeve sized for the required gap</text>
+<line x1="500" y1="204" x2="520" y2="256" stroke="#625D58" stroke-width="1.2"/>
+<circle cx="500" cy="204" r="2.5" fill="#625D58" stroke="#625D58" stroke-width="1"/>
+<text x="524" y="260" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">pipe centred in the sleeve</text>
+<text x="360" y="52" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Install exactly as the tested system listing describes.</text>
+</svg>

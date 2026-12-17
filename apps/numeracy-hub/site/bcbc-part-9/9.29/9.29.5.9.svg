@@ -1,0 +1,376 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.29.5.9 Spacing of Screws">
+<title>BCBC 2024 · 9.29.5.9 Spacing of Screws</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.29 INTERIOR WALL AND CEILING FINISHES</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.29.5.9</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Spacing of Screws</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="306" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Ceiling, (1)</text>
+<rect x="66.0" y="212.0" width="173.3" height="224.0" fill="#F1EFEA" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="66.0" y="212.0" width="5.3" height="224.0" fill="none" stroke="#5C554E" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="65.46" y1="229.8" x2="71.86" y2="236.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="65.46" y1="236.2" x2="71.86" y2="229.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="65.46" y1="271.8" x2="71.86" y2="278.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="65.46" y1="278.2" x2="71.86" y2="271.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="65.46" y1="313.8" x2="71.86" y2="320.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="65.46" y1="320.2" x2="71.86" y2="313.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="65.46" y1="355.8" x2="71.86" y2="362.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="65.46" y1="362.2" x2="71.86" y2="355.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="65.46" y1="397.8" x2="71.86" y2="404.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="65.46" y1="404.2" x2="71.86" y2="397.8" stroke="#1A1512" stroke-width="1.6"/>
+<rect x="122.0" y="212.0" width="5.3" height="224.0" fill="none" stroke="#5C554E" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="121.46" y1="229.8" x2="127.86" y2="236.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="121.46" y1="236.2" x2="127.86" y2="229.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="121.46" y1="271.8" x2="127.86" y2="278.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="121.46" y1="278.2" x2="127.86" y2="271.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="121.46" y1="313.8" x2="127.86" y2="320.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="121.46" y1="320.2" x2="127.86" y2="313.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="121.46" y1="355.8" x2="127.86" y2="362.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="121.46" y1="362.2" x2="127.86" y2="355.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="121.46" y1="397.8" x2="127.86" y2="404.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="121.46" y1="404.2" x2="127.86" y2="397.8" stroke="#1A1512" stroke-width="1.6"/>
+<rect x="178.0" y="212.0" width="5.3" height="224.0" fill="none" stroke="#5C554E" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="177.46" y1="229.8" x2="183.86" y2="236.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="177.46" y1="236.2" x2="183.86" y2="229.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="177.46" y1="271.8" x2="183.86" y2="278.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="177.46" y1="278.2" x2="183.86" y2="271.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="177.46" y1="313.8" x2="183.86" y2="320.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="177.46" y1="320.2" x2="183.86" y2="313.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="177.46" y1="355.8" x2="183.86" y2="362.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="177.46" y1="362.2" x2="183.86" y2="355.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="177.46" y1="397.8" x2="183.86" y2="404.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="177.46" y1="404.2" x2="183.86" y2="397.8" stroke="#1A1512" stroke-width="1.6"/>
+<rect x="234.0" y="212.0" width="5.3" height="224.0" fill="none" stroke="#5C554E" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="233.46" y1="229.8" x2="239.86" y2="236.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="233.46" y1="236.2" x2="239.86" y2="229.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="233.46" y1="271.8" x2="239.86" y2="278.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="233.46" y1="278.2" x2="239.86" y2="271.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="233.46" y1="313.8" x2="239.86" y2="320.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="233.46" y1="320.2" x2="239.86" y2="313.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="233.46" y1="355.8" x2="239.86" y2="362.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="233.46" y1="362.2" x2="239.86" y2="355.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="233.46" y1="397.8" x2="239.86" y2="404.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="233.46" y1="404.2" x2="239.86" y2="397.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="240.66" y1="275" x2="257.32" y2="275" stroke="#5C554E" stroke-width="0.7" stroke-dasharray="4 3"/>
+<line x1="240.66" y1="317" x2="257.32" y2="317" stroke="#5C554E" stroke-width="0.7" stroke-dasharray="4 3"/>
+<line x1="249.32" y1="275" x2="249.32" y2="317" stroke="#1A1512" stroke-width="1.3"/>
+<line x1="245.32" y1="279" x2="253.32" y2="271" stroke="#1A1512" stroke-width="2"/>
+<line x1="240.32" y1="275" x2="258.32" y2="275" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="245.32" y1="321" x2="253.32" y2="313" stroke="#1A1512" stroke-width="2"/>
+<line x1="240.32" y1="317" x2="258.32" y2="317" stroke="#5C554E" stroke-width="0.8"/>
+<text x="261.32" y="292" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">300 mm</text>
+<text x="261.32" y="306.5" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">(11 13/16″)</text>
+<text x="261.32" y="321" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">o.c. or less (1)</text>
+<text x="56" y="502.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">View from below, to scale.</text>
+<text x="56" y="517" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Dashed: ceiling supports</text>
+<rect x="362" y="152" width="306" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="382.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="382.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="402" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Ceiling perimeter, (2)</text>
+<rect x="400.0" y="220.0" width="260.0" height="90.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="400" y1="220" x2="660" y2="220" stroke="#5C554E" stroke-width="0.8" stroke-dasharray="6 4"/>
+<rect x="400.0" y="310.0" width="80.1" height="34.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="400.0" y="344.2" width="80.1" height="34.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="400.0" y="378.4" width="80.1" height="101.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="480.1" y="310.0" width="179.9" height="11.4" fill="#E3E0D8" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="480.1" y="321.4" width="11.4" height="158.6" fill="#E3E0D8" stroke="#1A1512" stroke-width="0.8"/>
+<text x="406" y="466" font-size="11" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Stud</text>
+<text x="406" y="335" font-size="11" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Plates</text>
+<text x="656" y="240" font-size="11" font-weight="700" fill="#1A1512" text-anchor="end" class="fb">Ceiling joist</text>
+<line x1="486.1" y1="323" x2="520" y2="401.2" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="486.1" cy="323.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="524" y="364" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Wall sheet holds</text>
+<text x="524" y="379.6" font-size="11.04" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">up the ceiling</text>
+<text x="524" y="395.2" font-size="11.04" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">sheet edge (2)</text>
+<text x="520" y="426" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Counts as screwing</text>
+<text x="520" y="440" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">at this location (2)</text>
+<text x="376" y="502.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Section at the ceiling perimeter,</text>
+<text x="376" y="517" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">schematic</text>
+<rect x="682" y="152" width="306" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="702.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="702.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="722" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Supports over 400 mm, (3)(a)</text>
+<rect x="706.0" y="236.0" width="185.7" height="210.0" fill="#F1EFEA" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="706.0" y="236.0" width="5.7" height="210.0" fill="none" stroke="#5C554E" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="705.65" y1="420.3" x2="712.05" y2="426.7" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="705.65" y1="426.7" x2="712.05" y2="420.3" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="705.65" y1="375.3" x2="712.05" y2="381.7" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="705.65" y1="381.7" x2="712.05" y2="375.3" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="705.65" y1="330.3" x2="712.05" y2="336.7" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="705.65" y1="336.7" x2="712.05" y2="330.3" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="705.65" y1="285.3" x2="712.05" y2="291.7" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="705.65" y1="291.7" x2="712.05" y2="285.3" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="705.65" y1="240.3" x2="712.05" y2="246.7" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="705.65" y1="246.7" x2="712.05" y2="240.3" stroke="#1A1512" stroke-width="1.6"/>
+<rect x="796.0" y="236.0" width="5.7" height="210.0" fill="none" stroke="#5C554E" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="795.65" y1="420.3" x2="802.05" y2="426.7" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="795.65" y1="426.7" x2="802.05" y2="420.3" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="795.65" y1="375.3" x2="802.05" y2="381.7" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="795.65" y1="381.7" x2="802.05" y2="375.3" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="795.65" y1="330.3" x2="802.05" y2="336.7" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="795.65" y1="336.7" x2="802.05" y2="330.3" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="795.65" y1="285.3" x2="802.05" y2="291.7" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="795.65" y1="291.7" x2="802.05" y2="285.3" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="795.65" y1="240.3" x2="802.05" y2="246.7" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="795.65" y1="246.7" x2="802.05" y2="240.3" stroke="#1A1512" stroke-width="1.6"/>
+<rect x="886.0" y="236.0" width="5.7" height="210.0" fill="none" stroke="#5C554E" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="885.65" y1="420.3" x2="892.05" y2="426.7" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="885.65" y1="426.7" x2="892.05" y2="420.3" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="885.65" y1="375.3" x2="892.05" y2="381.7" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="885.65" y1="381.7" x2="892.05" y2="375.3" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="885.65" y1="330.3" x2="892.05" y2="336.7" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="885.65" y1="336.7" x2="892.05" y2="330.3" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="885.65" y1="285.3" x2="892.05" y2="291.7" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="885.65" y1="291.7" x2="892.05" y2="285.3" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="885.65" y1="240.3" x2="892.05" y2="246.7" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="885.65" y1="246.7" x2="892.05" y2="240.3" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="892.85" y1="378.5" x2="909.7" y2="378.5" stroke="#5C554E" stroke-width="0.7" stroke-dasharray="4 3"/>
+<line x1="892.85" y1="333.5" x2="909.7" y2="333.5" stroke="#5C554E" stroke-width="0.7" stroke-dasharray="4 3"/>
+<line x1="901.7" y1="333.5" x2="901.7" y2="378.5" stroke="#1A1512" stroke-width="1.3"/>
+<line x1="897.7" y1="337.5" x2="905.7" y2="329.5" stroke="#1A1512" stroke-width="2"/>
+<line x1="892.7" y1="333.5" x2="910.7" y2="333.5" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="897.7" y1="382.5" x2="905.7" y2="374.5" stroke="#1A1512" stroke-width="2"/>
+<line x1="892.7" y1="378.5" x2="910.7" y2="378.5" stroke="#5C554E" stroke-width="0.8"/>
+<text x="913.7" y="352" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">300 mm</text>
+<text x="913.7" y="366.5" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">(11 13/16″)</text>
+<text x="913.7" y="381" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">o.c. or less</text>
+<text x="913.7" y="395.5" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">(3)(a)</text>
+<text x="706" y="462" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Supports at 600 mm (23⅝″) o.c., example</text>
+<text x="696" y="502.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Wall elevation, to scale, part height.</text>
+<text x="696" y="517" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Dashed: wall supports</text>
+<rect x="42" y="541" width="306" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="561.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="561.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">D</text>
+<text x="82" y="566" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Supports 400 mm or less, (3)(b)</text>
+<rect x="66.0" y="625.0" width="125.7" height="210.0" fill="#F1EFEA" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="66.0" y="625.0" width="5.7" height="210.0" fill="none" stroke="#5C554E" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="65.65" y1="801.8" x2="72.05" y2="808.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="65.65" y1="808.2" x2="72.05" y2="801.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="65.65" y1="741.8" x2="72.05" y2="748.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="65.65" y1="748.2" x2="72.05" y2="741.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="65.65" y1="681.8" x2="72.05" y2="688.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="65.65" y1="688.2" x2="72.05" y2="681.8" stroke="#1A1512" stroke-width="1.6"/>
+<rect x="126.0" y="625.0" width="5.7" height="210.0" fill="none" stroke="#5C554E" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="125.65" y1="801.8" x2="132.05" y2="808.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="125.65" y1="808.2" x2="132.05" y2="801.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="125.65" y1="741.8" x2="132.05" y2="748.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="125.65" y1="748.2" x2="132.05" y2="741.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="125.65" y1="681.8" x2="132.05" y2="688.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="125.65" y1="688.2" x2="132.05" y2="681.8" stroke="#1A1512" stroke-width="1.6"/>
+<rect x="186.0" y="625.0" width="5.7" height="210.0" fill="none" stroke="#5C554E" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="185.65" y1="801.8" x2="192.05" y2="808.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="185.65" y1="808.2" x2="192.05" y2="801.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="185.65" y1="741.8" x2="192.05" y2="748.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="185.65" y1="748.2" x2="192.05" y2="741.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="185.65" y1="681.8" x2="192.05" y2="688.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="185.65" y1="688.2" x2="192.05" y2="681.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="192.85" y1="745" x2="209.7" y2="745" stroke="#5C554E" stroke-width="0.7" stroke-dasharray="4 3"/>
+<line x1="192.85" y1="685" x2="209.7" y2="685" stroke="#5C554E" stroke-width="0.7" stroke-dasharray="4 3"/>
+<line x1="201.7" y1="685" x2="201.7" y2="745" stroke="#1A1512" stroke-width="1.3"/>
+<line x1="197.7" y1="689" x2="205.7" y2="681" stroke="#1A1512" stroke-width="2"/>
+<line x1="192.7" y1="685" x2="210.7" y2="685" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="197.7" y1="749" x2="205.7" y2="741" stroke="#1A1512" stroke-width="2"/>
+<line x1="192.7" y1="745" x2="210.7" y2="745" stroke="#5C554E" stroke-width="0.8"/>
+<text x="213.7" y="711" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">400 mm</text>
+<text x="213.7" y="725.5" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">(15¾″) o.c.</text>
+<text x="213.7" y="740" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">or less</text>
+<text x="213.7" y="754.5" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">(3)(b)</text>
+<text x="66" y="851" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Supports at 400 mm (15¾″) o.c., example</text>
+<text x="56" y="891.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Wall elevation, to scale, part height.</text>
+<text x="56" y="906" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Dashed: wall supports</text>
+<rect x="362" y="541" width="306" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="382.0" cy="561.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="382.0" y="561.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">E</text>
+<text x="402" y="566" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Walls, (4) and (5)</text>
+<rect x="386.0" y="601.0" width="130.0" height="256.0" fill="#F1EFEA" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="376" y1="601.01" x2="525.99" y2="601.01" stroke="#1A1512" stroke-width="2"/>
+<rect x="386.0" y="601.0" width="4.0" height="256.0" fill="none" stroke="#5C554E" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="428.0" y="601.0" width="4.0" height="256.0" fill="none" stroke="#5C554E" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="470.0" y="601.0" width="4.0" height="256.0" fill="none" stroke="#5C554E" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="512.0" y="601.0" width="4.0" height="256.0" fill="none" stroke="#5C554E" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="386.0" y="853.0" width="130.0" height="4.0" fill="none" stroke="#5C554E" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="386.0" y="601.0" width="130.0" height="8.0" fill="none" stroke="#5C554E" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="384.795" y1="818.31" x2="391.195" y2="824.71" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="384.795" y1="824.71" x2="391.195" y2="818.31" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="384.795" y1="786.81" x2="391.195" y2="793.21" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="384.795" y1="793.21" x2="391.195" y2="786.81" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="384.795" y1="755.31" x2="391.195" y2="761.71" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="384.795" y1="761.71" x2="391.195" y2="755.31" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="384.795" y1="723.81" x2="391.195" y2="730.21" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="384.795" y1="730.21" x2="391.195" y2="723.81" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="384.795" y1="692.31" x2="391.195" y2="698.71" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="384.795" y1="698.71" x2="391.195" y2="692.31" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="384.795" y1="660.81" x2="391.195" y2="667.21" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="384.795" y1="667.21" x2="391.195" y2="660.81" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="384.795" y1="629.31" x2="391.195" y2="635.71" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="384.795" y1="635.71" x2="391.195" y2="629.31" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="426.795" y1="818.31" x2="433.195" y2="824.71" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="426.795" y1="824.71" x2="433.195" y2="818.31" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="426.795" y1="786.81" x2="433.195" y2="793.21" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="426.795" y1="793.21" x2="433.195" y2="786.81" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="426.795" y1="755.31" x2="433.195" y2="761.71" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="426.795" y1="761.71" x2="433.195" y2="755.31" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="426.795" y1="723.81" x2="433.195" y2="730.21" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="426.795" y1="730.21" x2="433.195" y2="723.81" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="426.795" y1="692.31" x2="433.195" y2="698.71" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="426.795" y1="698.71" x2="433.195" y2="692.31" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="426.795" y1="660.81" x2="433.195" y2="667.21" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="426.795" y1="667.21" x2="433.195" y2="660.81" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="426.795" y1="629.31" x2="433.195" y2="635.71" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="426.795" y1="635.71" x2="433.195" y2="629.31" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="468.795" y1="818.31" x2="475.195" y2="824.71" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="468.795" y1="824.71" x2="475.195" y2="818.31" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="468.795" y1="786.81" x2="475.195" y2="793.21" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="468.795" y1="793.21" x2="475.195" y2="786.81" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="468.795" y1="755.31" x2="475.195" y2="761.71" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="468.795" y1="761.71" x2="475.195" y2="755.31" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="468.795" y1="723.81" x2="475.195" y2="730.21" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="468.795" y1="730.21" x2="475.195" y2="723.81" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="468.795" y1="692.31" x2="475.195" y2="698.71" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="468.795" y1="698.71" x2="475.195" y2="692.31" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="468.795" y1="660.81" x2="475.195" y2="667.21" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="468.795" y1="667.21" x2="475.195" y2="660.81" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="468.795" y1="629.31" x2="475.195" y2="635.71" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="468.795" y1="635.71" x2="475.195" y2="629.31" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="818.31" x2="517.195" y2="824.71" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="824.71" x2="517.195" y2="818.31" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="786.81" x2="517.195" y2="793.21" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="793.21" x2="517.195" y2="786.81" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="755.31" x2="517.195" y2="761.71" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="761.71" x2="517.195" y2="755.31" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="723.81" x2="517.195" y2="730.21" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="730.21" x2="517.195" y2="723.81" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="692.31" x2="517.195" y2="698.71" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="698.71" x2="517.195" y2="692.31" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="660.81" x2="517.195" y2="667.21" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="667.21" x2="517.195" y2="660.81" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="629.31" x2="517.195" y2="635.71" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="635.71" x2="517.195" y2="629.31" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="384.795" y1="851.805" x2="391.195" y2="858.205" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="384.795" y1="858.205" x2="391.195" y2="851.805" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="384.795" y1="601.8" x2="391.195" y2="608.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="384.795" y1="608.2" x2="391.195" y2="601.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="416.295" y1="851.805" x2="422.695" y2="858.205" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="416.295" y1="858.205" x2="422.695" y2="851.805" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="416.295" y1="601.8" x2="422.695" y2="608.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="416.295" y1="608.2" x2="422.695" y2="601.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="447.795" y1="851.805" x2="454.195" y2="858.205" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="447.795" y1="858.205" x2="454.195" y2="851.805" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="447.795" y1="601.8" x2="454.195" y2="608.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="447.795" y1="608.2" x2="454.195" y2="601.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="479.295" y1="851.805" x2="485.695" y2="858.205" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="479.295" y1="858.205" x2="485.695" y2="851.805" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="479.295" y1="601.8" x2="485.695" y2="608.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="479.295" y1="608.2" x2="485.695" y2="601.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="851.805" x2="517.195" y2="858.205" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="858.205" x2="517.195" y2="851.805" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="601.8" x2="517.195" y2="608.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="510.795" y1="608.2" x2="517.195" y2="601.8" stroke="#1A1512" stroke-width="1.6"/>
+<text x="537.99" y="609.01" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">300 mm</text>
+<text x="537.99" y="623.51" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">(11 13/16″) o.c.</text>
+<text x="537.99" y="638.01" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">or less on</text>
+<text x="537.99" y="652.51" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">supports and</text>
+<text x="537.99" y="667.01" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">plates (4)</text>
+<text x="537.99" y="697.01" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">(5) Rating from</text>
+<text x="537.99" y="711.51" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Table 9.10.3.1.-A:</text>
+<text x="537.99" y="726.01" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">(4) need not apply</text>
+<text x="537.99" y="740.51" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">for fire protection</text>
+<text x="386" y="873" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Ceiling line at top</text>
+<text x="376" y="891.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Bracing, lateral support or fire</text>
+<text x="376" y="906" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">protection, to scale</text>
+<rect x="682" y="541" width="306" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="702.0" cy="561.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="702.0" y="561.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">F</text>
+<text x="722" y="566" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Edge and head, (6) and (7)</text>
+<rect x="710.0" y="609.0" width="150.0" height="90.0" fill="#F1EFEA" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="860" y1="609" x2="860" y2="699" stroke="#1A1512" stroke-width="2"/>
+<line x1="816.8" y1="650.8" x2="823.2" y2="657.2" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="816.8" y1="657.2" x2="823.2" y2="650.8" stroke="#1A1512" stroke-width="1.6"/>
+<line x1="820" y1="619" x2="820" y2="619" stroke="#5C554E" stroke-width="0.7" stroke-dasharray="4 3"/>
+<line x1="820" y1="713" x2="860" y2="713" stroke="#1A1512" stroke-width="1.3"/>
+<line x1="816" y1="717" x2="824" y2="709" stroke="#1A1512" stroke-width="2"/>
+<line x1="820" y1="704" x2="820" y2="722" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="856" y1="717" x2="864" y2="709" stroke="#1A1512" stroke-width="2"/>
+<line x1="860" y1="704" x2="860" y2="722" stroke="#5C554E" stroke-width="0.8"/>
+<text x="870" y="643" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">10 mm (⅜″)</text>
+<text x="870" y="657.5" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">or more from the</text>
+<text x="870" y="672" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">edge (6)</text>
+<text x="850" y="693" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="end" class="fb">Board edge</text>
+<rect x="700.0" y="789.0" width="100.0" height="44.0" fill="#E3E0D8" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M700.0 789.0 L736.0 789.0 Q750.0 795.0 764.0 789.0 L800.0 789.0" fill="none" stroke="#8B6B3E" stroke-width="2.4"/>
+<rect x="740.0" y="791.0" width="20.0" height="4.0" fill="#7D858D" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M742.0 859.0 l5.3 5.3 l10.6 -12.0" fill="none" stroke="#2E7D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="840.0" y="789.0" width="100.0" height="44.0" fill="#E3E0D8" stroke="#1A1512" stroke-width="0.8"/>
+<path d="M840.0 789.0 L874.0 789.0 M906.0 789.0 L940.0 789.0" fill="none" stroke="#8B6B3E" stroke-width="2.4"/>
+<rect x="880.0" y="799.0" width="20.0" height="4.0" fill="#7D858D" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="874" y1="789" x2="880" y2="799" stroke="#8B6B3E" stroke-width="1.6"/>
+<line x1="906" y1="789" x2="900" y2="799" stroke="#8B6B3E" stroke-width="1.6"/>
+<line x1="883" y1="852" x2="897" y2="866" stroke="#B4552D" stroke-width="3.5"/>
+<line x1="883" y1="866" x2="897" y2="852" stroke="#B4552D" stroke-width="3.5"/>
+<text x="710" y="775" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Head does not puncture the paper (7)</text>
+<text x="696" y="891.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Plan at the edge and sections at a head,</text>
+<text x="696" y="906" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">schematic, paper drawn brown</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="14" font-weight="600" fill="#1A1512" class="fb">For single-layer application on a ceiling, screws are spaced</text>
+<text x="1092" y="244.2" font-size="14" font-weight="600" fill="#1A1512" class="fb">not more than 300 mm (11 13/16″) o.c. on ceiling supports.</text>
+<text x="1092" y="263.4" font-size="11.18" font-weight="600" fill="#7F3A1E" class="fm">9.29.5.9.(1)</text>
+<circle cx="1068" cy="289.55" r="13" fill="#B4552D"/>
+<text x="1068" y="290.05" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="295.55" font-size="14" font-weight="600" fill="#1A1512" class="fb">Where the ceiling sheets are supported by the wall sheets</text>
+<text x="1092" y="313.75" font-size="14" font-weight="600" fill="#1A1512" class="fb">around the perimeter of the ceiling, this support may be</text>
+<text x="1092" y="331.95" font-size="14" font-weight="600" fill="#1A1512" class="fb">considered as equivalent to screwing at this location.</text>
+<text x="1092" y="351.15" font-size="11.18" font-weight="600" fill="#7F3A1E" class="fm">9.29.5.9.(2)</text>
+<circle cx="1068" cy="377.3" r="13" fill="#B4552D"/>
+<text x="1068" y="377.8" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="383.3" font-size="14" font-weight="600" fill="#1A1512" class="fb">Except as required by Sentence (4), for single-layer</text>
+<text x="1092" y="401.5" font-size="14" font-weight="600" fill="#1A1512" class="fb">application on walls, screws are spaced</text>
+<text x="1092" y="419.7" font-size="13" font-weight="400" fill="#5C554E" class="fb">(a) not more than 300 mm (11 13/16″) o.c. on vertical wall</text>
+<text x="1092" y="437.38" font-size="13" font-weight="400" fill="#5C554E" class="fb">supports where the supports are more than 400 mm (15¾″) o.c., or</text>
+<text x="1092" y="455.06" font-size="13" font-weight="400" fill="#5C554E" class="fb">(b) not more than 400 mm o.c. on vertical wall supports where</text>
+<text x="1092" y="472.74" font-size="13" font-weight="400" fill="#5C554E" class="fb">the supports are not more than 400 mm o.c.</text>
+<text x="1092" y="491.42" font-size="11.18" font-weight="600" fill="#7F3A1E" class="fm">9.29.5.9.(3)</text>
+<circle cx="1068" cy="517.57" r="13" fill="#B4552D"/>
+<text x="1068" y="518.07" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="523.57" font-size="14" font-weight="600" fill="#1A1512" class="fb">Except as provided in Sentence (5), for single-layer</text>
+<text x="1092" y="541.77" font-size="14" font-weight="600" fill="#1A1512" class="fb">application on walls, where gypsum board provides required</text>
+<text x="1092" y="559.97" font-size="14" font-weight="600" fill="#1A1512" class="fb">bracing in braced wall panels, lateral support for studs, or</text>
+<text x="1092" y="578.17" font-size="14" font-weight="600" fill="#1A1512" class="fb">fire protection, screws are spaced not more than 300 mm o.c.</text>
+<text x="1092" y="596.37" font-size="14" font-weight="600" fill="#1A1512" class="fb">on</text>
+<text x="1092" y="614.57" font-size="13" font-weight="400" fill="#5C554E" class="fb">(a) vertical wall supports, and (b) top and bottom plates. (See</text>
+<text x="1092" y="632.25" font-size="13" font-weight="400" fill="#5C554E" class="fb">Article 9.23.10.2. and Section 9.10.)</text>
+<text x="1092" y="650.93" font-size="11.18" font-weight="600" fill="#7F3A1E" class="fm">9.29.5.9.(4)</text>
+<circle cx="1068" cy="677.08" r="13" fill="#B4552D"/>
+<text x="1068" y="677.58" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="683.08" font-size="14" font-weight="600" fill="#1A1512" class="fb">Where a fire-resistance rating is determined based on Table</text>
+<text x="1092" y="701.28" font-size="14" font-weight="600" fill="#1A1512" class="fb">9.10.3.1.-A, Sentence (4) need not apply for the purpose of</text>
+<text x="1092" y="719.48" font-size="14" font-weight="600" fill="#1A1512" class="fb">fire protection.</text>
+<text x="1092" y="738.68" font-size="11.18" font-weight="600" fill="#7F3A1E" class="fm">9.29.5.9.(5)</text>
+<circle cx="1068" cy="764.83" r="13" fill="#B4552D"/>
+<text x="1068" y="765.33" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">6</text>
+<text x="1092" y="770.83" font-size="14" font-weight="600" fill="#1A1512" class="fb">Screws are located not less than 10 mm (⅜″) from the edge of</text>
+<text x="1092" y="789.03" font-size="14" font-weight="600" fill="#1A1512" class="fb">the board.</text>
+<text x="1092" y="808.23" font-size="11.18" font-weight="600" fill="#7F3A1E" class="fm">9.29.5.9.(6)</text>
+<circle cx="1068" cy="834.38" r="13" fill="#B4552D"/>
+<text x="1068" y="834.88" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">7</text>
+<text x="1092" y="840.38" font-size="14" font-weight="600" fill="#1A1512" class="fb">Screws are driven so that the heads do not puncture the</text>
+<text x="1092" y="858.58" font-size="14" font-weight="600" fill="#1A1512" class="fb">paper.</text>
+<text x="1092" y="877.78" font-size="11.18" font-weight="600" fill="#7F3A1E" class="fm">9.29.5.9.(7)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">A, C, D and E to scale at the maximum spacings, support spacings in C and D are examples. B and F are schematic. No uppermost-screw rule in this Article.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.29.5.9. (page 9-277)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

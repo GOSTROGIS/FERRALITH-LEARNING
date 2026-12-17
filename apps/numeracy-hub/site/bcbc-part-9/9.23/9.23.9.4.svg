@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.23.9.4 Strapping, Bridging, Furring and Ceilings in Span Tables 9.23.4.2.-A and -B">
+<title>BCBC 2024 · 9.23.9.4 Strapping, Bridging, Furring and Ceilings in Span Tables 9.23.4.2.-A and -B</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.23 WOOD-FRAME CONSTRUCTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.23.9.4</text>
+<text x="272.08" y="100" font-size="26" font-weight="700" fill="#1A1512" class="fd">Strapping, Bridging, Furring and Ceilings in Span Tables 9.23.4.2.-A and -B</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="187.8,246.4 553.6,457.6 553.6,428.8 187.8,217.6" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="570.3,448.0 553.6,457.6 553.6,428.8 570.3,419.2" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="204.4,208.0 570.3,419.2 553.6,428.8 187.8,217.6" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="187.8,221.2 553.6,432.4 553.6,428.8 187.8,217.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="561.0,428.2 553.6,432.4 553.6,428.8 561.0,424.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="195.2,213.3 561.0,424.5 553.6,428.8 187.8,217.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="79.7,308.8 96.4,318.4 96.4,289.6 79.7,280.0" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="204.4,256.0 96.4,318.4 96.4,289.6 204.4,227.2" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="187.8,217.6 204.4,227.2 96.4,289.6 79.7,280.0" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="428.9,510.4 445.6,520.0 445.6,491.2 428.9,481.6" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="553.6,457.6 445.6,520.0 445.6,491.2 553.6,428.8" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="537.0,419.2 553.6,428.8 445.6,491.2 428.9,481.6" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="260.0,385.9 265.3,389.0 265.3,387.1 260.0,384.1" fill="#FFD873" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="373.4,326.6 265.3,389.0 265.3,387.1 373.4,324.7" fill="#F4C548" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="368.1,321.7 373.4,324.7 265.3,387.1 260.0,384.1" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="199.6,220.4 548.8,422.0 548.8,399.4 199.6,197.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="552.0,420.2 548.8,422.0 548.8,399.4 552.0,397.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="202.8,196.0 552.0,397.6 548.8,399.4 199.6,197.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="166.4,239.6 515.6,441.2 515.6,418.6 166.4,217.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="518.7,439.4 515.6,441.2 515.6,418.6 518.7,416.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="169.5,215.2 518.7,416.8 515.6,418.6 166.4,217.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="133.1,258.8 482.3,460.4 482.3,437.8 133.1,236.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="485.5,458.6 482.3,460.4 482.3,437.8 485.5,436.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="136.3,234.4 485.5,436.0 482.3,437.8 133.1,236.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="99.9,278.0 449.0,479.6 449.0,457.0 99.9,255.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="452.2,477.8 449.0,479.6 449.0,457.0 452.2,455.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="103.0,253.6 452.2,455.2 449.0,457.0 99.9,255.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="368.1" y1="321.7" x2="260.0" y2="384.1" stroke="#B8860B" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="373.4" y1="324.7" x2="265.3" y2="387.1" stroke="#B8860B" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="96.4" y1="291.4" x2="80.1" y2="300.8" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="262.6" y1="387.4" x2="246.4" y2="396.8" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="83.1" y1="299.1" x2="249.3" y2="395.1" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="78.1" y1="304.1" x2="88.1" y2="294.1" stroke="#1A1512" stroke-width="2"/>
+<line x1="244.3" y1="400.1" x2="254.3" y2="390.1" stroke="#1A1512" stroke-width="2"/>
+<text x="166.2" y="369.1" font-size="13" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≤ 2 100 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="10.66"> (6′-10⅝″)</tspan></text>
+<line x1="262.6" y1="387.4" x2="246.4" y2="396.8" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="428.9" y1="483.4" x2="412.6" y2="492.8" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="249.3" y1="395.1" x2="415.6" y2="491.1" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="244.3" y1="400.1" x2="254.3" y2="390.1" stroke="#1A1512" stroke-width="2"/>
+<line x1="410.6" y1="496.1" x2="420.6" y2="486.1" stroke="#1A1512" stroke-width="2"/>
+<text x="332.5" y="465.1" font-size="13" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≤ 2 100 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="10.66"> (6′-10⅝″)</tspan></text>
+<circle cx="103.0" cy="300.2" r="3.2" fill="#1A1512"/>
+<path d="M103.0 300.2 L640.0 220.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="220.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="220.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="660.0" y="225.0" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Support</text>
+<circle cx="370.7" cy="325.0" r="3.2" fill="#1A1512"/>
+<path d="M370.7 325.0 L640.0 300.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="300.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="300.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="660.0" y="305.0" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Fastened at each end to a sill or</text>
+<text x="660.0" y="321.5" font-size="11.61" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">header, (1)(c)</text>
+<circle cx="296.9" cy="369.9" r="3.2" fill="#1A1512"/>
+<path d="M296.9 369.9 L640.0 380.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="380.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="380.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="660.0" y="385.0" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Strapping 19 × 64 or larger, nailed to the</text>
+<text x="660.0" y="401.5" font-size="11.61" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">underside of the joists, (1)(a)</text><rect x="42" y="152" width="954" height="376" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="84" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Strapping under the floor joists, Span Table 9.23.4.2.-A</text><polygon points="119.6,771.2 129.0,776.7 129.0,773.4 119.6,768.0" fill="#FFD873" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="273.0,693.5 129.0,776.7 129.0,773.4 273.0,690.3" fill="#F4C548" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="263.6,684.9 273.0,690.3 129.0,773.4 119.6,768.0" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="177.5,655.2 324.4,740.0 324.4,700.2 177.5,615.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="330.0,736.8 324.4,740.0 324.4,700.2 330.0,696.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="183.1,612.1 330.0,696.9 324.4,700.2 177.5,615.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="192.2,723.4 192.2,717.0 197.8,720.2 197.8,726.6" fill="#FFD873" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="192.2,717.0 245.4,656.2 251.0,659.5 197.8,720.2" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="251.0,665.9 197.8,726.6 197.8,720.2 251.0,659.5" fill="#F4C548" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="251.0,695.9 197.8,696.6 203.4,699.8 256.6,699.1" fill="#FFD873" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="197.8,696.6 197.8,690.2 203.4,693.4 203.4,699.8" fill="#FFD873" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="197.8,690.2 251.0,689.5 256.6,692.7 203.4,693.4" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="256.6,699.1 203.4,699.8 203.4,693.4 256.6,692.7" fill="#F4C548" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="118.8,689.1 265.7,773.9 265.7,734.1 118.8,649.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="271.2,770.7 265.7,773.9 265.7,734.1 271.2,730.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="124.3,646.1 271.2,730.9 265.7,734.1 118.8,649.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="133.4,757.3 133.4,750.9 139.0,754.1 139.0,760.5" fill="#FFD873" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="133.4,750.9 186.6,690.2 192.2,693.4 139.0,754.1" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="192.2,699.8 139.0,760.5 139.0,754.1 192.2,693.4" fill="#F4C548" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="192.2,729.8 139.0,730.5 144.6,733.7 197.8,733.1" fill="#FFD873" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="139.0,730.5 139.0,724.1 144.6,727.3 144.6,733.7" fill="#FFD873" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="139.0,724.1 192.2,723.4 197.8,726.6 144.6,727.3" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="197.8,733.1 144.6,733.7 144.6,727.3 197.8,726.6" fill="#F4C548" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="60.0,723.1 206.9,807.9 206.9,768.0 60.0,683.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="212.5,804.7 206.9,807.9 206.9,768.0 212.5,764.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="65.6,680.0 212.5,764.8 206.9,768.0 60.0,683.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="64.0" y="871.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Cross bridging with strapping</text>
+<text x="64.0" y="886.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">installed under it, (3)(a)(i)(b)</text><rect x="42" y="540" width="306" height="378" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="560.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="560.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="82" y="565" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Bridging and strapping</text><polygon points="439.6,771.2 449.0,776.7 449.0,773.4 439.6,768.0" fill="#FFD873" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="593.0,693.5 449.0,776.7 449.0,773.4 593.0,690.3" fill="#F4C548" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="583.6,684.9 593.0,690.3 449.0,773.4 439.6,768.0" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="497.5,655.2 644.4,740.0 644.4,700.2 497.5,615.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="650.0,736.8 644.4,740.0 644.4,700.2 650.0,696.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="503.1,612.1 650.0,696.9 644.4,700.2 497.5,615.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="515.0,726.7 520.6,729.9 520.6,690.1 515.0,686.8" fill="#FFD873" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="573.8,699.2 520.6,729.9 520.6,690.1 573.8,659.4" fill="#F4C548" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="568.2,656.1 573.8,659.4 520.6,690.1 515.0,686.8" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="438.8,689.1 585.7,773.9 585.7,734.1 438.8,649.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="591.2,770.7 585.7,773.9 585.7,734.1 591.2,730.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="444.3,646.1 591.2,730.9 585.7,734.1 438.8,649.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="456.2,760.6 461.8,763.9 461.8,724.0 456.2,720.8" fill="#FFD873" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="515.0,733.2 461.8,763.9 461.8,724.0 515.0,693.3" fill="#F4C548" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="509.4,690.1 515.0,693.3 461.8,724.0 456.2,720.8" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="380.0,723.1 526.9,807.9 526.9,768.0 380.0,683.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="532.5,804.7 526.9,807.9 526.9,768.0 532.5,764.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="385.6,680.0 532.5,764.8 526.9,768.0 380.0,683.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="384.0" y="871.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">38 mm solid blocking with strapping</text>
+<text x="384.0" y="886.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">installed under it, (3)(a)(ii)(b)</text><rect x="362" y="540" width="306" height="378" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="382.0" cy="560.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="382.0" y="560.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="402" y="565" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Blocking and strapping</text><polygon points="700.0,730.7 825.6,803.2 825.6,801.3 700.0,728.8" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="970.0,719.8 825.6,803.2 825.6,801.3 970.0,717.9" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="844.4,645.4 970.0,717.9 825.6,801.3 700.0,728.8" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="719.5,737.4 730.6,743.9 730.6,741.1 719.5,734.7" fill="#FFD873" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="875.1,660.5 730.6,743.9 730.6,741.1 875.1,657.7" fill="#F4C548" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="863.9,651.3 875.1,657.7 730.6,741.1 719.5,734.7" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="794.8,780.9 806.0,787.4 806.0,784.6 794.8,778.2" fill="#FFD873" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="950.4,704.0 806.0,787.4 806.0,784.6 950.4,701.2" fill="#F4C548" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="939.2,694.8 950.4,701.2 806.0,784.6 794.8,778.2" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="820.8,653.7 946.4,726.2 946.4,692.1 820.8,619.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="951.2,723.4 946.4,726.2 946.4,692.1 951.2,689.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="825.6,616.8 951.2,689.3 946.4,692.1 820.8,619.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="770.6,682.7 896.2,755.2 896.2,721.1 770.6,648.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="900.9,752.4 896.2,755.2 896.2,721.1 900.9,718.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="775.3,645.8 900.9,718.3 896.2,721.1 770.6,648.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="720.3,711.7 845.9,784.2 845.9,750.1 720.3,677.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="850.7,781.4 845.9,784.2 845.9,750.1 850.7,747.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="725.1,674.8 850.7,747.3 845.9,750.1 720.3,677.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="737.7" y1="733.4" x2="737.7" y2="758.9" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="813.0" y1="776.9" x2="813.0" y2="802.4" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="737.7" y1="753.7" x2="813.0" y2="797.2" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="732.7" y1="758.7" x2="742.7" y2="748.7" stroke="#1A1512" stroke-width="2"/>
+<line x1="808.0" y1="802.2" x2="818.0" y2="792.2" stroke="#1A1512" stroke-width="2"/>
+<text x="775.3" y="797.5" font-size="12" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≤ 600 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="9.84"> (23⅝″)</tspan></text>
+<text x="704.0" y="871.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Ceiling 12.7 mm or thicker on 19 × 89 furring</text>
+<text x="704.0" y="886.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">at 600 o.c. or less (or 19 × 64 at 400), (6)</text><rect x="682" y="540" width="306" height="378" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="702.0" cy="560.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="702.0" y="560.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">D</text>
+<text x="722" y="565" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Ceiling on furring, Table -B</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="13" font-weight="600" fill="#1A1512" class="fb">Except as permitted by Sentence (5), where strapping is</text>
+<text x="1092" y="242.9" font-size="13" font-weight="600" fill="#1A1512" class="fb">specified in Span Table 9.23.4.2.-A, it is</text>
+<text x="1092" y="259.8" font-size="12" font-weight="400" fill="#5C554E" class="fb">(a) not less than 19 mm by 64 mm, nailed to the underside of floor</text>
+<text x="1092" y="276.12" font-size="12" font-weight="400" fill="#5C554E" class="fb">joists, (b) located not more than 2 100 mm from each support or other</text>
+<text x="1092" y="292.44" font-size="12" font-weight="400" fill="#5C554E" class="fb">rows of strapping, and (c) fastened at each end to a sill or header.</text>
+<text x="1092" y="309.76" font-size="10.32" font-weight="600" fill="#7F3A1E" class="fm">9.23.9.4.(1)</text>
+<circle cx="1068" cy="333.36" r="13" fill="#B4552D"/>
+<text x="1068" y="333.86" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="339.36" font-size="13" font-weight="600" fill="#1A1512" class="fb">Where bridging is specified in Span Table 9.23.4.2.-A, it</text>
+<text x="1092" y="356.26" font-size="13" font-weight="600" fill="#1A1512" class="fb">consists of not less than 19 mm by 64 mm or 38 mm by 38 mm cross</text>
+<text x="1092" y="373.16" font-size="13" font-weight="600" fill="#1A1512" class="fb">bridging located not more than 2 100 mm from each support or</text>
+<text x="1092" y="390.06" font-size="13" font-weight="600" fill="#1A1512" class="fb">other rows of bridging.</text>
+<text x="1092" y="407.96" font-size="10.32" font-weight="600" fill="#7F3A1E" class="fm">9.23.9.4.(2)</text>
+<circle cx="1068" cy="431.56" r="13" fill="#B4552D"/>
+<text x="1068" y="432.06" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="437.56" font-size="13" font-weight="600" fill="#1A1512" class="fb">Where bridging and strapping are specified in Span Table</text>
+<text x="1092" y="454.46" font-size="13" font-weight="600" fill="#1A1512" class="fb">9.23.4.2.-A,</text>
+<text x="1092" y="471.36" font-size="12" font-weight="400" fill="#5C554E" class="fb">(a) bridging (i) complies with Sentence (2), or (ii) consists of 38 mm</text>
+<text x="1092" y="487.68" font-size="12" font-weight="400" fill="#5C554E" class="fb">solid blocking not more than 2 100 mm from each support or other rows</text>
+<text x="1092" y="504" font-size="12" font-weight="400" fill="#5C554E" class="fb">of bridging, securely fastened between the joists, and (b) except as</text>
+<text x="1092" y="520.32" font-size="12" font-weight="400" fill="#5C554E" class="fb">provided in Sentence (5), strapping complies with Sentence (1) and is</text>
+<text x="1092" y="536.64" font-size="12" font-weight="400" fill="#5C554E" class="fb">installed under the bridging.</text>
+<text x="1092" y="553.96" font-size="10.32" font-weight="600" fill="#7F3A1E" class="fm">9.23.9.4.(3)</text>
+<circle cx="1068" cy="577.56" r="13" fill="#B4552D"/>
+<text x="1068" y="578.06" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="583.56" font-size="13" font-weight="600" fill="#1A1512" class="fb">Bridging specified in Span Table 9.23.4.2.-B consists of</text>
+<text x="1092" y="600.46" font-size="12" font-weight="400" fill="#5C554E" class="fb">(a) bridging as described in Sentence (2), or (b) 38 mm solid blocking</text>
+<text x="1092" y="616.78" font-size="12" font-weight="400" fill="#5C554E" class="fb">not more than 2 100 mm from each support or other rows of bridging,</text>
+<text x="1092" y="633.1" font-size="12" font-weight="400" fill="#5C554E" class="fb">securely fastened between the joists.</text>
+<text x="1092" y="650.42" font-size="10.32" font-weight="600" fill="#7F3A1E" class="fm">9.23.9.4.(4)</text>
+<circle cx="1068" cy="674.02" r="13" fill="#B4552D"/>
+<text x="1068" y="674.52" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="680.02" font-size="13" font-weight="600" fill="#1A1512" class="fb">Strapping described in Sentence (1) and Clause (3)(b) is not</text>
+<text x="1092" y="696.92" font-size="13" font-weight="600" fill="#1A1512" class="fb">required where</text>
+<text x="1092" y="713.82" font-size="12" font-weight="400" fill="#5C554E" class="fb">(a) furring strips complying with Table 9.29.3.1. are fastened</text>
+<text x="1092" y="730.14" font-size="12" font-weight="400" fill="#5C554E" class="fb">directly to the joists, or (b) a panel-type ceiling finish complying</text>
+<text x="1092" y="746.46" font-size="12" font-weight="400" fill="#5C554E" class="fb">with Subsection 9.29.5., 9.29.6., 9.29.7., 9.29.8. or 9.29.9. is</text>
+<text x="1092" y="762.78" font-size="12" font-weight="400" fill="#5C554E" class="fb">attached directly to the joists.</text>
+<text x="1092" y="780.1" font-size="10.32" font-weight="600" fill="#7F3A1E" class="fm">9.23.9.4.(5)</text>
+<circle cx="1068" cy="803.7" r="13" fill="#B4552D"/>
+<text x="1068" y="804.2" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">6</text>
+<text x="1092" y="809.7" font-size="13" font-weight="600" fill="#1A1512" class="fb">Where a ceiling attached to wood furring is specified in Span</text>
+<text x="1092" y="826.6" font-size="13" font-weight="600" fill="#1A1512" class="fb">Table 9.23.4.2.-B,</text>
+<text x="1092" y="843.5" font-size="12" font-weight="400" fill="#5C554E" class="fb">(a) the ceiling finish is gypsum board, plywood or OSB not less than</text>
+<text x="1092" y="859.82" font-size="12" font-weight="400" fill="#5C554E" class="fb">12.7 mm thick, and (b) the furring is (i) 19 mm by 89 mm at not more</text>
+<text x="1092" y="876.14" font-size="12" font-weight="400" fill="#5C554E" class="fb">than 600 mm o.c., or (ii) 19 mm by 64 mm at not more than 400 mm o.c.</text>
+<text x="1092" y="893.46" font-size="10.32" font-weight="600" fill="#7F3A1E" class="fm">9.23.9.4.(6)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: strapping, bridging, blocking and furring in yellow, hidden strap edges dashed. A: 4 m span, one row of strapping at mid-span, illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.23.9.4. (page 9-180)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

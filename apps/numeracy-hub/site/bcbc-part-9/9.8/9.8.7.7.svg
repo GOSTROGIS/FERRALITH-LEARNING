@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.8.7.7 Design and Attachment of Handrails">
+<title>BCBC 2024 · 9.8.7.7 Design and Attachment of Handrails</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.8 STAIRS, RAMPS, LANDINGS, HANDRAILS AND GUARDS</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.8.7.7</text>
+<text x="246.32" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Design and Attachment of Handrails</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="274.4,552.0 695.3,795.0 695.3,592.5 274.4,349.5" fill="#F1EEEA" fill-opacity="0.35" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="711.7,785.5 695.3,795.0 695.3,592.5 711.7,583.0" fill="#E4E0DA" fill-opacity="0.35" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="290.8,340.0 711.7,583.0 695.3,592.5 274.4,349.5" fill="#FFFFFF" fill-opacity="0.35" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="280.4,548.5 284.8,551.1 284.8,348.6 280.4,346.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="295.2,545.1 284.8,551.1 284.8,348.6 295.2,342.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="290.8,340.0 295.2,342.6 284.8,348.6 280.4,346.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="327.1,575.5 331.6,578.1 331.6,375.6 327.1,373.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="342.0,572.1 331.6,578.1 331.6,375.6 342.0,369.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="337.5,367.0 342.0,369.6 331.6,375.6 327.1,373.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="373.9,602.5 378.3,605.1 378.3,402.6 373.9,400.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="388.7,599.1 378.3,605.1 378.3,402.6 388.7,396.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="384.3,394.0 388.7,396.6 378.3,402.6 373.9,400.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="420.7,629.5 425.1,632.1 425.1,429.6 420.7,427.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="435.5,626.1 425.1,632.1 425.1,429.6 435.5,423.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="431.1,421.0 435.5,423.6 425.1,429.6 420.7,427.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="467.4,656.5 471.9,659.1 471.9,456.6 467.4,454.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="482.3,653.1 471.9,659.1 471.9,456.6 482.3,450.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="477.8,448.0 482.3,450.6 471.9,456.6 467.4,454.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="514.2,683.5 518.6,686.1 518.6,483.6 514.2,481.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="529.1,680.1 518.6,686.1 518.6,483.6 529.1,477.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="524.6,475.0 529.1,477.6 518.6,483.6 514.2,481.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="561.0,710.5 565.4,713.1 565.4,510.6 561.0,508.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="575.8,707.1 565.4,713.1 565.4,510.6 575.8,504.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="571.4,502.0 575.8,504.6 565.4,510.6 561.0,508.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="607.7,737.6 612.2,740.1 612.2,537.6 607.7,535.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="622.6,734.1 612.2,740.1 612.2,537.6 622.6,531.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="618.2,529.0 622.6,531.6 612.2,537.6 607.7,535.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="654.5,764.6 659.0,767.1 659.0,564.6 654.5,562.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="669.4,761.1 659.0,767.1 659.0,564.6 669.4,558.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="664.9,556.0 669.4,558.6 659.0,564.6 654.5,562.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="701.3,791.6 705.7,794.1 705.7,591.6 701.3,589.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="716.1,788.1 705.7,794.1 705.7,591.6 716.1,585.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="711.7,583.0 716.1,585.6 705.7,591.6 701.3,589.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="299.5,459.8 303.0,461.9 303.0,458.5 299.5,456.5" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="311.2,457.1 303.0,461.9 303.0,458.5 311.2,453.8" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="307.7,451.7 311.2,453.8 303.0,458.5 299.5,456.5" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="299.5,459.8 303.0,461.9 303.0,452.4 299.5,450.4" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="304.8,460.8 303.0,461.9 303.0,452.4 304.8,451.4" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="301.3,449.4 304.8,451.4 303.0,452.4 299.5,450.4" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<line x1="325.8" y1="446.7" x2="306.0" y2="458.1" stroke="#1A1512" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="325.8" y1="443.3" x2="306.0" y2="454.8" stroke="#1A1512" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="439.8,540.8 443.3,542.9 443.3,539.5 439.8,537.5" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="451.5,538.1 443.3,542.9 443.3,539.5 451.5,534.8" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="448.0,532.7 451.5,534.8 443.3,539.5 439.8,537.5" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="439.8,540.8 443.3,542.9 443.3,533.4 439.8,531.4" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="445.1,541.8 443.3,542.9 443.3,533.4 445.1,532.4" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="441.6,530.4 445.1,532.4 443.3,533.4 439.8,531.4" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<line x1="466.1" y1="527.7" x2="446.3" y2="539.1" stroke="#1A1512" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="466.1" y1="524.3" x2="446.3" y2="535.8" stroke="#1A1512" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="580.2,621.8 583.7,623.9 583.7,620.5 580.2,618.5" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="591.8,619.1 583.7,623.9 583.7,620.5 591.8,615.8" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="588.3,613.7 591.8,615.8 583.7,620.5 580.2,618.5" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="580.2,621.8 583.7,623.9 583.7,614.4 580.2,612.4" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="585.4,622.9 583.7,623.9 583.7,614.4 585.4,613.4" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="581.9,611.4 585.4,613.4 583.7,614.4 580.2,612.4" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<line x1="606.5" y1="608.7" x2="586.6" y2="620.2" stroke="#1A1512" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="606.5" y1="605.3" x2="586.6" y2="616.8" stroke="#1A1512" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="650.3,662.3 653.8,664.4 653.8,661.0 650.3,659.0" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="662.0,659.6 653.8,664.4 653.8,661.0 662.0,656.3" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="658.5,654.2 662.0,656.3 653.8,661.0 650.3,659.0" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="650.3,662.3 653.8,664.4 653.8,654.9 650.3,652.9" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="655.6,663.4 653.8,664.4 653.8,654.9 655.6,653.9" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="652.1,651.9 655.6,653.9 653.8,654.9 650.3,652.9" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<line x1="676.6" y1="649.2" x2="656.7" y2="660.7" stroke="#1A1512" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="676.6" y1="645.8" x2="656.7" y2="657.3" stroke="#1A1512" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="263.9,429.8 264.2,428.3 685.1,671.3 684.8,672.8" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="264.2,428.3 265.0,426.8 686.0,669.8 685.1,671.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="265.0,426.8 266.2,425.7 687.1,668.8 686.0,669.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="266.2,425.7 267.4,425.4 688.3,668.4 687.1,668.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="267.4,425.4 268.2,425.9 689.2,668.9 688.3,668.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="268.2,425.9 268.5,427.1 689.5,670.1 689.2,668.9" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="266.2,431.1 265.0,431.4 686.0,674.5 687.1,674.2" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="265.0,431.4 264.2,431.0 685.1,674.0 686.0,674.5" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="264.2,431.0 263.9,429.8 684.8,672.8 685.1,674.0" fill="#DDB683" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="684.8,672.8 685.1,671.3 686.0,669.8 687.1,668.8 688.3,668.4 689.2,668.9 689.5,670.1 689.2,671.6 688.3,673.1 687.1,674.2 686.0,674.5 685.1,674.0" fill="#C99E68" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<line x1="266.2" y1="428.4" x2="266.2" y2="399.3" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="301.3" y1="448.7" x2="301.3" y2="419.5" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="266.2" y1="404.1" x2="301.3" y2="424.4" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="261.2" y1="409.1" x2="271.2" y2="399.1" stroke="#1A1512" stroke-width="2"/>
+<line x1="296.3" y1="429.4" x2="306.3" y2="419.4" stroke="#1A1512" stroke-width="2"/>
+<text x="283.7" y="406.3" font-size="13" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fb" font-weight="700" fill="#B4552D">300 mm max.</tspan></text>
+<line x1="301.3" y1="448.7" x2="301.3" y2="419.5" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="441.6" y1="529.7" x2="441.6" y2="500.5" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="301.3" y1="424.4" x2="441.6" y2="505.4" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="296.3" y1="429.4" x2="306.3" y2="419.4" stroke="#1A1512" stroke-width="2"/>
+<line x1="436.6" y1="510.4" x2="446.6" y2="500.4" stroke="#1A1512" stroke-width="2"/>
+<text x="371.4" y="456.9" font-size="13" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fb" font-weight="700" fill="#B4552D">1.2 m max.</tspan></text>
+<path d="M617.0 556.7 L617.0 614.6" stroke="#B4552D" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M617.0 625.6 L610.9 614.6 L623.0 614.6 Z" fill="#B4552D"/>
+<path d="M465.0 502.7 L465.0 531.5" stroke="#7F3A1E" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M465.0 538.5 L461.1 531.5 L468.8 531.5 Z" fill="#7F3A1E"/>
+<path d="M479.0 510.8 L479.0 539.6" stroke="#7F3A1E" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M479.0 546.6 L475.2 539.6 L482.9 539.6 Z" fill="#7F3A1E"/>
+<path d="M493.0 518.9 L493.0 547.7" stroke="#7F3A1E" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M493.0 554.7 L489.2 547.7 L496.9 547.7 Z" fill="#7F3A1E"/>
+<path d="M507.1 527.0 L507.1 555.8" stroke="#7F3A1E" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M507.1 562.8 L503.2 555.8 L510.9 555.8 Z" fill="#7F3A1E"/>
+<path d="M521.1 535.1 L521.1 563.9" stroke="#7F3A1E" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M521.1 570.9 L517.3 563.9 L525.0 563.9 Z" fill="#7F3A1E"/>
+<path d="M535.1 543.2 L535.1 572.0" stroke="#7F3A1E" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M535.1 579.0 L531.3 572.0 L539.0 572.0 Z" fill="#7F3A1E"/>
+<path d="M549.2 551.3 L549.2 580.1" stroke="#7F3A1E" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M549.2 587.1 L545.3 580.1 L553.0 580.1 Z" fill="#7F3A1E"/>
+<circle cx="617.0" cy="570.2" r="3.2" fill="#1A1512"/>
+<path d="M617.0 570.2 L747.0 470.2" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="747.0" cy="470.2" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="747.0" y="470.7" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">a</text>
+<text x="767.0" y="475.2" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">0.9 kN (202 lbf) at any point,</text>
+<text x="767.0" y="493.5" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">in any direction</text>
+<circle cx="500.1" cy="522.9" r="3.2" fill="#1A1512"/>
+<path d="M500.1 522.9 L440.1 372.9" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="440.1" cy="372.9" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="440.1" y="373.4" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">b</text>
+<text x="420.1" y="377.9" font-size="15" font-weight="600" fill="#1A1512" text-anchor="end" class="fb h">0.7 kN/m (48 lbf/ft), other than</text>
+<text x="420.1" y="396.2" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="end" class="fb h">a single dwelling unit</text>
+<circle cx="595.9" cy="612.1" r="3.2" fill="#1A1512"/>
+<path d="M595.9 612.1 L725.9 742.1" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="725.9" cy="742.1" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="725.9" y="742.6" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="745.9" y="747.1" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">2 No. 8 wood screws per bracket,</text>
+<text x="745.9" y="765.4" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">32 mm into solid wood</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Handrails and their supports withstand these</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">loads, which need not act together</text>
+<text x="1092" y="272.8" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) a concentrated load of not less than 0.9 kN</text>
+<text x="1092" y="295.92" font-size="17" font-weight="400" fill="#5C554E" class="fb">(202 lbf) applied at any point and in any</text>
+<text x="1092" y="319.04" font-size="17" font-weight="400" fill="#5C554E" class="fb">direction, for all handrails, and (b) for</text>
+<text x="1092" y="342.16" font-size="17" font-weight="400" fill="#5C554E" class="fb">handrails other than those serving a single</text>
+<text x="1092" y="365.28" font-size="17" font-weight="400" fill="#5C554E" class="fb">dwelling unit, a uniform load of not less than</text>
+<text x="1092" y="388.4" font-size="17" font-weight="400" fill="#5C554E" class="fb">0.7 kN/m (48 lbf/ft).</text>
+<text x="1092" y="412.52" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.8.7.7.(1)</text>
+<circle cx="1068" cy="448.87" r="13" fill="#B4552D"/>
+<text x="1068" y="449.37" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="454.87" font-size="18" font-weight="600" fill="#1A1512" class="fb">Single dwelling unit or house with a secondary</text>
+<text x="1092" y="478.27" font-size="18" font-weight="600" fill="#1A1512" class="fb">suite, attached to wood studs or blocking:</text>
+<text x="1092" y="501.67" font-size="18" font-weight="600" fill="#1A1512" class="fb">deemed to comply where</text>
+<text x="1092" y="525.07" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) attachment points are not more than 1.2 m</text>
+<text x="1092" y="548.19" font-size="17" font-weight="400" fill="#5C554E" class="fb">(3′-11¼″) apart on the horizontal, (b) the first</text>
+<text x="1092" y="571.31" font-size="17" font-weight="400" fill="#5C554E" class="fb">point at each end is not more than 300 mm (11</text>
+<text x="1092" y="594.43" font-size="17" font-weight="400" fill="#5C554E" class="fb">13/16″) from the end of the handrail, and (c)</text>
+<text x="1092" y="617.55" font-size="17" font-weight="400" fill="#5C554E" class="fb">each point has at least 2 No. 8 wood screws</text>
+<text x="1092" y="640.67" font-size="17" font-weight="400" fill="#5C554E" class="fb">penetrating not less than 32 mm (1¼″) into solid</text>
+<text x="1092" y="663.79" font-size="17" font-weight="400" fill="#5C554E" class="fb">wood.</text>
+<text x="1092" y="687.91" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.8.7.7.(2)</text>
+<text x="1092" y="730.26" font-size="18" font-weight="600" fill="#1A1512" class="fb">Why</text>
+<text x="1092" y="753.66" font-size="17" font-weight="400" fill="#5C554E" class="fb">Handrails guide, support and arrest falls, so</text>
+<text x="1092" y="776.78" font-size="17" font-weight="400" fill="#5C554E" class="fb">loads can be considerable. In a single dwelling</text>
+<text x="1092" y="799.9" font-size="17" font-weight="400" fill="#5C554E" class="fb">unit, attachment may be accepted on experience or</text>
+<text x="1092" y="823.02" font-size="17" font-weight="400" fill="#5C554E" class="fb">structural design.</text>
+<text x="1092" y="847.14" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">Note A-9.8.7.7.</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: a level length of handrail on a stud wall, finish shown see-through. Arrows show the two load cases.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.8.7.7. (page 9-37), with Note A-9.8.7.7.</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

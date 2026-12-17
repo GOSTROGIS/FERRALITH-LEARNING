@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380"><title>The fire triangle: remove any side and the fire goes out</title><rect width="720" height="380" fill="#FFFFFF"/>
+<text x="360" y="32" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">The fire triangle</text>
+<polygon points="200,70 60,320 340,320" fill="#FFF8E6" stroke="#C25A2C" stroke-width="4"/>
+<text x="200" y="236" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle" font-weight="bold" fill="#C25A2C">FIRE</text>
+<text x="100" y="190" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="end" font-weight="bold" fill="#1A1512">HEAT</text>
+<text x="300" y="190" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#1A1512">OXYGEN</text>
+<text x="200" y="350" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#1A1512">FUEL</text>
+<text x="410" y="90" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#1A1512">Remove the heat</text>
+<text x="410" y="112" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">water cools Class A fires</text>
+<text x="410" y="160" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#1A1512">Remove the oxygen</text>
+<text x="410" y="182" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">CO2 or foam smothers the fire</text>
+<text x="410" y="230" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#1A1512">Remove the fuel</text>
+<text x="410" y="252" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">close the gas valve, clear</text>
+<text x="410" y="271" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">the area of combustibles</text>
+<text x="410" y="316" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#625D58" font-style="italic">Dry chemical also breaks the</text>
+<text x="410" y="335" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#625D58" font-style="italic">chain reaction of burning.</text>
+</svg>

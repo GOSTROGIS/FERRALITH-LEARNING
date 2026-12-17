@@ -1,0 +1,311 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.10.4.1 Mezzanines not Considered as Storeys">
+<title>BCBC 2024 · 9.10.4.1 Mezzanines not Considered as Storeys</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.10 FIRE PROTECTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.10.4.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Mezzanines not Considered as Storeys</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="144.1,315.5 314.7,414.0 314.7,410.6 144.1,312.1" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="405.9,361.3 314.7,414.0 314.7,410.6 405.9,357.9" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="235.3,259.4 405.9,357.9 314.7,410.6 144.1,312.1" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="251.2" y1="275.4" x2="171.9" y2="321.2" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="267.1" y1="284.6" x2="187.7" y2="330.4" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="282.9" y1="293.8" x2="203.6" y2="339.6" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="298.8" y1="302.9" x2="219.5" y2="348.7" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="314.7" y1="312.1" x2="235.3" y2="357.9" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="330.5" y1="321.2" x2="251.2" y2="367.0" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="346.4" y1="330.4" x2="267.1" y2="376.2" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="362.3" y1="339.6" x2="282.9" y2="385.4" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="378.1" y1="348.7" x2="298.8" y2="394.5" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<polygon points="153.0,310.4 156.0,312.1 156.0,284.6 153.0,282.9" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="235.3,266.3 156.0,312.1 156.0,284.6 235.3,238.8" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="232.4,237.1 235.3,238.8 156.0,284.6 153.0,282.9" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="232.4,264.6 394.0,357.9 394.0,330.4 232.4,237.1" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="397.0,356.2 394.0,357.9 394.0,330.4 397.0,328.7" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="235.3,235.4 397.0,328.7 394.0,330.4 232.4,237.1" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="168.9,319.5 171.9,321.3 171.9,272.0 168.9,270.3" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="174.9,319.5 171.9,321.3 171.9,272.0 174.9,270.3" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="171.9,268.6 174.9,270.3 171.9,272.0 168.9,270.3" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="245.3,275.5 248.2,277.2 248.2,227.9 245.3,226.2" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="251.2,275.5 248.2,277.2 248.2,227.9 251.2,226.2" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="248.2,224.5 251.2,226.2 248.2,227.9 245.3,226.2" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="156.0,312.1 159.0,313.8 159.0,264.6 156.0,262.9" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="162.0,312.1 159.0,313.8 159.0,264.6 162.0,262.9" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="159.0,261.1 162.0,262.9 159.0,264.6 156.0,262.9" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="156.0,262.9 171.9,272.0 171.9,266.3 156.0,257.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="251.2,226.2 171.9,272.0 171.9,266.3 251.2,220.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="235.3,211.3 251.2,220.5 171.9,266.3 156.0,257.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<line x1="251.2" y1="196.0" x2="171.9" y2="241.8" stroke="#1A1512" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="251.2" y1="220.5" x2="251.2" y2="196.0" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="239.3" y1="227.4" x2="239.3" y2="202.9" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="227.4" y1="234.2" x2="227.4" y2="209.7" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="215.5" y1="241.1" x2="215.5" y2="216.6" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="203.6" y1="248.0" x2="203.6" y2="223.5" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="191.7" y1="254.9" x2="191.7" y2="230.3" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="179.8" y1="261.7" x2="179.8" y2="237.2" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<polygon points="153.0,313.8 314.7,407.1 314.7,400.3 153.0,306.9" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="317.6,405.4 314.7,407.1 314.7,400.3 317.6,398.5" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="156.0,305.2 317.6,398.5 314.7,400.3 153.0,306.9" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="314.7,403.7 317.6,405.4 317.6,398.5 314.7,396.8" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="399.9,357.9 317.6,405.4 317.6,398.5 399.9,351.0" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="397.0,349.3 399.9,351.0 317.6,398.5 314.7,396.8" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="187.7" cy="248.0" r="3.2" fill="#1A1512"/>
+<path d="M187.7 248.0 L76.0 438.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="76.0" cy="438.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="76.0" y="438.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="96.0" y="443.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Mezzanine: 10% or less of the floor area</text>
+<text x="96.0" y="460.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">of the building, and 10% or less of the</text>
+<text x="96.0" y="477.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">area of the suite on that storey</text><rect x="42" y="152" width="466" height="380" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Sentence (1)</text><polygon points="618.8,311.6 796.3,414.0 796.3,410.4 618.8,308.0" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="891.2,359.2 796.3,414.0 796.3,410.4 891.2,355.6" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="713.7,253.2 891.2,355.6 796.3,410.4 618.8,308.0" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="730.2" y1="269.8" x2="647.7" y2="317.5" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="746.7" y1="279.4" x2="664.2" y2="327.0" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="763.3" y1="288.9" x2="680.7" y2="336.5" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="779.8" y1="298.4" x2="697.2" y2="346.1" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="796.3" y1="308.0" x2="713.7" y2="355.6" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="812.8" y1="317.5" x2="730.2" y2="365.1" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="829.3" y1="327.0" x2="746.7" y2="374.7" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="845.8" y1="336.5" x2="763.3" y2="384.2" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="862.3" y1="346.1" x2="779.8" y2="393.7" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<polygon points="628.1,306.2 631.2,308.0 631.2,279.4 628.1,277.6" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="713.7,260.3 631.2,308.0 631.2,279.4 713.7,231.7" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="710.6,230.0 713.7,231.7 631.2,279.4 628.1,277.6" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="710.6,258.5 878.8,355.6 878.8,327.0 710.6,230.0" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="881.9,353.8 878.8,355.6 878.8,327.0 881.9,325.3" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="713.7,228.2 881.9,325.3 878.8,327.0 710.6,230.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="694.1,344.3 697.2,346.1 697.2,294.9 694.1,293.1" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="700.3,344.3 697.2,346.1 697.2,294.9 700.3,293.1" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="697.2,291.3 700.3,293.1 697.2,294.9 694.1,293.1" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="773.6,298.4 776.7,300.2 776.7,249.0 773.6,247.2" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="779.8,298.4 776.7,300.2 776.7,249.0 779.8,247.2" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="776.7,245.4 779.8,247.2 776.7,249.0 773.6,247.2" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="631.2,308.0 634.3,309.8 634.3,258.5 631.2,256.8" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="637.4,308.0 634.3,309.8 634.3,258.5 637.4,256.8" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="634.3,255.0 637.4,256.8 634.3,258.5 631.2,256.8" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="631.2,256.8 697.2,294.9 697.2,288.9 631.2,250.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="779.8,247.2 697.2,294.9 697.2,288.9 779.8,241.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="713.7,203.1 779.8,241.3 697.2,288.9 631.2,250.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<line x1="779.8" y1="215.8" x2="697.2" y2="263.4" stroke="#1A1512" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="779.8" y1="241.3" x2="779.8" y2="215.8" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="767.4" y1="248.4" x2="767.4" y2="222.9" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="755.0" y1="255.6" x2="755.0" y2="230.1" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="742.6" y1="262.7" x2="742.6" y2="237.2" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="730.2" y1="269.9" x2="730.2" y2="244.4" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="717.9" y1="277.0" x2="717.9" y2="251.5" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="705.5" y1="284.2" x2="705.5" y2="258.7" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<polygon points="689.0,250.8 691.0,252.0 691.0,228.2 689.0,227.0" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="744.7,221.0 691.0,252.0 691.0,228.2 744.7,197.2" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="742.6,196.0 744.7,197.2 691.0,228.2 689.0,227.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="628.1,309.8 796.3,406.9 796.3,399.7 628.1,302.6" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="799.4,405.1 796.3,406.9 796.3,399.7 799.4,397.9" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="631.2,300.8 799.4,397.9 796.3,399.7 628.1,302.6" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="796.3,403.3 799.4,405.1 799.4,397.9 796.3,396.1" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="885.0,355.6 799.4,405.1 799.4,397.9 885.0,348.5" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="881.9,346.7 885.0,348.5 799.4,397.9 796.3,396.1" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="699.3" cy="266.3" r="3.2" fill="#1A1512"/>
+<path d="M699.3 266.3 L556.0 438.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="556.0" cy="438.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="556.0" y="438.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="576.0" y="443.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Mezzanines 40% or less of the open area</text>
+<text x="576.0" y="460.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">of the room, the space above them open,</text>
+<text x="576.0" y="477.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">partitions no higher than 1 070 mm (3′-6⅛″)</text><rect x="522" y="152" width="466" height="380" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="562" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Sentence (2)</text><polygon points="153.4,714.5 311.8,806.0 311.8,802.8 153.4,711.4" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="396.6,757.1 311.8,806.0 311.8,802.8 396.6,753.9" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="238.2,662.4 396.6,753.9 311.8,802.8 153.4,711.4" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="252.9" y1="677.3" x2="179.2" y2="719.8" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="267.6" y1="685.8" x2="194.0" y2="728.3" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="282.4" y1="694.3" x2="208.7" y2="736.9" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="297.1" y1="702.8" x2="223.4" y2="745.4" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="311.8" y1="711.3" x2="238.2" y2="753.9" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="326.6" y1="719.8" x2="252.9" y2="762.4" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="341.3" y1="728.3" x2="267.6" y2="770.9" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="356.0" y1="736.9" x2="282.4" y2="779.4" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="370.8" y1="745.4" x2="297.1" y2="787.9" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<polygon points="161.7,709.8 164.5,711.4 164.5,685.8 161.7,684.2" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="238.2,668.8 164.5,711.4 164.5,685.8 238.2,643.3" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="235.4,641.7 238.2,643.3 164.5,685.8 161.7,684.2" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="235.4,667.2 385.5,753.9 385.5,728.4 235.4,641.7" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="388.3,752.3 385.5,753.9 385.5,728.4 388.3,726.8" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="238.2,640.1 388.3,726.8 385.5,728.4 235.4,641.7" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="220.7,743.8 223.4,745.4 223.4,699.7 220.7,698.1" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="226.2,743.8 223.4,745.4 223.4,699.7 226.2,698.1" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="223.4,696.5 226.2,698.1 223.4,699.7 220.7,698.1" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="291.6,702.8 294.3,704.4 294.3,658.7 291.6,657.1" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="297.1,702.8 294.3,704.4 294.3,658.7 297.1,657.1" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="294.3,655.5 297.1,657.1 294.3,658.7 291.6,657.1" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="164.5,711.4 167.2,713.0 167.2,667.2 164.5,665.6" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="170.0,711.4 167.2,713.0 167.2,667.2 170.0,665.6" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="167.2,664.0 170.0,665.6 167.2,667.2 164.5,665.6" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="164.5,665.6 223.4,699.7 223.4,694.3 164.5,660.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="297.1,657.1 223.4,699.7 223.4,694.3 297.1,651.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="238.2,617.8 297.1,651.8 223.4,694.3 164.5,660.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<line x1="297.1" y1="629.0" x2="223.4" y2="671.6" stroke="#1A1512" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="297.1" y1="651.8" x2="297.1" y2="629.0" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="286.1" y1="658.2" x2="286.1" y2="635.4" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="275.0" y1="664.6" x2="275.0" y2="641.8" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="263.9" y1="670.9" x2="263.9" y2="648.2" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="252.9" y1="677.3" x2="252.9" y2="654.6" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="241.8" y1="683.7" x2="241.8" y2="661.0" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="230.8" y1="690.1" x2="230.8" y2="667.3" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<polygon points="229.0,657.1 256.6,673.1 256.6,626.3 229.0,610.3" fill="#C5E2EE" fill-opacity="0.55" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="295.3,650.7 256.6,673.1 256.6,626.3 295.3,604.0" fill="#AFD3E3" fill-opacity="0.55" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="267.6,588.0 295.3,604.0 256.6,626.3 229.0,610.3" fill="#DCEFF6" fill-opacity="0.55" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="161.7,713.0 311.8,799.6 311.8,793.2 161.7,706.6" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="314.6,798.0 311.8,799.6 311.8,793.2 314.6,791.6" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="164.5,705.0 314.6,791.6 311.8,793.2 161.7,706.6" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="311.8,796.4 314.6,798.0 314.6,791.6 311.8,790.0" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="391.0,753.9 314.6,798.0 314.6,791.6 391.0,747.5" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="388.3,745.9 391.0,747.5 314.6,791.6 311.8,790.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="242.8" cy="635.3" r="3.2" fill="#1A1512"/>
+<path d="M242.8 635.3 L76.0 830.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="76.0" cy="830.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="76.0" y="830.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="96.0" y="835.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Enclosed space above the mezzanine: 10% or</text>
+<text x="96.0" y="852.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">less of the open area of the room, not</text>
+<text x="96.0" y="869.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">obstructing the view to the room below</text><rect x="42" y="544" width="466" height="380" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="564.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="564.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="82" y="569" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Sentence (3)</text><polygon points="628.5,710.8 793.3,806.0 793.3,802.7 628.5,707.5" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="881.5,755.1 793.3,806.0 793.3,802.7 881.5,751.8" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="716.7,656.6 881.5,751.8 793.3,802.7 628.5,707.5" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="732.0" y1="672.1" x2="655.3" y2="716.3" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="747.3" y1="680.9" x2="670.7" y2="725.2" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="762.7" y1="689.8" x2="686.0" y2="734.0" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="778.0" y1="698.6" x2="701.3" y2="742.9" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="793.3" y1="707.5" x2="716.7" y2="751.8" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="808.7" y1="716.3" x2="732.0" y2="760.6" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="824.0" y1="725.2" x2="747.3" y2="769.5" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="839.3" y1="734.0" x2="762.7" y2="778.3" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="854.7" y1="742.9" x2="778.0" y2="787.2" stroke="#5C554E" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="4 4"/>
+<polygon points="637.1,705.9 640.0,707.5 640.0,681.0 637.1,679.3" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="716.7,663.2 640.0,707.5 640.0,681.0 716.7,636.7" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="713.8,635.0 716.7,636.7 640.0,681.0 637.1,679.3" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="713.8,661.6 870.0,751.8 870.0,725.2 713.8,635.0" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="872.9,750.1 870.0,751.8 870.0,725.2 872.9,723.6" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="716.7,633.4 872.9,723.6 870.0,725.2 713.8,635.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="714.7,613.5 741.6,628.9 741.6,613.5 714.7,598.0" fill="#C9D0D6" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="758.8,619.0 741.6,628.9 741.6,613.5 758.8,603.5" fill="#B1BAC2" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="732.0,588.0 758.8,603.5 741.6,613.5 714.7,598.0" fill="#E1E6EA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="764.6,642.2 791.4,657.7 791.4,642.2 764.6,626.7" fill="#C9D0D6" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="808.7,647.8 791.4,657.7 791.4,642.2 808.7,632.3" fill="#B1BAC2" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="781.8,616.8 808.7,632.3 791.4,642.2 764.6,626.7" fill="#E1E6EA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="814.4,671.0 841.3,686.5 841.3,671.0 814.4,655.5" fill="#C9D0D6" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="858.5,676.5 841.3,686.5 841.3,671.0 858.5,661.0" fill="#B1BAC2" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="831.7,645.5 858.5,661.0 841.3,671.0 814.4,655.5" fill="#E1E6EA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="686.0,624.7 820.2,702.2 820.2,700.9 686.0,623.4" fill="#AEB6BE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="835.5,693.3 820.2,702.2 820.2,700.9 835.5,692.0" fill="#949DA6" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="701.3,614.6 835.5,692.0 820.2,700.9 686.0,623.4" fill="#C9CFD5" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<line x1="709.0" y1="619.0" x2="709.0" y2="590.2" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="770.3" y1="654.4" x2="770.3" y2="625.6" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="831.7" y1="689.8" x2="831.7" y2="661.0" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="686.0" y1="599.7" x2="820.2" y2="677.2" stroke="#1A1512" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="686.0" y1="623.4" x2="686.0" y2="599.7" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="697.5" y1="630.1" x2="697.5" y2="606.4" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="709.0" y1="636.7" x2="709.0" y2="613.0" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="720.5" y1="643.3" x2="720.5" y2="619.6" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="732.0" y1="650.0" x2="732.0" y2="626.3" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="743.5" y1="656.6" x2="743.5" y2="632.9" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="755.0" y1="663.2" x2="755.0" y2="639.6" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="766.5" y1="669.9" x2="766.5" y2="646.2" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="778.0" y1="676.5" x2="778.0" y2="652.8" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="789.5" y1="683.2" x2="789.5" y2="659.5" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="801.0" y1="689.8" x2="801.0" y2="666.1" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="812.5" y1="696.4" x2="812.5" y2="672.8" stroke="#1A1512" stroke-width="1" stroke-linecap="round"/>
+<line x1="825.9" y1="763.9" x2="825.9" y2="697.6" stroke="#1A1512" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="820.2" y1="767.3" x2="820.2" y2="700.9" stroke="#1A1512" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="825.9" y1="757.3" x2="820.2" y2="760.6" stroke="#1A1512" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="825.9" y1="750.7" x2="820.2" y2="754.0" stroke="#1A1512" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="825.9" y1="744.0" x2="820.2" y2="747.4" stroke="#1A1512" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="825.9" y1="737.4" x2="820.2" y2="740.7" stroke="#1A1512" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="825.9" y1="730.8" x2="820.2" y2="734.1" stroke="#1A1512" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="825.9" y1="724.1" x2="820.2" y2="727.4" stroke="#1A1512" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="825.9" y1="717.5" x2="820.2" y2="720.8" stroke="#1A1512" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="825.9" y1="710.8" x2="820.2" y2="714.2" stroke="#1A1512" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="825.9" y1="704.2" x2="820.2" y2="707.5" stroke="#1A1512" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="637.1,709.2 793.3,799.4 793.3,792.7 637.1,702.5" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="796.2,797.7 793.3,799.4 793.3,792.7 796.2,791.1" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="640.0,700.9 796.2,791.1 793.3,792.7 637.1,702.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="793.3,796.0 796.2,797.7 796.2,791.1 793.3,789.4" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="875.8,751.8 796.2,797.7 796.2,791.1 875.8,745.1" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="872.9,743.5 875.8,745.1 796.2,791.1 793.3,789.4" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="762.7" cy="658.8" r="3.2" fill="#1A1512"/>
+<path d="M762.7 658.8 L556.0 830.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="556.0" cy="830.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="556.0" y="830.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="576.0" y="835.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Catwalk for periodic inspection and</text>
+<text x="576.0" y="852.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">maintenance only: not a floor or mezzanine</text>
+<text x="576.0" y="869.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">for building height if it is not used for</text>
+<text x="576.0" y="886.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">storage and is noncombustible (unless</text>
+<text x="576.0" y="903.3" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">combustible construction is permitted)</text><rect x="522" y="544" width="466" height="380" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="564.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="564.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="562" y="569" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Sentence (5)</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="12" font-weight="600" fill="#1A1512" class="fb">The space above a mezzanine is permitted to be excluded from the</text>
+<text x="1092" y="241.6" font-size="12" font-weight="600" fill="#1A1512" class="fb">calculation of building height, provided</text>
+<text x="1092" y="257.2" font-size="11" font-weight="400" fill="#5C554E" class="fb">(a) the aggregate area of mezzanines that are not superimposed does not</text>
+<text x="1092" y="272.16" font-size="11" font-weight="400" fill="#5C554E" class="fb">exceed 10% of the floor area of the building in which they are located, and</text>
+<text x="1092" y="287.12" font-size="11" font-weight="400" fill="#5C554E" class="fb">(b) the area of mezzanine in a suite does not exceed 10% of the area of that</text>
+<text x="1092" y="302.08" font-size="11" font-weight="400" fill="#5C554E" class="fb">suite on the storey on which it is located. Except as required by Sentences</text>
+<text x="1092" y="317.04" font-size="11" font-weight="400" fill="#5C554E" class="fb">(2) and 9.10.4.2.(1).</text>
+<text x="1092" y="333" font-size="9.46" font-weight="600" fill="#7F3A1E" class="fm">9.10.4.1.(1)</text>
+<circle cx="1068" cy="354.05" r="13" fill="#B4552D"/>
+<text x="1068" y="354.55" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="360.05" font-size="12" font-weight="600" fill="#1A1512" class="fb">The space above a mezzanine is permitted to be excluded from the</text>
+<text x="1092" y="375.65" font-size="12" font-weight="600" fill="#1A1512" class="fb">calculation of building height, provided</text>
+<text x="1092" y="391.25" font-size="11" font-weight="400" fill="#5C554E" class="fb">(a) the aggregate area of mezzanines that are not superimposed does not</text>
+<text x="1092" y="406.21" font-size="11" font-weight="400" fill="#5C554E" class="fb">exceed 40% of the open area of the room in which they are located (see Note</text>
+<text x="1092" y="421.17" font-size="11" font-weight="400" fill="#5C554E" class="fb">A-3.2.1.1.(3)(a)), and (b) except as permitted in Sentence (3), the space</text>
+<text x="1092" y="436.13" font-size="11" font-weight="400" fill="#5C554E" class="fb">above the mezzanine floor is used as an open area without partitions or</text>
+<text x="1092" y="451.09" font-size="11" font-weight="400" fill="#5C554E" class="fb">subdividing walls higher than 1 070 mm (3′-6⅛″) above the mezzanine floor.</text>
+<text x="1092" y="466.05" font-size="11" font-weight="400" fill="#5C554E" class="fb">Except as required by Sentence 9.10.4.2.(1).</text>
+<text x="1092" y="482.01" font-size="9.46" font-weight="600" fill="#7F3A1E" class="fm">9.10.4.1.(2)</text>
+<circle cx="1068" cy="503.06" r="13" fill="#B4552D"/>
+<text x="1068" y="503.56" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="509.06" font-size="12" font-weight="600" fill="#1A1512" class="fb">The space above a mezzanine conforming to Sentence (2) is permitted to</text>
+<text x="1092" y="524.66" font-size="12" font-weight="600" fill="#1A1512" class="fb">include an enclosed space whose area does not exceed 10% of the open</text>
+<text x="1092" y="540.26" font-size="12" font-weight="600" fill="#1A1512" class="fb">area of the room in which the mezzanine is located</text>
+<text x="1092" y="555.86" font-size="11" font-weight="400" fill="#5C554E" class="fb">Provided the enclosed space does not obstruct visual communication between</text>
+<text x="1092" y="570.82" font-size="11" font-weight="400" fill="#5C554E" class="fb">the open space above the mezzanine and the room in which it is located.</text>
+<text x="1092" y="586.78" font-size="9.46" font-weight="600" fill="#7F3A1E" class="fm">9.10.4.1.(3)</text>
+<circle cx="1068" cy="607.83" r="13" fill="#B4552D"/>
+<text x="1068" y="608.33" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="613.83" font-size="12" font-weight="600" fill="#1A1512" class="fb">For determining occupant load, the areas of mezzanines not considered</text>
+<text x="1092" y="629.43" font-size="12" font-weight="600" fill="#1A1512" class="fb">as storeys are added to the floor area of the storey on which they are</text>
+<text x="1092" y="645.03" font-size="12" font-weight="600" fill="#1A1512" class="fb">located</text>
+<text x="1092" y="660.63" font-size="11" font-weight="400" fill="#5C554E" class="fb">Note A-9.10.4.1.(4): mezzanines increase the occupant load and the fire load</text>
+<text x="1092" y="675.59" font-size="11" font-weight="400" fill="#5C554E" class="fb">of the storey of which they are part.</text>
+<text x="1092" y="691.55" font-size="9.46" font-weight="600" fill="#7F3A1E" class="fm">9.10.4.1.(4)</text>
+<circle cx="1068" cy="712.6" r="13" fill="#B4552D"/>
+<text x="1068" y="713.1" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="718.6" font-size="12" font-weight="600" fill="#1A1512" class="fb">Platforms and catwalks intended solely for periodic inspection and</text>
+<text x="1092" y="734.2" font-size="12" font-weight="600" fill="#1A1512" class="fb">maintenance need not be considered as floor assemblies or mezzanines</text>
+<text x="1092" y="749.8" font-size="12" font-weight="600" fill="#1A1512" class="fb">for calculating building height, provided</text>
+<text x="1092" y="765.4" font-size="11" font-weight="400" fill="#5C554E" class="fb">(a) they are not used for storage, and (b) they are constructed with</text>
+<text x="1092" y="780.36" font-size="11" font-weight="400" fill="#5C554E" class="fb">noncombustible materials, unless the building is permitted to be of</text>
+<text x="1092" y="795.32" font-size="11" font-weight="400" fill="#5C554E" class="fb">combustible construction.</text>
+<text x="1092" y="811.28" font-size="9.46" font-weight="600" fill="#7F3A1E" class="fm">9.10.4.1.(5)</text>
+<text x="1092" y="838.33" font-size="12" font-weight="600" fill="#1A1512" class="fb">Note A-3.2.1.1.(3)(a)</text>
+<text x="1092" y="853.93" font-size="11" font-weight="400" fill="#5C554E" class="fb">Enclosed space below a mezzanine is deducted from the open area of the room</text>
+<text x="1092" y="868.89" font-size="11" font-weight="400" fill="#5C554E" class="fb">before the percentage is applied.</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: one room in 10 equal bays (dashed lines), so one bay is 10% of its area. Walls cut low.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.10.4.1. (page 9-62)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

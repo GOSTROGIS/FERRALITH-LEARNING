@@ -1,0 +1,315 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.27.10.2 Thickness">
+<title>BCBC 2024 · 9.27.10.2 Thickness</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.27 CLADDING</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.27.10.2</text>
+<text x="297.84" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Thickness</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="952" height="318" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Minimum thickness of OSB and waferboard cladding</text>
+<text x="62" y="208" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Product and grade</text>
+<text x="342" y="208" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Applied</text>
+<text x="682" y="208" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Thickness, not less than</text>
+<text x="936" y="208" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Sentence</text>
+<line x1="56" y1="218.375" x2="976" y2="218.375" stroke="#1A1512" stroke-width="1.2"/>
+<text x="62" y="234.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">OSB, O-2 grade</text>
+<text x="342" y="234.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Directly to sheathing</text>
+<text x="682" y="234.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">6.0 mm (¼″)</text>
+<text x="936" y="234.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">(1)</text>
+<line x1="56" y1="240.875" x2="976" y2="240.875" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="256.875" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">OSB, O-2 grade</text>
+<text x="342" y="256.875" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Directly to framing or over furring strips</text>
+<text x="682" y="256.875" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">The thickness shown for</text>
+<text x="682" y="273.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">plywood in Table 9.27.8.2.,</text>
+<text x="682" y="289.875" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">see B</text>
+<text x="936" y="256.875" font-size="13" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">(2)</text>
+<line x1="56" y1="296.375" x2="976" y2="296.375" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="312.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">OSB, O-1 grade, and waferboard, R-1</text>
+<text x="62" y="328.875" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">grade</text>
+<text x="342" y="312.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Directly to sheathing</text>
+<text x="682" y="312.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">7.9 mm (5/16″)</text>
+<text x="936" y="312.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">(3)</text>
+<line x1="56" y1="335.375" x2="976" y2="335.375" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="351.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">OSB, O-1 grade, and waferboard, R-1</text>
+<text x="62" y="367.875" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">grade</text>
+<text x="342" y="351.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Directly to framing or over furring strips,</text>
+<text x="342" y="367.875" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">supports spaced not more than 400 mm (15¾″)</text>
+<text x="342" y="384.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">o.c.</text>
+<text x="682" y="351.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">9.5 mm (⅜″)</text>
+<text x="936" y="351.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">(4)(a)</text>
+<line x1="56" y1="390.875" x2="976" y2="390.875" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="406.875" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">OSB, O-1 grade, and waferboard, R-1</text>
+<text x="62" y="423.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">grade</text>
+<text x="342" y="406.875" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Directly to framing or over furring strips,</text>
+<text x="342" y="423.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">supports spaced not more than 600 mm (23⅝″)</text>
+<text x="342" y="439.875" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">o.c.</text>
+<text x="682" y="406.875" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">12.7 mm (½″)</text>
+<text x="936" y="406.875" font-size="13" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">(4)(b)</text>
+<line x1="56" y1="446.375" x2="976" y2="446.375" stroke="#D9D2C7" stroke-width="0.8"/>
+<rect x="42" y="480" width="512" height="448" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<circle cx="62.0" cy="500.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="500.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="82" y="505" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Table 9.27.8.2., as printed</text>
+<text x="121" y="538" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Spacing of Supports,</text>
+<text x="121" y="551.125" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">mm</text>
+<text x="273.5" y="538" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Minimum Thickness, mm, Face</text>
+<text x="273.5" y="551.125" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Grain Parallel to Supports</text>
+<text x="448.5" y="538" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Minimum Thickness, mm, Face</text>
+<text x="448.5" y="551.125" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Grain Right Angles to</text>
+<text x="448.5" y="564.25" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Supports</text>
+<line x1="56" y1="573.375" x2="536" y2="573.375" stroke="#1A1512" stroke-width="1.2"/>
+<text x="121" y="589.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="273.5" y="589.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<text x="448.5" y="589.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6</text>
+<line x1="56" y1="597.375" x2="536" y2="597.375" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="121" y="613.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="273.5" y="613.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">11</text>
+<text x="448.5" y="613.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">8</text>
+<line x1="56" y1="621.375" x2="536" y2="621.375" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="58" y="645.375" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">As printed, the two thickness columns sit under one heading, "Minimum</text>
+<text x="58" y="661.475" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Thickness, mm". Forming Part of Sentences 9.27.8.2.(2) and 9.27.10.2.(2).</text>
+<text x="58" y="687.575" font-size="12" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Note A-9.27.10.2.(2): In using Table 9.27.8.2. to determine the thickness</text>
+<text x="58" y="704.375" font-size="12" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">of Grade O-2 OSB cladding, substitute "face orientation" for "face grain"</text>
+<text x="58" y="721.175" font-size="12" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">in the column headings.</text>
+<rect x="562" y="480" width="432" height="448" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<circle cx="582.0" cy="500.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="582.0" y="500.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="602" y="505" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Face orientation, Note A-9.27.10.2.(2)</text>
+<text x="778" y="528" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Supports shown dashed behind the panel</text>
+<rect x="590.0" y="552.0" width="170.0" height="250.0" fill="#E7CB92" stroke="#1A1512" stroke-width="1"/>
+<line x1="695.602" y1="575.378" x2="697.263" y2="588.784" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="612.432" y1="670.825" x2="612.039" y2="686.477" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="611.321" y1="578.394" x2="616.518" y2="593.882" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="621.045" y1="605.439" x2="622.115" y2="625.679" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="686.905" y1="643.367" x2="684.992" y2="664.759" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="727.942" y1="624.404" x2="723.863" y2="636.183" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="646.181" y1="740.794" x2="649.428" y2="753.566" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="692.751" y1="639.986" x2="696.7" y2="657.359" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="612.674" y1="605.412" x2="612.252" y2="618.033" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="649.634" y1="687.922" x2="647.584" y2="704.068" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="716.556" y1="713.682" x2="717.048" y2="728.672" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="676.997" y1="751.55" x2="680.159" y2="769.011" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="744.375" y1="584.867" x2="741.995" y2="599.555" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="625.021" y1="664.78" x2="626.142" y2="684.319" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="709.608" y1="684.352" x2="715.53" y2="702.071" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="704.698" y1="690.641" x2="700.765" y2="705.259" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="723.738" y1="767.451" x2="722.813" y2="783.987" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="612.446" y1="712.412" x2="612.784" y2="731.05" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="721.841" y1="618.273" x2="719.586" y2="640.088" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="606.458" y1="659.183" x2="607.95" y2="677.81" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="610.855" y1="730.139" x2="613.888" y2="742.956" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="657.658" y1="752.46" x2="661.372" y2="766.451" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="679.634" y1="754.218" x2="684.407" y2="770.004" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="645.823" y1="648.133" x2="641.248" y2="668.259" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="738.969" y1="589.134" x2="741.026" y2="609.875" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="635.525" y1="666.685" x2="638.743" y2="680.638" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="605.037" y1="651.707" x2="604.125" y2="666.306" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="738.533" y1="710.495" x2="740.147" y2="728.084" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="700.119" y1="568.899" x2="699.922" y2="587.074" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="730.914" y1="733.613" x2="725.448" y2="752.643" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="618.101" y1="698.84" x2="619.304" y2="714.785" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="631.733" y1="595.99" x2="635.556" y2="608.073" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="603.333" y1="593.357" x2="604.733" y2="605.804" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="605.468" y1="752.586" x2="609.774" y2="767.618" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="640.358" y1="636.399" x2="639.283" y2="649.842" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="723.921" y1="779.884" x2="725.177" y2="793.053" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="615.995" y1="580.269" x2="616.396" y2="597.102" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="720.892" y1="594.56" x2="722.503" y2="609.119" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="675.489" y1="588.385" x2="682.537" y2="608.707" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="679.177" y1="777.095" x2="678.806" y2="789.36" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="643.464" y1="638.231" x2="638.693" y2="656.583" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="677.351" y1="729.357" x2="681.905" y2="748.543" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="718.388" y1="777.589" x2="720.081" y2="791.718" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="722.654" y1="720.525" x2="717.752" y2="739.978" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="652.857" y1="564.002" x2="656.123" y2="580.865" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="638.403" y1="712.743" x2="643.203" y2="726.737" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="739.644" y1="777.525" x2="734.47" y2="793.164" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="637.755" y1="608.93" x2="632.856" y2="623.789" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="691.138" y1="759.004" x2="694.097" y2="772.733" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="698.705" y1="735.361" x2="694.741" y2="751.681" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="730.522" y1="730.759" x2="735.854" y2="748.584" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="630.812" y1="732.926" x2="627.888" y2="749.45" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="740.805" y1="643.941" x2="743.146" y2="663.812" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="706.181" y1="593.032" x2="707.662" y2="614.449" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="730.745" y1="738.517" x2="734.233" y2="751.57" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="740.719" y1="702.09" x2="745.687" y2="721.737" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="621.686" y1="560.467" x2="623.514" y2="577.857" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="681.768" y1="764.514" x2="675.781" y2="782.015" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="720.834" y1="602.504" x2="721.794" y2="623.199" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="636.866" y1="688.837" x2="639.447" y2="703.542" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="621.255" y1="760.043" x2="623.97" y2="776.004" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="685.988" y1="758.506" x2="687.683" y2="775.001" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="674.646" y1="673.493" x2="675.822" y2="694.637" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="666.598" y1="600.557" x2="666.397" y2="612.743" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="625.072" y1="661.716" x2="631.875" y2="680.515" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="651.668" y1="672.4" x2="648.911" y2="689.747" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="619.452" y1="680.472" x2="618.683" y2="700.3" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="712.368" y1="671.442" x2="714.954" y2="685.983" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="733.997" y1="654.61" x2="733.15" y2="674.192" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="677.398" y1="711.285" x2="676.056" y2="728.288" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="671.592" y1="766.352" x2="672.17" y2="783.675" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="739.233" y1="613.348" x2="736.346" y2="633.911" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="723.726" y1="585.737" x2="722.834" y2="607.151" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="612.152" y1="611.498" x2="616.451" y2="627.346" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="712.567" y1="756.207" x2="718.071" y2="774.073" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="695.462" y1="588.44" x2="700.051" y2="607.043" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="638.051" y1="767.005" x2="632.312" y2="787.907" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="743.961" y1="742.388" x2="745.162" y2="759.218" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="675.301" y1="633.354" x2="679.131" y2="649.213" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="704.941" y1="562.904" x2="708.15" y2="577.746" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="596" y1="542" x2="596" y2="812" stroke="#1A1512" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="610" y1="542" x2="610" y2="812" stroke="#1A1512" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="668" y1="542" x2="668" y2="812" stroke="#1A1512" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="682" y1="542" x2="682" y2="812" stroke="#1A1512" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="740" y1="542" x2="740" y2="812" stroke="#1A1512" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="754" y1="542" x2="754" y2="812" stroke="#1A1512" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="705.0" y1="635.0" x2="705.0" y2="719.0" stroke="#FFFFFF" stroke-width="7"/>
+<line x1="705" y1="635" x2="705" y2="719" stroke="#1A1512" stroke-width="2"/>
+<polygon points="705.0,719.0 700.7,708.9 709.3,708.9" fill="#1A1512"/>
+<line x1="705" y1="719" x2="705" y2="635" stroke="#1A1512" stroke-width="2"/>
+<polygon points="705.0,635.0 709.3,645.1 700.7,645.1" fill="#1A1512"/>
+<text x="675" y="834" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Face orientation</text>
+<text x="675" y="849" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">parallel to supports</text>
+<rect x="796.0" y="552.0" width="170.0" height="250.0" fill="#E7CB92" stroke="#1A1512" stroke-width="1"/>
+<line x1="821.809" y1="758.58" x2="837.537" y2="758.173" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="929.548" y1="586.824" x2="945.569" y2="581.058" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="806.731" y1="649.797" x2="824.884" y2="650.487" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="904.783" y1="599.716" x2="921.136" y2="602.061" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="875.445" y1="772.286" x2="888.335" y2="769.895" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="854.629" y1="731.009" x2="874.332" y2="732.258" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="898.574" y1="729.159" x2="912.909" y2="725.055" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="841.447" y1="612.948" x2="854.305" y2="612.243" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="828.397" y1="764.314" x2="848.257" y2="761.248" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="857.738" y1="673.513" x2="869.846" y2="676.807" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="931.034" y1="593.534" x2="946.386" y2="588.215" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="885.584" y1="764.31" x2="898.766" y2="765.205" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="815.946" y1="687.076" x2="827.769" y2="684.582" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="874.476" y1="772.575" x2="886.598" y2="768.317" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="892.72" y1="587.185" x2="908.676" y2="586.292" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="889.61" y1="778.365" x2="903.314" y2="779.132" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="887.755" y1="601.84" x2="904.458" y2="596.451" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="940.881" y1="594.709" x2="962.541" y2="591.164" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="832.98" y1="700.129" x2="854.267" y2="703.212" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="898.293" y1="699.5" x2="913.158" y2="694.575" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="852.987" y1="756.587" x2="865.617" y2="759.045" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="858.866" y1="784.422" x2="875.35" y2="785.394" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="917.427" y1="638.657" x2="929.594" y2="639.291" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="865.991" y1="638.414" x2="880.11" y2="637.757" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="815.865" y1="742.667" x2="833.407" y2="737.473" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="915.31" y1="679.637" x2="934.034" y2="673.177" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="907.578" y1="659.294" x2="921.905" y2="661.409" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="856.299" y1="650.825" x2="877.557" y2="646.773" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="897.187" y1="602.019" x2="912.385" y2="605.931" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="810.087" y1="780.771" x2="824.257" y2="784.243" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="939.583" y1="703.093" x2="960.488" y2="698.219" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="833.681" y1="654.444" x2="845.562" y2="650.219" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="849.544" y1="596.378" x2="871.143" y2="598.068" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="815.615" y1="689.133" x2="828.976" y2="689.713" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="867.83" y1="721.388" x2="880.367" y2="723.119" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="928.199" y1="602.08" x2="943.759" y2="604.991" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="925.25" y1="674.283" x2="944.743" y2="677.246" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="879.097" y1="606.207" x2="891.093" y2="602.751" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="914.386" y1="614.792" x2="927.176" y2="615.957" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="868.368" y1="692.452" x2="881.334" y2="687.853" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="871.608" y1="776.645" x2="885.297" y2="775.573" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="803.383" y1="786.215" x2="824.789" y2="786.746" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="875.936" y1="682.896" x2="892.737" y2="687.587" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="895.209" y1="684.568" x2="907.349" y2="688.147" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="902.805" y1="590.254" x2="921.867" y2="587.572" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="871.423" y1="706.21" x2="887.798" y2="708.512" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="854.409" y1="763.854" x2="871.563" y2="758.304" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="903.665" y1="706.64" x2="923.539" y2="702.854" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="888.801" y1="700.54" x2="900.736" y2="703.754" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="811.822" y1="606.979" x2="827.764" y2="608.977" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="812.326" y1="644.242" x2="826.099" y2="645.287" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="805.012" y1="738.358" x2="822.364" y2="737.997" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="801.37" y1="778.947" x2="821.064" y2="776.646" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="939.197" y1="750.191" x2="960.917" y2="751.565" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="835.395" y1="741.264" x2="850.298" y2="737.049" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="818.765" y1="594.18" x2="832.648" y2="591.141" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="852.512" y1="727.229" x2="873.258" y2="733.8" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="853.86" y1="707.102" x2="871.075" y2="706.711" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="876.373" y1="611.151" x2="890.689" y2="608.476" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="802.447" y1="589.378" x2="823.867" y2="588.467" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="839.525" y1="753.753" x2="851.826" y2="756.375" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="811.238" y1="626.568" x2="825.407" y2="627.614" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="938.625" y1="741.951" x2="958.432" y2="739.161" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="924.239" y1="767.278" x2="944.709" y2="773.191" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="848.982" y1="618.794" x2="861.239" y2="622.955" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="850.83" y1="751.221" x2="867.702" y2="752.453" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="842.22" y1="669.006" x2="856.274" y2="668.011" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="863.655" y1="606.683" x2="881.286" y2="608.049" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="826.613" y1="687.264" x2="841.828" y2="686.22" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="894.213" y1="598.635" x2="912.876" y2="594.501" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="865.825" y1="699.981" x2="881.144" y2="701.329" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="903.92" y1="610.997" x2="924.408" y2="614.791" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="805.042" y1="688.421" x2="820.389" y2="688.872" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="845.631" y1="751.265" x2="866.296" y2="750.84" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="905.307" y1="629.13" x2="918.298" y2="629.258" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="805.179" y1="770.31" x2="817.889" y2="770.608" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="826.787" y1="589.449" x2="839.59" y2="585.197" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="891.489" y1="651.323" x2="912.879" y2="656.261" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="820.93" y1="716.936" x2="837.365" y2="721.518" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="848.189" y1="652.204" x2="862.817" y2="650.755" stroke="#BE9C62" stroke-width="1.6"/>
+<line x1="802" y1="542" x2="802" y2="812" stroke="#1A1512" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="816" y1="542" x2="816" y2="812" stroke="#1A1512" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="874" y1="542" x2="874" y2="812" stroke="#1A1512" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="888" y1="542" x2="888" y2="812" stroke="#1A1512" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="946" y1="542" x2="946" y2="812" stroke="#1A1512" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="960" y1="542" x2="960" y2="812" stroke="#1A1512" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="831.0" y1="677.0" x2="931.0" y2="677.0" stroke="#FFFFFF" stroke-width="7"/>
+<line x1="831" y1="677" x2="931" y2="677" stroke="#1A1512" stroke-width="2"/>
+<polygon points="931.0,677.0 920.9,681.3 920.9,672.7" fill="#1A1512"/>
+<line x1="931" y1="677" x2="831" y2="677" stroke="#1A1512" stroke-width="2"/>
+<polygon points="831.0,677.0 841.1,672.7 841.1,681.3" fill="#1A1512"/>
+<text x="881" y="834" font-size="12" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">Face orientation at right</text>
+<text x="881" y="849" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">angles to supports</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">OSB conforming to O-2 grade is not less than</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">6.0 mm (¼″) thick where applied directly to</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">sheathing.</text>
+<text x="1092" y="297.2" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.27.10.2.(1)</text>
+<circle cx="1068" cy="333.55" r="13" fill="#B4552D"/>
+<text x="1068" y="334.05" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="339.55" font-size="18" font-weight="600" fill="#1A1512" class="fb">OSB conforming to O-2 grade applied directly</text>
+<text x="1092" y="362.95" font-size="18" font-weight="600" fill="#1A1512" class="fb">to framing or over furring strips conforms to</text>
+<text x="1092" y="386.35" font-size="18" font-weight="600" fill="#1A1512" class="fb">the thickness shown for plywood in Table</text>
+<text x="1092" y="409.75" font-size="18" font-weight="600" fill="#1A1512" class="fb">9.27.8.2.</text>
+<text x="1092" y="433.15" font-size="17" font-weight="400" fill="#5C554E" class="fb">(See Note A-9.27.10.2.(2).)</text>
+<text x="1092" y="457.27" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.27.10.2.(2)</text>
+<circle cx="1068" cy="493.62" r="13" fill="#B4552D"/>
+<text x="1068" y="494.12" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="499.62" font-size="18" font-weight="600" fill="#1A1512" class="fb">OSB conforming to O-1 grade and waferboard</text>
+<text x="1092" y="523.02" font-size="18" font-weight="600" fill="#1A1512" class="fb">conforming to R-1 grade are not less than 7.9</text>
+<text x="1092" y="546.42" font-size="18" font-weight="600" fill="#1A1512" class="fb">mm (5/16″) thick where applied directly to</text>
+<text x="1092" y="569.82" font-size="18" font-weight="600" fill="#1A1512" class="fb">sheathing.</text>
+<text x="1092" y="594.22" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.27.10.2.(3)</text>
+<circle cx="1068" cy="630.57" r="13" fill="#B4552D"/>
+<text x="1068" y="631.07" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="636.57" font-size="18" font-weight="600" fill="#1A1512" class="fb">Where applied directly to framing or over</text>
+<text x="1092" y="659.97" font-size="18" font-weight="600" fill="#1A1512" class="fb">furring strips, OSB conforming to O-1 grade</text>
+<text x="1092" y="683.37" font-size="18" font-weight="600" fill="#1A1512" class="fb">and waferboard conforming to R-1 grade are not</text>
+<text x="1092" y="706.77" font-size="18" font-weight="600" fill="#1A1512" class="fb">less than</text>
+<text x="1092" y="730.17" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) 9.5 mm (⅜″) thick on supports spaced not more</text>
+<text x="1092" y="753.29" font-size="17" font-weight="400" fill="#5C554E" class="fb">than 400 mm (15¾″) o.c., and (b) 12.7 mm (½″)</text>
+<text x="1092" y="776.41" font-size="17" font-weight="400" fill="#5C554E" class="fb">thick on supports spaced not more than 600 mm</text>
+<text x="1092" y="799.53" font-size="17" font-weight="400" fill="#5C554E" class="fb">(23⅝″) o.c.</text>
+<text x="1092" y="823.65" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.27.10.2.(4)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Table 9.27.8.2. as printed, metric only. Table A restates the Sentences of this Article. Strand pictograms in C are schematic.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.27.10.2. (page 9-266)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

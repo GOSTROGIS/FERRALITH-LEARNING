@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330"><title>Reading an inch micrometer: sleeve plus thimble</title><rect width="720" height="330" fill="#FFFFFF"/>
+<text x="360" y="32" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Reading a 0 to 1 inch micrometer</text>
+<rect x="60" y="140" width="360" height="40" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<line x1="60" y1="160" x2="420" y2="160" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="80" y1="160" x2="80" y2="140" stroke="#1A1512" stroke-width="1.5"/>
+<text x="80" y="132" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">0</text>
+<line x1="102" y1="160" x2="102" y2="148" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="124" y1="160" x2="124" y2="148" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="146" y1="160" x2="146" y2="148" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="168" y1="160" x2="168" y2="140" stroke="#1A1512" stroke-width="1.5"/>
+<text x="168" y="132" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">1</text>
+<line x1="190" y1="160" x2="190" y2="148" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="212" y1="160" x2="212" y2="148" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="234" y1="160" x2="234" y2="148" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="256" y1="160" x2="256" y2="140" stroke="#1A1512" stroke-width="1.5"/>
+<text x="256" y="132" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">2</text>
+<line x1="278" y1="160" x2="278" y2="148" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="300" y1="160" x2="300" y2="148" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="322" y1="160" x2="322" y2="148" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="344" y1="160" x2="344" y2="140" stroke="#1A1512" stroke-width="1.5"/>
+<text x="344" y="132" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">3</text>
+<line x1="366" y1="160" x2="366" y2="148" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="388" y1="160" x2="388" y2="148" stroke="#1A1512" stroke-width="1.5"/>
+<rect x="388" y="110" width="150" height="100" rx="4" fill="#FFF8E6" stroke="#1A1512" stroke-width="2"/>
+<line x1="388" y1="196" x2="404" y2="196" stroke="#1A1512" stroke-width="1.5"/>
+<text x="410" y="201" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">10</text>
+<line x1="388" y1="178" x2="404" y2="178" stroke="#1A1512" stroke-width="1.5"/>
+<text x="410" y="183" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">11</text>
+<line x1="388" y1="160" x2="404" y2="160" stroke="#1A1512" stroke-width="1.5"/>
+<text x="410" y="165" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">12</text>
+<line x1="388" y1="142" x2="404" y2="142" stroke="#1A1512" stroke-width="1.5"/>
+<text x="410" y="147" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">13</text>
+<line x1="388" y1="124" x2="404" y2="124" stroke="#1A1512" stroke-width="1.5"/>
+<text x="410" y="129" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">14</text>
+<line x1="380" y1="160" x2="404" y2="160" stroke="#C25A2C" stroke-width="2"/>
+<text x="560" y="120" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Sleeve: 0.300 shows,</text>
+<text x="560" y="138" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">plus 1 small line</text>
+<text x="560" y="156" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">= 0.325 in</text>
+<text x="560" y="174" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512"></text>
+<text x="560" y="192" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Thimble line at the</text>
+<text x="560" y="210" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">datum: 12 = 0.012 in</text>
+<text x="560" y="228" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512"></text>
+<text x="560" y="246" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Reading: 0.337 in</text>
+<text x="60" y="236" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Each numbered line on the sleeve is 0.100 in. Each small line is 0.025 in.</text>
+<text x="60" y="256" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Each line on the thimble is 0.001 in, and one turn of the thimble is 0.025 in.</text>
+</svg>

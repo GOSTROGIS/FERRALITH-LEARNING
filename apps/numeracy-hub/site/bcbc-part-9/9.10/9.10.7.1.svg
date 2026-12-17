@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.10.7.1 Protection of Steel Members">
+<title>BCBC 2024 · 9.10.7.1 Protection of Steel Members</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.10 FIRE PROTECTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.10.7.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Protection of Steel Members</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="147.7,373.4 422.5,532.0 422.5,524.3 147.7,365.7" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="502.3,485.9 422.5,532.0 422.5,524.3 502.3,478.3" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="227.5,319.6 502.3,478.3 422.5,524.3 147.7,365.7" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="218.6,355.5 227.5,360.6 227.5,207.1 218.6,201.9" fill="#9AA4AE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="236.4,355.5 227.5,360.6 227.5,207.1 236.4,201.9" fill="#828D98" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="227.5,196.8 236.4,201.9 227.5,207.1 218.6,201.9" fill="#B8C0C8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="217.2,278.7 227.5,284.6 227.5,207.9 217.2,201.9" fill="#E7E6E1" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="237.8,278.7 227.5,284.6 227.5,207.9 237.8,201.9" fill="#D6D4CE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="227.5,196.0 237.8,201.9 227.5,207.9 217.2,201.9" fill="#FAFAF7" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="228.6,221.8 450.2,349.7 450.2,334.3 228.6,206.4" fill="#9AA4AE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="456.8,345.9 450.2,349.7 450.2,334.3 456.8,330.5" fill="#828D98" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="235.3,202.6 456.8,330.5 450.2,334.3 228.6,206.4" fill="#B8C0C8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="316.5,274.2 449.5,350.9 449.5,333.9 316.5,257.2" fill="#E7E6E1" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="457.6,346.3 449.5,350.9 449.5,333.9 457.6,329.3" fill="#D6D4CE" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="324.6,252.5 457.6,329.3 449.5,333.9 316.5,257.2" fill="#FAFAF7" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<circle cx="222.4" cy="240.7" r="3.2" fill="#1A1512"/>
+<path d="M222.4 240.7 L640.0 230.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="230.0" r="12" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M634.6 230.0 l3.6 4.2 l6.6 -8.4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="660.0" y="235.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Structural steel in construction that</text>
+<text x="660.0" y="252.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">needs a fire-resistance rating: protected</text>
+<text x="660.0" y="269.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">to provide the required rating</text><rect x="42" y="152" width="954" height="388" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="84" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Steel column and beam, protection cut back to show the steel</text><polygon points="156.2,758.0 445.5,925.0 445.5,917.4 156.2,750.4" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="493.8,897.2 445.5,925.0 445.5,917.4 493.8,889.6" fill="#ADA79F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="204.5,722.5 493.8,889.6 445.5,917.4 156.2,750.4" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="191.3,745.3 279.0,795.9 279.0,654.2 191.3,603.6" fill="#C4926F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="292.1,788.3 279.0,795.9 279.0,654.2 292.1,646.6" fill="#AE7B58" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="204.5,596.0 292.1,646.6 279.0,654.2 191.3,603.6" fill="#D9AE8E" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="357.9,841.5 454.3,897.2 454.3,755.4 357.9,699.8" fill="#C4926F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="467.5,889.6 454.3,897.2 454.3,755.4 467.5,747.8" fill="#AE7B58" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="371.0,692.2 467.5,747.8 454.3,755.4 357.9,699.8" fill="#D9AE8E" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="272.4,685.8 364.5,739.0 364.5,730.9 272.4,677.7" fill="#9AA4AE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="377.6,731.4 364.5,739.0 364.5,730.9 377.6,723.3" fill="#828D98" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="285.5,670.2 377.6,723.3 364.5,730.9 272.4,677.7" fill="#B8C0C8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="279.0,681.5 357.9,727.1 357.9,699.8 279.0,654.2" fill="#C4926F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="371.0,719.5 357.9,727.1 357.9,699.8 371.0,692.2" fill="#AE7B58" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="292.1,646.6 371.0,692.2 357.9,699.8 279.0,654.2" fill="#D9AE8E" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<line x1="279.0" y1="795.9" x2="255.5" y2="809.5" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="357.9" y1="841.5" x2="334.4" y2="855.0" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="257.1" y1="808.6" x2="336.0" y2="854.1" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="252.1" y1="813.6" x2="262.1" y2="803.6" stroke="#1A1512" stroke-width="2"/>
+<line x1="331.0" y1="859.1" x2="341.0" y2="849.1" stroke="#1A1512" stroke-width="2"/>
+<text x="296.5" y="823.4" font-size="14" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">1.8 m</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="11.48"> (5′-10⅞″)</tspan></text>
+<circle cx="318.4" cy="708.4" r="3.2" fill="#1A1512"/>
+<path d="M318.4 708.4 L640.0 640.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="640.0" r="12" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M634.6 640.0 l3.6 4.2 l6.6 -8.4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="660.0" y="645.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Steel lintel over an opening not more than</text>
+<text x="660.0" y="662.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">2 m (6′-6¾″) wide in a loadbearing wall, or</text>
+<text x="660.0" y="679.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">3 m (9′-10⅛″) in a non-loadbearing wall:</text>
+<text x="660.0" y="696.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">no fire protection required, 3.2.2.3.(1)(a)</text><rect x="42" y="552" width="954" height="381" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="572.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="572.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="84" y="577" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">One of the exceptions in Article 3.2.2.3.</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Structural steel members used in construction</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">required to have a fire-resistance rating are</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">protected to provide the required</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">fire-resistance rating</text>
+<text x="1092" y="319.6" font-size="17" font-weight="400" fill="#5C554E" class="fb">Except as permitted in Article 3.2.2.3.</text>
+<text x="1092" y="343.72" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.10.7.1.(1)</text>
+<text x="1092" y="386.07" font-size="18" font-weight="600" fill="#1A1512" class="fb">Article 3.2.2.3. Exceptions to Structural Fire</text>
+<text x="1092" y="409.47" font-size="18" font-weight="600" fill="#1A1512" class="fb">Protection</text>
+<text x="1092" y="432.87" font-size="17" font-weight="400" fill="#5C554E" class="fb">No fire protection for (a) steel lintels over</text>
+<text x="1092" y="455.99" font-size="17" font-weight="400" fill="#5C554E" class="fb">openings not more than 2 m wide in loadbearing</text>
+<text x="1092" y="479.11" font-size="17" font-weight="400" fill="#5C554E" class="fb">walls and not more than 3 m wide in</text>
+<text x="1092" y="502.23" font-size="17" font-weight="400" fill="#5C554E" class="fb">non-loadbearing walls, (b) wider lintels</text>
+<text x="1092" y="525.35" font-size="17" font-weight="400" fill="#5C554E" class="fb">supported at intervals of not more than 2 m by</text>
+<text x="1092" y="548.47" font-size="17" font-weight="400" fill="#5C554E" class="fb">members with the required rating, (c) bottom</text>
+<text x="1092" y="571.59" font-size="17" font-weight="400" fill="#5C554E" class="fb">flanges of shelf angles and plates not part of</text>
+<text x="1092" y="594.71" font-size="17" font-weight="400" fill="#5C554E" class="fb">the structural frame, (d) steel around elevator</text>
+<text x="1092" y="617.83" font-size="17" font-weight="400" fill="#5C554E" class="fb">hoistway doorways and for guides and similar</text>
+<text x="1092" y="640.95" font-size="17" font-weight="400" fill="#5C554E" class="fb">equipment entirely in a hoistway, (e) steel of</text>
+<text x="1092" y="664.07" font-size="17" font-weight="400" fill="#5C554E" class="fb">stairways and escalators not part of the</text>
+<text x="1092" y="687.19" font-size="17" font-weight="400" fill="#5C554E" class="fb">structural frame, (f) steel of porches, exterior</text>
+<text x="1092" y="710.31" font-size="17" font-weight="400" fill="#5C554E" class="fb">balconies, exterior stairways, fire escapes and</text>
+<text x="1092" y="733.43" font-size="17" font-weight="400" fill="#5C554E" class="fb">similar appurtenances outside an exterior wall,</text>
+<text x="1092" y="756.55" font-size="17" font-weight="400" fill="#5C554E" class="fb">and (g) loadbearing steel or concrete members</text>
+<text x="1092" y="779.67" font-size="17" font-weight="400" fill="#5C554E" class="fb">wholly or partly outside a building face, in the</text>
+<text x="1092" y="802.79" font-size="17" font-weight="400" fill="#5C554E" class="fb">cases that Clause sets out.</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: (A) steel shown with board encasement cut back, (B) a brick wall with a steel lintel. Sizes are examples.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.10.7.1. (page 9-64)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

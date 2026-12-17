@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Low voltage thermostat wiring for a furnace and air conditioner</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Low voltage thermostat terminals</text>
+<rect x="40" y="60" width="150" height="280" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="115" y="86" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">THERMOSTAT</text>
+<rect x="290" y="60" width="180" height="280" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="380" y="86" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">FURNACE BOARD</text>
+<rect x="560" y="160" width="140" height="120" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="630" y="186" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">OUTDOOR UNIT</text>
+<text x="150" y="125" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">R</text>
+<text x="330" y="125" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">R</text>
+<line x1="165" y1="120" x2="315" y2="120" stroke="#C25A2C" stroke-width="3"/>
+<text x="350" y="125" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">24 V hot from transformer</text>
+<text x="150" y="169" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">C</text>
+<text x="330" y="169" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">C</text>
+<line x1="165" y1="164" x2="315" y2="164" stroke="#16338C" stroke-width="3"/>
+<text x="350" y="169" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">common</text>
+<text x="150" y="213" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">Y</text>
+<text x="330" y="213" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">Y</text>
+<line x1="165" y1="208" x2="315" y2="208" stroke="#FFBC00" stroke-width="3"/>
+<text x="350" y="213" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">cooling, compressor</text>
+<text x="150" y="257" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">G</text>
+<text x="330" y="257" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">G</text>
+<line x1="165" y1="252" x2="315" y2="252" stroke="#1D5E2C" stroke-width="3"/>
+<text x="350" y="257" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">indoor fan</text>
+<text x="150" y="301" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">W</text>
+<text x="330" y="301" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">W</text>
+<line x1="165" y1="296" x2="315" y2="296" stroke="#1A1512" stroke-width="3"/>
+<text x="350" y="301" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">heat</text>
+<path d="M 470 208 L 540 208 L 540 220 L 600 220" stroke="#FFBC00" stroke-width="3" fill="none"/>
+<text x="640" y="226" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Y</text>
+<path d="M 470 164 L 520 164 L 520 250 L 600 250" stroke="#16338C" stroke-width="3" fill="none"/>
+<text x="640" y="256" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">C</text>
+<text x="360" y="380" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#625D58">Colours follow common practice, but always trace and label the actual wires.</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440"><title>Adding up the 24 V control load against the transformer rating</title><rect width="720" height="440" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1A1512">Is the 24 V transformer big enough?</text>
+<rect x="20" y="50" width="190" height="170" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<rect x="55" y="80" width="120" height="80" rx="4" fill="#D9D4CE" stroke="#1A1512" stroke-width="2"/>
+<text x="115" y="110" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Class 2</text>
+<text x="115" y="128" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">transformer</text>
+<text x="115" y="148" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">120 V to 24 V</text>
+<text x="115" y="186" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#16338C">nameplate 40 VA</text>
+<text x="115" y="205" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#16338C">I max = 40 ÷ 24 = 1.67 A</text>
+<rect x="230" y="50" width="470" height="170" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="250" y="74" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Connected 24 V load (sealed VA, illustrative)</text>
+<text x="250" y="100" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Compressor contactor coil</text>
+<text x="680" y="100" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#1A1512">7 VA</text>
+<line x1="250" y1="107" x2="680" y2="107" stroke="#CFC8C1" stroke-width="1"/>
+<text x="250" y="124" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Indoor fan relay coil</text>
+<text x="680" y="124" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#1A1512">4 VA</text>
+<line x1="250" y1="131" x2="680" y2="131" stroke="#CFC8C1" stroke-width="1"/>
+<text x="250" y="148" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Reversing valve solenoid</text>
+<text x="680" y="148" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#1A1512">9 VA</text>
+<line x1="250" y1="155" x2="680" y2="155" stroke="#CFC8C1" stroke-width="1"/>
+<text x="250" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Thermostat</text>
+<text x="680" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#1A1512">2 VA</text>
+<line x1="250" y1="179" x2="680" y2="179" stroke="#CFC8C1" stroke-width="1"/>
+<text x="250" y="202" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Total</text>
+<text x="680" y="202" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#C25A2C">22 VA</text>
+<rect x="20" y="236" width="680" height="92" rx="4" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="40" y="260" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Load compared with the rating</text>
+<rect x="40" y="272" width="560" height="26" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.5"/>
+<rect x="40" y="272" width="308.0" height="26" rx="6" fill="#FFBC00" stroke="none" stroke-width="2"/>
+<text x="342.0" y="290" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#1A1512">22 VA</text>
+<text x="594" y="290" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#16338C">40 VA</text>
+<text x="610" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1D5E2C">55 %</text>
+<text x="40" y="316" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">Load current = 22 ÷ 24 = 0.92 A, under the 1.67 A the transformer can supply</text>
+<rect x="20" y="340" width="680" height="92" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="40" y="364" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Voltage at the coil under load (NEMA 85 to 110 % of rated)</text>
+<line x1="60" y1="398" x2="660" y2="398" stroke="#1A1512" stroke-width="2"/>
+<rect x="203.99999999999991" y="388" width="360.0" height="20" rx="6" fill="#FFF8E6" stroke="#1D5E2C" stroke-width="1.5"/>
+<line x1="60.0" y1="394" x2="60.0" y2="402" stroke="#1A1512" stroke-width="1.5"/>
+<text x="60.0" y="422" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">18 V</text>
+<line x1="180.0" y1="394" x2="180.0" y2="402" stroke="#1A1512" stroke-width="1.5"/>
+<text x="180.0" y="422" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">20 V</text>
+<line x1="300.0" y1="394" x2="300.0" y2="402" stroke="#1A1512" stroke-width="1.5"/>
+<text x="300.0" y="422" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">22 V</text>
+<line x1="420.0" y1="394" x2="420.0" y2="402" stroke="#1A1512" stroke-width="1.5"/>
+<text x="420.0" y="422" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">24 V</text>
+<line x1="540.0" y1="394" x2="540.0" y2="402" stroke="#1A1512" stroke-width="1.5"/>
+<text x="540.0" y="422" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">26 V</text>
+<line x1="660.0" y1="394" x2="660.0" y2="402" stroke="#1A1512" stroke-width="1.5"/>
+<text x="660.0" y="422" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">28 V</text>
+<text x="203.99999999999991" y="382" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1D5E2C">20.4 V</text>
+<text x="563.9999999999999" y="382" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1D5E2C">26.4 V</text>
+<text x="383.9999999999999" y="382" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1D5E2C">coil seals properly</text>
+</svg>

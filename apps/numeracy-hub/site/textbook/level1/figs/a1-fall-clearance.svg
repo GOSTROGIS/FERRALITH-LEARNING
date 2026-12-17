@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500"><title>Required fall clearance below the anchor for a shock absorbing lanyard</title><rect width="720" height="500" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1A1512">How much clear space does fall arrest need?</text>
+<rect x="20" y="46" width="680" height="444" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<rect x="40" y="80" width="150" height="14" rx="6" fill="#D9D4CE" stroke="#1A1512" stroke-width="1.5"/>
+<text x="80" y="112" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">roof deck</text>
+<circle cx="150" cy="80" r="6" fill="#C25A2C" stroke="#1A1512" stroke-width="2"/>
+<text x="150" y="64" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#C25A2C">anchor, 22 kN</text>
+<rect x="240" y="80" width="26" height="111.60000000000001" rx="6" fill="#16338C" stroke="#1A1512" stroke-width="1"/>
+<line x1="270" y1="135.8" x2="300" y2="135.8" stroke="#CFC8C1" stroke-width="1"/>
+<text x="306" y="139.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">Lanyard length: 1.80 m</text>
+<rect x="240" y="191.60000000000002" width="26" height="66.34" rx="6" fill="#FFBC00" stroke="#1A1512" stroke-width="1"/>
+<line x1="270" y1="224.77000000000004" x2="300" y2="224.77000000000004" stroke="#CFC8C1" stroke-width="1"/>
+<text x="306" y="228.77000000000004" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">Shock absorber opens: 1.07 m</text>
+<rect x="240" y="257.94000000000005" width="26" height="18.599999999999998" rx="6" fill="#625D58" stroke="#1A1512" stroke-width="1"/>
+<line x1="270" y1="267.24000000000007" x2="300" y2="267.24000000000007" stroke="#CFC8C1" stroke-width="1"/>
+<text x="306" y="271.24000000000007" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">Harness stretch and D-ring shift: 0.30 m</text>
+<rect x="240" y="276.5400000000001" width="26" height="93.0" rx="6" fill="#1D5E2C" stroke="#1A1512" stroke-width="1"/>
+<line x1="270" y1="323.0400000000001" x2="300" y2="323.0400000000001" stroke="#CFC8C1" stroke-width="1"/>
+<text x="306" y="327.0400000000001" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">D-ring to feet: 1.50 m</text>
+<rect x="240" y="369.5400000000001" width="26" height="55.800000000000004" rx="6" fill="#C25A2C" stroke="#1A1512" stroke-width="1"/>
+<line x1="270" y1="397.44000000000005" x2="300" y2="397.44000000000005" stroke="#CFC8C1" stroke-width="1"/>
+<text x="306" y="401.44000000000005" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">Safety margin: 0.90 m</text>
+<line x1="220" y1="80" x2="220" y2="425.3400000000001" stroke="#1A1512" stroke-width="1.5"/>
+<text x="212" y="252.67000000000004" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#C25A2C">total 5.57 m</text>
+<line x1="40" y1="425.3400000000001" x2="680" y2="425.3400000000001" stroke="#1A1512" stroke-width="2.5"/>
+<text x="560" y="417.3400000000001" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">grade or nearest obstruction must be below this line</text>
+<text x="360" y="449.3400000000001" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#16338C">Clear space below the anchor must be more than the total, or use restraint instead</text>
+<text x="360" y="467.3400000000001" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">All lengths illustrative. Read the lanyard and absorber label and the fall protection plan.</text>
+</svg>

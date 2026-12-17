@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.27.12.1 Material Standards">
+<title>BCBC 2024 · 9.27.12.1 Material Standards</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.27 CLADDING</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.27.12.1</text>
+<text x="297.84" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Material Standards</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="115.0,353.3 118.8,355.5 118.8,203.4 115.0,201.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="127.8,350.3 118.8,355.5 118.8,203.4 127.8,198.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="124.0,196.0 127.8,198.2 118.8,203.4 115.0,201.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="155.5,376.6 159.3,378.9 159.3,226.8 155.5,224.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="168.3,373.7 159.3,378.9 159.3,226.8 168.3,221.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="164.5,219.4 168.3,221.6 159.3,226.8 155.5,224.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="196.0,400.0 199.8,402.3 199.8,250.2 196.0,248.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="208.9,397.1 199.8,402.3 199.8,250.2 208.9,245.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="205.0,242.8 208.9,245.0 199.8,250.2 196.0,248.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="236.5,423.4 240.4,425.6 240.4,273.6 236.5,271.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="249.4,420.4 240.4,425.6 240.4,273.6 249.4,268.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="245.5,266.2 249.4,268.4 240.4,273.6 236.5,271.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="277.0,446.8 280.9,449.0 280.9,297.0 277.0,294.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="289.9,443.8 280.9,449.0 280.9,297.0 289.9,291.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="286.0,289.6 289.9,291.8 280.9,297.0 277.0,294.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="293.4,456.3 297.3,458.5 297.3,306.5 293.4,304.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="306.3,453.3 297.3,458.5 297.3,306.5 306.3,301.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="302.5,299.0 306.3,301.3 297.3,306.5 293.4,304.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="113.8,353.9 296.1,459.2 296.1,307.1 113.8,201.9" fill="#D2B177" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="297.3,458.5 296.1,459.2 296.1,307.1 297.3,306.5" fill="#BE9C62" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="115.0,201.2 297.3,306.5 296.1,307.1 113.8,201.9" fill="#E7CB92" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="113.7,354.0 296.0,459.2 296.0,307.2 113.7,201.9" fill="#45494F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="296.1,459.2 296.0,459.2 296.0,307.2 296.1,307.1" fill="#383B40" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="113.8,201.9 296.1,307.1 296.0,307.2 113.7,201.9" fill="#55595F" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="153.0,378.1 153.0,351.8 223.9,392.7 223.9,419.0" fill="#E4E4DE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="153.0,351.8 154.2,351.1 225.1,392.0 223.9,392.7" fill="#F4F4EF" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="225.1,418.3 223.9,419.0 223.9,392.7 225.1,392.0" fill="#D2D2CB" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="151.8,355.4 153.0,328.4 223.9,369.3 222.7,396.3" fill="#E4E4DE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="153.0,328.4 154.2,327.7 225.1,368.6 223.9,369.3" fill="#F4F4EF" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="223.9,395.6 222.7,396.3 223.9,369.3 225.1,368.6" fill="#D2D2CB" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="151.8,332.0 153.0,305.0 223.9,345.9 222.7,372.9" fill="#E4E4DE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="153.0,305.0 154.2,304.3 225.1,345.2 223.9,345.9" fill="#F4F4EF" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="223.9,372.2 222.7,372.9 223.9,345.9 225.1,345.2" fill="#D2D2CB" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="151.8,308.6 153.0,281.6 223.9,322.5 222.7,349.5" fill="#E4E4DE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="153.0,281.6 154.2,280.9 225.1,321.8 223.9,322.5" fill="#F4F4EF" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="223.9,348.8 222.7,349.5 223.9,322.5 225.1,321.8" fill="#D2D2CB" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="151.8,285.2 153.0,258.2 223.9,299.1 222.7,326.1" fill="#E4E4DE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="153.0,258.2 154.2,257.5 225.1,298.4 223.9,299.1" fill="#F4F4EF" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="223.9,325.4 222.7,326.1 223.9,299.1 225.1,298.4" fill="#D2D2CB" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="151.8,261.8 153.0,234.8 223.9,275.7 222.7,302.8" fill="#E4E4DE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="153.0,234.8 154.2,234.1 225.1,275.0 223.9,275.7" fill="#F4F4EF" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="223.9,302.1 222.7,302.8 223.9,275.7 225.1,275.0" fill="#D2D2CB" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="151.8,238.4 153.0,226.0 223.9,267.0 222.7,279.4" fill="#E4E4DE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="153.0,226.0 154.2,225.3 225.1,266.3 223.9,267.0" fill="#F4F4EF" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="223.9,278.7 222.7,279.4 223.9,267.0 225.1,266.3" fill="#D2D2CB" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="222.1,420.1 222.1,393.7 293.0,434.7 293.0,461.0" fill="#E4E4DE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="222.1,393.7 225.1,392.0 296.0,432.9 293.0,434.7" fill="#F4E7A8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="296.0,459.2 293.0,461.0 293.0,434.7 296.0,432.9" fill="#DDC86E" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="219.0,398.4 222.1,370.4 293.0,411.3 289.9,439.4" fill="#E4E4DE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="222.1,370.4 225.1,368.6 296.0,409.5 293.0,411.3" fill="#F4E7A8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="293.0,437.6 289.9,439.4 293.0,411.3 296.0,409.5" fill="#DDC86E" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="219.0,375.0 222.1,347.0 293.0,387.9 289.9,416.0" fill="#E4E4DE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="222.1,347.0 225.1,345.2 296.0,386.1 293.0,387.9" fill="#F4E7A8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="293.0,414.2 289.9,416.0 293.0,387.9 296.0,386.1" fill="#DDC86E" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="219.0,351.6 222.1,323.6 293.0,364.5 289.9,392.6" fill="#E4E4DE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="222.1,323.6 225.1,321.8 296.0,362.8 293.0,364.5" fill="#F4E7A8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="293.0,390.8 289.9,392.6 293.0,364.5 296.0,362.8" fill="#DDC86E" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="219.0,328.3 222.1,300.2 293.0,341.1 289.9,369.2" fill="#E4E4DE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="222.1,300.2 225.1,298.4 296.0,339.4 293.0,341.1" fill="#F4E7A8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="293.0,367.4 289.9,369.2 293.0,341.1 296.0,339.4" fill="#DDC86E" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="219.0,304.9 222.1,276.8 293.0,317.7 289.9,345.8" fill="#E4E4DE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="222.1,276.8 225.1,275.0 296.0,316.0 293.0,317.7" fill="#F4E7A8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="293.0,344.0 289.9,345.8 293.0,317.7 296.0,316.0" fill="#DDC86E" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="219.0,281.5 222.1,268.0 293.0,309.0 289.9,322.4" fill="#E4E4DE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="222.1,268.0 225.1,266.3 296.0,307.2 293.0,309.0" fill="#F4E7A8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="293.0,320.6 289.9,322.4 293.0,309.0 296.0,307.2" fill="#DDC86E" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<circle cx="182.7" cy="315.3" r="3.2" fill="#1A1512"/>
+<path d="M182.7 315.3 L358.0 220.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="358.0" cy="220.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="358.0" y="220.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="378.0" y="225.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Vinyl siding (1)</text>
+<circle cx="293.0" cy="380.3" r="3.2" fill="#1A1512"/>
+<path d="M293.0 380.3 L358.0 290.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="358.0" cy="290.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="358.0" y="290.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="378.0" y="295.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Insulated vinyl</text>
+<text x="378.0" y="310.2" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">siding, foam</text>
+<text x="378.0" y="325.5" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">backed (2)</text>
+<text x="62.0" y="488.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Vinyl and insulated vinyl siding, (1), (2)</text><rect x="42" y="152" width="466" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Vinyl siding</text><rect x="522" y="152" width="466" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="562" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Eave, section, (3)</text>
+<rect x="604.0" y="300.0" width="30.0" height="180.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="604.0" y="282.0" width="30.0" height="18.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="634.0" y="300.0" width="10.0" height="180.0" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="644.0" y="364.0" width="6.0" height="116.0" fill="#E4E4DE" stroke="#1A1512" stroke-width="0.8"/>
+<polygon points="590.0,262.0 940.0,302.0 940.0,320.0 590.0,280.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="1"/>
+<polygon points="590.0,254.0 952.0,295.0 952.0,302.0 590.0,261.0" fill="#E7CB92" stroke="#1A1512" stroke-width="1"/>
+<rect x="940.0" y="302.0" width="12.0" height="62.0" fill="#E9E8E4" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="650.0" y="356.0" width="290.0" height="6.0" fill="#F4F4EF" stroke="#1A1512" stroke-width="1"/>
+<line x1="664" y1="357.5" x2="670" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="678" y1="357.5" x2="684" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="692" y1="357.5" x2="698" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="706" y1="357.5" x2="712" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="720" y1="357.5" x2="726" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="734" y1="357.5" x2="740" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="748" y1="357.5" x2="754" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="762" y1="357.5" x2="768" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="776" y1="357.5" x2="782" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="790" y1="357.5" x2="796" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="804" y1="357.5" x2="810" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="818" y1="357.5" x2="824" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="832" y1="357.5" x2="838" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="846" y1="357.5" x2="852" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="860" y1="357.5" x2="866" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="874" y1="357.5" x2="880" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="888" y1="357.5" x2="894" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="902" y1="357.5" x2="908" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="916" y1="357.5" x2="922" y2="357.5" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="820" y1="360" x2="770" y2="426" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="820.0" cy="360.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="774" y="420" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Rigid vinyl soffit (3)</text>
+<line x1="647" y1="440" x2="670" y2="466" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="647.0" cy="440.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="674" y="460" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Vinyl siding (1)</text>
+<text x="976" y="384" font-size="11" font-weight="700" fill="#5C554E" text-anchor="end" class="fb">Fascia</text>
+<text x="972" y="214" font-size="11" font-weight="700" fill="#5C554E" text-anchor="end" class="fb">Exterior</text>
+<text x="536" y="502.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Soffit under the roof overhang. Framing</text>
+<text x="536" y="517" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">shown schematic</text>
+<rect x="42" y="541" width="952" height="387" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<circle cx="62.0" cy="561.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="561.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="82" y="566" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Material standards and flame-spread rating</text>
+<text x="62" y="602" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Product</text>
+<text x="312" y="602" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Conforms to</text>
+<text x="931" y="602" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Sentence</text>
+<line x1="56" y1="612.375" x2="976" y2="612.375" stroke="#1A1512" stroke-width="1.2"/>
+<text x="62" y="628.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Vinyl siding</text>
+<text x="312" y="628.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">ASTM D3679, "Standard Specification for Rigid Poly (Vinyl Chloride) (PVC) Siding."</text>
+<text x="931" y="628.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">(1)</text>
+<line x1="56" y1="635.375" x2="976" y2="635.375" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="651.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Insulated vinyl siding</text>
+<text x="312" y="651.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">ASTM D7793, "Standard Specification for Insulated Vinyl Siding."</text>
+<text x="931" y="651.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">(2)</text>
+<line x1="56" y1="658.375" x2="976" y2="658.375" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="674.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Rigid vinyl soffits</text>
+<text x="312" y="674.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">ASTM D4477, "Standard Specification for Rigid (Unplasticized) Poly(Vinyl Chloride)</text>
+<text x="312" y="691.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(PVC) Soffit."</text>
+<text x="931" y="674.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">(3)</text>
+<line x1="56" y1="698.375" x2="976" y2="698.375" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="714.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Flame-spread rating, where one is</text>
+<text x="62" y="731.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">required for any of the above</text>
+<text x="312" y="714.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Determined in accordance with CAN/ULC-S102.2, "Standard Method of Test for Surface</text>
+<text x="312" y="731.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Burning Characteristics of Flooring, Floor Coverings, and Miscellaneous Materials</text>
+<text x="312" y="748.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">and Assemblies."</text>
+<text x="931" y="714.375" font-size="13" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">(4)</text>
+<line x1="56" y1="755.375" x2="976" y2="755.375" stroke="#D9D2C7" stroke-width="0.8"/></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Vinyl siding conforms to ASTM D3679, "Standard</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">Specification for Rigid Poly (Vinyl Chloride)</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">(PVC) Siding."</text>
+<text x="1092" y="297.2" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.27.12.1.(1)</text>
+<circle cx="1068" cy="333.55" r="13" fill="#B4552D"/>
+<text x="1068" y="334.05" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="339.55" font-size="18" font-weight="600" fill="#1A1512" class="fb">Insulated vinyl siding conforms to ASTM D7793,</text>
+<text x="1092" y="362.95" font-size="18" font-weight="600" fill="#1A1512" class="fb">"Standard Specification for Insulated Vinyl</text>
+<text x="1092" y="386.35" font-size="18" font-weight="600" fill="#1A1512" class="fb">Siding."</text>
+<text x="1092" y="410.75" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.27.12.1.(2)</text>
+<circle cx="1068" cy="447.1" r="13" fill="#B4552D"/>
+<text x="1068" y="447.6" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="453.1" font-size="18" font-weight="600" fill="#1A1512" class="fb">Rigid vinyl soffits conform to ASTM D4477,</text>
+<text x="1092" y="476.5" font-size="18" font-weight="600" fill="#1A1512" class="fb">"Standard Specification for Rigid</text>
+<text x="1092" y="499.9" font-size="18" font-weight="600" fill="#1A1512" class="fb">(Unplasticized) Poly(Vinyl Chloride) (PVC)</text>
+<text x="1092" y="523.3" font-size="18" font-weight="600" fill="#1A1512" class="fb">Soffit."</text>
+<text x="1092" y="547.7" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.27.12.1.(3)</text>
+<circle cx="1068" cy="584.05" r="13" fill="#B4552D"/>
+<text x="1068" y="584.55" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="590.05" font-size="18" font-weight="600" fill="#1A1512" class="fb">Where vinyl siding, insulated vinyl siding or</text>
+<text x="1092" y="613.45" font-size="18" font-weight="600" fill="#1A1512" class="fb">rigid vinyl soffits are required to have a</text>
+<text x="1092" y="636.85" font-size="18" font-weight="600" fill="#1A1512" class="fb">flame-spread rating, the rating is determined</text>
+<text x="1092" y="660.25" font-size="18" font-weight="600" fill="#1A1512" class="fb">in accordance with CAN/ULC-S102.2, "Standard</text>
+<text x="1092" y="683.65" font-size="18" font-weight="600" fill="#1A1512" class="fb">Method of Test for Surface Burning</text>
+<text x="1092" y="707.05" font-size="18" font-weight="600" fill="#1A1512" class="fb">Characteristics of Flooring, Floor Coverings,</text>
+<text x="1092" y="730.45" font-size="18" font-weight="600" fill="#1A1512" class="fb">and Miscellaneous Materials and Assemblies."</text>
+<text x="1092" y="754.85" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.27.12.1.(4)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Siding profiles drawn as solid lapped strips, schematic. Standard titles as printed, including "Poly (Vinyl Chloride)" in (1) and "Poly(Vinyl Chloride)" in (3).</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.27.12.1. (page 9-267)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

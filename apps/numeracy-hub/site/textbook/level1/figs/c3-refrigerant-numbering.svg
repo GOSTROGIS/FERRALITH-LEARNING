@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300"><title>Decoding a methane or ethane series refrigerant number</title><rect width="720" height="300" fill="#FFFFFF"/>
+<text x="360" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Reading a refrigerant number: R-134a</text>
+<rect x="100" y="60" width="100" height="90" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="150" y="124" font-family="Arial, Helvetica, sans-serif" font-size="44" text-anchor="middle" font-weight="bold" fill="#1A1512">1</text>
+<text x="150" y="176" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">carbons minus 1</text>
+<text x="150" y="198" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#625D58">2 carbon atoms</text>
+<rect x="260" y="60" width="100" height="90" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="310" y="124" font-family="Arial, Helvetica, sans-serif" font-size="44" text-anchor="middle" font-weight="bold" fill="#1A1512">3</text>
+<text x="310" y="176" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">hydrogens plus 1</text>
+<text x="310" y="198" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#625D58">2 hydrogen atoms</text>
+<rect x="420" y="60" width="100" height="90" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="470" y="124" font-family="Arial, Helvetica, sans-serif" font-size="44" text-anchor="middle" font-weight="bold" fill="#1A1512">4</text>
+<text x="470" y="176" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">fluorines</text>
+<text x="470" y="198" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#625D58">4 fluorine atoms</text>
+<text x="620" y="124" font-family="Arial, Helvetica, sans-serif" font-size="40" text-anchor="middle" font-weight="bold" fill="#625D58">a</text>
+<text x="620" y="176" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">isomer</text>
+<text x="620" y="198" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#625D58">letter</text>
+<text x="360" y="240" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1A1512">Formula CH₂FCF₃. Any spaces left on the carbons are filled with chlorine.</text>
+<text x="360" y="264" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">400 series: zeotropic blends.  500 series: azeotropes.  700 series: inorganic, 700 plus the molecular mass.</text>
+</svg>

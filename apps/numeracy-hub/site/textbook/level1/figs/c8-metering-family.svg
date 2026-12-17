@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330"><title>Fixed and modulating metering devices</title><rect width="720" height="330" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Metering devices at a glance</text>
+<rect x="20" y="40" width="680" height="32" rx="2" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="32" y="62" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Fixed orifice and capillary tube</text>
+<text x="310" y="62" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">fixed restriction, no moving parts</text>
+<text x="560" y="62" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">small, simple systems</text>
+<rect x="20" y="78" width="680" height="32" rx="2" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="32" y="100" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Hand expansion valve</text>
+<text x="310" y="100" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">set by hand</text>
+<text x="560" y="100" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">large or flooded systems</text>
+<rect x="20" y="116" width="680" height="32" rx="2" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="32" y="138" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Automatic expansion valve (AXV)</text>
+<text x="310" y="138" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">holds evaporator pressure constant</text>
+<text x="560" y="138" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">steady loads, small units</text>
+<rect x="20" y="154" width="680" height="32" rx="2" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="32" y="176" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Thermostatic expansion valve (TXV)</text>
+<text x="310" y="176" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">holds superheat constant</text>
+<text x="560" y="176" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">most DX systems</text>
+<rect x="20" y="192" width="680" height="32" rx="2" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="32" y="214" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Electronic expansion valve (EEV)</text>
+<text x="310" y="214" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">controller and stepper motor</text>
+<text x="560" y="214" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">variable speed systems</text>
+<rect x="20" y="230" width="680" height="32" rx="2" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="32" y="252" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Low side and high side floats</text>
+<text x="310" y="252" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">keep a liquid level</text>
+<text x="560" y="252" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">flooded chillers</text>
+<rect x="20" y="268" width="680" height="32" rx="2" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="32" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Subcooling control valve</text>
+<text x="310" y="290" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">modulates on condenser subcooling</text>
+<text x="560" y="290" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">some heat pumps</text>
+</svg>

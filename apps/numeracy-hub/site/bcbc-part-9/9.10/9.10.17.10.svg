@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.10.17.10 Protection of Foamed Plastics">
+<title>BCBC 2024 · 9.10.17.10 Protection of Foamed Plastics</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.10 FIRE PROTECTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.10.17.10</text>
+<text x="323.6" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Protection of Foamed Plastics</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="193.3,322.4 347.9,411.7 347.9,292.7 193.3,203.4" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="360.7,404.2 347.9,411.7 347.9,292.7 360.7,285.2" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="206.2,196.0 360.7,285.2 347.9,292.7 193.3,203.4" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="190.1,324.3 344.6,413.5 344.6,294.5 190.1,205.3" fill="#E8D67D" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="347.9,411.7 344.6,413.5 344.6,294.5 347.9,292.7" fill="#D9C35E" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="193.3,203.4 347.9,292.7 344.6,294.5 190.1,205.3" fill="#F4E7A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="189.3,324.8 282.0,378.3 282.0,259.3 189.3,205.8" fill="#E7E6E1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="282.8,377.8 282.0,378.3 282.0,259.3 282.8,258.8" fill="#D6D4CE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="190.1,205.3 282.8,258.8 282.0,259.3 189.3,205.8" fill="#FAFAF7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="294.9,385.7 343.8,414.0 343.8,295.0 294.9,266.8" fill="#E7E6E1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="344.6,413.5 343.8,414.0 343.8,295.0 344.6,294.5" fill="#D6D4CE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="295.7,266.3 344.6,294.5 343.8,295.0 294.9,266.8" fill="#FAFAF7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="304.2,347.6 309.4,350.6 309.4,341.7 304.2,338.7" fill="#E9ECEF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="310.3,350.0 309.4,350.6 309.4,341.7 310.3,341.1" fill="#D7DBE0" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="305.2,338.1 310.3,341.1 309.4,341.7 304.2,338.7" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<circle cx="235.6" cy="280.1" r="3.2" fill="#1A1512"/>
+<path d="M235.6 280.1 L205.6 316.1" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="205.6" cy="316.1" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="205.6" y="316.6" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">a</text>
+<circle cx="70.0" cy="438.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="70.0" y="438.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">a</text>
+<text x="90.0" y="443.0" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Interior finish of 9.29.4. to 9.29.9.,</text>
+<text x="90.0" y="459.9" font-size="12.15" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">e.g. gypsum board. Small outlets may</text>
+<text x="90.0" y="476.8" font-size="12.15" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">penetrate it (Note A-3.1.4.2.)</text><rect x="42" y="152" width="466" height="380" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Foamed plastics behind a finish</text><polygon points="672.8,322.7 827.7,412.1 827.7,292.9 672.8,203.5" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="840.6,404.7 827.7,412.1 827.7,292.9 840.6,285.4" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="685.7,196.0 840.6,285.4 827.7,292.9 672.8,203.5" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="669.5,324.6 824.4,414.0 824.4,294.8 669.5,205.3" fill="#E8D67D" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="827.7,412.1 824.4,414.0 824.4,294.8 827.7,292.9" fill="#D9C35E" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="672.8,203.5 827.7,292.9 824.4,294.8 669.5,205.3" fill="#F4E7A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="669.4,324.6 777.9,387.2 777.9,268.0 669.4,205.4" fill="#C9D0D6" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="778.0,387.2 777.9,387.2 777.9,268.0 778.0,267.9" fill="#B1BAC2" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="669.5,205.3 778.0,267.9 777.9,268.0 669.4,205.4" fill="#E1E6EA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<line x1="682.3" y1="309.7" x2="682.3" y2="309.7" stroke="#1A1512" stroke-width="4" stroke-linecap="round"/>
+<line x1="682.3" y1="235.2" x2="682.3" y2="235.1" stroke="#1A1512" stroke-width="4" stroke-linecap="round"/>
+<line x1="721.0" y1="332.1" x2="721.0" y2="332.0" stroke="#1A1512" stroke-width="4" stroke-linecap="round"/>
+<line x1="721.0" y1="257.6" x2="721.0" y2="257.5" stroke="#1A1512" stroke-width="4" stroke-linecap="round"/>
+<line x1="759.8" y1="354.5" x2="759.8" y2="354.4" stroke="#1A1512" stroke-width="4" stroke-linecap="round"/>
+<line x1="759.8" y1="279.9" x2="759.8" y2="279.8" stroke="#1A1512" stroke-width="4" stroke-linecap="round"/>
+<circle cx="723.6" cy="284.4" r="3.2" fill="#1A1512"/>
+<path d="M723.6 284.4 L693.6 320.4" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="693.6" cy="320.4" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="693.6" y="320.9" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">b</text>
+<circle cx="550.0" cy="438.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="550.0" y="438.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">b</text>
+<text x="570.0" y="443.0" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Sheet metal at least 0.38 mm (0.015″), melting</text>
+<text x="570.0" y="459.9" font-size="12.15" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">point 650°C (1202°F) or more, fastened</text>
+<text x="570.0" y="476.8" font-size="12.15" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">independent of the insulation. Not with Group C</text><rect x="522" y="152" width="466" height="380" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="562" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Or behind sheet metal</text><polygon points="164.9,737.9 282.9,806.0 282.9,801.5 164.9,733.3" fill="#E0D9CE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="385.1,747.0 282.9,806.0 282.9,801.5 385.1,742.4" fill="#D0C7BA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="267.1,674.3 385.1,742.4 282.9,801.5 164.9,733.3" fill="#EFEAE2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="188.5,733.3 282.9,787.8 282.9,687.9 188.5,633.4" fill="#CDD3D8" stroke="#1A1512" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="361.5,742.4 282.9,787.8 282.9,687.9 361.5,642.5" fill="#B5BCC3" stroke="#1A1512" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="267.1,588.0 361.5,642.5 282.9,687.9 188.5,633.4" fill="#E7EBEE" stroke="#1A1512" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="349.7,749.2 349.7,649.3 349.7,649.3 349.7,749.3" fill="#1A1512" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="302.5,776.5 303.3,776.9 303.3,686.1 302.5,685.6" fill="#E3E7EA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="338.7,756.5 303.3,776.9 303.3,686.1 338.7,665.7" fill="#D0D5DA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="337.9,665.2 338.7,665.7 303.3,686.1 302.5,685.6" fill="#F4F6F8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="361.6" y1="710.6" x2="282.9" y2="756.1" stroke="#9AA3AB" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="361.6" y1="678.9" x2="282.9" y2="724.3" stroke="#9AA3AB" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="294.7" cy="712.9" r="3.2" fill="#1A1512"/>
+<path d="M294.7 712.9 L324.7 682.9" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="324.7" cy="682.9" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="324.7" y="683.4" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<circle cx="70.0" cy="830.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="70.0" y="830.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="90.0" y="835.0" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Walk-in cooler or freezer: factory panels with</text>
+<text x="90.0" y="851.9" font-size="12.15" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">0.38 mm sheet metal both sides (650°C), no air</text>
+<text x="90.0" y="868.8" font-size="12.15" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">space, flame spread no more than the room</text><rect x="42" y="544" width="466" height="380" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="564.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="564.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="82" y="569" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Walk-in cooler panels</text><polygon points="677.1,719.8 694.2,729.6 694.2,601.5 677.1,591.7" fill="#BCD2EA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="700.6,725.9 694.2,729.6 694.2,601.5 700.6,597.9" fill="#9FBCDD" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="683.5,588.0 700.6,597.9 694.2,601.5 677.1,591.7" fill="#DCE8F5" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="809.4,796.1 826.5,806.0 826.5,677.9 809.4,668.1" fill="#BCD2EA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="832.9,802.3 826.5,806.0 826.5,677.9 832.9,674.2" fill="#9FBCDD" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="815.8,664.4 832.9,674.2 826.5,677.9 809.4,668.1" fill="#DCE8F5" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="694.2,621.3 809.4,687.8 809.4,668.1 694.2,601.5" fill="#BCD2EA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="815.8,684.1 809.4,687.8 809.4,668.1 815.8,664.4" fill="#9FBCDD" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="700.6,597.9 815.8,664.4 809.4,668.1 694.2,601.5" fill="#DCE8F5" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="694.2,729.6 809.4,796.1 809.4,769.1 694.2,702.5" fill="#DEDEDA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="811.5,794.9 809.4,796.1 809.4,769.1 811.5,767.8" fill="#C9C9C4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="696.3,701.3 811.5,767.8 809.4,769.1 694.2,702.5" fill="#F2F2F0" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="694.2,702.5 809.4,769.1 809.4,742.0 694.2,675.4" fill="#DEDEDA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="811.5,767.8 809.4,769.1 809.4,742.0 811.5,740.7" fill="#C9C9C4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="696.3,674.2 811.5,740.7 809.4,742.0 694.2,675.4" fill="#F2F2F0" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="694.2,675.4 809.4,742.0 809.4,714.9 694.2,648.4" fill="#DEDEDA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="811.5,740.7 809.4,742.0 809.4,714.9 811.5,713.6" fill="#C9C9C4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="696.3,647.1 811.5,713.6 809.4,714.9 694.2,648.4" fill="#F2F2F0" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="694.2,648.4 809.4,714.9 809.4,687.8 694.2,621.3" fill="#DEDEDA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="811.5,713.6 809.4,714.9 809.4,687.8 811.5,686.5" fill="#C9C9C4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="696.3,620.0 811.5,686.5 809.4,687.8 694.2,621.3" fill="#F2F2F0" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="765.5,714.1 811.5,740.7 811.5,713.6 765.5,687.0" fill="#E8D67D" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="812.8,740.0 811.5,740.7 811.5,713.6 812.8,712.9" fill="#D9C35E" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="766.7,686.3 812.8,712.9 811.5,713.6 765.5,687.0" fill="#F4E7A1" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<circle cx="789.8" cy="715.8" r="3.2" fill="#1A1512"/>
+<path d="M789.8 715.8 L819.8 685.8" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="819.8" cy="685.8" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="819.8" y="686.3" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<circle cx="550.0" cy="830.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="550.0" y="830.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="570.0" y="835.0" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Garage door, one dwelling unit: thermosetting</text>
+<text x="570.0" y="851.9" font-size="12.15" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">foam 200 or less, foil on the interior side,</text>
+<text x="570.0" y="868.8" font-size="12.15" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">assembly 200 or less, no air spaces</text><rect x="522" y="544" width="466" height="380" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="564.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="564.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">D</text>
+<text x="562" y="569" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Insulated garage door</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Foamed plastics that form part of a wall or ceiling assembly</text>
+<text x="1092" y="243.55" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">are protected from adjacent space in the building</text>
+<text x="1092" y="261.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">Other than adjacent concealed spaces within attic or roof spaces,</text>
+<text x="1092" y="278.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">crawl spaces, wall assemblies and ceiling assemblies: (a) by one of</text>
+<text x="1092" y="295.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">the interior finishes of Subsections 9.29.4. to 9.29.9., (b) where</text>
+<text x="1092" y="312.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">the building does not contain a Group C major occupancy, by sheet</text>
+<text x="1092" y="329.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">metal that (i) is mechanically fastened to the supporting assembly</text>
+<text x="1092" y="346.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">independent of the insulation, (ii) is not less than 0.38 mm</text>
+<text x="1092" y="363.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(0.015″) thick, and (iii) has a melting point not less than 650°C</text>
+<text x="1092" y="380.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(1202°F), or (c) by any thermal barrier meeting Sentence</text>
+<text x="1092" y="397.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">3.1.5.15.(2). Except as in Sentences (2) and (3). See Notes</text>
+<text x="1092" y="414.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">A-3.1.4.2. and A-3.1.4.2.(1)(c).</text>
+<text x="1092" y="432.1" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.10.17.10.(1)</text>
+<circle cx="1068" cy="456.975" r="13" fill="#B4552D"/>
+<text x="1068" y="457.475" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="462.975" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">A walk-in cooler or freezer of factory-assembled panels</text>
+<text x="1092" y="480.525" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">containing foamed plastics is permitted</text>
+<text x="1092" y="498.075" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">Provided the panels (a) are protected on both sides by sheet metal</text>
+<text x="1092" y="515.075" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">not less than 0.38 mm thick with a melting point not less than</text>
+<text x="1092" y="532.075" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">650°C, (b) do not contain an air space, and (c) have a flame-spread</text>
+<text x="1092" y="549.075" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">rating, found by testing a sample panel with a typical field joint</text>
+<text x="1092" y="566.075" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">as in Subsection 3.1.12., not more than that permitted for the room</text>
+<text x="1092" y="583.075" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">or space in which they are located or that they bound.</text>
+<text x="1092" y="601.075" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.10.17.10.(2)</text>
+<circle cx="1068" cy="625.95" r="13" fill="#B4552D"/>
+<text x="1068" y="626.45" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="631.95" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Thermosetting foamed plastic insulation with a flame-spread</text>
+<text x="1092" y="649.5" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">rating of not more than 200 is permitted in factory-assembled</text>
+<text x="1092" y="667.05" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">doors in storage garages serving single dwelling units</text>
+<text x="1092" y="684.6" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">Provided (a) the insulation is covered on the interior with a</text>
+<text x="1092" y="701.6" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">metallic foil, (b) the assembly has a flame-spread rating of not</text>
+<text x="1092" y="718.6" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">more than 200, and (c) the assembly incorporates no air spaces.</text>
+<text x="1092" y="736.6" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.10.17.10.(3)</text>
+<text x="1092" y="767.475" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Note A-3.1.4.2.</text>
+<text x="1092" y="785.025" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">Protection should be continuous. Minor penetrations by small</text>
+<text x="1092" y="802.025" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">electrical and mechanical components, such as outlets and fixtures,</text>
+<text x="1092" y="819.025" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">sprinkler piping and vents, are acceptable. Any thermal barrier</text>
+<text x="1092" y="836.025" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">accepted under Sentence 3.1.5.15.(2) for noncombustible</text>
+<text x="1092" y="853.025" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">construction is acceptable for combustible construction (Note</text>
+<text x="1092" y="870.025" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">A-3.1.4.2.(1)(c)).</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: yellow is the foamed plastic. A and B show Clauses (1)(a) and (1)(b), the finish cut back to show it.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.10.17.10. (page 9-95)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420"><title>Fibre rope construction and the strength left after knots</title><rect width="720" height="420" fill="#FFFFFF"/>
+<text x="360" y="26" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Fibre rope</text>
+<line x1="40" y1="72" x2="250" y2="72" stroke="#D9B45A" stroke-width="1.5"/>
+<line x1="40" y1="76" x2="250" y2="78" stroke="#D9B45A" stroke-width="1.5"/>
+<line x1="40" y1="80" x2="250" y2="80" stroke="#D9B45A" stroke-width="1.5"/>
+<line x1="40" y1="84" x2="250" y2="86" stroke="#D9B45A" stroke-width="1.5"/>
+<line x1="40" y1="88" x2="250" y2="88" stroke="#D9B45A" stroke-width="1.5"/>
+<text x="264" y="78" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">fibres</text>
+<text x="145" y="122" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#625D58">↓</text>
+<rect x="40" y="145.0" width="210" height="14" rx="7.0" fill="#D9B45A" stroke="#1A1512" stroke-width="2"/>
+<line x1="46.300000000000004" y1="158.0" x2="58.9" y2="146.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="58.900000000000006" y1="158.0" x2="71.5" y2="146.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="71.5" y1="158.0" x2="84.1" y2="146.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="84.1" y1="158.0" x2="96.69999999999999" y2="146.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="96.69999999999999" y1="158.0" x2="109.29999999999998" y2="146.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="109.29999999999998" y1="158.0" x2="121.89999999999998" y2="146.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="121.89999999999999" y1="158.0" x2="134.5" y2="146.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="134.49999999999997" y1="158.0" x2="147.1" y2="146.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="147.09999999999997" y1="158.0" x2="159.7" y2="146.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="159.69999999999996" y1="158.0" x2="172.29999999999998" y2="146.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="172.29999999999995" y1="158.0" x2="184.89999999999998" y2="146.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="184.89999999999995" y1="158.0" x2="197.49999999999997" y2="146.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="197.49999999999994" y1="158.0" x2="210.09999999999997" y2="146.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="210.09999999999994" y1="158.0" x2="222.69999999999996" y2="146.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="222.69999999999993" y1="158.0" x2="235.29999999999995" y2="146.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="235.29999999999993" y1="158.0" x2="247.89999999999995" y2="146.0" stroke="#1A1512" stroke-width="1"/>
+<text x="264" y="150" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">yarn</text>
+<text x="264" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#16338C">right hand twist</text>
+<text x="145" y="194" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#625D58">↓</text>
+<rect x="40" y="212.0" width="210" height="24" rx="12.0" fill="#D9B45A" stroke="#1A1512" stroke-width="2"/>
+<line x1="50.8" y1="213.0" x2="72.4" y2="235.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="72.4" y1="213.0" x2="94.0" y2="235.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="94.00000000000001" y1="213.0" x2="115.60000000000001" y2="235.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="115.60000000000001" y1="213.0" x2="137.20000000000002" y2="235.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="137.2" y1="213.0" x2="158.8" y2="235.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="158.79999999999998" y1="213.0" x2="180.4" y2="235.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="180.39999999999998" y1="213.0" x2="202.0" y2="235.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="201.99999999999997" y1="213.0" x2="223.6" y2="235.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="223.59999999999997" y1="213.0" x2="245.2" y2="235.0" stroke="#1A1512" stroke-width="1"/>
+<text x="264" y="222" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">strand</text>
+<text x="264" y="240" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#C25A2C">left hand twist</text>
+<text x="145" y="266" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#625D58">↓</text>
+<rect x="40" y="276.0" width="210" height="40" rx="20.0" fill="#D9B45A" stroke="#1A1512" stroke-width="2"/>
+<line x1="58.0" y1="315.0" x2="94.0" y2="277.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="94.0" y1="315.0" x2="130.0" y2="277.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="130.0" y1="315.0" x2="166.0" y2="277.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="166.0" y1="315.0" x2="202.0" y2="277.0" stroke="#1A1512" stroke-width="1"/>
+<line x1="202.0" y1="315.0" x2="238.0" y2="277.0" stroke="#1A1512" stroke-width="1"/>
+<text x="264" y="294" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">rope</text>
+<text x="264" y="312" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#16338C">right hand lay</text>
+<text x="40" y="372" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">The twist reverses at each stage so the rope does not turn under load.</text>
+<text x="40" y="390" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">Reverse the order for a left lay rope.</text>
+<line x1="420" y1="60" x2="420" y2="395" stroke="#625D58" stroke-width="1"/>
+<text x="450" y="68" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">Strength left (module table)</text>
+<text x="450" y="106" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">straight rope</text>
+<rect x="545" y="90" width="130.0" height="24" rx="3" fill="#16338C" stroke="none" stroke-width="2"/>
+<text x="681.0" y="107" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">100%</text>
+<text x="450" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">splice</text>
+<rect x="545" y="140" width="110.5" height="24" rx="3" fill="#16338C" stroke="none" stroke-width="2"/>
+<text x="661.5" y="157" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">85%</text>
+<text x="450" y="206" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">hitch</text>
+<rect x="545" y="190" width="97.5" height="24" rx="3" fill="#BF8D00" stroke="none" stroke-width="2"/>
+<text x="648.5" y="207" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">75%</text>
+<text x="450" y="256" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">knot</text>
+<rect x="545" y="240" width="65.0" height="24" rx="3" fill="#C25A2C" stroke="none" stroke-width="2"/>
+<text x="616.0" y="257" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">50%</text>
+<text x="450" y="306" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">bend</text>
+<rect x="545" y="290" width="65.0" height="24" rx="3" fill="#C25A2C" stroke="none" stroke-width="2"/>
+<text x="616.0" y="307" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">50%</text>
+<text x="450" y="358" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">1/2 in manila: 530 lb SWL at 5:1</text>
+<text x="450" y="376" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#C25A2C">With a knot the real margin drops to 2.5:1.</text>
+<text x="360" y="414" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">After the Millwright Level 1 Rigging Procedures module. Use the rope maker’s ratings.</text>
+</svg>

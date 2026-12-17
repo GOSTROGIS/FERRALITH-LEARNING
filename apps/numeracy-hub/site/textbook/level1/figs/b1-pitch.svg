@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Hacksaw blade pitch and teeth on the work</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="26" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Keep two or three teeth on the work</text>
+<rect x="130" y="150" width="104.0" height="70" rx="6" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<text x="182.0" y="240" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">0.065 in wall</text>
+<rect x="60" y="86" width="250" height="26" rx="3" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<polygon points="66,112 154.88888888888889,112 110.44444444444444,148" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.5"/>
+<polygon points="154.88888888888889,112 243.77777777777777,112 199.33333333333331,148" fill="#C25A2C" stroke="#1A1512" stroke-width="1.5"/>
+<text x="185" y="70" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">18 pitch (coarse)</text>
+<text x="185" y="268" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#C25A2C">18 x 0.065 = 1.17 teeth</text>
+<text x="185" y="288" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#C25A2C">one tooth straddles the wall</text>
+<rect x="480" y="150" width="104.0" height="70" rx="6" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<text x="532.0" y="240" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">0.065 in wall</text>
+<rect x="410" y="86" width="250" height="26" rx="3" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<polygon points="416,112 466.0,112 441.0,148" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.5"/>
+<polygon points="466.0,112 516.0,112 491.0,148" fill="#C25A2C" stroke="#1A1512" stroke-width="1.5"/>
+<polygon points="516.0,112 566.0,112 541.0,148" fill="#C25A2C" stroke="#1A1512" stroke-width="1.5"/>
+<polygon points="566.0,112 616.0,112 591.0,148" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.5"/>
+<text x="535" y="70" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">32 pitch (fine)</text>
+<text x="535" y="268" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#16338C">32 x 0.065 = 2.08 teeth</text>
+<text x="535" y="288" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#16338C">enough teeth, use it</text>
+<text x="190" y="318" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">14 pitch: soft, thick sections</text>
+<text x="530" y="318" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">18 pitch: general shop, iron pipe, light angle</text>
+<text x="190" y="340" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">24 pitch: drill rod, medium sheet, heavy tube</text>
+<text x="530" y="340" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">32 pitch: thin sheet and tube, stainless, tool steel</text>
+<text x="360" y="394" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">After the Millwright Level 1 Hand Held Cutting Tools module. Wall thickness illustrative.</text>
+</svg>

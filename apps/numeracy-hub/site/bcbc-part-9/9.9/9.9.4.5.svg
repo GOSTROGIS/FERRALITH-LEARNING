@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.9.4.5 Openings in Exterior Walls of Exits">
+<title>BCBC 2024 · 9.9.4.5 Openings in Exterior Walls of Exits</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.9 MEANS OF EGRESS</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.9.4.5</text>
+<text x="246.32" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Openings in Exterior Walls of Exits</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="210.0,562.1 575.7,773.2 575.7,772.5 210.0,561.4" fill="#B8A486" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="701.4,700.6 575.7,773.2 575.7,772.5 701.4,700.0" fill="#A28F72" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="335.7,488.8 701.4,700.0 575.7,772.5 210.0,561.4" fill="#CDBB9F" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="335.7,502.0 678.6,700.0 678.6,601.0 335.7,403.0" fill="#F1EEEA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="750.0,658.7 678.6,700.0 678.6,601.0 750.0,559.7" fill="#E4E0DA" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="407.1,361.8 750.0,559.7 678.6,601.0 335.7,403.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="310.0,599.3 384.3,642.2 384.3,523.5 310.0,480.6" fill="#EBB4BB" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="481.4,586.1 384.3,642.2 384.3,523.5 481.4,467.4" fill="#DE97A1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="407.1,424.5 481.4,467.4 384.3,523.5 310.0,480.6" fill="#F6D3D7" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="467.1,551.5 438.6,568.0 438.6,528.4 467.1,511.9" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<line x1="461.4" y1="554.8" x2="461.4" y2="515.2" stroke="#6F7E8B" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="455.7" y1="558.1" x2="455.7" y2="518.5" stroke="#6F7E8B" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="450.0" y1="561.4" x2="450.0" y2="521.8" stroke="#6F7E8B" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="444.3" y1="564.7" x2="444.3" y2="525.1" stroke="#6F7E8B" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="467.1" y1="544.9" x2="438.6" y2="561.4" stroke="#6F7E8B" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="467.1" y1="538.3" x2="438.6" y2="554.8" stroke="#6F7E8B" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="467.1" y1="531.7" x2="438.6" y2="548.2" stroke="#6F7E8B" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="467.1" y1="525.1" x2="438.6" y2="541.6" stroke="#6F7E8B" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="467.1" y1="518.5" x2="438.6" y2="535.0" stroke="#6F7E8B" stroke-width="0.6" stroke-linecap="round"/>
+<polygon points="501.4,568.0 535.7,587.8 535.7,541.6 501.4,521.8" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="598.5,624.1 632.8,643.9 632.8,597.7 598.5,577.9" fill="#C5E2EE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<line x1="481.4" y1="586.2" x2="463.2" y2="596.6" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="567.1" y1="635.6" x2="548.9" y2="646.1" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="464.3" y1="596.1" x2="550.0" y2="645.5" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="459.3" y1="601.1" x2="469.3" y2="591.1" stroke="#1A1512" stroke-width="2"/>
+<line x1="545.0" y1="650.5" x2="555.0" y2="640.5" stroke="#1A1512" stroke-width="2"/>
+<text x="507.1" y="642.8" font-size="14" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">3 m</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="11.48"> (9′-10⅛″)</tspan></text>
+<circle cx="452.9" cy="540.0" r="3.2" fill="#1A1512"/>
+<path d="M452.9 540.0 L592.9 350.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="592.9" cy="350.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="592.9" y="350.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="612.9" y="355.0" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Exit wall and building wall meet at less than</text>
+<text x="612.9" y="373.3" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">135°: protect the exit opening, or the building</text>
+<text x="612.9" y="391.6" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">openings within 3 m and less than 2 m above it</text>
+<circle cx="615.7" cy="610.9" r="3.2" fill="#1A1512"/>
+<path d="M615.7 610.9 L735.7 730.9" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<text x="739.7" y="735.9" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">More than 3 m away:</text>
+<text x="739.7" y="754.2" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">no protection needed</text>
+<text x="395.7" y="474.0" font-size="13" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb h">Exit stair</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Either the openings in the exterior walls of</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">an exit, or the openings in adjacent exterior</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">walls of the building, are protected with</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">wired glass in fixed steel frames or glass</text>
+<text x="1092" y="319.6" font-size="18" font-weight="600" fill="#1A1512" class="fb">block (Articles 9.10.13.5. and 9.10.13.7.),</text>
+<text x="1092" y="343" font-size="18" font-weight="600" fill="#1A1512" class="fb">where</text>
+<text x="1092" y="366.4" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) the exit enclosure has exterior walls that</text>
+<text x="1092" y="389.52" font-size="17" font-weight="400" fill="#5C554E" class="fb">meet the exterior walls of the building at an</text>
+<text x="1092" y="412.64" font-size="17" font-weight="400" fill="#5C554E" class="fb">angle of less than 135° measured outside the</text>
+<text x="1092" y="435.76" font-size="17" font-weight="400" fill="#5C554E" class="fb">building, and (b) the building openings are</text>
+<text x="1092" y="458.88" font-size="17" font-weight="400" fill="#5C554E" class="fb">within 3 m (9′-10⅛″) horizontally and less than 2</text>
+<text x="1092" y="482" font-size="17" font-weight="400" fill="#5C554E" class="fb">m (6′-6¾″) above the openings in the exit walls.</text>
+<text x="1092" y="506.12" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.9.4.5.(1) · Note A-9.9.4.5.(1)</text>
+<text x="1092" y="548.47" font-size="18" font-weight="600" fill="#1A1512" class="fb">No protection is needed</text>
+<text x="1092" y="571.87" font-size="17" font-weight="400" fill="#5C554E" class="fb">Where the walls meet at 135° or more, or the</text>
+<text x="1092" y="594.99" font-size="17" font-weight="400" fill="#5C554E" class="fb">openings are more than 3 m apart horizontally, or</text>
+<text x="1092" y="618.11" font-size="17" font-weight="400" fill="#5C554E" class="fb">the building opening is more than 2 m above the</text>
+<text x="1092" y="641.23" font-size="17" font-weight="400" fill="#5C554E" class="fb">exit opening.</text>
+<text x="1092" y="665.35" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">Figure A-9.9.4.5.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: an exit stair (pink) projecting at 90° from a building. Here the exit window is the one protected.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.9.4.5. (page 9-46), with Note A-9.9.4.5.(1).</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

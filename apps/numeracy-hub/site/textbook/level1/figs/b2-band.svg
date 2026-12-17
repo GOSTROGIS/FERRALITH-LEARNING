@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Band saw blade length and set patterns</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="26" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Band saw blade length</text>
+<path d="M 200 78 L 520 78 A 52 52 0 0 1 520 182 L 200 182 A 52 52 0 0 1 200 78 Z" stroke="#C25A2C" stroke-width="5" fill="none"/>
+<circle cx="200" cy="130" r="46" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<circle cx="200" cy="130" r="5" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<circle cx="520" cy="130" r="46" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<circle cx="520" cy="130" r="5" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<line x1="200" y1="130" x2="520" y2="130" stroke="#16338C" stroke-width="1.5"/>
+<text x="360.0" y="122" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#16338C">C = 30 in (centres)</text>
+<line x1="154" y1="200" x2="246" y2="200" stroke="#1A1512" stroke-width="1"/>
+<line x1="474" y1="200" x2="566" y2="200" stroke="#1A1512" stroke-width="1"/>
+<text x="200" y="218" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">D = 14 in</text>
+<text x="520" y="218" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">D = 14 in</text>
+<text x="360" y="236" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#C25A2C">length = π x D + 2 x C = 43.98 + 60 = 103.98 in</text>
+<rect x="49" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="85" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="100" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="115" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="151" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="166" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="181" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="217" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="232" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<line x1="50" y1="291" x2="246" y2="291" stroke="#625D58" stroke-width="1"/>
+<text x="149" y="324" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">raker</text>
+<text x="149" y="340" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">general purpose</text>
+<rect x="279" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="294" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="323" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="352" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="381" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="410" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="425" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="440" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="455" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<line x1="280" y1="291" x2="476" y2="291" stroke="#625D58" stroke-width="1"/>
+<text x="379" y="324" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">wavy</text>
+<text x="379" y="340" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">thin stock, tubing</text>
+<rect x="509" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="545" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="553" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="589" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="597" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="633" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="641" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<rect x="677" y="280" width="8" height="22" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<line x1="510" y1="291" x2="684" y2="291" stroke="#625D58" stroke-width="1"/>
+<text x="598" y="324" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">straight</text>
+<text x="598" y="340" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">fast, rougher</text>
+<text x="360" y="394" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">After the Millwright Level 1 Powersaws module. Pulley sizes illustrative. Set shown from above the teeth.</text>
+</svg>

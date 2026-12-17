@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.15.4.1 Flat Wall Insulating Concrete Form Units">
+<title>BCBC 2024 · 9.15.4.1 Flat Wall Insulating Concrete Form Units</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.15 FOOTINGS AND FOUNDATIONS</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.15.4.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Flat Wall Insulating Concrete Form Units</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="70.0,520.3 563.9,805.5 563.9,763.2 70.0,478.1" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="670.0,744.2 563.9,805.5 563.9,763.2 670.0,702.0" fill="#ADA79F" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="176.1,416.8 670.0,702.0 563.9,763.2 70.0,478.1" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="164.2,455.4 383.7,582.1 383.7,497.6 164.2,370.9" fill="#E8E3D2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="395.6,575.2 383.7,582.1 383.7,497.6 395.6,490.7" fill="#D9D3BF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="176.1,364.0 395.6,490.7 383.7,497.6 164.2,370.9" fill="#F6F3E8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="383.7,582.1 603.2,708.8 603.2,624.3 383.7,497.6" fill="#E8E3D2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="615.1,702.0 603.2,708.8 603.2,624.3 615.1,617.5" fill="#D9D3BF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="395.6,490.7 615.1,617.5 603.2,624.3 383.7,497.6" fill="#F6F3E8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="136.8,471.2 575.8,724.7 575.8,640.2 136.8,386.7" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="603.2,708.8 575.8,724.7 575.8,640.2 603.2,624.3" fill="#ADA79F" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="164.2,370.9 603.2,624.3 575.8,640.2 136.8,386.7" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="124.9,478.1 344.4,604.8 344.4,520.3 124.9,393.6" fill="#E8E3D2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="356.3,597.9 344.4,604.8 344.4,520.3 356.3,513.5" fill="#D9D3BF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="136.8,386.7 356.3,513.5 344.4,520.3 124.9,393.6" fill="#F6F3E8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="344.4,604.8 563.9,731.5 563.9,647.1 344.4,520.3" fill="#E8E3D2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="575.8,724.7 563.9,731.5 563.9,647.1 575.8,640.2" fill="#D9D3BF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="356.3,513.5 575.8,640.2 563.9,647.1 344.4,520.3" fill="#F6F3E8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="164.2,370.9 383.7,497.6 383.7,413.1 164.2,286.4" fill="#E8E3D2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="395.6,490.7 383.7,497.6 383.7,413.1 395.6,406.3" fill="#D9D3BF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="176.1,279.5 395.6,406.3 383.7,413.1 164.2,286.4" fill="#F6F3E8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="383.7,497.6 603.2,624.3 603.2,539.9 383.7,413.1" fill="#E8E3D2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="615.1,617.5 603.2,624.3 603.2,539.9 615.1,533.0" fill="#D9D3BF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="395.6,406.3 615.1,533.0 603.2,539.9 383.7,413.1" fill="#F6F3E8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="154.0,390.3 156.2,391.6 156.2,319.8 154.0,318.5" fill="#9DB5C7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="183.6,375.7 156.2,391.6 156.2,319.8 183.6,303.9" fill="#829EB3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="181.4,302.7 183.6,303.9 156.2,319.8 154.0,318.5" fill="#B9CCDA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="190.5,411.4 192.7,412.7 192.7,340.9 190.5,339.6" fill="#9DB5C7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="220.2,396.9 192.7,412.7 192.7,340.9 220.2,325.0" fill="#829EB3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="218.0,323.8 220.2,325.0 192.7,340.9 190.5,339.6" fill="#B9CCDA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="227.1,432.6 229.3,433.8 229.3,362.0 227.1,360.7" fill="#9DB5C7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="256.8,418.0 229.3,433.8 229.3,362.0 256.8,346.2" fill="#829EB3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="254.6,344.9 256.8,346.2 229.3,362.0 227.1,360.7" fill="#B9CCDA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="263.7,453.7 265.9,454.9 265.9,383.1 263.7,381.9" fill="#9DB5C7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="293.4,439.1 265.9,454.9 265.9,383.1 293.4,367.3" fill="#829EB3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="291.2,366.0 293.4,367.3 265.9,383.1 263.7,381.9" fill="#B9CCDA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="300.3,474.8 302.5,476.1 302.5,404.3 300.3,403.0" fill="#9DB5C7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="329.9,460.2 302.5,476.1 302.5,404.3 329.9,388.4" fill="#829EB3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="327.7,387.1 329.9,388.4 302.5,404.3 300.3,403.0" fill="#B9CCDA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="336.9,495.9 339.1,497.2 339.1,425.4 336.9,424.1" fill="#9DB5C7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="366.5,481.4 339.1,497.2 339.1,425.4 366.5,409.5" fill="#829EB3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="364.3,408.3 366.5,409.5 339.1,425.4 336.9,424.1" fill="#B9CCDA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="373.5,517.0 375.7,518.3 375.7,446.5 373.5,445.2" fill="#9DB5C7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="403.1,502.5 375.7,518.3 375.7,446.5 403.1,430.7" fill="#829EB3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="400.9,429.4 403.1,430.7 375.7,446.5 373.5,445.2" fill="#B9CCDA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="410.1,538.2 412.3,539.4 412.3,467.6 410.1,466.4" fill="#9DB5C7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="439.7,523.6 412.3,539.4 412.3,467.6 439.7,451.8" fill="#829EB3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="437.5,450.5 439.7,451.8 412.3,467.6 410.1,466.4" fill="#B9CCDA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="446.6,559.3 448.8,560.6 448.8,488.7 446.6,487.5" fill="#9DB5C7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="476.3,544.7 448.8,560.6 448.8,488.7 476.3,472.9" fill="#829EB3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="474.1,471.6 476.3,472.9 448.8,488.7 446.6,487.5" fill="#B9CCDA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="483.2,580.4 485.4,581.7 485.4,509.9 483.2,508.6" fill="#9DB5C7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="512.9,565.8 485.4,581.7 485.4,509.9 512.9,494.0" fill="#829EB3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="510.7,492.8 512.9,494.0 485.4,509.9 483.2,508.6" fill="#B9CCDA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="519.8,601.5 522.0,602.8 522.0,531.0 519.8,529.7" fill="#9DB5C7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="549.5,587.0 522.0,602.8 522.0,531.0 549.5,515.1" fill="#829EB3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="547.3,513.9 549.5,515.1 522.0,531.0 519.8,529.7" fill="#B9CCDA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="556.4,622.7 558.6,623.9 558.6,552.1 556.4,550.8" fill="#9DB5C7" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="586.0,608.1 558.6,623.9 558.6,552.1 586.0,536.3" fill="#829EB3" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="583.8,535.0 586.0,536.3 558.6,552.1 556.4,550.8" fill="#B9CCDA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="124.9,393.6 344.4,520.3 344.4,435.8 124.9,309.1" fill="#E8E3D2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="356.3,513.5 344.4,520.3 344.4,435.8 356.3,429.0" fill="#D9D3BF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="136.8,302.2 356.3,429.0 344.4,435.8 124.9,309.1" fill="#F6F3E8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="344.4,520.3 563.9,647.1 563.9,562.6 344.4,435.8" fill="#E8E3D2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="575.8,640.2 563.9,647.1 563.9,562.6 575.8,555.7" fill="#D9D3BF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="356.3,429.0 575.8,555.7 563.9,562.6 344.4,435.8" fill="#F6F3E8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<circle cx="255.7" cy="373.0" r="3.2" fill="#1A1512"/>
+<path d="M255.7 373.0 L700.0 250.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="700.0" cy="250.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="700.0" y="250.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="720.0" y="255.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Insulating forms, left in place after</text>
+<text x="720.0" y="272.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">the concrete has cured</text>
+<circle cx="424.9" cy="459.1" r="3.2" fill="#1A1512"/>
+<path d="M424.9 459.1 L700.0 320.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="700.0" cy="320.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="700.0" y="320.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="720.0" y="325.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Webs between the panels, with fastening</text>
+<text x="720.0" y="342.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">strips (Sentence 9.27.5.4.(2))</text>
+<circle cx="589.5" cy="674.5" r="3.2" fill="#1A1512"/>
+<path d="M589.5 674.5 L700.0 470.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="700.0" cy="470.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="700.0" y="470.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="720.0" y="475.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Concrete of uniform thickness over the</text>
+<text x="720.0" y="492.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">height and width: a flat ICF wall</text>
+<text x="700.0" y="565.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Units conform to CAN/ULC-S717.1,</text>
+<text x="700.0" y="582.5" font-size="12.6" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">"Standard for Flat Wall Insulating Concrete</text>
+<text x="700.0" y="600.0" font-size="12.6" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">Form (ICF) Units – Material Properties."</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Flat wall insulating concrete form units</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">conform to CAN/ULC-S717.1, "Standard for Flat</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">Wall Insulating Concrete Form (ICF) Units –</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">Material Properties"</text>
+<text x="1092" y="320.6" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.15.4.1.(1)</text>
+<circle cx="1068" cy="356.95" r="13" fill="#B4552D"/>
+<text x="1068" y="357.45" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="362.95" font-size="18" font-weight="600" fill="#1A1512" class="fb">ICF walls are concrete walls cast into</text>
+<text x="1092" y="386.35" font-size="18" font-weight="600" fill="#1A1512" class="fb">manufactured insulating forms, which remain in</text>
+<text x="1092" y="409.75" font-size="18" font-weight="600" fill="#1A1512" class="fb">place after the concrete has cured</text>
+<text x="1092" y="433.15" font-size="17" font-weight="400" fill="#5C554E" class="fb">Flat ICF walls are solid ICF walls where the</text>
+<text x="1092" y="456.27" font-size="17" font-weight="400" fill="#5C554E" class="fb">concrete is of uniform thickness over the height</text>
+<text x="1092" y="479.39" font-size="17" font-weight="400" fill="#5C554E" class="fb">and width of the wall.</text>
+<text x="1092" y="503.51" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">Note A-9.15.1.1.(1)(c) and 9.20.1.1.(1)(b)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: generic flat wall ICF units on a footing, lower course filled. Unit, panel and web sizes are illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.15.4.1. (page 9-121), with Note A-9.15.1.1.(1)(c)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

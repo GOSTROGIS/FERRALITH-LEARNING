@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.14.3.2 Minimum Size">
+<title>BCBC 2024 · 9.14.3.2 Minimum Size</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.14 DRAINAGE</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.14.3.2</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Minimum Size</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="670.0,676.7 670.0,572.8 445.0,702.7 445.0,806.6" fill="#A28F72" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="670.0,572.8 295.0,356.3 70.0,486.2 445.0,702.7" fill="#CDBB9F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="70.0,590.1 445.0,806.6 445.0,702.7 70.0,486.2" fill="#B8A486" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="490.0,468.9 490.0,434.2 265.0,564.2 265.0,598.8" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="490.0,434.2 400.0,382.3 175.0,512.2 265.0,564.2" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="175.0,546.8 265.0,598.8 265.0,564.2 175.0,512.2" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="460.0,416.9 460.0,295.7 235.0,425.6 235.0,546.8" fill="#ADA79F" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="460.0,295.7 430.0,278.4 205.0,408.3 235.0,425.6" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="205.0,529.5 235.0,546.8 235.0,425.6 205.0,408.3" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="462.2,418.2 462.2,297.0 237.2,426.9 237.2,548.1" fill="#1D1F22" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="462.2,297.0 460.0,295.7 235.0,425.6 237.2,426.9" fill="#3B3F45" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="235.0,546.8 237.2,548.1 237.2,426.9 235.0,425.6" fill="#2A2D31" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M415.0 555.5 L415.1 554.4 L415.3 553.4 L415.6 552.5 L416.0 551.7 L416.6 551.1 L417.2 550.6 L537.2 481.4 L537.9 481.0 L538.8 480.9 L539.6 480.9 L540.6 481.1 L541.5 481.4 L542.5 481.9 L543.5 482.5 L544.4 483.3 L545.4 484.2 L546.2 485.2 L547.1 486.3 L547.8 487.5 L548.5 488.7 L549.0 490.0 L549.4 491.2 L549.7 492.5 L549.9 493.7 L550.0 494.9 L549.9 496.0 L549.7 497.0 L549.4 497.9 L549.0 498.6 L548.5 499.2 L547.8 499.7 L427.8 569.0 L427.1 569.3 L426.2 569.5 L425.4 569.5 L424.4 569.3 L423.5 569.0 L422.5 568.5 L421.5 567.8 L420.6 567.1 L419.6 566.2 L418.8 565.2 L417.9 564.1 L417.2 562.9 L416.6 561.7 L416.0 560.4 L415.6 559.1 L415.3 557.9 L415.1 556.7 Z" fill="#C8C8C0" stroke="#1A1512" stroke-width="0.9"/>
+<polygon points="430.0,564.2 429.9,563.0 429.7,561.8 429.4,560.5 429.0,559.2 428.5,558.0 427.8,556.8 427.1,555.6 426.2,554.5 425.4,553.5 424.4,552.6 423.5,551.8 422.5,551.2 421.5,550.7 420.6,550.3 419.6,550.2 418.8,550.2 417.9,550.3 417.2,550.6 416.5,551.1 416.0,551.7 415.6,552.5 415.3,553.4 415.1,554.4 415.0,555.5 415.1,556.7 415.3,557.9 415.6,559.1 416.0,560.4 416.5,561.7 417.2,562.9 417.9,564.1 418.8,565.2 419.6,566.2 420.6,567.1 421.5,567.8 422.5,568.5 423.5,569.0 424.4,569.3 425.4,569.5 426.2,569.5 427.1,569.3 427.8,569.0 428.5,568.5 429.0,567.9 429.4,567.1 429.7,566.2 429.9,565.2" fill="#DDDDD6" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="625.0,546.8 625.0,477.5 505.0,546.8 505.0,616.1" fill="#9A948A" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="625.0,477.5 490.0,399.6 370.0,468.9 505.0,546.8" fill="#C6C1B8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="370.0,538.2 505.0,616.1 505.0,546.8 370.0,468.9" fill="#B0AAA0" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M310.0 616.1 L310.1 615.0 L310.3 614.0 L310.6 613.1 L311.0 612.4 L311.6 611.7 L312.2 611.3 L417.2 550.6 L417.9 550.3 L418.8 550.2 L419.6 550.2 L420.6 550.3 L421.5 550.7 L422.5 551.2 L423.5 551.8 L424.4 552.6 L425.4 553.5 L426.2 554.5 L427.1 555.6 L427.8 556.8 L428.4 558.0 L429.0 559.2 L429.4 560.5 L429.7 561.8 L429.9 563.0 L430.0 564.1 L429.9 565.2 L429.7 566.2 L429.4 567.1 L429.0 567.9 L428.4 568.5 L427.8 569.0 L322.8 629.6 L322.1 630.0 L321.2 630.1 L320.4 630.1 L319.4 629.9 L318.5 629.6 L317.5 629.1 L316.5 628.5 L315.6 627.7 L314.6 626.8 L313.8 625.8 L312.9 624.7 L312.2 623.5 L311.6 622.3 L311.0 621.0 L310.6 619.8 L310.3 618.5 L310.1 617.3 Z" fill="#C8C8C0" stroke="#1A1512" stroke-width="0.9"/>
+<polygon points="325.0,624.8 324.9,623.6 324.7,622.4 324.4,621.1 324.0,619.9 323.5,618.6 322.8,617.4 322.1,616.2 321.2,615.1 320.4,614.1 319.4,613.2 318.5,612.4 317.5,611.8 316.5,611.3 315.6,611.0 314.6,610.8 313.8,610.8 312.9,610.9 312.2,611.3 311.5,611.7 311.0,612.4 310.6,613.1 310.3,614.0 310.1,615.0 310.0,616.1 310.1,617.3 310.3,618.5 310.6,619.8 311.0,621.0 311.5,622.3 312.2,623.5 312.9,624.7 313.8,625.8 314.6,626.8 315.6,627.7 316.5,628.5 317.5,629.1 318.5,629.6 319.4,629.9 320.4,630.1 321.2,630.1 322.1,629.9 322.8,629.6 323.5,629.1 324.0,628.5 324.4,627.8 324.7,626.9 324.9,625.9" fill="#DDDDD6" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<line x1="310.0" y1="616.1" x2="310.0" y2="648.3" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="325.0" y1="624.8" x2="325.0" y2="657.0" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="310.0" y1="642.1" x2="325.0" y2="650.8" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="305.0" y1="647.1" x2="315.0" y2="637.1" stroke="#1A1512" stroke-width="2"/>
+<line x1="320.0" y1="655.8" x2="330.0" y2="645.8" stroke="#1A1512" stroke-width="2"/>
+<text x="317.5" y="664.4" font-size="13" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">100 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="10.66"> (3 15/16″)</tspan></text>
+<circle cx="317.5" cy="618.7" r="3.2" fill="#1A1512"/>
+<path d="M317.5 618.7 L700.0 520.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="700.0" cy="520.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="700.0" y="520.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="720.0" y="525.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Drain tile or pipe: not less than 100 mm</text>
+<text x="720.0" y="542.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(3 15/16″) in diameter</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Drain tile or pipe used for foundation</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">drainage is not less than 100 mm (3 15/16″) in</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">diam.</text>
+<text x="1092" y="297.2" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.14.3.2.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: footing and drain pipe, wall cut off above, stone cover cut back to show the pipe.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.14.3.2. (page 9-115)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

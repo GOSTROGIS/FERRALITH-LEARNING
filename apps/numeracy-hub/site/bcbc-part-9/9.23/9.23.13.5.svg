@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.23.13.5 Braced Wall Panels in Braced Wall Bands">
+<title>BCBC 2024 · 9.23.13.5 Braced Wall Panels in Braced Wall Bands</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.23 WOOD-FRAME CONSTRUCTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.23.13.5</text>
+<text x="297.84" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Braced Wall Panels in Braced Wall Bands</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="60.0,286.7 419.6,494.3 419.6,493.7 60.0,286.1" fill="#EC9EA8" fill-opacity="0.35" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="452.4,475.4 419.6,494.3 419.6,493.7 452.4,474.7" fill="#DE7E8B" fill-opacity="0.35" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="92.8,267.1 452.4,474.7 419.6,493.7 60.0,286.1" fill="#F6C4CA" fill-opacity="0.35" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="434.1,480.9 437.9,483.1 437.9,407.3 434.1,405.1" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="520.0,435.7 437.9,483.1 437.9,407.3 520.0,359.9" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="516.2,357.7 520.0,359.9 437.9,407.3 434.1,405.1" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="437.9,483.1 438.2,483.3 438.2,407.5 437.9,407.3" fill="#FFD873" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="454.7,473.8 438.2,483.3 438.2,407.5 454.7,398.0" fill="#F4C548" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="454.3,397.8 454.7,398.0 438.2,407.5 437.9,407.3" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="74.5,277.7 430.2,483.1 430.2,407.3 74.5,201.9" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="434.1,480.9 430.2,483.1 430.2,407.3 434.1,405.1" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="78.3,199.7 434.1,405.1 430.2,407.3 74.5,201.9" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="139.9,315.8 160.4,327.7 160.4,251.8 139.9,240.0" fill="#FFD873" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="160.7,327.5 160.4,327.7 160.4,251.8 160.7,251.7" fill="#F4C548" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="140.2,239.8 160.7,251.7 160.4,251.8 139.9,240.0" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="335.5,428.8 356.0,440.6 356.0,364.8 335.5,353.0" fill="#FFD873" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="356.4,440.5 356.0,440.6 356.0,364.8 356.4,364.6" fill="#F4C548" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="335.8,352.8 356.4,364.6 356.0,364.8 335.5,353.0" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="413.5,473.8 429.9,483.3 429.9,407.5 413.5,398.0" fill="#FFD873" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="430.2,483.1 429.9,483.3 429.9,407.5 430.2,407.3" fill="#F4C548" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="413.8,397.8 430.2,407.3 429.9,407.5 413.5,398.0" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="74.2" y1="277.9" x2="74.2" y2="301.2" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="139.9" y1="315.8" x2="139.9" y2="339.1" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="74.2" y1="300.0" x2="139.9" y2="337.9" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="69.2" y1="305.0" x2="79.2" y2="295.0" stroke="#1A1512" stroke-width="2"/>
+<line x1="134.9" y1="342.9" x2="144.9" y2="332.9" stroke="#1A1512" stroke-width="2"/>
+<text x="107.0" y="341.0" font-size="12" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fb" font-weight="700" fill="#B4552D">2.4 m or less</tspan></text>
+<line x1="160.4" y1="327.7" x2="160.4" y2="350.9" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="335.5" y1="428.8" x2="335.5" y2="452.0" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="160.4" y1="349.8" x2="335.5" y2="450.9" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="155.4" y1="354.8" x2="165.4" y2="344.8" stroke="#1A1512" stroke-width="2"/>
+<line x1="330.5" y1="455.9" x2="340.5" y2="445.9" stroke="#1A1512" stroke-width="2"/>
+<text x="247.9" y="422.4" font-size="12" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fb" font-weight="700" fill="#B4552D">6.4 m or less</tspan></text>
+<line x1="139.9" y1="240.0" x2="139.9" y2="223.1" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="160.4" y1="251.8" x2="160.4" y2="234.9" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="139.9" y1="224.2" x2="160.4" y2="236.0" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="134.9" y1="229.2" x2="144.9" y2="219.2" stroke="#1A1512" stroke-width="2"/>
+<line x1="155.4" y1="241.0" x2="165.4" y2="231.0" stroke="#1A1512" stroke-width="2"/>
+<text x="150.1" y="222.1" font-size="12" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fb" font-weight="700" fill="#B4552D">750 mm or more</tspan></text>
+<line x1="413.5" y1="398.0" x2="413.5" y2="381.0" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="429.9" y1="407.5" x2="429.9" y2="390.5" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="413.5" y1="382.2" x2="429.9" y2="391.7" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="408.5" y1="387.2" x2="418.5" y2="377.2" stroke="#1A1512" stroke-width="2"/>
+<line x1="424.9" y1="396.7" x2="434.9" y2="386.7" stroke="#1A1512" stroke-width="2"/>
+<text x="421.7" y="378.9" font-size="12" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fb" font-weight="700" fill="#B4552D">600 mm or more</tspan></text>
+<circle cx="345.8" cy="397.4" r="3.2" fill="#1A1512"/>
+<path d="M345.8 397.4 L510.0 240.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="510.0" cy="240.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="510.0" y="240.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="530.0" y="245.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Required braced</text>
+<text x="530.0" y="259.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">wall panel</text>
+<circle cx="446.3" cy="441.2" r="3.2" fill="#1A1512"/>
+<path d="M446.3 441.2 L510.0 320.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="510.0" cy="320.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="510.0" y="320.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="530.0" y="325.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Intersecting braced</text>
+<text x="530.0" y="339.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">wall panel</text>
+<text x="64.0" y="523.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">One braced wall band: panels in yellow, the</text>
+<text x="64.0" y="538.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">band as a red strip, (1) and Table 9.23.13.5.</text><rect x="42" y="152" width="626" height="418" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Panels in a braced wall band</text><polygon points="712.1,408.9 865.7,497.6 865.7,494.7 712.1,406.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="871.4,494.3 865.7,497.6 865.7,494.7 871.4,491.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="717.8,402.8 871.4,491.5 865.7,494.7 712.1,406.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="712.1,406.0 714.5,407.4 714.5,327.2 712.1,325.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="720.2,404.2 714.5,407.4 714.5,327.2 720.2,323.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="717.8,322.5 720.2,323.9 714.5,327.2 712.1,325.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="737.7,420.8 740.1,422.2 740.1,342.0 737.7,340.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="745.8,418.9 740.1,422.2 740.1,342.0 745.8,338.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="743.4,337.3 745.8,338.7 740.1,342.0 737.7,340.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="763.3,435.6 765.8,437.0 765.8,356.7 763.3,355.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="771.5,433.7 765.8,437.0 765.8,356.7 771.5,353.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="769.0,352.0 771.5,353.4 765.8,356.7 763.3,355.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="788.9,450.4 791.4,451.8 791.4,371.5 788.9,370.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="797.1,448.5 791.4,451.8 791.4,371.5 797.1,368.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="794.6,366.8 797.1,368.2 791.4,371.5 788.9,370.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="814.5,465.2 817.0,466.6 817.0,386.3 814.5,384.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="822.7,463.3 817.0,466.6 817.0,386.3 822.7,383.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="820.2,381.6 822.7,383.0 817.0,386.3 814.5,384.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="840.1,480.0 842.6,481.4 842.6,401.1 840.1,399.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="848.3,478.1 842.6,481.4 842.6,401.1 848.3,397.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="845.8,396.4 848.3,397.8 842.6,401.1 840.1,399.7" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="863.3,493.3 865.7,494.7 865.7,414.5 863.3,413.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="871.4,491.5 865.7,494.7 865.7,414.5 871.4,411.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="869.0,409.8 871.4,411.2 865.7,414.5 863.3,413.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="712.1,325.8 865.7,414.5 865.7,411.7 712.1,323.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="871.4,411.2 865.7,414.5 865.7,411.7 871.4,408.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="717.8,319.7 871.4,408.4 865.7,411.7 712.1,323.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="712.1,323.0 865.7,411.7 865.7,408.9 712.1,320.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="871.4,408.4 865.7,411.7 865.7,408.9 871.4,405.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="717.8,316.9 871.4,405.6 865.7,408.9 712.1,320.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="711.3,409.3 865.0,498.0 865.0,409.3 711.3,320.6" fill="#D2B177" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="865.7,497.6 865.0,498.0 865.0,409.3 865.7,408.9" fill="#BE9C62" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="712.1,320.1 865.7,408.9 865.0,409.3 711.3,320.6" fill="#E7CB92" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="705.7,338.6 708.1,340.0 708.1,333.5 705.7,332.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="829.1,270.2 708.1,340.0 708.1,333.5 829.1,263.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="826.6,262.2 829.1,263.6 708.1,333.5 705.7,332.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="705.7,332.0 705.7,321.7 708.1,323.1 708.1,333.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="705.7,321.7 826.6,196.0 829.1,197.4 708.1,323.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="829.1,207.8 708.1,333.5 708.1,323.1 829.1,197.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="727.3,328.9 763.3,349.7 763.3,334.3 727.3,313.5" fill="#FFD873" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="769.0,346.4 763.3,349.7 763.3,334.3 769.0,331.0" fill="#F4C548" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="733.0,310.2 769.0,331.0 763.3,334.3 727.3,313.5" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="744.1,360.8 746.5,362.2 746.5,355.6 744.1,354.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="867.5,292.4 746.5,362.2 746.5,355.6 867.5,285.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="865.0,284.4 867.5,285.8 746.5,355.6 744.1,354.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="744.1,354.2 744.1,343.9 746.5,345.3 746.5,355.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="744.1,343.9 865.0,218.2 867.5,219.6 746.5,345.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="867.5,229.9 746.5,355.6 746.5,345.3 867.5,219.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="765.8,351.1 801.7,371.9 801.7,356.4 765.8,335.7" fill="#FFD873" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="807.4,368.6 801.7,371.9 801.7,356.4 807.4,353.2" fill="#F4C548" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="771.5,332.4 807.4,353.2 801.7,356.4 765.8,335.7" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="782.5,383.0 785.0,384.4 785.0,377.8 782.5,376.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="905.9,314.6 785.0,384.4 785.0,377.8 905.9,308.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="903.5,306.6 905.9,308.0 785.0,377.8 782.5,376.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="782.5,376.4 782.5,366.1 785.0,367.5 785.0,377.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="782.5,366.1 903.5,240.4 905.9,241.8 785.0,367.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="905.9,252.1 785.0,377.8 785.0,367.5 905.9,241.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="804.2,373.3 840.1,394.1 840.1,378.6 804.2,357.8" fill="#FFD873" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="845.8,390.8 840.1,394.1 840.1,378.6 845.8,375.3" fill="#F4C548" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="809.9,354.6 845.8,375.3 840.1,378.6 804.2,357.8" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.75" stroke-linejoin="round"/>
+<polygon points="820.9,405.2 823.4,406.6 823.4,400.0 820.9,398.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="944.3,336.7 823.4,406.6 823.4,400.0 944.3,330.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="941.9,328.8 944.3,330.2 823.4,400.0 820.9,398.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="820.9,398.6 820.9,388.2 823.4,389.6 823.4,400.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="820.9,388.2 941.9,262.5 944.3,263.9 823.4,389.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="944.3,274.3 823.4,400.0 823.4,389.6 944.3,263.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="782.5" cy="349.7" r="3.2" fill="#1A1512"/>
+<path d="M782.5 349.7 L850.0 400.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="850.0" cy="400.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="850.0" y="400.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="870.0" y="405.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Blocking panels</text>
+<text x="870.0" y="419.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">between trusses</text>
+<circle cx="788.2" cy="409.3" r="3.2" fill="#1A1512"/>
+<path d="M788.2 409.3 L850.0 470.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="850.0" cy="470.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="850.0" y="470.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="870.0" y="475.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Wood-sheathed</text>
+<text x="870.0" y="489.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">braced wall panel</text>
+<text x="704.0" y="523.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Extends to the roof framing, top</text>
+<text x="704.0" y="538.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">plate connected to the trusses, (3)</text><rect x="682" y="152" width="306" height="418" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="702.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="702.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="722" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Top of an uppermost-storey panel</text><rect x="42" y="584" width="952" height="334" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="604" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Table 9.23.13.5. Spacing and Dimensions of Braced Wall Bands and Braced Wall Panels</text>
+<text x="62" y="624" font-size="9.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Description</text>
+<text x="890" y="624" font-size="9.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Spacing and Dimensions of Braced</text>
+<text x="890" y="635.875" font-size="9.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Wall Bands and Braced Wall Panels</text>
+<text x="890" y="647.75" font-size="9.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">(1) (2) (3)</text>
+<line x1="56" y1="655.625" x2="980" y2="655.625" stroke="#1A1512" stroke-width="1.2"/>
+<text x="62" y="669.125" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Maximum distance between centre lines of adjacent braced wall bands measured from the furthest points between centres of the bands</text>
+<text x="890" y="669.125" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">10.6 m</text>
+<line x1="56" y1="674.225" x2="980" y2="674.225" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="687.725" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Maximum distance between required braced wall panels measured from the edges of the panels</text>
+<text x="890" y="687.725" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">6.4 m</text>
+<line x1="56" y1="692.825" x2="980" y2="692.825" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="706.325" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Maximum distance from the end of a braced wall band to the edge of the closest required braced wall panel</text>
+<text x="890" y="706.325" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2.4 m</text>
+<line x1="56" y1="711.425" x2="980" y2="711.425" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="724.925" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Minimum length of individual wood-sheated braced wall panels:</text>
+<line x1="56" y1="730.025" x2="980" y2="730.025" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="76" y="743.525" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">• panel located at the end of a braced wall band where the braced wall panel connects to an intersecting braced wall panel</text>
+<text x="890" y="743.525" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600 mm</text>
+<line x1="56" y1="748.625" x2="980" y2="748.625" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="76" y="762.125" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">• panel not located at the end of a braced wall band or braced wall panel located at the end of a braced wall band where the</text>
+<text x="76" y="774.725" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">braced wall panel does not connect to an intersecting braced wall panel</text>
+<text x="890" y="762.125" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">750 mm</text>
+<line x1="56" y1="779.825" x2="980" y2="779.825" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="793.325" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Minimum length of individual braced wall panels sheated only with gypsum board</text>
+<text x="890" y="793.325" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.2 m</text>
+<line x1="56" y1="798.425" x2="980" y2="798.425" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="811.925" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Minimum length of individual diagonal-lumber-sheated braced wall panels</text>
+<text x="890" y="811.925" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.2 m</text>
+<line x1="56" y1="817.025" x2="980" y2="817.025" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="62" y="830.525" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Minimu total length of all braced wall panels in a braced wall band</text>
+<text x="890" y="830.525" font-size="10.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Per Article 9.23.13.7.</text>
+<line x1="56" y1="835.625" x2="980" y2="835.625" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="56" y="847.625" font-size="9.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">(1) See Note A-Table 9.23.13.5.</text>
+<text x="56" y="859.625" font-size="9.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">(2) All constructions include support of a roof load in addition to the indicated number of floors.</text>
+<text x="56" y="871.625" font-size="9.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">(3) See Article 9.23.13.10. for alternative methods of compliance.</text>
+<text x="56" y="889.625" font-size="10.5" font-weight="700" fill="#B4552D" text-anchor="start" class="fb">Reproduced as printed, including “sheated” and “Minimu”. Sentence (2) as printed: its lead-in ends “spaced not more than” before Clause (a).</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Except as provided in Sentences (2) and 9.23.13.10(2) to (4)</text>
+<text x="1092" y="243.55" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">and Article 9.23.13.7., braced wall panels</text>
+<text x="1092" y="261.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(a) are located within braced wall bands, (b) are laterally</text>
+<text x="1092" y="278.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">supported at each floor level and the roof, (c) extend, as</text>
+<text x="1092" y="295.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">applicable, from the top of the supporting footing, slab or</text>
+<text x="1092" y="312.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">subfloor to the underside of the floor, ceiling or roof framing</text>
+<text x="1092" y="329.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">above, and (d) conform to the spacing and dimensions given in Table</text>
+<text x="1092" y="346.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">9.23.13.5. and Article 9.23.13.7.</text>
+<text x="1092" y="364.1" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.23.13.5.(1)</text>
+<circle cx="1068" cy="388.975" r="13" fill="#B4552D"/>
+<text x="1068" y="389.475" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="394.975" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">In basements or crawl spaces where the perimeter foundation</text>
+<text x="1092" y="412.525" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">walls extend from the footings to the underside of the</text>
+<text x="1092" y="430.075" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">supported floor, braced wall bands constructed with braced</text>
+<text x="1092" y="447.625" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">wall panels are spaced not more than</text>
+<text x="1092" y="465.175" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(a) have a total length of braced wall panels not less than the</text>
+<text x="1092" y="482.175" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">total length in the braced wall band in the storey above, and (b)</text>
+<text x="1092" y="499.175" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">be spaced not more than (i) 15 m from the perimeter foundation</text>
+<text x="1092" y="516.175" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">walls, (ii) 15 m from interior foundation walls, and (iii) 15 m</text>
+<text x="1092" y="533.175" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">from adjacent braced wall bands constructed with braced wall</text>
+<text x="1092" y="550.175" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">panels. (See Note A-9.23.13.5.(2).)</text>
+<text x="1092" y="568.175" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.23.13.5.(2)</text>
+<circle cx="1068" cy="593.05" r="13" fill="#B4552D"/>
+<text x="1068" y="593.55" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="599.05" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">Interior or exterior wood-sheathed braced wall panels, other</text>
+<text x="1092" y="616.6" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">than panels of WSP-A framing in the uppermost storey</text>
+<text x="1092" y="634.15" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(a) extend to the roof framing, and (b) have their the top plate</text>
+<text x="1092" y="651.15" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">connected to (i) top chords of perpendicular or offset parallel</text>
+<text x="1092" y="668.15" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">trusses by using blocking panels or other methods of lateral load</text>
+<text x="1092" y="685.15" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">transfer designed by the roof truss manufacturer, (ii)</text>
+<text x="1092" y="702.15" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">perpendicular or offset parallel joists or rafters by using</text>
+<text x="1092" y="719.15" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">blocking of the same construction as the braced wall panel below,</text>
+<text x="1092" y="736.15" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">or (iii) rafters, joists or trusses by using methods of lateral</text>
+<text x="1092" y="753.15" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">load transfer designed in accordance with good engineering</text>
+<text x="1092" y="770.15" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">practice.</text>
+<text x="1092" y="788.15" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.23.13.5.(3)</text>
+<circle cx="1068" cy="813.025" r="13" fill="#B4552D"/>
+<text x="1068" y="813.525" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="819.025" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">The top plates of braced wall panels described in Sentence (3)</text>
+<text x="1092" y="836.575" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">are fastened in accordance with Table 9.23.3.4. (See Note</text>
+<text x="1092" y="854.125" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">A-9.23.13.5.(3) and (4).)</text>
+<text x="1092" y="872.675" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.23.13.5.(4)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: braced wall panels in yellow, band as a red strip, blocking panels in yellow in B. Positions are illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.23.13.5. (page 9-190)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

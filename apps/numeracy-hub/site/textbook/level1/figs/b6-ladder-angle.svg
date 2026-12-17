@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>The 4 to 1 rule for setting up an extension ladder</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="32" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Setting an extension ladder</text>
+<line x1="40" y1="360" x2="680" y2="360" stroke="#625D58" stroke-width="3"/>
+<rect x="420" y="80" width="40" height="280" rx="0" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="470" y="100" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">roof edge</text>
+<line x1="340" y1="360" x2="440" y2="40" stroke="#1A1512" stroke-width="4"/>
+<line x1="360" y1="360" x2="460" y2="40" stroke="#1A1512" stroke-width="4"/>
+<line x1="348.4375" y1="333" x2="368.4375" y2="333" stroke="#1A1512" stroke-width="2"/>
+<line x1="356.875" y1="306" x2="376.875" y2="306" stroke="#1A1512" stroke-width="2"/>
+<line x1="365.3125" y1="279" x2="385.3125" y2="279" stroke="#1A1512" stroke-width="2"/>
+<line x1="373.75" y1="252" x2="393.75" y2="252" stroke="#1A1512" stroke-width="2"/>
+<line x1="382.1875" y1="225" x2="402.1875" y2="225" stroke="#1A1512" stroke-width="2"/>
+<line x1="390.625" y1="198" x2="410.625" y2="198" stroke="#1A1512" stroke-width="2"/>
+<line x1="399.0625" y1="171" x2="419.0625" y2="171" stroke="#1A1512" stroke-width="2"/>
+<line x1="407.5" y1="144" x2="427.5" y2="144" stroke="#1A1512" stroke-width="2"/>
+<line x1="415.9375" y1="117" x2="435.9375" y2="117" stroke="#1A1512" stroke-width="2"/>
+<line x1="424.375" y1="90" x2="444.375" y2="90" stroke="#1A1512" stroke-width="2"/>
+<line x1="432.8125" y1="63" x2="452.8125" y2="63" stroke="#1A1512" stroke-width="2"/>
+<line x1="340" y1="380" x2="440" y2="380" stroke="#C25A2C" stroke-width="2"/>
+<text x="390" y="396" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#C25A2C">1 unit out</text>
+<line x1="300" y1="360" x2="300" y2="80" stroke="#C25A2C" stroke-width="2"/>
+<text x="292" y="220" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#C25A2C">4 units up</text>
+<line x1="440" y1="80" x2="440" y2="40" stroke="#1D5E2C" stroke-width="2"/>
+<text x="530" y="60" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1D5E2C">extends about 1 m</text>
+<text x="530" y="78" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1D5E2C">past the landing</text>
+<text x="500" y="180" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Tie off the top.</text>
+<text x="500" y="198" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Footing on firm, level</text>
+<text x="500" y="216" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">ground, or secured.</text>
+<text x="500" y="234" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Face the ladder and</text>
+<text x="500" y="252" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">keep three points of</text>
+<text x="500" y="270" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">contact.</text>
+</svg>

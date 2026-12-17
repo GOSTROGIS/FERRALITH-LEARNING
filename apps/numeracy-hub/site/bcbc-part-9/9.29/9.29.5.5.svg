@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.29.5.5 Length of Fasteners">
+<title>BCBC 2024 · 9.29.5.5 Length of Fasteners</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.29 INTERIOR WALL AND CEILING FINISHES</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.29.5.5</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Length of Fasteners</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="956" height="262" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Table 9.29.5.5., Fastener Penetration into Wood Supports</text>
+<text x="280" y="247" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Required Fire-Resistance Rating of Assembly</text>
+<text x="720" y="217" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Minimum Penetration, mm</text>
+<text x="600" y="247" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Walls</text>
+<text x="840" y="247" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Ceilings</text>
+<text x="540" y="277" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Nails</text>
+<text x="660" y="277" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Screws</text>
+<text x="780" y="277" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Nails</text>
+<text x="900" y="277" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Screws</text>
+<line x1="480" y1="228" x2="960" y2="228" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="480" y1="258" x2="960" y2="258" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="80" y1="288" x2="960" y2="288" stroke="#1A1512" stroke-width="1.2"/>
+<line x1="480" y1="198" x2="480" y2="400" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="720" y1="228" x2="720" y2="400" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="600" y1="258" x2="600" y2="400" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="840" y1="258" x2="840" y2="400" stroke="#D9D2C7" stroke-width="1"/>
+<text x="280" y="310" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">Not required</text>
+<text x="540" y="310" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">20</text>
+<text x="660" y="310" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">15</text>
+<text x="780" y="310" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">20</text>
+<text x="900" y="310" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">15</text>
+<text x="280" y="336" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">45 min</text>
+<text x="540" y="336" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">20</text>
+<text x="660" y="336" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">20</text>
+<text x="780" y="336" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">30</text>
+<text x="900" y="336" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">30</text>
+<text x="280" y="362" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1 h</text>
+<text x="540" y="362" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">20</text>
+<text x="660" y="362" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">20</text>
+<text x="780" y="362" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">45</text>
+<text x="900" y="362" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">45</text>
+<text x="280" y="388" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1.5 h</text>
+<text x="540" y="388" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">20</text>
+<text x="660" y="388" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">20</text>
+<text x="780" y="388" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">60</text>
+<text x="900" y="388" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">60</text>
+<rect x="80" y="198" width="880" height="202" fill="none" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="42" y="420" width="466" height="498" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="440.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="440.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="82" y="445" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Walls, nails, rating not required</text>
+<rect x="80.0" y="528.0" width="280.0" height="50.8" fill="#E3E0D8" stroke="#1A1512" stroke-width="1"/>
+<rect x="80.0" y="578.8" width="280.0" height="280.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="1"/>
+<text x="90" y="558" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Gypsum board</text>
+<text x="90" y="602.8" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Wood support</text>
+<rect x="207.0" y="522.4" width="26.0" height="5.6" rx="1.5" fill="#9AA2AA" stroke="#1A1512" stroke-width="1"/>
+<polygon points="215.0,528.0 225.0,528.0 225.0,636.8 220.0,658.8 215.0,636.8" fill="#B9C1C8" stroke="#1A1512" stroke-width="1"/>
+<line x1="228" y1="578.8" x2="412" y2="578.8" stroke="#5C554E" stroke-width="0.7" stroke-dasharray="4 3"/>
+<line x1="226" y1="658.8" x2="412" y2="658.8" stroke="#5C554E" stroke-width="0.7" stroke-dasharray="4 3"/>
+<line x1="404" y1="578.8" x2="404" y2="658.8" stroke="#1A1512" stroke-width="1.3"/>
+<line x1="400" y1="582.8" x2="408" y2="574.8" stroke="#1A1512" stroke-width="2"/>
+<line x1="395" y1="578.8" x2="413" y2="578.8" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="400" y1="662.8" x2="408" y2="654.8" stroke="#1A1512" stroke-width="2"/>
+<line x1="395" y1="658.8" x2="413" y2="658.8" stroke="#5C554E" stroke-width="0.8"/>
+<text x="416" y="614.8" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">20 mm (13/16″)</text>
+<text x="416" y="629.8" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">or more into</text>
+<text x="416" y="643.8" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">the support</text>
+<text x="56" y="891.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">One cell of the Table. Drawn 4 times actual,</text>
+<text x="56" y="906" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">board and nail sizes schematic</text>
+<rect x="522" y="420" width="466" height="498" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="440.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="440.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="562" y="445" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Ceilings, screws, 1 h rating</text>
+<rect x="560.0" y="528.0" width="280.0" height="50.8" fill="#E3E0D8" stroke="#1A1512" stroke-width="1"/>
+<rect x="560.0" y="578.8" width="280.0" height="280.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="1"/>
+<text x="570" y="558" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Gypsum board</text>
+<text x="570" y="602.8" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Wood support</text>
+<polygon points="684.0,528.0 716.0,528.0 707.0,539.2 707.0,723.8 700.0,758.8 693.0,723.8 693.0,539.2" fill="#B9C1C8" stroke="#1A1512" stroke-width="1"/>
+<line x1="693" y1="545.2" x2="707" y2="541.2" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="551.6" x2="707" y2="547.6" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="558" x2="707" y2="554" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="564.4" x2="707" y2="560.4" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="570.8" x2="707" y2="566.8" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="577.2" x2="707" y2="573.2" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="583.6" x2="707" y2="579.6" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="590" x2="707" y2="586" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="596.4" x2="707" y2="592.4" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="602.8" x2="707" y2="598.8" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="609.2" x2="707" y2="605.2" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="615.6" x2="707" y2="611.6" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="622" x2="707" y2="618" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="628.4" x2="707" y2="624.4" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="634.8" x2="707" y2="630.8" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="641.2" x2="707" y2="637.2" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="647.6" x2="707" y2="643.6" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="654" x2="707" y2="650" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="660.4" x2="707" y2="656.4" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="666.8" x2="707" y2="662.8" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="673.2" x2="707" y2="669.2" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="679.6" x2="707" y2="675.6" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="686" x2="707" y2="682" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="692.4" x2="707" y2="688.4" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="698.8" x2="707" y2="694.8" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="705.2" x2="707" y2="701.2" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="711.6" x2="707" y2="707.6" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="718" x2="707" y2="714" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="693" y1="724.4" x2="707" y2="720.4" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="708" y1="578.8" x2="892" y2="578.8" stroke="#5C554E" stroke-width="0.7" stroke-dasharray="4 3"/>
+<line x1="706" y1="758.8" x2="892" y2="758.8" stroke="#5C554E" stroke-width="0.7" stroke-dasharray="4 3"/>
+<line x1="884" y1="578.8" x2="884" y2="758.8" stroke="#1A1512" stroke-width="1.3"/>
+<line x1="880" y1="582.8" x2="888" y2="574.8" stroke="#1A1512" stroke-width="2"/>
+<line x1="875" y1="578.8" x2="893" y2="578.8" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="880" y1="762.8" x2="888" y2="754.8" stroke="#1A1512" stroke-width="2"/>
+<line x1="875" y1="758.8" x2="893" y2="758.8" stroke="#5C554E" stroke-width="0.8"/>
+<text x="896" y="664.8" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">45 mm (1¾″)</text>
+<text x="896" y="679.8" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">or more into</text>
+<text x="896" y="693.8" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">the support</text>
+<text x="536" y="891.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">One cell of the Table. Drawn 4 times actual,</text>
+<text x="536" y="906" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">board and screw sizes schematic</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">The length of fasteners for gypsum board</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">conforms to Table 9.29.5.5., except that</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">lesser depths of penetration are permitted for</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">assemblies required to have a fire-resistance</text>
+<text x="1092" y="319.6" font-size="18" font-weight="600" fill="#1A1512" class="fb">rating provided it can be shown, on the basis</text>
+<text x="1092" y="343" font-size="18" font-weight="600" fill="#1A1512" class="fb">of fire tests, that such depths are adequate</text>
+<text x="1092" y="366.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">for the required rating.</text>
+<text x="1092" y="390.8" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.29.5.5.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Table as printed, metric only. C is drawn board on top, like B, though a ceiling board sits below its support.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.29.5.5. (page 9-275)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

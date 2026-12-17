@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420"><title>Evaporator types: finned coil, plate, shell and tube, coaxial and brazed plate</title><rect width="720" height="420" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Evaporator construction</text>
+<rect x="20" y="50" width="215" height="170" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="127" y="74" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Finned tube coil</text>
+<rect x="255" y="50" width="215" height="170" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="362" y="74" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Plate</text>
+<rect x="490" y="50" width="215" height="170" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="597" y="74" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Bare tube</text>
+<rect x="20" y="235" width="215" height="170" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="127" y="259" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Shell and tube</text>
+<rect x="255" y="235" width="215" height="170" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="362" y="259" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Coaxial (tube in tube)</text>
+<rect x="490" y="235" width="215" height="170" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="597" y="259" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Brazed plate</text>
+<line x1="50" y1="95" x2="50" y2="200" stroke="#625D58" stroke-width="1"/>
+<line x1="61" y1="95" x2="61" y2="200" stroke="#625D58" stroke-width="1"/>
+<line x1="72" y1="95" x2="72" y2="200" stroke="#625D58" stroke-width="1"/>
+<line x1="83" y1="95" x2="83" y2="200" stroke="#625D58" stroke-width="1"/>
+<line x1="94" y1="95" x2="94" y2="200" stroke="#625D58" stroke-width="1"/>
+<line x1="105" y1="95" x2="105" y2="200" stroke="#625D58" stroke-width="1"/>
+<line x1="116" y1="95" x2="116" y2="200" stroke="#625D58" stroke-width="1"/>
+<line x1="127" y1="95" x2="127" y2="200" stroke="#625D58" stroke-width="1"/>
+<line x1="138" y1="95" x2="138" y2="200" stroke="#625D58" stroke-width="1"/>
+<line x1="149" y1="95" x2="149" y2="200" stroke="#625D58" stroke-width="1"/>
+<line x1="160" y1="95" x2="160" y2="200" stroke="#625D58" stroke-width="1"/>
+<line x1="171" y1="95" x2="171" y2="200" stroke="#625D58" stroke-width="1"/>
+<line x1="182" y1="95" x2="182" y2="200" stroke="#625D58" stroke-width="1"/>
+<line x1="193" y1="95" x2="193" y2="200" stroke="#625D58" stroke-width="1"/>
+<line x1="44" y1="112" x2="210" y2="112" stroke="#16338C" stroke-width="5"/>
+<line x1="44" y1="138" x2="210" y2="138" stroke="#16338C" stroke-width="5"/>
+<line x1="44" y1="164" x2="210" y2="164" stroke="#16338C" stroke-width="5"/>
+<line x1="44" y1="190" x2="210" y2="190" stroke="#16338C" stroke-width="5"/>
+<rect x="295" y="95" width="135" height="105" rx="2" fill="#DDE8FF" stroke="#1A1512" stroke-width="2"/>
+<path d="M 310 110 L 415 110 L 415 135 L 310 135 L 310 160 L 415 160 L 415 185" stroke="#16338C" stroke-width="3" fill="none"/>
+<path d="M 520 110 L 670 110 A 12 12 0 0 1 670 134 L 520 134 A 12 12 0 0 0 520 158 L 670 158 A 12 12 0 0 1 670 182 L 520 182" stroke="#16338C" stroke-width="4" fill="none"/>
+<rect x="45" y="290" width="165" height="80" rx="30" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<line x1="60" y1="307" x2="195" y2="307" stroke="#16338C" stroke-width="3"/>
+<line x1="60" y1="322" x2="195" y2="322" stroke="#16338C" stroke-width="3"/>
+<line x1="60" y1="337" x2="195" y2="337" stroke="#16338C" stroke-width="3"/>
+<line x1="60" y1="352" x2="195" y2="352" stroke="#16338C" stroke-width="3"/>
+<text x="127" y="393" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">water in shell, refrigerant in tubes</text>
+<line x1="285" y1="330" x2="440" y2="330" stroke="#1A1512" stroke-width="22"/>
+<line x1="285" y1="330" x2="440" y2="330" stroke="#DDE8FF" stroke-width="16"/>
+<line x1="285" y1="330" x2="440" y2="330" stroke="#16338C" stroke-width="6"/>
+<text x="362" y="393" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">water outside, refrigerant inside</text>
+<rect x="540" y="285" width="10" height="90" rx="1" fill="#DDE8FF" stroke="#1A1512" stroke-width="1"/>
+<rect x="554" y="285" width="10" height="90" rx="1" fill="#16338C" stroke="#1A1512" stroke-width="1"/>
+<rect x="568" y="285" width="10" height="90" rx="1" fill="#DDE8FF" stroke="#1A1512" stroke-width="1"/>
+<rect x="582" y="285" width="10" height="90" rx="1" fill="#16338C" stroke="#1A1512" stroke-width="1"/>
+<rect x="596" y="285" width="10" height="90" rx="1" fill="#DDE8FF" stroke="#1A1512" stroke-width="1"/>
+<rect x="610" y="285" width="10" height="90" rx="1" fill="#16338C" stroke="#1A1512" stroke-width="1"/>
+<rect x="624" y="285" width="10" height="90" rx="1" fill="#DDE8FF" stroke="#1A1512" stroke-width="1"/>
+<rect x="638" y="285" width="10" height="90" rx="1" fill="#16338C" stroke="#1A1512" stroke-width="1"/>
+<text x="597" y="393" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">alternate plates, compact</text>
+</svg>

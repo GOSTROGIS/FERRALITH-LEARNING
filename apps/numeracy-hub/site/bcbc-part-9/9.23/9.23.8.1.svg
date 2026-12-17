@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.23.8.1 Bearing for Beams">
+<title>BCBC 2024 · 9.23.8.1 Bearing for Beams</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.23 WOOD-FRAME CONSTRUCTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.23.8.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Bearing for Beams</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="60.0,417.7 170.0,481.2 170.0,328.8 60.0,265.3" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="261.0,428.7 170.0,481.2 170.0,328.8 261.0,276.3" fill="#ADA79F" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="151.1,212.8 261.0,276.3 170.0,328.8 60.0,265.3" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="200.1,288.8 461.6,439.8 461.6,380.1 200.1,229.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="470.0,435.0 461.6,439.8 461.6,380.1 470.0,375.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="208.5,224.3 470.0,375.3 461.6,380.1 200.1,229.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="191.8,293.7 453.3,444.7 453.3,385.0 191.8,234.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="461.6,439.8 453.3,444.7 453.3,385.0 461.6,380.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="200.1,229.2 461.6,380.1 453.3,385.0 191.8,234.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="183.4,298.5 444.9,449.5 444.9,389.8 183.4,238.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="453.3,444.7 444.9,449.5 444.9,389.8 453.3,385.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="191.8,234.0 453.3,385.0 444.9,389.8 183.4,238.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="183.4" y1="298.5" x2="160.1" y2="312.0" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="203.0" y1="309.8" x2="179.7" y2="323.3" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="168.0" y1="307.4" x2="187.6" y2="318.7" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="163.0" y1="312.4" x2="173.0" y2="302.4" stroke="#1A1512" stroke-width="2"/>
+<line x1="182.6" y1="323.7" x2="192.6" y2="313.7" stroke="#1A1512" stroke-width="2"/>
+<text x="197.6" y="338.7" font-size="13.5" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≥ 89 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="11.07"> (3½″)</tspan></text>
+<text x="68.0" y="519.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">End support: bearing 89 mm or more long,</text>
+<text x="68.0" y="534.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">even and level, (1)</text><rect x="42" y="152" width="466" height="418" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Beam end on a foundation wall</text><polygon points="683.4,490.3 683.2,491.6 682.6,492.9 681.6,494.1 680.2,495.2 678.6,496.2 676.7,497.0 674.6,497.5 672.3,497.9 670.0,498.0 667.7,497.9 665.4,497.5 663.3,497.0 661.4,496.2 659.8,495.2 658.4,494.1 657.4,492.9 656.8,491.6 656.6,490.3 656.6,323.4 656.8,324.8 657.4,326.1 658.4,327.3 659.8,328.4 661.4,329.3 663.3,330.1 665.4,330.7 667.7,331.0 670.0,331.2 672.3,331.0 674.6,330.7 676.7,330.1 678.6,329.3 680.2,328.4 681.6,327.3 682.6,326.1 683.2,324.8 683.4,323.4" fill="#9DA5AE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="679.5,328.9 677.7,329.8 675.6,330.4 673.5,330.9 671.2,331.1 668.8,331.1 666.5,330.9 664.4,330.4 662.3,329.8 660.5,328.9 659.1,327.9 657.9,326.7 657.1,325.4 656.7,324.1 656.7,322.8 657.1,321.4 657.9,320.2 659.1,319.0 660.5,318.0 662.3,317.1 664.4,316.4 666.5,316.0 668.8,315.8 671.2,315.8 673.5,316.0 675.6,316.4 677.7,317.1 679.5,318.0 680.9,319.0 682.1,320.2 682.9,321.4 683.3,322.8 683.3,324.1 682.9,325.4 682.1,326.7 680.9,327.9" fill="#D3D8DD" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="639.1,324.3 668.5,341.3 668.5,338.4 639.1,321.4" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="700.9,322.6 668.5,341.3 668.5,338.4 700.9,319.7" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="671.5,302.7 700.9,319.7 668.5,338.4 639.1,321.4" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="569.0,257.6 779.0,378.9 779.0,321.9 569.0,200.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="787.0,374.2 779.0,378.9 779.0,321.9 787.0,317.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="577.0,196.0 787.0,317.3 779.0,321.9 569.0,200.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="561.0,262.2 771.0,383.5 771.0,326.5 561.0,205.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="779.0,378.9 771.0,383.5 771.0,326.5 779.0,321.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="569.0,200.6 779.0,321.9 771.0,326.5 561.0,205.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="553.0,266.8 763.0,388.1 763.0,331.1 553.0,209.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="771.0,383.5 763.0,388.1 763.0,331.1 771.0,326.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="561.0,205.2 771.0,326.5 763.0,331.1 553.0,209.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="666.4" cy="338.6" r="3.2" fill="#1A1512"/>
+<path d="M666.4 338.6 L820.0 370.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="820.0" cy="370.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="820.0" y="370.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="840.0" y="375.0" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Cap plate: even and</text>
+<text x="840.0" y="391.5" font-size="11.61" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">level bearing</text>
+<circle cx="660.5" cy="423.0" r="3.2" fill="#1A1512"/>
+<path d="M660.5 423.0 L820.0 450.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="820.0" cy="450.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="820.0" y="450.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="840.0" y="455.0" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Steel column</text>
+<text x="548.0" y="519.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Intermediate support: beam bears evenly</text>
+<text x="548.0" y="534.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">and level on the column cap, (1)</text><rect x="522" y="152" width="466" height="418" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="562" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Beam over a steel column</text><rect x="42" y="592" width="952" height="336" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="614" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">EXCEPTIONS: NOTE (6) TO SPAN TABLES 9.23.4.2.-H TO -K</text>
+<text x="66" y="650" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Table 9.23.4.2.-H, one floor</text>
+<text x="330" y="650" font-size="13.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">3-ply beams with supported lengths greater than 4.2 m require 114 mm bearing. All other</text>
+<text x="330" y="669" font-size="13.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">beams require 76 mm bearing.</text>
+<text x="66" y="706" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Table 9.23.4.2.-I, two floors</text>
+<text x="330" y="706" font-size="13.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">3-ply beams require 114 mm bearing. 4-ply and 5-ply beams with supported lengths greater</text>
+<text x="330" y="725" font-size="13.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">than 3 m require 114 mm bearing. All other beams require 76 mm bearing.</text>
+<text x="66" y="762" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Table 9.23.4.2.-J, three floors</text>
+<text x="330" y="762" font-size="13.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">3-ply beams with supported lengths greater than 4.2 m require 152 mm bearing. All other</text>
+<text x="330" y="781" font-size="13.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">beams require 114 mm bearing.</text>
+<text x="66" y="818" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Table 9.23.4.2.-K, glulam 20f-E</text>
+<text x="330" y="818" font-size="13.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Provide a minimum bearing length of 89 mm. (Alternatively, the bearing length may be</text>
+<text x="330" y="837" font-size="13.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">designed in accordance with Part 4.)</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Beams have even and level bearing and the</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">bearing at end supports is not less than 89 mm</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">(3½″) long, except as stated in the notes to</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">Span Tables 9.23.4.2.-H to 9.23.4.2.-K.</text>
+<text x="1092" y="320.6" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.23.8.1.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: 3-ply 38 × 235 beam. Notes quoted from the Span Tables. Supported length is half the sum of the joist spans on both sides of the beam.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.23.8.1. (page 9-178)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

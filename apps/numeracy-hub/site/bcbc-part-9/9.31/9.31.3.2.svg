@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.31.3.2 Required Connections">
+<title>BCBC 2024 · 9.31.3.2 Required Connections</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.31 PLUMBING FACILITIES</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.31.3.2</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Required Connections</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="946" height="418" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Connections, schematic elevation</text>
+<line x1="80" y1="242" x2="910" y2="242" stroke="#C0392B" stroke-width="2.6"/>
+<line x1="80" y1="262" x2="920" y2="262" stroke="#2471A3" stroke-width="2.6"/>
+<line x1="130" y1="242" x2="130" y2="394" stroke="#C0392B" stroke-width="2.2"/>
+<line x1="150" y1="262" x2="150" y2="394" stroke="#2471A3" stroke-width="2.2"/>
+<rect x="100.0" y="400.0" width="90.0" height="50.0" fill="#DDB683" stroke="#1A1512" stroke-width="1"/>
+<rect x="100.0" y="394.0" width="90.0" height="6.0" fill="#D9D6CF" stroke="#1A1512" stroke-width="1"/>
+<text x="145" y="474" font-size="12" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">Kitchen sink</text>
+<text x="145" y="490" font-size="11" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Hot and cold</text>
+<line x1="255" y1="242" x2="255" y2="394" stroke="#C0392B" stroke-width="2.2"/>
+<line x1="275" y1="262" x2="275" y2="394" stroke="#2471A3" stroke-width="2.2"/>
+<rect x="240.0" y="400.0" width="60.0" height="50.0" fill="#DDB683" stroke="#1A1512" stroke-width="1"/>
+<rect x="235.0" y="394.0" width="70.0" height="6.0" fill="#F1EEEA" stroke="#1A1512" stroke-width="1"/>
+<text x="270" y="474" font-size="12" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">Lavatory</text>
+<text x="270" y="490" font-size="11" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Hot and cold</text>
+<line x1="380" y1="242" x2="380" y2="416" stroke="#C0392B" stroke-width="2.2"/>
+<line x1="400" y1="262" x2="400" y2="416" stroke="#2471A3" stroke-width="2.2"/>
+<rect x="350.0" y="416.0" width="90" height="34" rx="8" fill="#F1EEEA" stroke="#1A1512" stroke-width="1"/>
+<text x="395" y="474" font-size="12" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">Bathtub</text>
+<text x="395" y="490" font-size="11" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Hot and cold</text>
+<line x1="505" y1="242" x2="505" y2="358" stroke="#C0392B" stroke-width="2.2"/>
+<line x1="525" y1="262" x2="525" y2="358" stroke="#2471A3" stroke-width="2.2"/>
+<rect x="485.0" y="442.0" width="70.0" height="8.0" fill="#F1EEEA" stroke="#1A1512" stroke-width="1"/>
+<line x1="555" y1="442" x2="555" y2="360" stroke="#5C554E" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="495.0" y="358.0" width="14.0" height="6.0" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.8"/>
+<text x="520" y="474" font-size="12" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">Shower</text>
+<text x="520" y="490" font-size="11" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Hot and cold</text>
+<line x1="630" y1="242" x2="630" y2="390" stroke="#C0392B" stroke-width="2.2"/>
+<line x1="650" y1="262" x2="650" y2="390" stroke="#2471A3" stroke-width="2.2"/>
+<rect x="615.0" y="390.0" width="60.0" height="60.0" fill="#F1EEEA" stroke="#1A1512" stroke-width="1"/>
+<text x="645" y="474" font-size="12" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">Slop sink</text>
+<text x="645" y="490" font-size="11" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Hot and cold</text>
+<line x1="755" y1="242" x2="755" y2="380" stroke="#C0392B" stroke-width="2.2"/>
+<line x1="775" y1="262" x2="775" y2="380" stroke="#2471A3" stroke-width="2.2"/>
+<rect x="735.0" y="380.0" width="70.0" height="70.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1"/>
+<circle cx="770.0" cy="418.0" r="18" fill="#E3EEF3" stroke="#1A1512" stroke-width="1"/>
+<text x="770" y="474" font-size="12" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">Laundry area</text>
+<text x="770" y="490" font-size="11" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Hot and cold</text>
+<line x1="912" y1="262" x2="912" y2="380" stroke="#2471A3" stroke-width="2.2"/>
+<rect x="900.0" y="380.0" width="24.0" height="40.0" fill="#F1EEEA" stroke="#1A1512" stroke-width="1"/>
+<path d="M924.0 420.0 L870.0 420.0 Q876.0 450.0 910.0 450.0 Z" fill="#F1EEEA" stroke="#1A1512" stroke-width="1"/>
+<text x="895" y="474" font-size="12" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">Water closet</text>
+<text x="895" y="490" font-size="11" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Cold only</text>
+<text x="80" y="232" font-size="12" font-weight="800" fill="#C0392B" text-anchor="start" class="fb">Hot water piping</text>
+<text x="300" y="232" font-size="12" font-weight="800" fill="#2471A3" text-anchor="start" class="fb">Cold water piping</text>
+<text x="56" y="558" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Schematic. Kitchen sink to laundry area: (1), where a piped water supply is available. Water closet: (2)</text>
+<rect x="42" y="590" width="466" height="328" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="610.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="610.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="82" y="615" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Summary of (1) and (2), not a Code table</text>
+<text x="340" y="661" font-size="12.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Hot</text>
+<text x="440" y="661" font-size="12.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Cold</text>
+<line x1="70" y1="672" x2="490" y2="672" stroke="#1A1512" stroke-width="1.2"/>
+<text x="80" y="689" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Kitchen sink</text>
+<path d="M334.5 685.0 l3.7 3.7 l7.3 -8.2" fill="none" stroke="#2E7D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M434.5 685.0 l3.7 3.7 l7.3 -8.2" fill="none" stroke="#2E7D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="70" y1="698" x2="490" y2="698" stroke="#D9D2C7" stroke-width="1"/>
+<text x="80" y="715" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Lavatory</text>
+<path d="M334.5 711.0 l3.7 3.7 l7.3 -8.2" fill="none" stroke="#2E7D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M434.5 711.0 l3.7 3.7 l7.3 -8.2" fill="none" stroke="#2E7D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="70" y1="724" x2="490" y2="724" stroke="#D9D2C7" stroke-width="1"/>
+<text x="80" y="741" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Bathtub</text>
+<path d="M334.5 737.0 l3.7 3.7 l7.3 -8.2" fill="none" stroke="#2E7D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M434.5 737.0 l3.7 3.7 l7.3 -8.2" fill="none" stroke="#2E7D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="70" y1="750" x2="490" y2="750" stroke="#D9D2C7" stroke-width="1"/>
+<text x="80" y="767" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Shower</text>
+<path d="M334.5 763.0 l3.7 3.7 l7.3 -8.2" fill="none" stroke="#2E7D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M434.5 763.0 l3.7 3.7 l7.3 -8.2" fill="none" stroke="#2E7D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="70" y1="776" x2="490" y2="776" stroke="#D9D2C7" stroke-width="1"/>
+<text x="80" y="793" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Slop sink</text>
+<path d="M334.5 789.0 l3.7 3.7 l7.3 -8.2" fill="none" stroke="#2E7D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M434.5 789.0 l3.7 3.7 l7.3 -8.2" fill="none" stroke="#2E7D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="70" y1="802" x2="490" y2="802" stroke="#D9D2C7" stroke-width="1"/>
+<text x="80" y="819" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Laundry area</text>
+<path d="M334.5 815.0 l3.7 3.7 l7.3 -8.2" fill="none" stroke="#2E7D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M434.5 815.0 l3.7 3.7 l7.3 -8.2" fill="none" stroke="#2E7D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="70" y1="828" x2="490" y2="828" stroke="#D9D2C7" stroke-width="1"/>
+<text x="80" y="845" font-size="12.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Water closet</text>
+<text x="340" y="845" font-size="13" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">–</text>
+<path d="M434.5 841.0 l3.7 3.7 l7.3 -8.2" fill="none" stroke="#2E7D4F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="290" y1="642" x2="290" y2="854" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="390" y1="642" x2="390" y2="854" stroke="#D9D2C7" stroke-width="1"/>
+<rect x="70" y="642" width="420" height="212" fill="none" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="522" y="590" width="472" height="338" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="536" y="612" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">CONDITIONS</text>
+<text x="544" y="642" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Sentence (1)</text>
+<text x="544" y="662.8" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Where a piped water supply is available: hot and cold water</text>
+<text x="544" y="681.65" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">piping connected to every kitchen sink, lavatory, bathtub,</text>
+<text x="544" y="700.5" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">shower, slop sink and laundry area.</text>
+<text x="544" y="731.35" font-size="14" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Sentence (2)</text>
+<text x="544" y="752.15" font-size="13" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Cold water piping run to every water closet.</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Where a piped water supply is available,</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">piping for hot and cold water is connected to</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">every kitchen sink, lavatory, bathtub, shower,</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">slop sink and laundry area.</text>
+<text x="1092" y="320.6" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.31.3.2.(1)</text>
+<circle cx="1068" cy="356.95" r="13" fill="#B4552D"/>
+<text x="1068" y="357.45" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="362.95" font-size="18" font-weight="600" fill="#1A1512" class="fb">Piping for cold water is run to every water</text>
+<text x="1092" y="386.35" font-size="18" font-weight="600" fill="#1A1512" class="fb">closet.</text>
+<text x="1092" y="410.75" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.31.3.2.(2)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">A is schematic, pipe routes and fixture shapes are not from the Code. B summarises the Sentences.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.31.3.2. (page 9-285)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """Make a Ferralith Learning web app self-contained and installable.
 
-Usage:  python3 apps/tools/package_pwa.py <site folder> "<app name>" "<short name>" "<description>"
-In <site folder>/index.html it replaces Google Fonts links with local copies in fonts/,
+Usage:  python3 apps/tools/package_pwa.py <site folder> "<app name>" "<short name>" "<description>" [skip,prefixes]
+In <site folder>/index.html it replaces Google Fonts links with local copies in fonts/
+(also inside pages embedded as strings, which load the fonts from the same folder),
 adds the manifest, icons, theme colour and a service-worker registration, then writes
 manifest.webmanifest, icons/, fonts/ and sw.js. The service worker precaches every file
 in the folder under a cache named for their content hash, so each new build replaces
-the old cache and the app works offline after its first visit.
+the old cache and the app works offline after its first visit. Folders named in the
+optional fifth argument (comma separated) are not precached: their files are cached
+the first time they are opened.
 """
 import hashlib, json, os, re, shutil, sys
 
@@ -14,6 +17,7 @@ FONTS = "/tmp/fonts"
 REPO = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 ICONS = os.path.normpath(os.path.join(REPO, "..", "ferralith", "assets", "brand", "png"))
 FACES = [  # family, weight, fontsource package folder, file
+    ("Archivo", 500, "fontsource-archivo-5.3.1", "archivo-latin-500-normal.woff2"),
     ("Archivo", 600, "fontsource-archivo-5.3.1", "archivo-latin-600-normal.woff2"),
     ("Archivo", 700, "fontsource-archivo-5.3.1", "archivo-latin-700-normal.woff2"),
     ("IBM Plex Sans", 400, "fontsource-ibm-plex-sans-5.3.1", "ibm-plex-sans-latin-400-normal.woff2"),
@@ -31,13 +35,17 @@ self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Pr
 self.addEventListener('fetch', e => {
   const r = e.request;
   if (r.method !== 'GET' || new URL(r.url).origin !== location.origin) return;
-  e.respondWith(caches.match(r, { ignoreSearch: true }).then(hit => hit || fetch(r)));
+  e.respondWith(caches.match(r, { ignoreSearch: true }).then(hit => hit || fetch(r).then(res => {
+    if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(r, copy)); }
+    return res;
+  })));
 });
 """
 
 
 def main():
     site, name, short, desc = sys.argv[1:5]
+    skip = [x for x in (sys.argv[5].split(",") if len(sys.argv) > 5 else []) if x]
     page = os.path.join(site, "index.html")
     s = open(page, encoding="utf8").read()
     # local fonts in place of Google Fonts
@@ -47,6 +55,13 @@ def main():
     s, m = re.subn(r'<link rel="stylesheet" href="https://fonts\.googleapis\.com/css2\?[^"]*">', "<style>%s</style>" % css, s)
     if m != 1:
         sys.exit("expected one Google Fonts stylesheet, found %d" % m)
+    # the same inside pages carried as JavaScript strings (quotes escaped, </ written <\\/)
+    s, e1 = re.subn(r'(?:\\n)?<link rel=\\"preconnect\\" href=\\"https://fonts\.(?:googleapis|gstatic)\.com\\"(?: crossorigin)?>', "", s)
+    esc_css = "<style>%s<\\/style>" % css.replace('"', '\\"')
+    s, e2 = re.subn(r'<link (?:rel=\\"stylesheet\\" )?href=\\"https://fonts\.googleapis\.com/css2\?[^"\\]*\\"(?: rel=\\"stylesheet\\")?>',
+                    lambda mm: esc_css, s)
+    if "fonts.googleapis.com" in s or "fonts.gstatic.com" in s:
+        sys.exit("Google Fonts references remain after packaging")
     os.makedirs(os.path.join(site, "fonts"), exist_ok=True)
     for _, _, pkg, f in FACES:
         shutil.copy(os.path.join(FONTS, pkg, "files", f), os.path.join(site, "fonts", f))
@@ -79,6 +94,8 @@ def main():
                 continue
             p = os.path.join(root, f)
             rel = os.path.relpath(p, site).replace(os.sep, "/")
+            if any(rel.startswith(x) for x in skip):
+                continue
             files.append(rel)
             h.update(rel.encode()); h.update(open(p, "rb").read())
     open(os.path.join(site, "sw.js"), "w").write(SW % ("app-" + h.hexdigest()[:12], json.dumps(sorted(files))))

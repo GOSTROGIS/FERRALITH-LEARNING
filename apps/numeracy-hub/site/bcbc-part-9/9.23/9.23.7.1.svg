@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.23.7.1 Size of Sill Plates">
+<title>BCBC 2024 · 9.23.7.1 Size of Sill Plates</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.23 WOOD-FRAME CONSTRUCTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.23.7.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Size of Sill Plates</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="230.6,404.6 499.7,560.0 499.7,440.5 230.6,285.1" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="541.1,536.1 499.7,560.0 499.7,440.5 541.1,416.6" fill="#ADA79F" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="272.0,261.2 541.1,416.6 499.7,440.5 230.6,285.1" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="253.6,271.9 522.7,427.2 522.7,418.2 253.6,262.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="541.1,416.6 522.7,427.2 522.7,418.2 541.1,407.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="272.0,252.2 541.1,407.5 522.7,418.2 253.6,262.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="264.1,256.7 533.2,412.1 533.2,355.9 264.1,200.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="541.1,407.5 533.2,412.1 533.2,355.9 541.1,351.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="272.0,196.0 541.1,351.4 533.2,355.9 264.1,200.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="108.9,382.2 116.8,386.7 116.8,330.6 108.9,326.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="303.1,279.2 116.8,386.7 116.8,330.6 303.1,223.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="295.2,218.5 303.1,223.0 116.8,330.6 108.9,326.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="191.7,430.0 199.6,434.5 199.6,378.4 191.7,373.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="385.9,327.0 199.6,434.5 199.6,378.4 385.9,270.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="378.0,266.3 385.9,270.8 199.6,378.4 191.7,373.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="274.5,477.8 282.4,482.3 282.4,426.2 274.5,421.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="468.6,374.8 282.4,482.3 282.4,426.2 468.6,318.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="460.8,314.1 468.6,318.6 282.4,426.2 274.5,421.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<circle cx="340.5" cy="257.5" r="3.2" fill="#1A1512"/>
+<path d="M340.5 257.5 L640.0 236.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="236.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="236.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="660.0" y="241.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Rim joist</text>
+<circle cx="327.7" cy="395.4" r="3.2" fill="#1A1512"/>
+<path d="M327.7 395.4 L640.0 298.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="298.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="298.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="660.0" y="303.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Floor joists bearing on the sill plate</text>
+<circle cx="491.6" cy="404.8" r="3.2" fill="#1A1512"/>
+<path d="M491.6 404.8 L640.0 360.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="360.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="360.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="660.0" y="365.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Sill plate, 38 × 89 or larger, (1)</text>
+<circle cx="516.3" cy="490.7" r="3.2" fill="#1A1512"/>
+<path d="M516.3 490.7 L640.0 422.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="422.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="422.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="660.0" y="427.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Foundation wall</text><rect x="42" y="152" width="954" height="416" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="84" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Sill plate under the floor system</text><polygon points="189.1,826.4 347.7,918.0 347.7,785.8 189.1,694.2" fill="#C4BFB8" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="435.8,867.1 347.7,918.0 347.7,785.8 435.8,734.9" fill="#ADA79F" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="277.2,643.3 435.8,734.9 347.7,785.8 189.1,694.2" fill="#DEDAD4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="238.0,666.0 396.6,757.5 396.6,738.2 238.0,646.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="435.8,734.9 396.6,757.5 396.6,738.2 435.8,715.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="277.2,624.0 435.8,715.6 396.6,738.2 238.0,646.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<line x1="435.8" y1="715.6" x2="435.8" y2="651.5" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="396.6" y1="738.2" x2="396.6" y2="674.1" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="435.8" y1="669.8" x2="396.6" y2="692.4" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="430.8" y1="674.8" x2="440.8" y2="664.8" stroke="#1A1512" stroke-width="2"/>
+<line x1="391.6" y1="697.4" x2="401.6" y2="687.4" stroke="#1A1512" stroke-width="2"/>
+<text x="445.8" y="665.8" font-size="14" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≥ 89 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="11.48"> (3½″)</tspan></text>
+<line x1="396.6" y1="757.5" x2="460.9" y2="794.7" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="396.6" y1="738.2" x2="460.9" y2="775.3" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="445.0" y1="785.5" x2="445.0" y2="766.2" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="440.0" y1="790.5" x2="450.0" y2="780.5" stroke="#1A1512" stroke-width="2"/>
+<line x1="440.0" y1="771.2" x2="450.0" y2="761.2" stroke="#1A1512" stroke-width="2"/>
+<text x="455.0" y="781.8" font-size="14" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≥ 38 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="11.48"> (1½″)</tspan></text>
+<text x="640.0" y="705.0" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Thickness and width of the sill plate,</text>
+<text x="640.0" y="721.9" font-size="12.15" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">measured on its end</text><rect x="42" y="580" width="954" height="346" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="600.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="600.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="84" y="605" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Minimum size of the sill plate</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Where sill plates provide bearing for the</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">floor system, they are not less than 38 mm by</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">89 mm (1½″ by 3½″) material.</text>
+<text x="1092" y="297.2" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.23.7.1.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: anchor bolts, sill seal and subfloor omitted for clarity. Joist layout is illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.23.7.1. (page 9-178)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

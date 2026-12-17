@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.23.16.7 Thickness or Rating">
+<title>BCBC 2024 · 9.23.16.7 Thickness or Rating</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.23 WOOD-FRAME CONSTRUCTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.23.16.7</text>
+<text x="297.84" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Thickness or Rating</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="632" height="222" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="58" y="178" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Table 9.23.16.7.-A Thickness of Roof Sheathing</text>
+<text x="58" y="193" font-size="10" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Forming Part of Sentence 9.23.16.7.(2)</text>
+<text x="418" y="215" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Minimum Thickness, mm</text>
+<line x1="182" y1="221" x2="654" y2="221" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="280.5" y="235" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Plywood, and OSB, O-2 Grade</text>
+<text x="485.5" y="235" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">OSB, O-1 Grade, and Waferboard,</text>
+<text x="485.5" y="248" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">R-1 Grade</text>
+<line x1="182" y1="254" x2="584" y2="254" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="229.25" y="268" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Edges</text>
+<text x="229.25" y="281" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Supported</text>
+<text x="331.75" y="268" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Edges</text>
+<text x="331.75" y="281" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Unsupported</text>
+<text x="434.25" y="268" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Edges</text>
+<text x="434.25" y="281" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Supported</text>
+<text x="536.75" y="268" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Edges</text>
+<text x="536.75" y="281" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Unsupported</text>
+<text x="623" y="258" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Lumber</text>
+<text x="118" y="246" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Maximum Spacing of</text>
+<text x="118" y="259" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Supports, mm</text>
+<line x1="58" y1="290" x2="658" y2="290" stroke="#1A1512" stroke-width="1.2"/>
+<text x="118" y="305" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">300</text>
+<text x="229.25" y="305" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7.5</text>
+<text x="331.75" y="305" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7.5</text>
+<text x="434.25" y="305" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9.5</text>
+<text x="536.75" y="305" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9.5</text>
+<text x="623" y="305" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">17.0</text>
+<line x1="58" y1="311.5" x2="658" y2="311.5" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="118" y="326.5" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="229.25" y="326.5" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">7.5</text>
+<text x="331.75" y="326.5" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9.5</text>
+<text x="434.25" y="326.5" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9.5</text>
+<text x="536.75" y="326.5" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">11.1</text>
+<text x="623" y="326.5" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">17.0</text>
+<line x1="58" y1="333" x2="658" y2="333" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="118" y="348" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="229.25" y="348" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9.5</text>
+<text x="331.75" y="348" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">12.5</text>
+<text x="434.25" y="348" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">11.1</text>
+<text x="536.75" y="348" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">12.7</text>
+<text x="623" y="348" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">19.0</text>
+<line x1="58" y1="354.5" x2="658" y2="354.5" stroke="#D9D2C7" stroke-width="0.8"/>
+<rect x="684" y="152" width="310" height="222" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="696" y="178" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Table 9.23.16.7.-B Rating for Roof Sheathing</text>
+<text x="696" y="193" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">When Applying CSA O325</text>
+<text x="696" y="208" font-size="10" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Forming Part of Sentence 9.23.16.7.(2)</text>
+<text x="895" y="229.5" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Panel Mark</text>
+<line x1="810" y1="238.125" x2="980" y2="238.125" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="751" y="242.062" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Maximum Spacing</text>
+<text x="751" y="255.188" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">of Supports, mm</text>
+<text x="850.5" y="250.625" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Edges</text>
+<text x="850.5" y="263.75" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Supported</text>
+<text x="939.5" y="250.625" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Edges</text>
+<text x="939.5" y="263.75" font-size="10.5" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Unsupported</text>
+<line x1="696" y1="272.375" x2="984" y2="272.375" stroke="#1A1512" stroke-width="1.2"/>
+<text x="751" y="287.375" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="850.5" y="287.375" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2R16</text>
+<text x="939.5" y="287.375" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1R16</text>
+<line x1="696" y1="293.875" x2="984" y2="293.875" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="751" y="308.875" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">500</text>
+<text x="850.5" y="308.875" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2R20</text>
+<text x="939.5" y="308.875" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1R20</text>
+<line x1="696" y1="315.375" x2="984" y2="315.375" stroke="#D9D2C7" stroke-width="0.8"/>
+<text x="751" y="330.375" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="850.5" y="330.375" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">2R24</text>
+<text x="939.5" y="330.375" font-size="12" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">1R24</text>
+<line x1="696" y1="336.875" x2="984" y2="336.875" stroke="#D9D2C7" stroke-width="0.8"/><polygon points="60.0,646.9 62.2,648.2 62.2,632.5 60.0,631.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="166.4,588.1 62.2,648.2 62.2,632.5 166.4,572.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="164.2,571.1 166.4,572.3 62.2,632.5 60.0,631.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="83.2,660.3 85.4,661.6 85.4,645.9 83.2,644.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="189.5,601.4 85.4,661.6 85.4,645.9 189.5,585.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="187.3,584.4 189.5,585.7 85.4,645.9 83.2,644.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="106.3,673.7 108.5,674.9 108.5,659.2 106.3,658.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="212.7,614.8 108.5,674.9 108.5,659.2 212.7,599.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="210.5,597.8 212.7,599.1 108.5,659.2 106.3,658.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="129.5,687.0 131.7,688.3 131.7,672.6 129.5,671.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="235.9,628.2 131.7,688.3 131.7,672.6 235.9,612.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="233.7,611.2 235.9,612.5 131.7,672.6 129.5,671.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="152.6,700.4 154.8,701.7 154.8,686.0 152.6,684.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="259.0,641.5 154.8,701.7 154.8,686.0 259.0,625.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="256.8,624.5 259.0,625.8 154.8,686.0 152.6,684.7" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="175.8,713.8 178.0,715.0 178.0,699.3 175.8,698.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="282.2,654.9 178.0,715.0 178.0,699.3 282.2,639.2" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="280.0,637.9 282.2,639.2 178.0,699.3 175.8,698.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="198.9,727.1 201.1,728.4 201.1,712.7 198.9,711.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="305.3,668.3 201.1,728.4 201.1,712.7 305.3,652.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="303.1,651.3 305.3,652.6 201.1,712.7 198.9,711.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="81.4,613.5 231.9,700.4 231.9,699.3 81.4,612.5" fill="#D2B177" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="310.0,655.3 231.9,700.4 231.9,699.3 310.0,654.2" fill="#BE9C62" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="159.5,567.3 310.0,654.2 231.9,699.3 81.4,612.5" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="202.4,624.1 201.7,626.6 199.7,628.9 196.6,630.6 192.7,631.8 188.4,632.2 184.1,631.8 180.3,630.6 177.2,628.9 175.2,626.6 174.5,624.1 174.5,535.5 175.2,538.0 177.2,540.2 180.3,542.0 184.1,543.2 188.4,543.6 192.7,543.2 196.6,542.0 199.7,540.2 201.7,538.0 202.4,535.5" fill="#5E7EA3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="198.3,541.2 194.8,542.7 190.6,543.5 186.3,543.5 182.1,542.7 178.6,541.2 176.0,539.2 174.7,536.8 174.7,534.3 176.0,531.9 178.6,529.8 182.1,528.4 186.3,527.6 190.6,527.6 194.8,528.4 198.3,529.8 200.8,531.9 202.2,534.3 202.2,536.8 200.8,539.2" fill="#7C9CC0" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<circle cx="188.4" cy="524.2" r="8.0" fill="#E9C9A8" stroke="#1A1512" stroke-width="0.8"/>
+<text x="58.0" y="863.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Flat roof used as a walking deck:</text>
+<text x="58.0" y="878.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">Table 9.23.15.5.-A or -B for</text>
+<text x="58.0" y="893.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">subfloors, (1)</text><rect x="42" y="388" width="306" height="530" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="408.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="408.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="413" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Walking deck</text><polygon points="380.0,677.9 380.0,662.6 382.4,664.0 382.4,679.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="380.0,662.6 512.1,510.1 514.6,511.5 382.4,664.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="514.6,526.7 382.4,679.3 382.4,664.0 514.6,511.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="418.5,700.1 418.5,684.8 420.9,686.3 420.9,701.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="418.5,684.8 550.6,532.3 553.0,533.7 420.9,686.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="553.0,548.9 420.9,701.5 420.9,686.3 553.0,533.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="457.0,722.3 457.0,707.1 459.4,708.5 459.4,723.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="457.0,707.1 589.1,554.5 591.5,555.9 459.4,708.5" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="591.5,571.2 459.4,723.7 459.4,708.5 591.5,555.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="495.4,744.5 495.4,729.3 497.9,730.7 497.9,745.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="495.4,729.3 627.6,576.7 630.0,578.1 497.9,730.7" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="630.0,593.4 497.9,745.9 497.9,730.7 630.0,578.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="428.7,608.5 428.7,607.5 544.1,674.1 544.1,675.2" fill="#D2B177" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="428.7,607.5 509.5,514.2 624.9,580.8 544.1,674.1" fill="#E7CB92" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="624.9,581.9 544.1,675.2 544.1,674.1 624.9,580.8" fill="#BE9C62" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="378.0" y="863.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Roof not used as a walking deck:</text>
+<text x="378.0" y="878.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">Table 9.23.16.7.-A or -B, (2)</text><rect x="362" y="388" width="306" height="530" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="382.0" cy="408.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="382.0" y="408.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="402" y="413" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Other roofs</text><polygon points="707.6,682.7 707.6,667.2 710.1,668.6 710.1,684.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="707.6,667.2 842.6,511.3 845.1,512.7 710.1,668.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="845.1,528.3 710.1,684.2 710.1,668.6 845.1,512.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="733.8,697.9 733.8,682.3 736.3,683.8 736.3,699.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="733.8,682.3 868.9,526.4 871.3,527.8 736.3,683.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="871.3,543.4 736.3,699.3 736.3,683.8 871.3,527.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="760.1,713.0 760.1,697.4 762.5,698.9 762.5,714.5" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="760.1,697.4 895.1,541.5 897.6,543.0 762.5,698.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="897.6,558.6 762.5,714.5 762.5,698.9 897.6,543.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="786.3,728.2 786.3,712.6 788.8,714.0 788.8,729.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="786.3,712.6 921.3,556.7 923.8,558.1 788.8,714.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="923.8,573.7 788.8,729.6 788.8,714.0 923.8,558.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="812.5,743.3 812.5,727.7 815.0,729.2 815.0,744.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="812.5,727.7 947.5,571.8 950.0,573.3 815.0,729.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="950.0,588.8 815.0,744.7 815.0,729.2 950.0,573.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="781.0,590.0 781.0,586.8 804.7,600.5 804.7,603.7" fill="#FFD873" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="781.0,586.8 783.5,583.9 807.2,597.6 804.7,600.5" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="807.2,600.8 804.7,603.7 804.7,600.5 807.2,597.6" fill="#F4C548" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="807.2,605.2 807.2,601.9 830.9,615.6 830.9,618.9" fill="#FFD873" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="807.2,601.9 809.7,599.1 833.4,612.8 830.9,615.6" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="833.4,616.0 830.9,618.9 830.9,615.6 833.4,612.8" fill="#F4C548" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="833.4,620.3 833.4,617.1 857.1,630.8 857.1,634.0" fill="#FFD873" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="833.4,617.1 835.9,614.2 859.6,627.9 857.1,630.8" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="859.6,631.1 857.1,634.0 857.1,630.8 859.6,627.9" fill="#F4C548" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="859.6,635.4 859.6,632.2 883.3,645.9 883.3,649.1" fill="#FFD873" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="859.6,632.2 862.1,629.3 885.8,643.0 883.3,645.9" fill="#FFE7A3" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="885.8,646.2 883.3,649.1 883.3,645.9 885.8,643.0" fill="#F4C548" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="781.0,584.6 781.0,583.6 885.9,644.2 885.9,645.1" fill="#4C3D31" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="781.0,583.6 840.0,515.6 944.8,576.1 885.9,644.2" fill="#5B4A3C" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="944.8,577.1 885.9,645.1 885.9,644.2 944.8,576.1" fill="#3E3128" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="722.0,652.8 722.0,651.8 784.9,688.1 784.9,689.1" fill="#4C3D31" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="722.0,651.8 780.9,583.8 843.8,620.1 784.9,688.1" fill="#5B4A3C" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="843.8,621.0 784.9,689.1 784.9,688.1 843.8,620.1" fill="#3E3128" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="800.6,561.0 800.6,560.5 905.5,621.1 905.5,621.5" fill="#C9D0D6" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="800.6,560.5 840.0,515.1 944.8,575.7 905.5,621.1" fill="#E1E6EA" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<polygon points="944.8,576.1 905.5,621.5 905.5,621.1 944.8,575.7" fill="#B1BAC2" stroke="#1A1512" stroke-width="0.7" stroke-linejoin="round"/>
+<line x1="722.0" y1="652.8" x2="700.0" y2="670.5" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="748.2" y1="667.9" x2="726.2" y2="685.7" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="702.3" y1="668.7" x2="728.5" y2="683.8" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="697.3" y1="673.7" x2="707.3" y2="663.7" stroke="#1A1512" stroke-width="2"/>
+<line x1="723.5" y1="688.8" x2="733.5" y2="678.8" stroke="#1A1512" stroke-width="2"/>
+<text x="741.4" y="694.2" font-size="11" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fb" font-weight="700" fill="#B4552D">400 mm o.c. or less</tspan></text>
+<text x="698.0" y="863.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Fibreboard 11.1 mm or more, all edges</text>
+<text x="698.0" y="878.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">supported, under continuous sheet</text>
+<text x="698.0" y="893.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">steel or aluminum, (3)(4)</text><rect x="682" y="388" width="306" height="530" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="702.0" cy="408.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="702.0" y="408.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="722" y="413" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Fibreboard</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">The thickness or rating of roof sheathing on a</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">flat roof used as a walking deck conforms to</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">either Table 9.23.15.5.-A or 9.23.15.5.-B for</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">subfloors.</text>
+<text x="1092" y="320.6" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.23.16.7.(1)</text>
+<circle cx="1068" cy="356.95" r="13" fill="#B4552D"/>
+<text x="1068" y="357.45" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="362.95" font-size="18" font-weight="600" fill="#1A1512" class="fb">The thickness or rating of roof sheathing on a</text>
+<text x="1092" y="386.35" font-size="18" font-weight="600" fill="#1A1512" class="fb">roof not used as a walking deck conforms to</text>
+<text x="1092" y="409.75" font-size="18" font-weight="600" fill="#1A1512" class="fb">either Table 9.23.16.7.-A or 9.23.16.7.-B.</text>
+<text x="1092" y="434.15" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.23.16.7.(2)</text>
+<circle cx="1068" cy="470.5" r="13" fill="#B4552D"/>
+<text x="1068" y="471" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="476.5" font-size="18" font-weight="600" fill="#1A1512" class="fb">Asphalt-coated or asphalt-impregnated</text>
+<text x="1092" y="499.9" font-size="18" font-weight="600" fill="#1A1512" class="fb">fibreboard not less than 11.1 mm thick</text>
+<text x="1092" y="523.3" font-size="18" font-weight="600" fill="#1A1512" class="fb">conforming to CAN/ULC-S706.1, "Standard for</text>
+<text x="1092" y="546.7" font-size="18" font-weight="600" fill="#1A1512" class="fb">Wood Fibre Insulating Boards for Buildings" is</text>
+<text x="1092" y="570.1" font-size="18" font-weight="600" fill="#1A1512" class="fb">permitted to be used as a roof sheathing over</text>
+<text x="1092" y="593.5" font-size="18" font-weight="600" fill="#1A1512" class="fb">supports spaced not more than 400 mm o.c.</text>
+<text x="1092" y="616.9" font-size="18" font-weight="600" fill="#1A1512" class="fb">provided the roofing consists of</text>
+<text x="1092" y="640.3" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) a continuous sheet of galvanized steel not</text>
+<text x="1092" y="663.42" font-size="17" font-weight="400" fill="#5C554E" class="fb">less than 0.33 mm in thickness, or (b) a</text>
+<text x="1092" y="686.54" font-size="17" font-weight="400" fill="#5C554E" class="fb">continuous sheet of aluminum not less than 0.61</text>
+<text x="1092" y="709.66" font-size="17" font-weight="400" fill="#5C554E" class="fb">mm in thickness.</text>
+<text x="1092" y="733.78" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.23.16.7.(3)</text>
+<circle cx="1068" cy="770.13" r="13" fill="#B4552D"/>
+<text x="1068" y="770.63" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="776.13" font-size="18" font-weight="600" fill="#1A1512" class="fb">All edges of sheathing described in Sentence</text>
+<text x="1092" y="799.53" font-size="18" font-weight="600" fill="#1A1512" class="fb">(3) are supported by blocking or framing.</text>
+<text x="1092" y="823.93" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.23.16.7.(4)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Tables as printed. In Table -A the 600 mm value 11.1 is printed lower in its cell. Drawn: blocking in yellow. Sizes are illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.23.16.7. (page 9-226)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

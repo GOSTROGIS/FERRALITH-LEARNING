@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.27.7.5 Fastening to Lath">
+<title>BCBC 2024 · 9.27.7.5 Fastening to Lath</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.27 CLADDING</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.27.7.5</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Fastening to Lath</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="466" height="766" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">With lath, (1) to (4)</text>
+<rect x="130.0" y="240.0" width="60.0" height="510.0" fill="#F4E7A8" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="190.0" y="466.0" width="28.5" height="114.0" fill="#DDB683" stroke="#1A1512" stroke-width="1"/>
+<polygon points="190.0,466.0 220.0,466.0 208.0,260.0 190.0,260.0" fill="#E8D7B8" stroke="#1A1512" stroke-width="1"/>
+<polygon points="220.0,616.0 250.0,616.0 241.0,260.0 220.0,260.0" fill="#D9B98E" stroke="#1A1512" stroke-width="1"/>
+<path d="M186.0 260.0 l8 -6 l8 6 l8 -6 l8 6" fill="none" stroke="#1A1512" stroke-width="1"/>
+<rect x="172.0" y="521.0" width="82.0" height="4.0" fill="#8D949B" stroke="#1A1512" stroke-width="0.5"/>
+<polygon points="166.0,523.0 172.0,521.0 172.0,525.0" fill="#8D949B" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="252.5" y="515.0" width="4.0" height="16.0" fill="#8D949B" stroke="#1A1512" stroke-width="0.5"/>
+<line x1="260" y1="580" x2="440" y2="580" stroke="#5C554E" stroke-width="0.7" stroke-dasharray="4 3"/>
+<line x1="254" y1="616" x2="440" y2="616" stroke="#5C554E" stroke-width="0.7" stroke-dasharray="4 3"/>
+<line x1="432" y1="580" x2="432" y2="616" stroke="#1A1512" stroke-width="1.3"/>
+<line x1="428" y1="584" x2="436" y2="576" stroke="#1A1512" stroke-width="2"/>
+<line x1="423" y1="580" x2="441" y2="580" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="428" y1="620" x2="436" y2="612" stroke="#1A1512" stroke-width="2"/>
+<line x1="423" y1="616" x2="441" y2="616" stroke="#5C554E" stroke-width="0.8"/>
+<text x="426" y="642" font-size="12" font-weight="800" fill="#1A1512" text-anchor="end" class="fb">12 mm (½″) or more below the lath</text>
+<line x1="194" y1="446" x2="290" y2="322.25" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="194.0" cy="446.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="294" y="300" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Undercourse butt rests</text>
+<text x="294" y="316.25" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">on top of the lath (2)</text>
+<line x1="256" y1="520" x2="290" y2="432.25" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="256.0" cy="520.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="294" y="410" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Nail through the</text>
+<text x="294" y="426.25" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">lath (3)</text>
+<line x1="199" y1="786" x2="204" y2="570" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="204.0" cy="570.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="64" y="790" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Lath: spaced to the</text>
+<text x="64" y="806.25" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">exposure, fastened</text>
+<text x="64" y="822.5" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">to the framing (1)</text>
+<text x="160" y="234" font-size="11" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Sheathing not suitable for nailing</text>
+<text x="492" y="234" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="end" class="fb">Exterior</text>
+<text x="56" y="891.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Double-course shingles on wood lath,</text>
+<text x="56" y="906" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Sentences (1) to (4)</text>
+<rect x="522" y="152" width="466" height="766" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="562" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">No lath, (5)</text>
+<rect x="610.0" y="240.0" width="60.0" height="510.0" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8"/>
+<polygon points="670.0,584.0 700.0,584.0 688.0,260.0 670.0,260.0" fill="#E8D7B8" stroke="#1A1512" stroke-width="1"/>
+<polygon points="700.0,620.0 730.0,620.0 721.0,260.0 700.0,260.0" fill="#D9B98E" stroke="#1A1512" stroke-width="1"/>
+<path d="M666.0 260.0 l8 -6 l8 6 l8 -6 l8 6" fill="none" stroke="#1A1512" stroke-width="1"/>
+<line x1="702" y1="584" x2="920" y2="584" stroke="#5C554E" stroke-width="0.7" stroke-dasharray="4 3"/>
+<line x1="734" y1="620" x2="920" y2="620" stroke="#5C554E" stroke-width="0.7" stroke-dasharray="4 3"/>
+<line x1="912" y1="584" x2="912" y2="620" stroke="#1A1512" stroke-width="1.3"/>
+<line x1="908" y1="588" x2="916" y2="580" stroke="#1A1512" stroke-width="2"/>
+<line x1="903" y1="584" x2="921" y2="584" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="908" y1="624" x2="916" y2="616" stroke="#1A1512" stroke-width="2"/>
+<line x1="903" y1="620" x2="921" y2="620" stroke="#5C554E" stroke-width="0.8"/>
+<text x="906" y="646" font-size="12" font-weight="800" fill="#1A1512" text-anchor="end" class="fb">12 mm (½″): undercourse butt above</text>
+<text x="906" y="662" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="end" class="fb">the outer-course butt</text>
+<line x1="676" y1="554" x2="770" y2="306" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="676.0" cy="554.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="774" y="300" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Undercourse</text>
+<line x1="724" y1="524" x2="770" y2="376" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="724.0" cy="524.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="774" y="370" font-size="12.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Outer course</text>
+<text x="972" y="234" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="end" class="fb">Exterior</text>
+<text x="536" y="891.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Double course without wood lath,</text>
+<text x="536" y="906" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Sentence (5)</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">When lath is used with double-course</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">application [see Sentence 9.27.5.1.(4) ], it</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">is spaced according to the exposure and</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">securely fastened to the framing.</text>
+<text x="1092" y="320.6" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.27.7.5.(1)</text>
+<circle cx="1068" cy="356.95" r="13" fill="#B4552D"/>
+<text x="1068" y="357.45" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="362.95" font-size="18" font-weight="600" fill="#1A1512" class="fb">The butts of the under-course of the</text>
+<text x="1092" y="386.35" font-size="18" font-weight="600" fill="#1A1512" class="fb">application referred to in Sentence (1) rest</text>
+<text x="1092" y="409.75" font-size="18" font-weight="600" fill="#1A1512" class="fb">on the top edge of the lath.</text>
+<text x="1092" y="434.15" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.27.7.5.(2)</text>
+<circle cx="1068" cy="470.5" r="13" fill="#B4552D"/>
+<text x="1068" y="471" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="476.5" font-size="18" font-weight="600" fill="#1A1512" class="fb">The outer course of the application referred</text>
+<text x="1092" y="499.9" font-size="18" font-weight="600" fill="#1A1512" class="fb">to in Sentence (1) is fastened to the lath</text>
+<text x="1092" y="523.3" font-size="18" font-weight="600" fill="#1A1512" class="fb">with nails of sufficient length to penetrate</text>
+<text x="1092" y="546.7" font-size="18" font-weight="600" fill="#1A1512" class="fb">through the lath.</text>
+<text x="1092" y="571.1" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.27.7.5.(3)</text>
+<circle cx="1068" cy="607.45" r="13" fill="#B4552D"/>
+<text x="1068" y="607.95" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="613.45" font-size="18" font-weight="600" fill="#1A1512" class="fb">The butts of the shingles or shakes are so</text>
+<text x="1092" y="636.85" font-size="18" font-weight="600" fill="#1A1512" class="fb">located that they project not less than 12 mm</text>
+<text x="1092" y="660.25" font-size="18" font-weight="600" fill="#1A1512" class="fb">(½″) below the bottom edge of the lath</text>
+<text x="1092" y="683.65" font-size="18" font-weight="600" fill="#1A1512" class="fb">referred to in Sentence (1).</text>
+<text x="1092" y="708.05" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.27.7.5.(4)</text>
+<circle cx="1068" cy="744.4" r="13" fill="#B4552D"/>
+<text x="1068" y="744.9" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="750.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">If wood lath is not used, the butts of the</text>
+<text x="1092" y="773.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">under-course shingles or shakes of the</text>
+<text x="1092" y="797.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">application referred to in Sentence (1) are</text>
+<text x="1092" y="820.6" font-size="18" font-weight="600" fill="#1A1512" class="fb">located 12 mm (½″) above the butts of the</text>
+<text x="1092" y="844" font-size="18" font-weight="600" fill="#1A1512" class="fb">outer course.</text>
+<text x="1092" y="868.4" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.27.7.5.(5)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">As printed in Sentence (1): "9.27.5.1.(4) ]" with a stray space. Sections show the butt end only, enlarged. Shingle taper is illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.27.7.5. (page 9-264)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

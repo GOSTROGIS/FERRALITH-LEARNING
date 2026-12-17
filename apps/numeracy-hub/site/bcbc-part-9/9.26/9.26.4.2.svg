@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.26.4.2 Materials">
+<title>BCBC 2024 · 9.26.4.2 Materials</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.26 ROOFING</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.26.4.2</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Materials</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="60.0,343.8 169.6,407.0 169.6,404.9 60.0,341.6" fill="#8A8F94" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="240.0,366.4 169.6,407.0 169.6,404.9 240.0,364.2" fill="#767B80" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="130.4,300.9 240.0,364.2 169.6,404.9 60.0,341.6" fill="#9EA3A8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="128.6,302.0 238.1,365.3 238.1,296.6 128.6,233.3" fill="#8A8F94" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="240.0,364.2 238.1,365.3 238.1,296.6 240.0,295.5" fill="#767B80" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="130.4,232.3 240.0,295.5 238.1,296.6 128.6,233.3" fill="#9EA3A8" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="169.6" y1="407.0" x2="138.9" y2="424.7" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="169.6" y1="404.9" x2="138.9" y2="422.6" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="144.5" y1="421.5" x2="144.5" y2="419.3" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="139.5" y1="426.5" x2="149.5" y2="416.5" stroke="#1A1512" stroke-width="2"/>
+<line x1="139.5" y1="424.3" x2="149.5" y2="414.3" stroke="#1A1512" stroke-width="2"/>
+<text x="144.5" y="412.4" font-size="17" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D"></tspan></text>
+<circle cx="150.0" cy="352.9" r="3.2" fill="#1A1512"/>
+<path d="M150.0 352.9 L220.0 210.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="220.0" cy="210.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="220.0" y="210.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="240.0" y="215.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Sheet lead</text>
+<circle cx="157.0" cy="413.2" r="3.2" fill="#1A1512"/>
+<path d="M157.0 413.2 L220.0 268.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="220.0" cy="268.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="220.0" y="268.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="240.0" y="273.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">1.73 mm</text>
+<text x="240.0" y="287.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(0.068″) or more</text>
+<text x="60.0" y="488.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Sheet lead, not less than 1.73 mm</text>
+<text x="60.0" y="503.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(0.068″) thick, (a)</text><rect x="42" y="152" width="306" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Sheet lead</text><polygon points="380.0,343.8 489.6,407.0 489.6,404.9 380.0,341.6" fill="#C9D0D6" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="560.0,366.4 489.6,407.0 489.6,404.9 560.0,364.2" fill="#B1BAC2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="450.4,300.9 560.0,364.2 489.6,404.9 380.0,341.6" fill="#E1E6EA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="448.6,302.0 558.1,365.3 558.1,296.6 448.6,233.3" fill="#C9D0D6" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="560.0,364.2 558.1,365.3 558.1,296.6 560.0,295.5" fill="#B1BAC2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="450.4,232.3 560.0,295.5 558.1,296.6 448.6,233.3" fill="#E1E6EA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="489.6" y1="407.0" x2="458.9" y2="424.7" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="489.6" y1="404.9" x2="458.9" y2="422.6" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="464.5" y1="421.5" x2="464.5" y2="419.3" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="459.5" y1="426.5" x2="469.5" y2="416.5" stroke="#1A1512" stroke-width="2"/>
+<line x1="459.5" y1="424.3" x2="469.5" y2="414.3" stroke="#1A1512" stroke-width="2"/>
+<text x="464.5" y="412.4" font-size="17" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D"></tspan></text>
+<circle cx="470.0" cy="352.9" r="3.2" fill="#1A1512"/>
+<path d="M470.0 352.9 L540.0 210.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="540.0" cy="210.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="540.0" y="210.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="560.0" y="215.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Galvanized steel</text>
+<circle cx="477.0" cy="413.2" r="3.2" fill="#1A1512"/>
+<path d="M477.0 413.2 L540.0 268.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="540.0" cy="268.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="540.0" y="268.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="560.0" y="273.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">0.33 mm</text>
+<text x="560.0" y="287.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(0.013″) or more</text>
+<text x="380.0" y="488.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Galvanized steel, not less than 0.33 mm</text>
+<text x="380.0" y="503.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(0.013″) thick, (b)</text><rect x="362" y="152" width="306" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="382.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="382.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="402" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Galvanized steel</text><polygon points="700.0,343.8 809.6,407.0 809.6,404.9 700.0,341.6" fill="#CC8A5E" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="880.0,366.4 809.6,407.0 809.6,404.9 880.0,364.2" fill="#B47247" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="770.4,300.9 880.0,364.2 809.6,404.9 700.0,341.6" fill="#E2A47A" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="768.6,302.0 878.1,365.3 878.1,296.6 768.6,233.3" fill="#CC8A5E" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="880.0,364.2 878.1,365.3 878.1,296.6 880.0,295.5" fill="#B47247" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="770.4,232.3 880.0,295.5 878.1,296.6 768.6,233.3" fill="#E2A47A" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="809.6" y1="407.0" x2="778.9" y2="424.7" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="809.6" y1="404.9" x2="778.9" y2="422.6" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="784.5" y1="421.5" x2="784.5" y2="419.3" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="779.5" y1="426.5" x2="789.5" y2="416.5" stroke="#1A1512" stroke-width="2"/>
+<line x1="779.5" y1="424.3" x2="789.5" y2="414.3" stroke="#1A1512" stroke-width="2"/>
+<text x="784.5" y="412.4" font-size="17" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D"></tspan></text>
+<circle cx="790.0" cy="352.9" r="3.2" fill="#1A1512"/>
+<path d="M790.0 352.9 L860.0 210.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="860.0" cy="210.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="860.0" y="210.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="880.0" y="215.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Copper</text>
+<circle cx="797.0" cy="413.2" r="3.2" fill="#1A1512"/>
+<path d="M797.0 413.2 L860.0 268.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="860.0" cy="268.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="860.0" y="268.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="880.0" y="273.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">0.33 mm</text>
+<text x="880.0" y="287.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(0.013″) or more</text>
+<text x="700.0" y="488.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Copper, not less than 0.33 mm</text>
+<text x="700.0" y="503.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(0.013″) thick, (c)</text><rect x="682" y="152" width="306" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="702.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="702.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="722" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Copper</text><polygon points="60.0,732.8 169.6,796.0 169.6,793.9 60.0,730.6" fill="#A9B3BB" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="240.0,755.4 169.6,796.0 169.6,793.9 240.0,753.2" fill="#939EA7" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="130.4,689.9 240.0,753.2 169.6,793.9 60.0,730.6" fill="#BFC8CF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="128.6,691.0 238.1,754.3 238.1,685.6 128.6,622.3" fill="#A9B3BB" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="240.0,753.2 238.1,754.3 238.1,685.6 240.0,684.5" fill="#939EA7" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="130.4,621.3 240.0,684.5 238.1,685.6 128.6,622.3" fill="#BFC8CF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="169.6" y1="796.0" x2="138.9" y2="813.7" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="169.6" y1="793.9" x2="138.9" y2="811.6" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="144.5" y1="810.5" x2="144.5" y2="808.3" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="139.5" y1="815.5" x2="149.5" y2="805.5" stroke="#1A1512" stroke-width="2"/>
+<line x1="139.5" y1="813.3" x2="149.5" y2="803.3" stroke="#1A1512" stroke-width="2"/>
+<text x="144.5" y="801.4" font-size="17" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D"></tspan></text>
+<circle cx="150.0" cy="741.9" r="3.2" fill="#1A1512"/>
+<path d="M150.0 741.9 L220.0 599.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="220.0" cy="599.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="220.0" y="599.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="240.0" y="604.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Zinc</text>
+<circle cx="157.0" cy="802.2" r="3.2" fill="#1A1512"/>
+<path d="M157.0 802.2 L220.0 657.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="220.0" cy="657.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="220.0" y="657.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="240.0" y="662.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">0.35 mm</text>
+<text x="240.0" y="676.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(0.014″) or more</text>
+<text x="60.0" y="877.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Zinc, not less than 0.35 mm</text>
+<text x="60.0" y="892.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(0.014″) thick, (d)</text><rect x="42" y="541" width="306" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="561.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="561.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">D</text>
+<text x="82" y="566" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Zinc</text><polygon points="380.0,732.8 489.6,796.0 489.6,793.9 380.0,730.6" fill="#DADEE2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="560.0,755.4 489.6,796.0 489.6,793.9 560.0,753.2" fill="#C4CACF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="450.4,689.9 560.0,753.2 489.6,793.9 380.0,730.6" fill="#EEF0F2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="448.6,691.0 558.1,754.3 558.1,685.6 448.6,622.3" fill="#DADEE2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="560.0,753.2 558.1,754.3 558.1,685.6 560.0,684.5" fill="#C4CACF" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="450.4,621.3 560.0,684.5 558.1,685.6 448.6,622.3" fill="#EEF0F2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="489.6" y1="796.0" x2="458.9" y2="813.7" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="489.6" y1="793.9" x2="458.9" y2="811.6" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="464.5" y1="810.5" x2="464.5" y2="808.3" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="459.5" y1="815.5" x2="469.5" y2="805.5" stroke="#1A1512" stroke-width="2"/>
+<line x1="459.5" y1="813.3" x2="469.5" y2="803.3" stroke="#1A1512" stroke-width="2"/>
+<text x="464.5" y="801.4" font-size="17" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D"></tspan></text>
+<circle cx="470.0" cy="741.9" r="3.2" fill="#1A1512"/>
+<path d="M470.0 741.9 L540.0 599.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="540.0" cy="599.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="540.0" y="599.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="560.0" y="604.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Aluminum</text>
+<circle cx="477.0" cy="802.2" r="3.2" fill="#1A1512"/>
+<path d="M477.0 802.2 L540.0 657.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="540.0" cy="657.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="540.0" y="657.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="560.0" y="662.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">0.48 mm</text>
+<text x="560.0" y="676.6" font-size="10.32" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(0.019″) or more</text>
+<text x="380.0" y="877.0" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Aluminum, not less than 0.48 mm</text>
+<text x="380.0" y="892.0" font-size="10.8" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">(0.019″) thick, (e)</text><rect x="362" y="541" width="306" height="377" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="382.0" cy="561.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="382.0" y="561.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">E</text>
+<text x="402" y="566" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Aluminum</text><rect x="682" y="541" width="312" height="387" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="696" y="563" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">SHEET METAL FLASHING</text>
+<text x="704" y="593" font-size="14.5" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Not less than</text>
+<text x="704" y="614.6" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(a) 1.73 mm sheet lead, (b) 0.33 mm</text>
+<text x="704" y="634.175" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">galvanized steel, (c) 0.33 mm copper,</text>
+<text x="704" y="653.75" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">(d) 0.35 mm zinc, or (e) 0.48 mm</text>
+<text x="704" y="673.325" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">aluminum</text>
+<text x="704" y="704.9" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Imperial in decimal inches,</text>
+<text x="704" y="724.475" font-size="13.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">converted.</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Sheet metal flashing consists of not less than</text>
+<text x="1092" y="249.4" font-size="17" font-weight="400" fill="#5C554E" class="fb">(a) 1.73 mm (0.068″) thick sheet lead, (b) 0.33</text>
+<text x="1092" y="272.52" font-size="17" font-weight="400" fill="#5C554E" class="fb">mm (0.013″) thick galvanized steel, (c) 0.33 mm</text>
+<text x="1092" y="295.64" font-size="17" font-weight="400" fill="#5C554E" class="fb">(0.013″) thick copper, (d) 0.35 mm (0.014″) thick</text>
+<text x="1092" y="318.76" font-size="17" font-weight="400" fill="#5C554E" class="fb">zinc, or (e) 0.48 mm (0.019″) thick aluminum.</text>
+<text x="1092" y="342.88" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.26.4.2.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: one bent flashing piece per metal, thickness exaggerated. Imperial thicknesses in decimal inches.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.26.4.2. (page 9-243)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

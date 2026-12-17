@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.32.3.5 Principal Ventilation System Exhaust Fan">
+<title>BCBC 2024 · 9.32.3.5 Principal Ventilation System Exhaust Fan</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.32 VENTILATION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.32.3.5</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Principal Ventilation System Exhaust Fan</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="956" height="316" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Table 9.32.3.5., Principal Ventilation System Exhaust Fan Minimum Air-flow Rate</text>
+<text x="600" y="212" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Minimum Air-flow Rate, L/s</text>
+<line x1="300" y1="220" x2="900" y2="220" stroke="#D9D2C7" stroke-width="1"/>
+<text x="600" y="236" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Number of Bedrooms</text>
+<line x1="300" y1="244" x2="900" y2="244" stroke="#D9D2C7" stroke-width="1"/>
+<text x="360" y="260" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">0–1</text>
+<text x="480" y="260" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">2–3</text>
+<text x="600" y="260" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">4–5</text>
+<text x="720" y="260" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">6–7</text>
+<text x="840" y="260" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">&gt; 7</text>
+<text x="185" y="236" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Floor Area, m²</text>
+<line x1="70" y1="268" x2="900" y2="268" stroke="#1A1512" stroke-width="1.2"/>
+<text x="185" y="286" font-size="13" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">&lt; 140</text>
+<text x="360" y="286" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">14</text>
+<text x="480" y="286" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">21</text>
+<text x="600" y="286" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">28</text>
+<text x="720" y="286" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">35</text>
+<text x="840" y="286" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">42</text>
+<line x1="70" y1="294" x2="900" y2="294" stroke="#D9D2C7" stroke-width="1"/>
+<text x="185" y="312" font-size="13" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">140–280</text>
+<text x="360" y="312" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">21</text>
+<text x="480" y="312" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">28</text>
+<text x="600" y="312" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">35</text>
+<text x="720" y="312" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">42</text>
+<text x="840" y="312" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">49</text>
+<rect x="424" y="296" width="112" height="22" fill="none" stroke="#B4552D" stroke-width="2.4" rx="4"/>
+<line x1="70" y1="320" x2="900" y2="320" stroke="#D9D2C7" stroke-width="1"/>
+<text x="185" y="338" font-size="13" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">281–420</text>
+<text x="360" y="338" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">28</text>
+<text x="480" y="338" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">35</text>
+<text x="600" y="338" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">42</text>
+<text x="720" y="338" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">49</text>
+<text x="840" y="338" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">56</text>
+<line x1="70" y1="346" x2="900" y2="346" stroke="#D9D2C7" stroke-width="1"/>
+<text x="185" y="364" font-size="13" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">421–560</text>
+<text x="360" y="364" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">35</text>
+<text x="480" y="364" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">42</text>
+<text x="600" y="364" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">49</text>
+<text x="720" y="364" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">56</text>
+<text x="840" y="364" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">64</text>
+<line x1="70" y1="372" x2="900" y2="372" stroke="#D9D2C7" stroke-width="1"/>
+<text x="185" y="390" font-size="13" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">561–700</text>
+<text x="360" y="390" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">42</text>
+<text x="480" y="390" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">49</text>
+<text x="600" y="390" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">56</text>
+<text x="720" y="390" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">64</text>
+<text x="840" y="390" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">71</text>
+<line x1="70" y1="398" x2="900" y2="398" stroke="#D9D2C7" stroke-width="1"/>
+<text x="185" y="416" font-size="13" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">&gt; 700</text>
+<text x="360" y="416" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">49</text>
+<text x="480" y="416" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">56</text>
+<text x="600" y="416" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">64</text>
+<text x="720" y="416" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">71</text>
+<text x="840" y="416" font-size="13" font-weight="700" fill="#1A1512" text-anchor="middle" class="fb">78</text>
+<line x1="300" y1="196" x2="300" y2="424" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="420" y1="244" x2="420" y2="424" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="540" y1="244" x2="540" y2="424" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="660" y1="244" x2="660" y2="424" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="780" y1="244" x2="780" y2="424" stroke="#D9D2C7" stroke-width="1"/>
+<rect x="70" y="196" width="830" height="228" fill="none" stroke="#1A1512" stroke-width="1.2"/>
+<text x="70" y="450" font-size="12.5" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">Example: a house of 200 m² (2 153 ft²) with 3 bedrooms: row 140–280, column 2–3, 28 L/s (59 cfm). Looked up.</text>
+<rect x="42" y="472" width="466" height="446" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="492.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="492.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="82" y="497" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Switches, (3) and (4)</text>
+<rect x="90.0" y="550.0" width="120.0" height="190.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.6"/>
+<rect x="134.0" y="600.0" width="32.0" height="70.0" fill="#F1EFEB" stroke="#1A1512" stroke-width="1.2"/>
+<rect x="140.0" y="606.0" width="20.0" height="28.0" fill="#1A1512" stroke="#1A1512" stroke-width="0"/>
+<text x="150" y="590" font-size="11" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">ON</text>
+<text x="150" y="688" font-size="11" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">OFF</text>
+<rect x="98.0" y="700.0" width="104.0" height="32.0" fill="#FFF6DC" stroke="#1A1512" stroke-width="1"/>
+<text x="150" y="713" font-size="7.4" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">PRINCIPAL VENTILATION</text>
+<text x="150" y="725" font-size="7.4" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">EXHAUST FAN</text>
+<line x1="166" y1="620" x2="250" y2="581.6" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="166.0" cy="620.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="254" y="560" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Dedicated switch, 2 settings:</text>
+<text x="254" y="575.6" font-size="11.04" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">on and off (3)(b)(i)</text>
+<line x1="202" y1="716" x2="250" y2="707.2" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="202.0" cy="716.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="254" y="670" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Clearly marked "PRINCIPAL</text>
+<text x="254" y="685.6" font-size="11.04" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">VENTILATION EXHAUST FAN."</text>
+<text x="254" y="701.2" font-size="11.04" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">(3)(b)(iii)</text>
+<rect x="90.0" y="770.0" width="120.0" height="100.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.6"/>
+<circle cx="150" cy="820" r="26" fill="#F1EFEB" stroke="#1A1512" stroke-width="1.4"/>
+<line x1="150" y1="820" x2="166" y2="802" stroke="#1A1512" stroke-width="2.4"/>
+<text x="112" y="862" font-size="9" font-weight="800" fill="#5C554E" text-anchor="middle" class="fb">LOW</text>
+<text x="188" y="862" font-size="9" font-weight="800" fill="#5C554E" text-anchor="middle" class="fb">HIGH</text>
+<line x1="210" y1="820" x2="250" y2="811.2" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="210.0" cy="820.0" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="254" y="774" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Multiple rates: a switch other</text>
+<text x="254" y="789.6" font-size="11.04" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">than the (3)(b) switch (4)(a)</text>
+<text x="254" y="805.2" font-size="11.04" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Lowest rate ≥ Table (4)(b)</text>
+<text x="56" y="891.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Pictograms. Location: accessible for servicing but not likely to</text>
+<text x="56" y="906" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">be turned off inadvertently (3)(b)(ii)</text>
+<rect x="522" y="472" width="466" height="446" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="492.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="492.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="562" y="497" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Capacity and sound ratings, (2) and (5)</text>
+<line x1="590" y1="550" x2="590" y2="770" stroke="#1A1512" stroke-width="1.4"/>
+<line x1="590" y1="770" x2="950" y2="770" stroke="#1A1512" stroke-width="1.4"/>
+<polyline points="590.0,550.0 602.0,550.2 614.0,551.0 626.0,552.2 638.0,553.9 650.0,556.1 662.0,558.8 674.0,562.0 686.0,565.6 698.0,569.8 710.0,574.4 722.0,579.6 734.0,585.2 746.0,591.3 758.0,597.9 770.0,605.0 782.0,612.6 794.0,620.6 806.0,629.2 818.0,638.2 830.0,647.8 842.0,657.8 854.0,668.3 866.0,679.3 878.0,690.8 890.0,702.8 902.0,715.2 914.0,728.2 926.0,741.6 938.0,755.6 950.0,770.0" fill="none" stroke="#7D5BA6" stroke-width="2.4"/>
+<line x1="590" y1="696.667" x2="883.939" y2="696.667" stroke="#B4552D" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="883.939" y1="696.667" x2="883.939" y2="770" stroke="#B4552D" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="883.9" cy="696.7" r="5" fill="#B4552D"/>
+<text x="582" y="700.667" font-size="11" font-weight="800" fill="#B4552D" text-anchor="end" class="fb">50</text>
+<text x="596" y="540" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Static pressure, Pa</text>
+<text x="950" y="788" font-size="11" font-weight="700" fill="#5C554E" text-anchor="end" class="fb">Air-flow</text>
+<line x1="634" y1="702.667" x2="883.939" y2="696.667" stroke="#5C554E" stroke-width="0.8"/>
+<circle cx="883.9" cy="696.7" r="3" fill="#1A1512" stroke="#FFFFFF" stroke-width="1"/>
+<text x="634" y="716.667" font-size="12" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">Capacity rating read at</text>
+<text x="634" y="732.267" font-size="11.04" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">50 pa of external static</text>
+<text x="634" y="747.867" font-size="11.04" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">pressure (2)</text>
+<text x="544" y="822" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Sound rating: not more than 1.0 sone running continuously at the</text>
+<text x="544" y="838.8" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Table 9.32.3.5. rate (5). Test methods: HVI 916 or CAN/CSA-C260-M</text>
+<text x="544" y="855.6" font-size="12" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">for air-flow (2), HVI 915 or CAN/CSA-C260-M for loudness (5).</text>
+<text x="536" y="891.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Example fan curve, schematic: not from the Code.</text>
+<text x="536" y="906" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">Higher pressure, less air-flow</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">A principal ventilation system exhaust fan</text>
+<text x="1092" y="243.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(a) runs continuously, and (b) provides at least the air-flow rate</text>
+<text x="1092" y="260.55" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">specified in Table 9.32.3.5.</text>
+<text x="1092" y="278.55" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.5.(1)</text>
+<circle cx="1068" cy="303.425" r="13" fill="#B4552D"/>
+<text x="1068" y="303.925" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="309.425" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">For the purposes of Sentence (1), the capacity rating of the</text>
+<text x="1092" y="326.975" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">principal ventilation system exhaust fan is determined, based</text>
+<text x="1092" y="344.525" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">on air-flow performance at 50 pa (0.20 in. w.c.) of external</text>
+<text x="1092" y="362.075" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">static pressure, in accordance with</text>
+<text x="1092" y="379.625" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(a) HVI Publication 916, “Airflow Test Procedure,” or (b)</text>
+<text x="1092" y="396.625" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">CAN/CSA-C260-M, “Rating the Performance of Residential Mechanical</text>
+<text x="1092" y="413.625" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">Ventilating Equipment.”</text>
+<text x="1092" y="431.625" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.5.(2)</text>
+<circle cx="1068" cy="456.5" r="13" fill="#B4552D"/>
+<text x="1068" y="457" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="462.5" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">The principal ventilation system exhaust fan is</text>
+<text x="1092" y="480.05" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(a) designed to run continuously, and (b) performance requirements</text>
+<text x="1092" y="497.05" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">controlled by a dedicated switch that (i) has 2 settings, on and</text>
+<text x="1092" y="514.05" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">off, (ii) is located where it will be accessible for the purposes</text>
+<text x="1092" y="531.05" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">of servicing the exhaust fan but not likely to be turned off</text>
+<text x="1092" y="548.05" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">inadvertently, and (iii) is clearly marked “PRINCIPAL VENTILATION</text>
+<text x="1092" y="565.05" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">EXHAUST FAN.”</text>
+<text x="1092" y="583.05" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.5.(3)</text>
+<circle cx="1068" cy="607.925" r="13" fill="#B4552D"/>
+<text x="1068" y="608.425" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="613.925" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">If the principal ventilation system exhaust fan is designed to</text>
+<text x="1092" y="631.475" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">run at multiple air-flow rates,</text>
+<text x="1092" y="649.025" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(a) the air-flow rate of the fan is controlled by a switch other</text>
+<text x="1092" y="666.025" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">than the switch described in Clause (3)(b), and (b) the lowest</text>
+<text x="1092" y="683.025" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">air-flow rate is not less than the air-flow rate specified in Table</text>
+<text x="1092" y="700.025" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">9.32.3.5.</text>
+<text x="1092" y="718.025" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.5.(4)</text>
+<circle cx="1068" cy="742.9" r="13" fill="#B4552D"/>
+<text x="1068" y="743.4" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="748.9" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">The sound rating of the principal ventilation system exhaust</text>
+<text x="1092" y="766.45" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">fan does not exceed 1.0 sone when running continuously at the</text>
+<text x="1092" y="784" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">air-flow rate specified in Table 9.32.3.5. as determined in</text>
+<text x="1092" y="801.55" font-size="13.5" font-weight="600" fill="#1A1512" class="fb">accordance with</text>
+<text x="1092" y="819.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">(a) HVI Publication 915, “Loudness Testing and Rating Procedure,”</text>
+<text x="1092" y="836.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">or (b) CAN/CSA-C260-M, “Rating the Performance of Residential</text>
+<text x="1092" y="853.1" font-size="12.5" font-weight="400" fill="#5C554E" class="fb">Mechanical Ventilating Equipment.”</text>
+<text x="1092" y="871.1" font-size="10.75" font-weight="600" fill="#7F3A1E" class="fm">9.32.3.5.(5)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Table as printed, its 2 pages combined, metric only. "50 pa" and Clause (3)(b) as printed. C's curve is an example.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.32.3.5. (page 9-291)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

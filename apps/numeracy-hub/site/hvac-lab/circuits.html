@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Live A/C circuit · HVAC/R Lab</title>
+<meta name="description" content="Find the fault in a live air conditioner control circuit with a virtual meter.">
+<link rel="icon" href="../brand/ferralith-learning-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../shared/site.css">
+<link rel="stylesheet" href="../shared/project.css">
+<link rel="stylesheet" href="../shared/study.css">
+<link rel="stylesheet" href="lab.css">
+<link rel="stylesheet" href="../textbook/3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "../textbook/vendor/three/three.module.min.js", "three/addons/": "../textbook/vendor/three/addons/" } }</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../index.html"><img class="lockup" src="../brand/ferralith-learning-badge.svg" alt="Ferralith Learning" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="index.html">← HVAC/R Lab</a> · <a href="../index.html">Numeracy</a></p>
+      <p class="eyebrow">Numeracy · Refrigeration and Air Conditioning Mechanic</p>
+      <h1>Live A/C circuit</h1>
+      <p class="lede">Set the thermostat, watch what runs, then use the meter to find the fault.</p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<nav class="chips" aria-label="HVAC/R Lab pages">
+  <a class="chip" href="index.html">Pumps and compressors</a>
+  <a class="chip" href="circuits.html" aria-current="page">Live A/C circuit</a>
+  <a class="chip" href="../#hvac">HVAC trades math</a>
+</nav>
+<section class="section" id="trainer">
+<h2>Find the fault</h2>
+<p class="section-note">E1, E2, E4, E5. A split air conditioner: 240 V to the compressor and condenser fan, 24 V to the controls. One fault may be hidden, or none.</p>
+<p class="key-lohi"><span><span class="sw" style="background:var(--hi)"></span>240 V live</span><span><span class="sw" style="background:var(--gold)"></span>24 V live</span><span><span class="sw" style="background:#B8BDC2"></span>Dead</span></p>
+<div class="ctrl" role="radiogroup" aria-label="Thermostat">
+  <strong>Thermostat:</strong>
+  <label><input type="radio" name="ck-call" value="off" checked> Off</label>
+  <label><input type="radio" name="ck-call" value="fan"> Fan on</label>
+  <label><input type="radio" name="ck-call" value="cool"> Cool</label>
+  <button type="button" id="ck-new">New fault</button>
+</div>
+<div class="stage wide">
+  <div><svg id="ckt" class="diagram ck-fig" viewBox="0 0 700 440" role="img" aria-label="Air conditioner wiring: line voltage at the top, 24 volt control circuit below. Test points can be clicked."></svg></div>
+  <div>
+    <h3>What is running</h3>
+    <ul class="ck-status" id="ck-status"></ul>
+    <h3>Meter</h3>
+    <p class="readout" id="ck-meter" aria-live="polite"></p>
+    <ol class="ck-log" id="ck-log" aria-label="Your readings"></ol>
+    <h3>Your diagnosis</h3>
+    <div class="ctrl"><select id="ck-guess" aria-label="Diagnosis"></select><button type="button" id="ck-check">Check</button></div>
+    <p class="ck-fb" id="ck-fb" aria-live="polite"></p>
+  </div>
+</div>
+<h3>How to read it</h3>
+<ul class="steps-list">
+  <li>A closed switch or contact reads 0 V across it. An open one reads the full supply voltage.</li>
+  <li>Measure from R to C first. No 24 V means a transformer or fuse problem.</li>
+  <li>With a cooling call, follow Y from the thermostat to the coil, measuring to C. The point where 24 V disappears is past the fault.</li>
+  <li>If the contactor pulls in but the compressor does not run, measure across each pole: L1 to T1, L2 to T2.</li>
+</ul>
+<div class="chips">
+  <a class="chip" href="../#hvac">HVAC trades math</a>
+</div>
+</section>
+</main>
+<script type="module">
+// 3D control panel for the trainer. circuits.js keeps the 2D schematic one tap away.
+import { mount } from '../textbook/3d/tb3d.js';
+window.HVAC3D = { mount };
+window.dispatchEvent(new Event('hvac3d'));
+</script>
+<script src="circuits.js"></script>
+</body>
+</html>

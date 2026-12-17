@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.27.2.2 Minimum Protection from Precipitation Ingress">
+<title>BCBC 2024 · 9.27.2.2 Minimum Protection from Precipitation Ingress</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.27 CLADDING</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.27.2.2</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Minimum Protection from Precipitation Ingress</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="306" height="256" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Drained and vented air space, (1)(a)</text>
+<rect x="80.0" y="200.0" width="32.5" height="120.0" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="112.5" y="200.0" width="3.9" height="120.0" fill="#55595F" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="116.4" y="200.0" width="31.2" height="120.0" fill="#EAF4F7" stroke="#E4DED8" stroke-width="0.5"/>
+<rect x="116.4" y="200.0" width="31.2" height="120.0" fill="none" stroke="#5C554E" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="147.6" y="200.0" width="41.6" height="120.0" fill="#DCE3E8" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="132" y1="220" x2="132" y2="302" stroke="#1F8A9E" stroke-width="2"/>
+<polygon points="132.0,310.0 127.0,300.0 137.0,300.0" fill="#1F8A9E"/>
+<line x1="116.4" y1="334" x2="147.6" y2="334" stroke="#1A1512" stroke-width="1.3"/>
+<line x1="112.4" y1="338" x2="120.4" y2="330" stroke="#1A1512" stroke-width="2"/>
+<line x1="116.4" y1="325" x2="116.4" y2="343" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="143.6" y1="338" x2="151.6" y2="330" stroke="#1A1512" stroke-width="2"/>
+<line x1="147.6" y1="325" x2="147.6" y2="343" stroke="#5C554E" stroke-width="0.8"/>
+<text x="132" y="354" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">9.5 mm (⅜″) or more</text>
+<text x="200.4" y="220" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Cladding</text>
+<text x="76" y="194" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Sheathing</text>
+<text x="56" y="385.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Air space behind the cladding, full</text>
+<text x="56" y="400" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">height and width (furring dashed)</text>
+<rect x="362" y="152" width="306" height="256" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="382.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="382.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="402" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Open drainage material, (1)(b)</text>
+<rect x="400.0" y="200.0" width="32.5" height="120.0" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="432.5" y="200.0" width="3.9" height="120.0" fill="#55595F" stroke="#1A1512" stroke-width="0.8"/>
+<polyline points="438.4,200.0 460.4,209.0 438.4,218.0 460.4,227.0 438.4,236.0 460.4,245.0 438.4,254.0 460.4,263.0 438.4,272.0 460.4,281.0 438.4,290.0 460.4,299.0 438.4,308.0 460.4,317.0" fill="none" stroke="#3E4248" stroke-width="1.6"/>
+<rect x="462.4" y="200.0" width="41.6" height="120.0" fill="#DCE3E8" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="436.4" y1="334" x2="462.4" y2="334" stroke="#1A1512" stroke-width="1.3"/>
+<line x1="432.4" y1="338" x2="440.4" y2="330" stroke="#1A1512" stroke-width="2"/>
+<line x1="436.4" y1="325" x2="436.4" y2="343" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="458.4" y1="338" x2="466.4" y2="330" stroke="#1A1512" stroke-width="2"/>
+<line x1="462.4" y1="325" x2="462.4" y2="343" stroke="#5C554E" stroke-width="0.8"/>
+<text x="449.4" y="354" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">10 mm (⅜″) or more</text>
+<text x="510" y="220" font-size="11.5" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Cladding</text>
+<text x="376" y="385.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Cross-sectional area 80% or more</text>
+<text x="376" y="400" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">open, full height and width</text>
+<rect x="682" y="152" width="306" height="256" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="702.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="702.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="722" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Loosely fastened cladding, (1)(c)</text>
+<rect x="720.0" y="200.0" width="32.5" height="120.0" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="752.5" y="200.0" width="3.9" height="120.0" fill="#55595F" stroke="#1A1512" stroke-width="0.8"/>
+<polygon points="756.4,200.0 759.4,200.0 759.4,206.0 778.4,240.0 760.4,240.0 760.4,238.0 775.4,237.0 757.4,208.0 756.4,208.0" fill="#DCE3E8" stroke="#1A1512" stroke-width="0.9"/>
+<line x1="746.4" y1="203" x2="762.4" y2="203" stroke="#5A6068" stroke-width="2.2"/>
+<polygon points="756.4,240.0 759.4,240.0 759.4,246.0 778.4,280.0 760.4,280.0 760.4,278.0 775.4,277.0 757.4,248.0 756.4,248.0" fill="#DCE3E8" stroke="#1A1512" stroke-width="0.9"/>
+<line x1="746.4" y1="243" x2="762.4" y2="243" stroke="#5A6068" stroke-width="2.2"/>
+<polygon points="756.4,280.0 759.4,280.0 759.4,286.0 778.4,320.0 760.4,320.0 760.4,318.0 775.4,317.0 757.4,288.0 756.4,288.0" fill="#DCE3E8" stroke="#1A1512" stroke-width="0.9"/>
+<line x1="746.4" y1="283" x2="762.4" y2="283" stroke="#5A6068" stroke-width="2.2"/>
+<text x="786.4" y="218" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Clear air space behind each</text>
+<text x="786.4" y="232" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">component, full width</text>
+<text x="696" y="385.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Cladding loosely fastened, e.g. vinyl</text>
+<text x="696" y="400" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">siding, with a clear air space behind</text>
+<rect x="42" y="420" width="306" height="256" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="440.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="440.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">D</text>
+<text x="82" y="445" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Masonry veneer, (1)(d)</text>
+<rect x="80.0" y="468.0" width="15.0" height="120.0" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="95.0" y="468.0" width="1.8" height="120.0" fill="#55595F" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="126.8" y="468.0" width="108.0" height="41.0" fill="#B8735A" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="126.8" y="512.0" width="108.0" height="41.0" fill="#B8735A" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="126.8" y="556.1" width="108.0" height="31.9" fill="#B8735A" stroke="#1A1512" stroke-width="0.8"/>
+<line x1="96.8" y1="602" x2="126.8" y2="602" stroke="#1A1512" stroke-width="1.3"/>
+<line x1="92.8" y1="606" x2="100.8" y2="598" stroke="#1A1512" stroke-width="2"/>
+<line x1="96.8" y1="593" x2="96.8" y2="611" stroke="#5C554E" stroke-width="0.8"/>
+<line x1="122.8" y1="606" x2="130.8" y2="598" stroke="#1A1512" stroke-width="2"/>
+<line x1="126.8" y1="593" x2="126.8" y2="611" stroke="#5C554E" stroke-width="0.8"/>
+<text x="111.2" y="622" font-size="11.5" font-weight="800" fill="#1A1512" text-anchor="middle" class="fb">Cavity</text>
+<text x="180.8" y="462" font-size="11" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Brick veneer</text>
+<text x="56" y="653.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Masonry cavity wall, or masonry</text>
+<text x="56" y="668" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">veneer to Section 9.20.</text>
+<rect x="362" y="420" width="306" height="256" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="382.0" cy="440.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="382.0" y="440.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">E</text>
+<text x="402" y="445" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Exterior insulation finish, (1)(e)</text>
+<rect x="400.0" y="468.0" width="25.0" height="120.0" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="425.0" y="468.0" width="3.0" height="120.0" fill="#55595F" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="428.0" y="468.0" width="100.0" height="120.0" fill="#F6F3E8" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="428.0" y="476.0" width="4.0" height="8.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.5"/>
+<rect x="428.0" y="496.0" width="4.0" height="8.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.5"/>
+<rect x="428.0" y="516.0" width="4.0" height="8.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.5"/>
+<rect x="428.0" y="536.0" width="4.0" height="8.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.5"/>
+<rect x="428.0" y="556.0" width="4.0" height="8.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.5"/>
+<rect x="428.0" y="576.0" width="4.0" height="8.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.5"/>
+<rect x="528.0" y="468.0" width="4.0" height="120.0" fill="#F2EBDD" stroke="#1A1512" stroke-width="0.8"/>
+<text x="478" y="462" font-size="11" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Insulation board</text>
+<text x="538" y="488" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Lamina</text>
+<text x="376" y="653.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Cladding conforms to Subsection</text>
+<text x="376" y="668" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">9.27.14.</text>
+<rect x="682" y="420" width="306" height="256" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="702.0" cy="440.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="702.0" y="440.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">F</text>
+<text x="722" y="445" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Construction projecting over, (3)</text>
+<rect x="730.0" y="528.0" width="12.0" height="90.0" fill="#E7CB92" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="742.0" y="528.0" width="2.0" height="90.0" fill="#55595F" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="744.0" y="528.0" width="12.0" height="90.0" fill="#EAF4F7" stroke="#E4DED8" stroke-width="0.5"/>
+<rect x="756.0" y="528.0" width="16.0" height="90.0" fill="#DCE3E8" stroke="#1A1512" stroke-width="0.8"/>
+<rect x="710.0" y="488.0" width="230.0" height="40.0" fill="#F5F1E8" stroke="#1A1512" stroke-width="1"/>
+<rect x="740.0" y="488.0" width="12.0" height="40.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="800.0" y="488.0" width="12.0" height="40.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="860.0" y="488.0" width="12.0" height="40.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.6"/>
+<rect x="920.0" y="488.0" width="12.0" height="40.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.6"/>
+<line x1="744" y1="528" x2="756" y2="528" stroke="#B4552D" stroke-width="3"/>
+<text x="790" y="546" font-size="11" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">Air space top closed off</text>
+<text x="790" y="480" font-size="11" font-weight="700" fill="#5C554E" text-anchor="start" class="fb">Concealed space in the projection</text>
+<text x="696" y="653.625" font-size="11.5" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Air space or drainage material not</text>
+<text x="696" y="668" font-size="11.5" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">contiguous with concealed spaces</text>
+<rect x="42" y="690" width="952" height="238" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="712" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">CLAUSES REFERRED TO IN THE PANEL</text>
+<text x="64" y="742" font-size="11.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Sentence (2): (a) penetrations for windows, doors and services, (b) flashing, and (c) furring, provided the furring does not make up more than 20%</text>
+<text x="64" y="758.675" font-size="11.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">of the furred area, and (d) insect screen, provided the screen allows for drainage and venting of the airspace.</text>
+<text x="64" y="787.35" font-size="11.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Sentence (5): (a) the number of degree-days is less than 3400 and the moisture index is greater than 0.90, or (b) the number of degree-days is 3400</text>
+<text x="64" y="804.025" font-size="11.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">or more, and the moisture index is greater than 1.00.</text>
+<text x="64" y="832.7" font-size="11.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">Sentence (6): (a) it can be shown that omitting the capillary break will not adversely affect the performance of the building assemblies, (b) the</text>
+<text x="64" y="849.375" font-size="11.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">building is an accessory building, or (c) the wall (i) is constructed of non-moisture-sensitive materials, and intersecting or supported floors are</text>
+<text x="64" y="866.05" font-size="11.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">also constructed of non-moisture-sensitive materials, or (ii) is constructed as a mass wall of sufficient thickness to minimize the transfer of</text>
+<text x="64" y="882.725" font-size="11.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">moisture to the interior.</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Except as provided in Sentence (2), a cladding assembly is deemed to have</text>
+<text x="1092" y="240.95" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">a capillary break between the cladding and the backing assembly, where</text>
+<text x="1092" y="255.9" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(a) there is a drained and vented air space not less than 9.5 mm (⅜″) deep</text>
+<text x="1092" y="270.18" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">behind the cladding, over the full height and width of the wall (see also</text>
+<text x="1092" y="284.46" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">Article 9.27.5.3.), (b) an open drainage material, not less than 10 mm (⅜″)</text>
+<text x="1092" y="298.74" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">thick and with a cross-sectional area that is not less than 80% open, is</text>
+<text x="1092" y="313.02" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">installed between the cladding and the backing, over the full height and width</text>
+<text x="1092" y="327.3" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">of the wall, (c) the cladding is loosely fastened to the backing and behind each</text>
+<text x="1092" y="341.58" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">cladding component there is a clear air space that is (i) continuous for the</text>
+<text x="1092" y="355.86" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">full width of the component, (ii) reserved, (iii) reserved, (d) the wall is a</text>
+<text x="1092" y="370.14" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">masonry cavity wall or the cladding is masonry veneer constructed according to</text>
+<text x="1092" y="384.42" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">Section 9.20., or (e) the cladding conforms to Subsection 9.27.14.</text>
+<text x="1092" y="399.7" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.27.2.2.(1)</text>
+<circle cx="1068" cy="419.475" r="13" fill="#B4552D"/>
+<text x="1068" y="419.975" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="425.475" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">The drained and vented air space, and drainage material described in</text>
+<text x="1092" y="440.425" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Sentence (1) may be interrupted by</text>
+<text x="1092" y="455.375" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(a) to (d): see the box below the drawings.</text>
+<text x="1092" y="470.655" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.27.2.2.(2)</text>
+<circle cx="1068" cy="490.43" r="13" fill="#B4552D"/>
+<text x="1068" y="490.93" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="496.43" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Where a construction projects over the top of the drained and vented air</text>
+<text x="1092" y="511.38" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">space described in Clause (1)(a) or over the drainage material described</text>
+<text x="1092" y="526.33" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">in Clause (1)(b), the air space or drainage material is not contiguous</text>
+<text x="1092" y="541.28" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">with concealed spaces in the projecting construction.</text>
+<text x="1092" y="557.23" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.27.2.2.(3)</text>
+<circle cx="1068" cy="577.005" r="13" fill="#B4552D"/>
+<text x="1068" y="577.505" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">4</text>
+<text x="1092" y="583.005" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Exterior walls exposed to precipitation are protected against</text>
+<text x="1092" y="597.955" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">precipitation ingress by an exterior cladding assembly consisting of a</text>
+<text x="1092" y="612.905" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">first plane of protection and a second plane of protection, where such</text>
+<text x="1092" y="627.855" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">walls enclose spaces of residential occupancy or spaces that directly</text>
+<text x="1092" y="642.805" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">serve spaces of residential occupancy.</text>
+<text x="1092" y="658.755" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.27.2.2.(4)</text>
+<circle cx="1068" cy="678.53" r="13" fill="#B4552D"/>
+<text x="1068" y="679.03" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">5</text>
+<text x="1092" y="684.53" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">Except as provided in Sentence (6), exterior walls exposed to</text>
+<text x="1092" y="699.48" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">precipitation are protected against precipitation ingress by an exterior</text>
+<text x="1092" y="714.43" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">cladding assembly consisting of a first plane of protection and a second</text>
+<text x="1092" y="729.38" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">plane of protection incorporating a capillary break, where</text>
+<text x="1092" y="744.33" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(a) and (b): see the box below the drawings. (See Sentence 1.1.3.1.(1) and</text>
+<text x="1092" y="758.61" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">Appendix C for information on the moisture index.)</text>
+<text x="1092" y="773.89" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.27.2.2.(5)</text>
+<circle cx="1068" cy="793.665" r="13" fill="#B4552D"/>
+<text x="1068" y="794.165" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">6</text>
+<text x="1092" y="799.665" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">In exterior walls described in Sentence (5), the first and second planes</text>
+<text x="1092" y="814.615" font-size="11.5" font-weight="600" fill="#1A1512" class="fb">of protection need not incorporate a capillary break, where</text>
+<text x="1092" y="829.565" font-size="10.5" font-weight="400" fill="#5C554E" class="fb">(a) to (c): see the box below the drawings.</text>
+<text x="1092" y="844.845" font-size="9.03" font-weight="600" fill="#7F3A1E" class="fm">9.27.2.2.(6)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">The Article heading carries "(See Note A-9.27.2.2.)". As printed: Clause (1)(c) lists "(ii) reserved, (iii) reserved". Sections not to the same scale.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.27.2.2. (page 9-254)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

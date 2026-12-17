@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.10.17.8 Light Diffusers and Lenses">
+<title>BCBC 2024 · 9.10.17.8 Light Diffusers and Lenses</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.10 FIRE PROTECTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.10.17.8</text>
+<text x="297.84" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Light Diffusers and Lenses</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="107.1,365.6 547.7,620.0 547.7,613.7 107.1,359.3" fill="#E0D9CE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="632.9,570.8 547.7,620.0 547.7,613.7 632.9,564.5" fill="#D0C7BA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="192.3,310.1 632.9,564.5 547.7,613.7 107.1,359.3" fill="#EFEAE2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="186.9,313.3 627.5,567.7 627.5,458.8 186.9,204.4" fill="#B6DCC1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="632.9,564.5 627.5,567.7 627.5,458.8 632.9,455.6" fill="#99CBA8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="192.3,201.3 632.9,455.6 627.5,458.8 186.9,204.4" fill="#D3EBD9" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="107.1,359.3 112.5,362.5 112.5,253.6 107.1,250.5" fill="#B6DCC1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="192.3,316.4 112.5,362.5 112.5,253.6 192.3,207.5" fill="#99CBA8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="186.9,204.4 192.3,207.5 112.5,253.6 107.1,250.5" fill="#D3EBD9" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="107.1,250.5 547.7,504.8 547.7,503.6 107.1,249.2" fill="#B6DCC1" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="632.9,455.6 547.7,504.8 547.7,503.6 632.9,454.4" fill="#99CBA8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="192.3,200.0 632.9,454.4 547.7,503.6 107.1,249.2" fill="#D3EBD9" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="174.2,250.2 217.7,275.4 217.7,273.7 174.2,248.6" fill="#F1F3F5" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="246.7,258.6 217.7,275.4 217.7,273.7 246.7,256.9" fill="#E3E6EA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="203.2,231.8 246.7,256.9 217.7,273.7 174.2,248.6" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="279.3,311.0 322.9,336.1 322.9,334.4 279.3,309.3" fill="#F1F3F5" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="351.9,319.3 322.9,336.1 322.9,334.4 351.9,317.7" fill="#E3E6EA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="308.4,292.5 351.9,317.7 322.9,334.4 279.3,309.3" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="384.5,371.7 428.0,396.8 428.0,395.1 384.5,370.0" fill="#F1F3F5" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="457.0,380.1 428.0,396.8 428.0,395.1 457.0,378.4" fill="#E3E6EA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="413.5,353.3 457.0,378.4 428.0,395.1 384.5,370.0" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="489.7,432.4 533.2,457.5 533.2,455.9 489.7,430.7" fill="#F1F3F5" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="562.2,440.8 533.2,457.5 533.2,455.9 562.2,439.1" fill="#E3E6EA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="518.7,414.0 562.2,439.1 533.2,455.9 489.7,430.7" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<line x1="351.9" y1="317.7" x2="393.1" y2="293.9" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="413.5" y1="353.3" x2="454.7" y2="329.5" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="391.8" y1="294.6" x2="453.4" y2="330.2" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="386.8" y1="299.6" x2="396.8" y2="289.6" stroke="#1A1512" stroke-width="2"/>
+<line x1="448.4" y1="335.2" x2="458.4" y2="325.2" stroke="#1A1512" stroke-width="2"/>
+<text x="422.6" y="304.4" font-size="13" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">1.7 m</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="10.66"> (5′-6⅞″)</tspan></text>
+<circle cx="525.9" cy="434.9" r="3.2" fill="#1A1512"/>
+<path d="M525.9 434.9 L640.0 230.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="230.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="640.0" y="230.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="660.0" y="235.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Light diffuser: rated above the</text>
+<text x="660.0" y="252.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">ceiling limit, meets 3.1.13.4.(1)</text><rect x="40" y="652" width="954" height="272" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="54" y="674" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">SENTENCE 3.1.13.4.(1): COMBUSTIBLE LIGHT DIFFUSERS AND LENSES</text>
+<text x="64" y="714" font-size="14" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">(a)</text>
+<text x="98" y="714" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">flame-spread rating not more than 250 and smoke developed classification not more than 600,</text>
+<text x="98" y="734" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">tested to CAN/ULC-S102.2</text>
+<text x="64" y="768" font-size="14" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">(b)</text>
+<text x="98" y="768" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">fall to the bottom of the test apparatus before igniting, tested to CAN/ULC-S102.3</text>
+<text x="64" y="802" font-size="14" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">(c)</text>
+<text x="98" y="802" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">not prevented from falling from the ceiling by construction located beneath them</text>
+<text x="64" y="836" font-size="14" font-weight="800" fill="#B4552D" text-anchor="start" class="fb">(d)</text>
+<text x="98" y="836" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">not used in a corridor required to be separated by a fire separation, or in an exit shaft, unless</text>
+<text x="98" y="856" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb">each is not more than 1 m² (10.8 ft²) in area and they are not less than 1.2 m (3′-11¼″) apart</text>
+<text x="64" y="906" font-size="12" font-weight="500" fill="#5C554E" text-anchor="start" class="fb">Not applicable in Group A, Division 1. Drawn: diffusers 1.2 m by 0.8 m, 1.7 m apart.</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Light diffusers and lenses with flame-spread</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">ratings that exceed those permitted for the</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">ceiling finish conform to Sentence</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">3.1.13.4.(1)</text>
+<text x="1092" y="320.6" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.10.17.8.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: a corridor ceiling seen from above, as if transparent, with four light diffusers.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.10.17.8. (page 9-94), with Sentence 3.1.13.4.(1)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

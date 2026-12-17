@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.10.5.1 Permitted Openings in Wall and Ceiling Membranes">
+<title>BCBC 2024 · 9.10.5.1 Permitted Openings in Wall and Ceiling Membranes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.10 FIRE PROTECTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.10.5.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Permitted Openings in Wall and Ceiling Membranes</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="244.6,292.5 410.7,388.3 410.7,292.5 244.6,196.6" fill="#E7E6E1" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="411.7,387.7 410.7,388.3 410.7,292.5 411.7,291.8" fill="#D6D4CE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="245.7,196.0 411.7,291.8 410.7,292.5 244.6,196.6" fill="#FAFAF7" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="237.2,296.7 240.4,298.5 240.4,202.7 237.2,200.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="247.8,294.3 240.4,298.5 240.4,202.7 247.8,198.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="244.6,196.6 247.8,198.4 240.4,202.7 237.2,200.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="240.4,298.5 270.5,315.9 270.5,220.0 240.4,202.7" fill="#D6DDBE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="277.8,311.6 270.5,315.9 270.5,220.0 277.8,215.8" fill="#C2CBA3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="247.8,198.4 277.8,215.8 270.5,220.0 240.4,202.7" fill="#E9EDD9" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="270.5,315.9 273.6,317.7 273.6,221.9 270.5,220.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="281.0,313.4 273.6,317.7 273.6,221.9 281.0,217.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="277.8,215.8 281.0,217.6 273.6,221.9 270.5,220.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="273.6,317.7 303.7,335.1 303.7,239.2 273.6,221.9" fill="#D6DDBE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="311.0,330.8 303.7,335.1 303.7,239.2 311.0,234.9" fill="#C2CBA3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="281.0,217.6 311.0,234.9 303.7,239.2 273.6,221.9" fill="#E9EDD9" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="303.7,335.1 306.8,336.9 306.8,241.0 303.7,239.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="314.2,332.6 306.8,336.9 306.8,241.0 314.2,236.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="311.0,234.9 314.2,236.8 306.8,241.0 303.7,239.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="306.8,336.9 336.9,354.2 336.9,258.4 306.8,241.0" fill="#D6DDBE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="344.2,350.0 336.9,354.2 336.9,258.4 344.2,254.1" fill="#C2CBA3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="314.2,236.8 344.2,254.1 336.9,258.4 306.8,241.0" fill="#E9EDD9" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="336.9,354.2 340.0,356.1 340.0,260.2 336.9,258.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="347.4,351.8 340.0,356.1 340.0,260.2 347.4,255.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="344.2,254.1 347.4,255.9 340.0,260.2 336.9,258.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="340.0,356.1 370.1,373.4 370.1,277.6 340.0,260.2" fill="#D6DDBE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="377.4,369.1 370.1,373.4 370.1,277.6 377.4,273.3" fill="#C2CBA3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="347.4,255.9 377.4,273.3 370.1,277.6 340.0,260.2" fill="#E9EDD9" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="370.1,373.4 373.2,375.2 373.2,279.4 370.1,277.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="380.6,371.0 373.2,375.2 373.2,279.4 380.6,275.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="377.4,273.3 380.6,275.1 373.2,279.4 370.1,277.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="373.2,375.2 403.3,392.6 403.3,296.7 373.2,279.4" fill="#D6DDBE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="410.7,388.3 403.3,392.6 403.3,296.7 410.7,292.5" fill="#C2CBA3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="380.6,275.1 410.7,292.5 403.3,296.7 373.2,279.4" fill="#E9EDD9" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="403.3,392.6 406.4,394.4 406.4,298.5 403.3,296.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="413.8,390.1 406.4,394.4 406.4,298.5 413.8,294.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="410.7,292.5 413.8,294.3 406.4,298.5 403.3,296.7" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="236.2,297.3 307.6,338.5 307.6,242.7 236.2,201.5" fill="#E7E6E1" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="308.6,337.9 307.6,338.5 307.6,242.7 308.6,242.1" fill="#D6D4CE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="237.2,200.9 308.6,242.1 307.6,242.7 236.2,201.5" fill="#FAFAF7" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="334.1,353.9 405.4,395.0 405.4,299.2 334.1,258.0" fill="#E7E6E1" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="406.4,394.4 405.4,395.0 405.4,299.2 406.4,298.5" fill="#D6D4CE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="335.2,257.4 406.4,298.5 405.4,299.2 334.1,258.0" fill="#FAFAF7" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="307.6,338.5 334.1,353.9 334.1,325.1 307.6,309.8" fill="#E7E6E1" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="335.2,353.3 334.1,353.9 334.1,325.1 335.2,324.5" fill="#D6D4CE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="308.6,309.2 335.2,324.5 334.1,325.1 307.6,309.8" fill="#FAFAF7" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="307.6,261.9 334.1,277.2 334.1,258.0 307.6,242.7" fill="#E7E6E1" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="335.2,276.6 334.1,277.2 334.1,258.0 335.2,257.4" fill="#D6D4CE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="308.6,242.1 335.2,257.4 334.1,258.0 307.6,242.7" fill="#FAFAF7" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<circle cx="324.3" cy="291.5" r="3.2" fill="#1A1512"/>
+<path d="M324.3 291.5 L640.0 200.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="200.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<path d="M635.2 195.2 L644.8 204.8 M644.8 195.2 L635.2 204.8" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+<text x="660.0" y="205.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Opening into the assembly: not permitted</text>
+<text x="660.0" y="222.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">unless the assembly has been tested and</text>
+<text x="660.0" y="239.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">rated for such openings</text><rect x="42" y="152" width="954" height="251" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="84" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Rated wall membrane with an opening cut into it</text><polygon points="244.6,555.5 410.7,651.3 410.7,555.5 244.6,459.6" fill="#E7E6E1" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="411.7,650.7 410.7,651.3 410.7,555.5 411.7,554.8" fill="#D6D4CE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="245.7,459.0 411.7,554.8 410.7,555.5 244.6,459.6" fill="#FAFAF7" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="237.2,559.7 240.4,561.5 240.4,465.7 237.2,463.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="247.8,557.3 240.4,561.5 240.4,465.7 247.8,461.4" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="244.6,459.6 247.8,461.4 240.4,465.7 237.2,463.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="240.4,561.5 270.5,578.9 270.5,483.0 240.4,465.7" fill="#D6DDBE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="277.8,574.6 270.5,578.9 270.5,483.0 277.8,478.8" fill="#C2CBA3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="247.8,461.4 277.8,478.8 270.5,483.0 240.4,465.7" fill="#E9EDD9" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="270.5,578.9 273.6,580.7 273.6,484.9 270.5,483.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="281.0,576.4 273.6,580.7 273.6,484.9 281.0,480.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="277.8,478.8 281.0,480.6 273.6,484.9 270.5,483.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="273.6,580.7 303.7,598.1 303.7,502.2 273.6,484.9" fill="#D6DDBE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="311.0,593.8 303.7,598.1 303.7,502.2 311.0,497.9" fill="#C2CBA3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="281.0,480.6 311.0,497.9 303.7,502.2 273.6,484.9" fill="#E9EDD9" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="303.7,598.1 306.8,599.9 306.8,504.0 303.7,502.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="314.2,595.6 306.8,599.9 306.8,504.0 314.2,499.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="311.0,497.9 314.2,499.8 306.8,504.0 303.7,502.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="306.8,599.9 336.9,617.2 336.9,521.4 306.8,504.0" fill="#D6DDBE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="344.2,613.0 336.9,617.2 336.9,521.4 344.2,517.1" fill="#C2CBA3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="314.2,499.8 344.2,517.1 336.9,521.4 306.8,504.0" fill="#E9EDD9" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="336.9,617.2 340.0,619.1 340.0,523.2 336.9,521.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="347.4,614.8 340.0,619.1 340.0,523.2 347.4,518.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="344.2,517.1 347.4,518.9 340.0,523.2 336.9,521.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="340.0,619.1 370.1,636.4 370.1,540.6 340.0,523.2" fill="#D6DDBE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="377.4,632.1 370.1,636.4 370.1,540.6 377.4,536.3" fill="#C2CBA3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="347.4,518.9 377.4,536.3 370.1,540.6 340.0,523.2" fill="#E9EDD9" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="370.1,636.4 373.2,638.2 373.2,542.4 370.1,540.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="380.6,634.0 373.2,638.2 373.2,542.4 380.6,538.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="377.4,536.3 380.6,538.1 373.2,542.4 370.1,540.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="373.2,638.2 403.3,655.6 403.3,559.7 373.2,542.4" fill="#D6DDBE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="410.7,651.3 403.3,655.6 403.3,559.7 410.7,555.5" fill="#C2CBA3" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="380.6,538.1 410.7,555.5 403.3,559.7 373.2,542.4" fill="#E9EDD9" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="403.3,655.6 406.4,657.4 406.4,561.5 403.3,559.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="413.8,653.1 406.4,657.4 406.4,561.5 413.8,557.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="410.7,555.5 413.8,557.3 406.4,561.5 403.3,559.7" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="236.2,560.3 405.4,658.0 405.4,562.2 236.2,464.5" fill="#E7E6E1" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="406.4,657.4 405.4,658.0 405.4,562.2 406.4,561.5" fill="#D6D4CE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="237.2,463.9 406.4,561.5 405.4,562.2 236.2,464.5" fill="#FAFAF7" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="259.9,541.8 265.7,545.2 265.7,534.2 259.9,530.8" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="266.9,544.5 265.7,545.2 265.7,534.2 266.9,533.5" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="261.1,530.1 266.9,533.5 265.7,534.2 259.9,530.8" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="261.8,540.3 263.5,541.2 263.5,535.9 261.8,535.0" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="263.7,541.1 263.5,541.2 263.5,535.9 263.7,535.8" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="262.0,534.9 263.7,535.8 263.5,535.9 261.8,535.0" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="342.9,589.8 348.8,593.1 348.8,582.1 342.9,578.7" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="349.9,592.4 348.8,593.1 348.8,582.1 349.9,581.4" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="344.1,578.1 349.9,581.4 348.8,582.1 342.9,578.7" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="344.9,588.2 346.5,589.1 346.5,583.9 344.9,582.9" fill="#B7BEC5" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="346.7,589.0 346.5,589.1 346.5,583.9 346.7,583.8" fill="#9DA5AE" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="345.0,582.8 346.7,583.8 346.5,583.9 344.9,582.9" fill="#D3D8DD" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<circle cx="263.5" cy="534.5" r="3.2" fill="#1A1512"/>
+<path d="M263.5 534.5 L640.0 462.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="462.0" r="12" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M634.6 462.0 l3.6 4.2 l6.6 -8.4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="660.0" y="467.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Electrical and similar service outlet boxes:</text>
+<text x="660.0" y="484.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">permitted, where the outlet boxes and the</text>
+<text x="660.0" y="501.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">penetrations conform to Article 9.10.9.8.</text><rect x="42" y="415" width="954" height="251" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="435.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="435.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="84" y="440" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Rated wall membrane with outlet boxes</text><polygon points="173.3,805.5 373.4,921.0 373.4,919.8 173.3,804.2" fill="#E7E6E1" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="476.7,861.4 373.4,921.0 373.4,919.8 476.7,860.2" fill="#D6D4CE" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="276.6,744.6 476.7,860.2 373.4,919.8 173.3,804.2" fill="#FAFAF7" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="273.4,746.5 473.5,862.0 473.5,839.4 273.4,723.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="476.7,860.2 473.5,862.0 473.5,839.4 476.7,837.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="276.6,722.0 476.7,837.5 473.5,839.4 273.4,723.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="216.1,776.9 341.2,849.1 341.2,830.8 216.1,758.6" fill="#C9D0D6" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="362.0,837.1 341.2,849.1 341.2,830.8 362.0,818.8" fill="#B1BAC2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="236.9,746.6 362.0,818.8 341.2,830.8 216.1,758.6" fill="#E1E6EA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="240.0,765.7 440.2,881.3 440.2,858.6 240.0,743.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="443.3,879.4 440.2,881.3 440.2,858.6 443.3,856.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="243.2,741.3 443.3,856.8 440.2,858.6 240.0,743.1" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="206.7,785.0 406.8,900.5 406.8,877.9 206.7,762.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="410.0,898.7 406.8,900.5 406.8,877.9 410.0,876.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="209.8,760.5 410.0,876.1 406.8,877.9 206.7,762.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="338.3,853.4 369.9,871.7 369.9,849.6 338.3,831.3" fill="#C9D0D6" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="396.6,856.3 369.9,871.7 369.9,849.6 396.6,834.2" fill="#B1BAC2" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="364.9,815.9 396.6,834.2 369.9,849.6 338.3,831.3" fill="#E1E6EA" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="173.3,804.2 373.4,919.8 373.4,897.1 173.3,781.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="376.6,917.9 373.4,919.8 373.4,897.1 376.6,895.3" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="176.5,779.8 376.6,895.3 373.4,897.1 173.3,781.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<circle cx="367.4" cy="832.7" r="3.2" fill="#1A1512"/>
+<path d="M367.4 832.7 L640.0 722.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="640.0" cy="722.0" r="12" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M634.6 722.0 l3.6 4.2 l6.6 -8.4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="660.0" y="727.0" font-size="14" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Openings leading to ducts in the ceiling</text>
+<text x="660.0" y="744.1" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">space: permitted for assemblies rated by</text>
+<text x="660.0" y="761.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">Table 9.10.3.1.-B or Appendix D, where the</text>
+<text x="660.0" y="778.2" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">ducts, the amount of openings and their</text>
+<text x="660.0" y="795.3" font-size="12.04" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">protection conform to Appendix D</text><rect x="42" y="678" width="954" height="251" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="64.0" cy="698.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="64.0" y="698.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="84" y="703" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Rated membrane ceiling seen from the ceiling space above</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">A membrane forming part of an assembly</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">required to have a fire-resistance rating is</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">not pierced by openings into the assembly</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">unless the assembly has been tested and rated</text>
+<text x="1092" y="319.6" font-size="18" font-weight="600" fill="#1A1512" class="fb">for such openings</text>
+<text x="1092" y="343" font-size="17" font-weight="400" fill="#5C554E" class="fb">Except as permitted in Sentences (2) and (3).</text>
+<text x="1092" y="367.12" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.10.5.1.(1)</text>
+<circle cx="1068" cy="403.47" r="13" fill="#B4552D"/>
+<text x="1068" y="403.97" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="409.47" font-size="18" font-weight="600" fill="#1A1512" class="fb">A wall or ceiling membrane forming part of an</text>
+<text x="1092" y="432.87" font-size="18" font-weight="600" fill="#1A1512" class="fb">assembly required to have a fire-resistance</text>
+<text x="1092" y="456.27" font-size="18" font-weight="600" fill="#1A1512" class="fb">rating is permitted to be pierced by openings</text>
+<text x="1092" y="479.67" font-size="18" font-weight="600" fill="#1A1512" class="fb">for electrical and similar service outlet</text>
+<text x="1092" y="503.07" font-size="18" font-weight="600" fill="#1A1512" class="fb">boxes</text>
+<text x="1092" y="526.47" font-size="17" font-weight="400" fill="#5C554E" class="fb">Provided such outlet boxes and the penetrations</text>
+<text x="1092" y="549.59" font-size="17" font-weight="400" fill="#5C554E" class="fb">conform to Article 9.10.9.8.</text>
+<text x="1092" y="573.71" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.10.5.1.(2)</text>
+<circle cx="1068" cy="610.06" r="13" fill="#B4552D"/>
+<text x="1068" y="610.56" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">3</text>
+<text x="1092" y="616.06" font-size="18" font-weight="600" fill="#1A1512" class="fb">A membrane ceiling forming part of an assembly</text>
+<text x="1092" y="639.46" font-size="18" font-weight="600" fill="#1A1512" class="fb">assigned a fire-resistance rating on the basis</text>
+<text x="1092" y="662.86" font-size="18" font-weight="600" fill="#1A1512" class="fb">of Table 9.10.3.1.-B or Appendix D is</text>
+<text x="1092" y="686.26" font-size="18" font-weight="600" fill="#1A1512" class="fb">permitted to be pierced by openings leading to</text>
+<text x="1092" y="709.66" font-size="18" font-weight="600" fill="#1A1512" class="fb">ducts within the ceiling space</text>
+<text x="1092" y="733.06" font-size="17" font-weight="400" fill="#5C554E" class="fb">Provided the ducts, the amount of openings and</text>
+<text x="1092" y="756.18" font-size="17" font-weight="400" fill="#5C554E" class="fb">their protection conform to the requirements of</text>
+<text x="1092" y="779.3" font-size="17" font-weight="400" fill="#5C554E" class="fb">Appendix D.</text>
+<text x="1092" y="803.42" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.10.5.1.(3)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: samples of rated assemblies, cut to show the framing. Sizes and positions are illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.10.5.1. (page 9-63)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

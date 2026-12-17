@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.3.3.1 Sheet Metal Thickness">
+<title>BCBC 2024 · 9.3.3.1 Sheet Metal Thickness</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.3 MATERIALS, SYSTEMS AND EQUIPMENT</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.3.3.1</text>
+<text x="246.32" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Sheet Metal Thickness</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="210.0,525.5 499.2,692.5 499.2,680.0 210.0,513.0" fill="#DCE1E5" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="680.0,588.1 499.2,692.5 499.2,680.0 680.0,575.6" fill="#C8CFD5" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="390.8,408.6 680.0,575.6 499.2,680.0 210.0,513.0" fill="#EEF1F3" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="210.0,513.0 499.2,680.0 499.2,625.7 210.0,458.7" fill="#B7BEC5" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="680.0,575.6 499.2,680.0 499.2,625.7 680.0,521.3" fill="#9DA5AE" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="390.8,354.3 680.0,521.3 499.2,625.7 210.0,458.7" fill="#D3D8DD" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="210.0,458.7 499.2,625.7 499.2,613.2 210.0,446.2" fill="#DCE1E5" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="680.0,521.3 499.2,625.7 499.2,613.2 680.0,508.8" fill="#C8CFD5" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="390.8,341.8 680.0,508.8 499.2,613.2 210.0,446.2" fill="#EEF1F3" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<line x1="499.2" y1="692.5" x2="411.4" y2="743.2" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="499.2" y1="613.2" x2="411.4" y2="663.9" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="417.9" y1="739.4" x2="417.9" y2="660.1" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="412.9" y1="744.4" x2="422.9" y2="734.4" stroke="#1A1512" stroke-width="2"/>
+<line x1="412.9" y1="665.1" x2="422.9" y2="655.1" stroke="#1A1512" stroke-width="2"/>
+<text x="407.9" y="705.8" font-size="15" font-weight="500" fill="#1A1512" text-anchor="end" class="fb h"><tspan class="fb" font-weight="700" fill="#B4552D">measured</tspan></text>
+<circle cx="571.5" cy="577.7" r="3.2" fill="#1A1512"/>
+<path d="M571.5 577.7 L721.5 477.7" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="721.5" cy="477.7" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="721.5" y="478.2" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="741.5" y="482.7" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Galvanizing coat</text>
+<text x="741.5" y="501.0" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">counted in the thickness,</text>
+<text x="741.5" y="519.3" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">unless the Part says otherwise</text>
+<circle cx="607.7" cy="590.2" r="3.2" fill="#1A1512"/>
+<path d="M607.7 590.2 L777.7 600.2" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="777.7" cy="600.2" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="777.7" y="600.7" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="797.7" y="605.2" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Base metal</text>
+<text x="797.7" y="623.5" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">minimum thickness at any point</text>
+<circle cx="571.5" cy="644.5" r="3.2" fill="#1A1512"/>
+<path d="M571.5 644.5 L721.5 754.5" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="721.5" cy="754.5" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="721.5" y="755.0" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="741.5" y="759.5" font-size="15" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Galvanizing coat</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Minimum sheet metal thicknesses in Part 9 are</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">actual minimum base metal thicknesses measured</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">at any point of the material.</text>
+<text x="1092" y="297.2" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.3.3.1.(1)</text>
+<circle cx="1068" cy="333.55" r="13" fill="#B4552D"/>
+<text x="1068" y="334.05" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="1092" y="339.55" font-size="18" font-weight="600" fill="#1A1512" class="fb">For galvanized steel under 9.3.3.2.(1), the</text>
+<text x="1092" y="362.95" font-size="18" font-weight="600" fill="#1A1512" class="fb">thickness includes the galvanizing coating</text>
+<text x="1092" y="386.35" font-size="17" font-weight="400" fill="#5C554E" class="fb">Unless otherwise indicated.</text>
+<text x="1092" y="410.47" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.3.3.1.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: a cut sheet with the coating layers exaggerated so they can be seen.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.3.3.1. (page 9-14)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.3.2.6 Lumber Dimensions">
+<title>BCBC 2024 · 9.3.2.6 Lumber Dimensions</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.3 MATERIALS, SYSTEMS AND EQUIPMENT</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.3.2.6</text>
+<text x="246.32" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Lumber Dimensions</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="9 2 53 56" role="img" aria-label="Ferralith Learning"><defs><linearGradient id="pliron" x1="0" x2="1"><stop offset="0" stop-color="#ff6a2b"/><stop offset=".55" stop-color="#ff3f5e"/><stop offset="1" stop-color="#b8308f"/></linearGradient><linearGradient id="plirontop" x1="0" x2="1"><stop offset="0" stop-color="#ffd36a"/><stop offset="1" stop-color="#ff9a5c"/></linearGradient><linearGradient id="pllit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><linearGradient id="pltide" x1="0" x2="1"><stop offset="0" stop-color="#16e0b0"/><stop offset=".6" stop-color="#3ab8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient><filter id="plglow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="plsoft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.2"/></filter></defs><polygon points="27.00,50.00 33.82,46.04 33.82,53.04 27.00,57.00" fill="#3f3c37"/><polygon points="10.00,50.00 27.00,50.00 33.82,46.04 16.82,46.04" fill="#99958f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="#6d675f"/><polygon points="10.00,50.00 27.00,50.00 27.00,57.00 10.00,57.00" fill="url(#pllit)"/><polygon points="25.00,41.00 31.82,37.04 31.82,44.04 25.00,48.00" fill="#504c46"/><polygon points="10.00,41.00 25.00,41.00 31.82,37.04 16.82,37.04" fill="#ada8a0"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="#8a8378"/><polygon points="10.00,41.00 25.00,41.00 25.00,48.00 10.00,48.00" fill="url(#pllit)"/><polygon points="45.00,30.00 51.82,26.04 51.82,35.04 45.00,39.00" fill="#7c1c52"/><polygon points="10.00,30.00 45.00,30.00 51.82,26.04 16.82,26.04" fill="url(#plirontop)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pliron)"/><polygon points="10.00,30.00 45.00,30.00 45.00,39.00 10.00,39.00" fill="url(#pllit)"/><polygon points="26.00,21.00 32.82,17.04 32.82,24.04 26.00,28.00" fill="#625e57"/><polygon points="10.00,21.00 26.00,21.00 32.82,17.04 16.82,17.04" fill="#c3beb6"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="#a9a296"/><polygon points="10.00,21.00 26.00,21.00 26.00,28.00 10.00,28.00" fill="url(#pllit)"/><polygon points="54.00,7.00 60.82,3.04 60.82,15.04 54.00,19.00" fill="#757169"/><polygon points="10.00,7.00 54.00,7.00 60.82,3.04 16.82,3.04" fill="#d9d4cb"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="#c9c2b5"/><polygon points="10.00,7.00 54.00,7.00 54.00,19.00 10.00,19.00" fill="url(#pllit)"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="574.3,427.2 734.8,519.9 734.8,510.1 574.3,417.5" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="813.7,474.4 734.8,519.9 734.8,510.1 813.7,464.6" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="653.1,371.9 813.7,464.6 734.8,510.1 574.3,417.5" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="625.5,407.4 752.3,480.6 752.3,451.6 625.5,378.4" fill="#DDB683" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="763.0,474.4 752.3,480.6 752.3,451.6 763.0,445.4" fill="#C99E68" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="636.2,372.3 763.0,445.4 752.3,451.6 625.5,378.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="763.0,474.4 752.3,480.6 752.3,451.6 763.0,445.4" fill="#BE955C" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="377.1,541.0 537.7,633.7 537.7,624.0 377.1,531.3" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="616.5,588.2 537.7,633.7 537.7,624.0 616.5,578.4" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="456.0,485.8 616.5,578.4 537.7,624.0 377.1,531.3" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="428.4,521.2 555.1,594.4 555.1,548.8 428.4,475.7" fill="#DDB683" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="565.8,588.2 555.1,594.4 555.1,548.8 565.8,542.7" fill="#C99E68" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="439.1,469.5 565.8,542.7 555.1,548.8 428.4,475.7" fill="#EFD1A4" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="565.8,588.2 555.1,594.4 555.1,548.8 565.8,542.7" fill="#BE955C" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="180.0,654.9 340.5,747.5 340.5,737.8 180.0,645.1" fill="#F1EEEA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="419.4,702.0 340.5,747.5 340.5,737.8 419.4,692.3" fill="#E4E0DA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="258.9,599.6 419.4,692.3 340.5,737.8 180.0,645.1" fill="#FFFFFF" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="231.3,635.0 358.0,708.2 358.0,648.4 231.3,575.2" fill="#DDB683" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="368.7,702.0 358.0,708.2 358.0,648.4 368.7,642.2" fill="#C99E68" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="242.0,569.0 368.7,642.2 358.0,648.4 231.3,575.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="368.7,702.0 358.0,708.2 358.0,648.4 368.7,642.2" fill="#BE955C" stroke="#1A1512" stroke-width="1.1" stroke-linejoin="round"/>
+<line x1="752.3" y1="480.6" x2="830.0" y2="525.4" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="752.3" y1="451.6" x2="830.0" y2="496.5" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="819.9" y1="519.6" x2="819.9" y2="490.6" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="814.9" y1="524.6" x2="824.9" y2="514.6" stroke="#1A1512" stroke-width="2"/>
+<line x1="814.9" y1="495.6" x2="824.9" y2="485.6" stroke="#1A1512" stroke-width="2"/>
+<text x="829.9" y="511.1" font-size="15" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">89 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="12.3"> (3½″)</tspan></text>
+<line x1="763.0" y1="445.4" x2="763.0" y2="398.0" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="752.3" y1="451.6" x2="752.3" y2="404.1" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="763.0" y1="409.7" x2="752.3" y2="415.8" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="758.0" y1="414.7" x2="768.0" y2="404.7" stroke="#1A1512" stroke-width="2"/>
+<line x1="747.3" y1="420.8" x2="757.3" y2="410.8" stroke="#1A1512" stroke-width="2"/>
+<text x="767.6" y="402.7" font-size="15" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">38 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="12.3"> (1½″)</tspan></text>
+<line x1="555.1" y1="594.4" x2="632.9" y2="639.2" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="555.1" y1="548.8" x2="632.9" y2="593.7" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="622.7" y1="633.4" x2="622.7" y2="587.9" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="617.7" y1="638.4" x2="627.7" y2="628.4" stroke="#1A1512" stroke-width="2"/>
+<line x1="617.7" y1="592.9" x2="627.7" y2="582.9" stroke="#1A1512" stroke-width="2"/>
+<text x="632.7" y="616.6" font-size="15" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">140 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="12.3"> (5½″)</tspan></text>
+<line x1="565.8" y1="542.7" x2="565.8" y2="495.2" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="555.1" y1="548.8" x2="555.1" y2="501.4" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="565.8" y1="506.9" x2="555.1" y2="513.1" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="560.8" y1="511.9" x2="570.8" y2="501.9" stroke="#1A1512" stroke-width="2"/>
+<line x1="550.1" y1="518.1" x2="560.1" y2="508.1" stroke="#1A1512" stroke-width="2"/>
+<text x="570.5" y="500.0" font-size="15" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">38 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="12.3"> (1½″)</tspan></text>
+<line x1="358.0" y1="708.2" x2="435.7" y2="753.1" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="358.0" y1="648.4" x2="435.7" y2="693.2" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="425.6" y1="747.2" x2="425.6" y2="687.4" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="420.6" y1="752.2" x2="430.6" y2="742.2" stroke="#1A1512" stroke-width="2"/>
+<line x1="420.6" y1="692.4" x2="430.6" y2="682.4" stroke="#1A1512" stroke-width="2"/>
+<text x="435.6" y="723.3" font-size="15" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">184 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="12.3"> (7¼″)</tspan></text>
+<line x1="368.7" y1="642.2" x2="368.7" y2="594.7" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="358.0" y1="648.4" x2="358.0" y2="600.9" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="368.7" y1="606.4" x2="358.0" y2="612.6" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="363.7" y1="611.4" x2="373.7" y2="601.4" stroke="#1A1512" stroke-width="2"/>
+<line x1="353.0" y1="617.6" x2="363.0" y2="607.6" stroke="#1A1512" stroke-width="2"/>
+<text x="373.3" y="599.5" font-size="15" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">38 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="12.3"> (1½″)</tspan></text>
+<circle cx="699.6" cy="408.8" r="3.2" fill="#1A1512"/>
+<path d="M699.6 408.8 L659.6 298.8" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="659.6" cy="298.8" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="659.6" y="299.3" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="639.6" y="303.8" font-size="15" font-weight="600" fill="#1A1512" text-anchor="end" class="fb h">Actual sizes, determined</text>
+<text x="639.6" y="322.1" font-size="12.9" font-weight="500" fill="#5C554E" text-anchor="end" class="fb h">under CSA O141, “Softwood Lumber”</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Lumber dimensions in Part 9 are actual</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">dimensions, determined under CSA O141,</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">“Softwood Lumber.”</text>
+<text x="1092" y="297.2" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.3.2.6.(1)</text>
+<text x="1092" y="339.55" font-size="18" font-weight="600" fill="#1A1512" class="fb">Standard sizes named in the Notes</text>
+<text x="1092" y="362.95" font-size="17" font-weight="400" fill="#5C554E" class="fb">38 × 89, 38 × 140, 38 × 184, and so on.</text>
+<text x="1092" y="387.07" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">Note A-9.3.2.8.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: three standard sizes, end grain facing right. The imperial figures are conversions of the actual sizes.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.3.2.6. (page 9-12)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>
