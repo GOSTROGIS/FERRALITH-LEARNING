@@ -24,15 +24,24 @@ TRIM_W, TRIM_H = 8.5 * PT, 11 * PT
 BLEED = 0.125 * PT
 PAPER = {"standard-colour": 0.002252, "premium-colour": 0.002347, "white": 0.002252, "cream": 0.0025}
 
-BG = "#1F2221"
-PAPER_INK = "#ECE7DD"
-MUTED = "#A9A294"
-STRATA = ["#2A2E2D", "#33383A", "#3C413F", "#464B48"]
+BG = "#07081A"
+PAPER_INK = "#F6F4FF"
+MUTED = "#AEB0D6"
+STRATA = ["#1B1F4D", "#2A2F66", "#232860", "#13163A"]
+# Ferralith design system gradients: forge (molten, ember, cobalt) and tide (malachite, sky, cobalt)
+DEFS = ('<defs><linearGradient id="forge" x1="0" y1="0" x2="1" y2="0.3"><stop offset="0" stop-color="#FF6A2B"/>'
+        '<stop offset="0.48" stop-color="#FF2E88"/><stop offset="1" stop-color="#7A5CFF"/></linearGradient>'
+        '<linearGradient id="tide" x1="0" y1="0" x2="1" y2="0.3"><stop offset="0" stop-color="#16E0B0"/>'
+        '<stop offset="0.55" stop-color="#3AB8FF"/><stop offset="1" stop-color="#7A5CFF"/></linearGradient>'
+        '<radialGradient id="glowA" cx="0.92" cy="0.05" r="0.6"><stop offset="0" stop-color="#7A5CFF" stop-opacity="0.45"/>'
+        '<stop offset="1" stop-color="#7A5CFF" stop-opacity="0"/></radialGradient>'
+        '<radialGradient id="glowB" cx="0.05" cy="0.95" r="0.55"><stop offset="0" stop-color="#FF2E88" stop-opacity="0.28"/>'
+        '<stop offset="1" stop-color="#FF2E88" stop-opacity="0"/></radialGradient></defs>')
 MARK = [(10, 7, 44, 12, "#ECE7DD"), (10, 21, 16, 7, "#CDC7BC"), (10, 30, 35, 9, None),
         (10, 41, 15, 7, "#AAA59B"), (10, 50, 17, 7, "#88847C")]
 
-TN = "#CF6A36"
-SFS = "#C98A3D"
+TN = "url(#forge)"
+SFS = "url(#tide)"
 BOOKS = [
     dict(folder="trades-numeracy", name="Ferralith-Trades-Numeracy-Textbook", pdf="Ferralith-Trades-Numeracy-Textbook.pdf",
          series=("Trades ", "Numeracy"), kind="Textbook", accent=TN,
@@ -91,9 +100,9 @@ def wrap(text, width_pt, size):
     return lines
 
 
-def t(x, y, s, size, fill, weight=400, anchor="start", spacing=0, extra=""):
-    return ('<text x="%.2f" y="%.2f" font-family="Inter" font-size="%.2f" font-weight="%d" fill="%s" '
-            'text-anchor="%s" letter-spacing="%.2f"%s>%s</text>') % (x, y, size, weight, fill, anchor, spacing, extra, escape(s))
+def t(x, y, s, size, fill, weight=400, anchor="start", spacing=0, extra="", family="Inter"):
+    return ('<text x="%.2f" y="%.2f" font-family="%s" font-size="%.2f" font-weight="%d" fill="%s" '
+            'text-anchor="%s" letter-spacing="%.2f"%s>%s</text>') % (x, y, family, size, weight, fill, anchor, spacing, extra, escape(s))
 
 
 def mark(x, y, h, accent):
@@ -120,9 +129,9 @@ def front(b, x0, y0, w, h):
         out += '<rect x="%.2f" y="%.2f" width="%.2f" height="%.2f" fill="%s"/>' % (x0, y, L * w, bar_h, col)
     out += t(x0 + m, y0 + 0.095 * h, "FERRALITH LEARNING", 0.019 * h, MUTED, 600, spacing=0.004 * h)
     size = 0.085 * h
-    out += t(x0 + m, y0 + 0.195 * h, b["series"][0].strip(), size, PAPER_INK, 800)
-    out += t(x0 + m, y0 + 0.285 * h, b["series"][1], size, b["accent"], 800)
-    out += t(x0 + m, y0 + 0.355 * h, b["kind"], 0.045 * h, PAPER_INK, 700)
+    out += t(x0 + m, y0 + 0.195 * h, b["series"][0].strip(), size, PAPER_INK, 700, family="Space Grotesk")
+    out += t(x0 + m, y0 + 0.285 * h, b["series"][1], size, b["accent"], 700, family="Space Grotesk")
+    out += t(x0 + m, y0 + 0.355 * h, b["kind"], 0.045 * h, PAPER_INK, 600, family="Space Grotesk")
     out += '<rect x="%.2f" y="%.2f" width="%.2f" height="%.2f" fill="%s"/>' % (x0 + m, y0 + 0.382 * h, 0.16 * w, 0.006 * h, b["accent"])
     for i, line in enumerate(wrap(b["sub"], w - 2 * m, 0.024 * h)):
         out += t(x0 + m, y0 + 0.435 * h + i * 0.034 * h, line, 0.024 * h, PAPER_INK, 400)
@@ -178,7 +187,8 @@ def spine(b, x0, y0, sw, h, pages):
 
 def svg(w, h, body):
     return ('<svg xmlns="http://www.w3.org/2000/svg" width="%.2f" height="%.2f" viewBox="0 0 %.2f %.2f">'
-            '<rect width="100%%" height="100%%" fill="%s"/>%s</svg>') % (w, h, w, h, BG, body)
+            '%s<rect width="100%%" height="100%%" fill="%s"/><rect width="100%%" height="100%%" fill="url(#glowA)"/>'
+            '<rect width="100%%" height="100%%" fill="url(#glowB)"/>%s</svg>') % (w, h, w, h, DEFS, BG, body)
 
 
 def run(*a):
