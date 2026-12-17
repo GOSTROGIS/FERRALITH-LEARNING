@@ -15,9 +15,9 @@ fs.mkdirSync(OUT, { recursive: true });
 const WEB = args.includes('--web')
 
 const META = {
-  textbook: { title: 'Ferralith Learning Numeracy', kind: 'Textbook' },
-  exercise: { title: 'Ferralith Learning Numeracy', kind: 'Exercise Book' },
-  answers: { title: 'Ferralith Learning Numeracy', kind: 'Answer Key' }
+  textbook: { title: 'Trades Numeracy', kind: 'Textbook' },
+  exercise: { title: 'Trades Numeracy', kind: 'Exercise Book' },
+  answers: { title: 'Trades Numeracy', kind: 'Answer Key' }
 };
 const B = new L.Book(META[bookKind]);
 B.kind = bookKind;

@@ -3,28 +3,28 @@
    layouts down to 390 px with no sideways scroll. Print still works: the menu and bar are hidden and the light
    theme is used. Drawings keep their print colours, so in dark mode they sit on a white plate. */
 
-:root{ --red:#D2181F; --deep:#C60016; --deep8:#940010; --deep4:#DD6673; --gold:#FFBC00; --gold1:#FFF8E6; --gold2:#FFEBB2; --gold4:#FFD766;
-  --red1:#FAE8E9; --red2:#F2BABC; --ink:#1A1A1A; --slate:#4A4E54; --mist:#F4F5F6; --line:#D9DCDF; --muted:#6B7076;
+:root{ --red:#C25A2C; --deep:#B4552D; --deep8:#7F3A1E; --deep4:#D9946E; --gold:#FFBC00; --gold1:#FFF8E6; --gold2:#FFEBB2; --gold4:#FFD766;
+  --red1:#F8EDE6; --red2:#EDC6B0; --ink:#1A1A1A; --slate:#4A4E54; --mist:#F4F5F6; --line:#D9DCDF; --muted:#6B7076;
   color-scheme:light;
   --w-page:#EEF0F2; --w-paper:#FFFFFF; --w-surface:#FFFFFF; --w-zebra:#FAFAFA; --w-bar:#FFFFFF; --w-nav:#FFFFFF;
-  --w-hover:#F4F5F6; --w-active:#FFF8E6; --w-active-fg:#940010; --w-hdbg:#1A1A1A; --w-hdfg:#FFFFFF; --w-tag:#C60016;
+  --w-hover:#F4F5F6; --w-active:#FFF8E6; --w-active-fg:#7F3A1E; --w-hdbg:#1A1A1A; --w-hdfg:#FFFFFF; --w-tag:#B4552D;
   --w-key:#FFFFFF; --w-keynum:#F4F5F6; --w-keyfg:#1A1A1A; --w-wb:#FFFFFF; --w-wbline:#DDE1E5; --w-wbedge:#B8BDC2;
   --w-figbg:transparent; --w-figpad:0px; --w-scrim:rgba(26,26,26,.45); --w-shadow:0 1px 2px rgba(26,26,26,.06), 0 6px 22px rgba(26,26,26,.07);
-  --w-focus:#C60016; --w-sun:none; --w-moon:inline-block;
+  --w-focus:#B4552D; --w-sun:none; --w-moon:inline-block;
   --w-barh:56px }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ color-scheme:dark;
-  --red:#F0646C; --deep:#EE7D87; --deep8:#F6B3B9; --deep4:#DD6673; --gold1:#2B2414; --gold2:#4A3B12; --gold4:#FFD766;
+  --red:#F0646C; --deep:#EE7D87; --deep8:#F6B3B9; --deep4:#D9946E; --gold1:#2B2414; --gold2:#4A3B12; --gold4:#FFD766;
   --red1:#3A1A1E; --red2:#5A2026; --ink:#ECEDEE; --slate:#B9BEC4; --mist:#24262A; --line:#3A3D42; --muted:#9AA0A6;
   --w-page:#0E0F10; --w-paper:#17181A; --w-surface:#1D1F22; --w-zebra:#1A1C1F; --w-bar:#141517; --w-nav:#141517;
-  --w-hover:#24272B; --w-active:#2B2414; --w-active-fg:#FFD766; --w-hdbg:#2A2C30; --w-hdfg:#FFFFFF; --w-tag:#A30012;
+  --w-hover:#24272B; --w-active:#2B2414; --w-active-fg:#FFD766; --w-hdbg:#2A2C30; --w-hdfg:#FFFFFF; --w-tag:#9A4524;
   --w-key:#E9EBED; --w-keynum:#D3D7DB; --w-keyfg:#1A1A1A; --w-wb:#1D1F22; --w-wbline:#2E3135; --w-wbedge:#4A4E54;
   --w-figbg:#FFFFFF; --w-figpad:6px; --w-scrim:rgba(0,0,0,.6); --w-shadow:none;
   --w-focus:#FFD766; --w-sun:inline-block; --w-moon:none; } }
 :root[data-theme="dark"]{ color-scheme:dark;
-  --red:#F0646C; --deep:#EE7D87; --deep8:#F6B3B9; --deep4:#DD6673; --gold1:#2B2414; --gold2:#4A3B12; --gold4:#FFD766;
+  --red:#F0646C; --deep:#EE7D87; --deep8:#F6B3B9; --deep4:#D9946E; --gold1:#2B2414; --gold2:#4A3B12; --gold4:#FFD766;
   --red1:#3A1A1E; --red2:#5A2026; --ink:#ECEDEE; --slate:#B9BEC4; --mist:#24262A; --line:#3A3D42; --muted:#9AA0A6;
   --w-page:#0E0F10; --w-paper:#17181A; --w-surface:#1D1F22; --w-zebra:#1A1C1F; --w-bar:#141517; --w-nav:#141517;
-  --w-hover:#24272B; --w-active:#2B2414; --w-active-fg:#FFD766; --w-hdbg:#2A2C30; --w-hdfg:#FFFFFF; --w-tag:#A30012;
+  --w-hover:#24272B; --w-active:#2B2414; --w-active-fg:#FFD766; --w-hdbg:#2A2C30; --w-hdfg:#FFFFFF; --w-tag:#9A4524;
   --w-key:#E9EBED; --w-keynum:#D3D7DB; --w-keyfg:#1A1A1A; --w-wb:#1D1F22; --w-wbline:#2E3135; --w-wbedge:#4A4E54;
   --w-figbg:#FFFFFF; --w-figpad:6px; --w-scrim:rgba(0,0,0,.6); --w-shadow:none;
   --w-focus:#FFD766; --w-sun:inline-block; --w-moon:none; }
@@ -53,7 +53,7 @@ ol.how>li::before{ background:var(--w-tag); color:#FFFFFF }
 /* the Shape Canvas ground stays light like the app, so its labels keep the print colours */
 .canvas{ color:#1A1A1A }
 .canvas .cv-bar{ color:#4A4E54 }
-.canvas .cv-bar .mode{ color:#C60016 }
+.canvas .cv-bar .mode{ color:#B4552D }
 .paper svg:not(.ui){ box-sizing:border-box; background:var(--w-figbg); padding:var(--w-figpad); border-radius:6px; color:#1A1A1A }
 .canvas svg:not(.ui){ background:transparent; padding:0 }
 .cover .foot svg{ background:var(--w-figbg) }
@@ -199,14 +199,14 @@ ol.how>li::before{ background:var(--w-tag); color:#FFFFFF }
 
 /* ---------- print from the web file ---------- */
 @media print{
-  :root, :root[data-theme], :root:not([data-theme="light"]){ --red:#D2181F; --deep:#C60016; --deep8:#940010; --deep4:#DD6673; --gold:#FFBC00; --gold1:#FFF8E6; --gold2:#FFEBB2; --gold4:#FFD766;
-  --red1:#FAE8E9; --red2:#F2BABC; --ink:#1A1A1A; --slate:#4A4E54; --mist:#F4F5F6; --line:#D9DCDF; --muted:#6B7076;
+  :root, :root[data-theme], :root:not([data-theme="light"]){ --red:#C25A2C; --deep:#B4552D; --deep8:#7F3A1E; --deep4:#D9946E; --gold:#FFBC00; --gold1:#FFF8E6; --gold2:#FFEBB2; --gold4:#FFD766;
+  --red1:#F8EDE6; --red2:#EDC6B0; --ink:#1A1A1A; --slate:#4A4E54; --mist:#F4F5F6; --line:#D9DCDF; --muted:#6B7076;
     color-scheme:light;
   --w-page:#EEF0F2; --w-paper:#FFFFFF; --w-surface:#FFFFFF; --w-zebra:#FAFAFA; --w-bar:#FFFFFF; --w-nav:#FFFFFF;
-  --w-hover:#F4F5F6; --w-active:#FFF8E6; --w-active-fg:#940010; --w-hdbg:#1A1A1A; --w-hdfg:#FFFFFF; --w-tag:#C60016;
+  --w-hover:#F4F5F6; --w-active:#FFF8E6; --w-active-fg:#7F3A1E; --w-hdbg:#1A1A1A; --w-hdfg:#FFFFFF; --w-tag:#B4552D;
   --w-key:#FFFFFF; --w-keynum:#F4F5F6; --w-keyfg:#1A1A1A; --w-wb:#FFFFFF; --w-wbline:#DDE1E5; --w-wbedge:#B8BDC2;
   --w-figbg:transparent; --w-figpad:0px; --w-scrim:rgba(26,26,26,.45); --w-shadow:0 1px 2px rgba(26,26,26,.06), 0 6px 22px rgba(26,26,26,.07);
-  --w-focus:#C60016; --w-sun:none; --w-moon:inline-block; }
+  --w-focus:#B4552D; --w-sun:none; --w-moon:inline-block; }
   .wbar, .wnav, .scrim, .skip{ display:none !important }
   html, body.wb{ background:#FFFFFF }
   .wlayout{ display:block; max-width:none }
@@ -215,3 +215,12 @@ ol.how>li::before{ background:var(--w-tag); color:#FFFFFF }
   .tscroll{ overflow:visible }
   .paper svg:not(.ui){ background:none; padding:0 }
 }
+
+/* Title page and copyright page */
+.titlepg, .copypg{ margin:56px 0 0 }
+.titlepg h1{ font-size:38px; margin:8px 0 4px }
+.titlepg .tp-kind{ font-size:22px; font-weight:600 }
+.titlepg .bar{ width:120px; height:6px; background:var(--w-tag); margin:14px 0 24px }
+.titlepg .tp-foot{ display:flex; align-items:flex-end; gap:16px }
+.titlepg svg.fl.tp{ width:110px; height:auto; background:var(--w-figbg) }
+.copypg .cp{ font-size:14px; max-width:36em; opacity:.85 }

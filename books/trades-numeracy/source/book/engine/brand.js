@@ -26,4 +26,24 @@ function badgeUri() {
   return 'data:image/svg+xml' + String.fromCharCode(59) + 'base64,' + Buffer.from(source()).toString('base64')
 }
 
-module.exports = { NAME, badge, badgeUri }
+/* The title page (a right-hand page after the cover) and the copyright page on its back.
+   kind is 'Textbook', 'Exercise Book' or 'Answer Key'. */
+function titlePages(kind) {
+  const year = 2026
+  const title = '<section class="front titlepg pbr"><div class="tp-top"><div class="kicker">' + NAME + '</div>' +
+    '<h1>Trades <span>Numeracy</span></h1><div class="tp-kind">' + kind + '</div><div class="bar"></div></div>' +
+    '<div class="tp-foot"><div class="tp-badge">' + badge().replace('class="fl"', 'class="fl tp"') + '</div>' +
+    '<p class="tp-pub">' + NAME + '<br>An imprint of Ferralith Group Inc.</p></div></section>'
+  const copy = '<section class="front copypg pbp"><div class="cp">' +
+    '<p><b>Trades Numeracy: ' + kind + '</b></p>' +
+    '<p>&copy; ' + year + ' Ferralith Group Inc. All rights reserved.</p>' +
+    '<p>No part of this book may be reproduced or transmitted in any form or by any means without written permission from the publisher, except for brief quotations in a review.</p>' +
+    '<p>Published by ' + NAME + ', an imprint of Ferralith Group Inc., British Columbia, Canada.</p>' +
+    '<p>ferralith.com<br>hello@ferralith.com</p>' +
+    '<p>Skills for Success is the Government of Canada\u2019s skills framework. The name is used in this book to describe the skills it teaches.</p>' +
+    '<p>Building code values in this book are quoted from the British Columbia Building Code 2024. The code text governs.</p>' +
+    '</div></section>'
+  return title + copy
+}
+
+module.exports = { NAME, badge, badgeUri, titlePages }

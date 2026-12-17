@@ -1,6 +1,6 @@
 /* Small SVG toolkit for the book's own drawings, in the Shapes engine palette.
    Units are SVG user units (1 unit = 1 px at 96 dpi when drawn at natural size). */
-const C = { edge: '#940010', fill: '#FFEBB2', fill2: '#FFF8E6', dim: '#4A4E54', ink: '#1A1A1A', red: '#D2181F', gold: '#FFBC00', grey: '#8E9298', light: '#E5E7E9', white: '#FFFFFF', deep: '#C60016', green: '#2E7D32' };
+const C = { edge: '#7F3A1E', fill: '#FFEBB2', fill2: '#FFF8E6', dim: '#4A4E54', ink: '#1A1A1A', red: '#C25A2C', gold: '#FFBC00', grey: '#8E9298', light: '#E5E7E9', white: '#FFFFFF', deep: '#B4552D', green: '#2E7D32' };
 const FONT = 'IBM Plex Sans, DejaVu Sans, sans-serif';
 function f(n) { return Math.round(n * 100) / 100; }
 function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
@@ -23,7 +23,7 @@ function t(x, y, s, o) {
 function label(x, y, s, o) {
   o = o || {};
   const fs = o.s || 14, w = (o.wd || String(s).length * fs * 0.56) + 10;
-  if (o.ask) return '<rect x="' + f(x - 13) + '" y="' + f(y - fs) + '" width="26" height="' + (fs + 6) + '" rx="3" fill="#FAE8E9" stroke="' + C.red + '" stroke-width="1.4"/>' + t(x, y + 1, '?', { s: fs + 1, b: true, c: C.red });
+  if (o.ask) return '<rect x="' + f(x - 13) + '" y="' + f(y - fs) + '" width="26" height="' + (fs + 6) + '" rx="3" fill="#F8EDE6" stroke="' + C.red + '" stroke-width="1.4"/>' + t(x, y + 1, '?', { s: fs + 1, b: true, c: C.red });
   return '<rect x="' + f(x - w / 2) + '" y="' + f(y - fs + 0.5) + '" width="' + f(w) + '" height="' + (fs + 5) + '" rx="2" fill="#FFFFFF"/>' + t(x, y, s, { s: fs, wgt: 600, c: o.c || C.ink });
 }
 function arrowHead(x, y, ang, c) {

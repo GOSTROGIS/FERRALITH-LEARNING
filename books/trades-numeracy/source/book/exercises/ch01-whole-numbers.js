@@ -42,7 +42,7 @@ module.exports = function (B, L) {
     if (o.cTop) h += F.line(P(W, b)[0], P(W, b)[1] - 3, P(W, H)[0], P(W, H)[1], { c: F.C.dim, w: 1.1 }) + D('c', P(a, H), P(W, H), W - a, -28)
     else h += D('c', P(a, b), P(W, b), W - a, -26);
     h += D('d', P(a, b), P(a, H), H - b, 40);
-    if (o.split) h += F.line(P(a, 0)[0], P(a, 0)[1], P(a, b)[0], P(a, b)[1], { c: '#4A4E54', w: 1.4, dash: '6 4' }) + F.t(P(a / 2, H / 2)[0], P(a / 2, H / 2)[1] + 7, 'A', { s: 22, b: true, c: '#940010' }) + F.t(P((a + W) / 2, b / 2)[0], P((a + W) / 2, b / 2)[1] + 7, 'B', { s: 22, b: true, c: '#940010' });
+    if (o.split) h += F.line(P(a, 0)[0], P(a, 0)[1], P(a, b)[0], P(a, b)[1], { c: '#4A4E54', w: 1.4, dash: '6 4' }) + F.t(P(a / 2, H / 2)[0], P(a / 2, H / 2)[1] + 7, 'A', { s: 22, b: true, c: '#7F3A1E' }) + F.t(P((a + W) / 2, b / 2)[0], P((a + W) / 2, b / 2)[1] + 7, 'B', { s: 22, b: true, c: '#7F3A1E' });
     return F.svg(x0 + W * S + 100, y0 + H * S + 62, h, { max: o.max || '3in' });
   }
   /* rows of holes in a plate, with an optional callout note */

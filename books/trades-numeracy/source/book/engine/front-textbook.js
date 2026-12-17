@@ -69,7 +69,7 @@ module.exports = function (B, L, part) {
         'The full set of ' + (nPlates ? nPlates + ' ' : '') + 'plates is in the <b>bcbc</b> folder of the Ferralith Learning Numeracy site, the same site as the Numeracy Hub. There is one folder for each Section of Part 9 and one file for each Article, named with the Article number and title, for example “' + a1.num + ' ' + a1.title + '”.') +
       B.watch('Check the code that applies to your job', 'BCBC 2024 took effect on March 8, 2024. The order that set it up lets some work carry on under the 2018 code, for example work under a building permit applied for before that date. Before you rely on a value on the job, check which code applies to your project.') +
       '</section>'
-    return cover + about + toc + howto + bcbc;
+    return cover + require('./brand.js').titlePages('Textbook') + about + toc + howto + bcbc;
   }
   /* ---------- back matter ---------- */
   const id = 'bm-' + Math.random().toString(36).slice(2, 7);

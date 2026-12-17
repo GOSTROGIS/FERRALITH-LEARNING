@@ -36,7 +36,7 @@ module.exports = function (B, L) {
     h += D('b', P(W, 0), P(W, b), b, 52);
     h += D('c', P(a, H), P(W, H), W - a, -24);
     h += D('d', P(W, b), P(W, H), H - b, 52);
-    if (o.split) h += F.line(P(a, 0)[0], P(a, 0)[1], P(a, b)[0], P(a, b)[1], { c: '#4A4E54', w: 1.4, dash: '6 4' }) + F.t(P(a / 2, H / 2)[0], P(a / 2, H / 2)[1] + 5, 'A', { s: 16, b: true, c: '#940010' }) + F.t(P((a + W) / 2, b / 2)[0], P((a + W) / 2, b / 2)[1] + 5, 'B', { s: 16, b: true, c: '#940010' });
+    if (o.split) h += F.line(P(a, 0)[0], P(a, 0)[1], P(a, b)[0], P(a, b)[1], { c: '#4A4E54', w: 1.4, dash: '6 4' }) + F.t(P(a / 2, H / 2)[0], P(a / 2, H / 2)[1] + 5, 'A', { s: 16, b: true, c: '#7F3A1E' }) + F.t(P((a + W) / 2, b / 2)[0], P((a + W) / 2, b / 2)[1] + 5, 'B', { s: 16, b: true, c: '#7F3A1E' });
     return F.svg(x0 + W * S + 100, y0 + H * S + 52, h, { max: o.max || '3.8in' });
   }
   /* rows of holes in a plate for counting problems */
@@ -186,7 +186,7 @@ module.exports = function (B, L) {
       title: 'What is left of the bar?',
       /* the drawing sits full width under the question so its labels print at 7 pt or more */
       q: 'The four pieces from Example 1.5 (' + n(cutSum) + ' mm in total) are cut from a 6,000 mm bar. Ignore the width of the saw cuts. How long is the offcut?' +
-        '<div class="fullfig" style="margin:6pt auto 2pt;max-width:6in">' + F.cutBar(cut.map((v, i) => ({ len: v, name: 'ABCD'[i] })), { total: 6000, askRest: true, overall: true }).replace(/(font-size=")13(" font-weight="700" fill="#940010">[A-D]<)/g, '$118$2') + '</div>',
+        '<div class="fullfig" style="margin:6pt auto 2pt;max-width:6in">' + F.cutBar(cut.map((v, i) => ({ len: v, name: 'ABCD'[i] })), { total: 6000, askRest: true, overall: true }).replace(/(font-size=")13(" font-weight="700" fill="#7F3A1E">[A-D]<)/g, '$118$2') + '</div>',
       steps: ['Write 6,000 on top and ' + n(cutSum) + ' below it.', 'Ones: 0 − 5 needs a borrow. The tens and hundreds are 0, so borrow through them: 6,000 becomes 5 thousands, 9 hundreds, 9 tens and 10 ones.', '10 − 5 = 5, 9 − 4 = 5, 9 − 2 = 7, 5 − 4 = 1.'],
       calc: { seq: '6000 − ' + cutSum + ' =', expect: n(6000 - cutSum) },
       answer: n(6000 - cutSum) + ' mm'

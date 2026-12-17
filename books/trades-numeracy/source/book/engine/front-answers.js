@@ -14,7 +14,7 @@ module.exports = function (B, L, part) {
       B.p('The key follows the books in order. For each chapter, Part 1 gives the answers to the textbook’s Try it sets and Shape Canvas worksheets, and Part 2 gives the answers to the Exercise Book sets A, B and C, and to any further sets in that chapter, such as the by-hand sets and the Carpentry and the BCBC sets.',
         'The appendices come after Chapter 13: Appendix A, Kitchen Math, from both books, and Appendix B, the Practice Assessment from the Exercise Book.',
         'Answers that were rounded give the same number of decimal places the question asked for. Where a problem takes more than one step, the working is shown in smaller type under the answer. Your working can be different and still be right if it reaches the same answer.') + '</section>';
-    return cover + toc + how;
+    return cover + require('./brand.js').titlePages('Answer Key') + toc + how;
   }
   if (part !== 'back') return '';
   const rd = f => fs.existsSync(path.join(OUT, f)) ? JSON.parse(fs.readFileSync(path.join(OUT, f), 'utf8')) : [];

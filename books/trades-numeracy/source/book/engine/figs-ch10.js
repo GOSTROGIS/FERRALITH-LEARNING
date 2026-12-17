@@ -103,7 +103,7 @@ module.exports = function (B, L) {
     info.filter(i => i.vis).forEach(i => { const p = i.fc.pts; for (let k = 0; k < p.length; k++) visE.add(key(p[k], p[(k + 1) % p.length])); });
     info.filter(i => i.vis).forEach(i => { h += F.poly(i.fc.pts.map(f.P3), { fill: i.fc.fill || (i.nz > 0.5 ? C.fill2 : i.nx > 0.5 ? C.gold : C.fill), w: 2 }); });
     const done = new Set();
-    info.filter(i => !i.vis).forEach(i => { const p = i.fc.pts; for (let k = 0; k < p.length; k++) { const a = p[k], b = p[(k + 1) % p.length], kk = key(a, b); if (visE.has(kk) || done.has(kk)) continue; done.add(kk); const A = f.P3(a), Bp = f.P3(b); h += F.line(A[0], A[1], Bp[0], Bp[1], { c: '#DD6673', w: 1.2, dash: '5 4' }); } });
+    info.filter(i => !i.vis).forEach(i => { const p = i.fc.pts; for (let k = 0; k < p.length; k++) { const a = p[k], b = p[(k + 1) % p.length], kk = key(a, b); if (visE.has(kk) || done.has(kk)) continue; done.add(kk); const A = f.P3(a), Bp = f.P3(b); h += F.line(A[0], A[1], Bp[0], Bp[1], { c: '#D9946E', w: 1.2, dash: '5 4' }); } });
     return h;
   }
   /* closed box l by w by h. o.ask: 'l','w','h'. o.unit */
@@ -141,7 +141,7 @@ module.exports = function (B, L) {
     const f = frame(2 * r, hh + 2 * ry, { max: o.max || (o.lab === 'D' ? '1.5in' : '2in'), ph: o.ph || 130, pad: o.pad || [16, o.lab === 'D' ? 30 : 26, o.lab === 'D' ? 80 : 112, 16] }), P = f.P, S = f.S;
     const top = P(r, ry + hh), bot = P(r, ry), rx = r * S, rr = ry * S;
     let h = '<path d="M' + P(0, ry + hh).join(' ') + 'L' + P(0, ry).join(' ') + 'A' + rx + ' ' + rr + ' 0 0 0 ' + P(2 * r, ry).join(' ') + 'L' + P(2 * r, ry + hh).join(' ') + 'Z" fill="' + C.gold + '" stroke="' + C.edge + '" stroke-width="2"/>';
-    h += '<path d="M' + P(0, ry).join(' ') + 'A' + rx + ' ' + rr + ' 0 0 1 ' + P(2 * r, ry).join(' ') + '" fill="none" stroke="#DD6673" stroke-width="1.2" stroke-dasharray="5 4"/>';
+    h += '<path d="M' + P(0, ry).join(' ') + 'A' + rx + ' ' + rr + ' 0 0 1 ' + P(2 * r, ry).join(' ') + '" fill="none" stroke="#D9946E" stroke-width="1.2" stroke-dasharray="5 4"/>';
     h += '<ellipse cx="' + top[0] + '" cy="' + top[1] + '" rx="' + rx + '" ry="' + rr + '" fill="' + C.fill2 + '" stroke="' + C.edge + '" stroke-width="2"/>';
     if (o.lab === 'D') h += D(P(0, ry + hh), P(2 * r, ry + hh), ask(o, 'D') ? '?' : 'Ø' + u(2 * r, o.unit), -(rr + 12), ask(o, 'D'));
     else {
@@ -228,7 +228,7 @@ module.exports = function (B, L) {
     const f = frame(2 * r, hc + 2 * ry, { max: o.max || '1.7in', ph: o.ph || 120, pad: [14, 14, 88, 26] }), P = f.P, S = f.S;
     const b = P(r, ry), ap = P(r, ry + hc), rx = r * S, rr = ry * S;
     let h = '<path d="M' + P(0, ry).join(' ') + 'L' + ap.join(' ') + 'L' + P(2 * r, ry).join(' ') + 'A' + rx + ' ' + rr + ' 0 0 1 ' + P(0, ry).join(' ') + 'Z" fill="' + C.gold + '" stroke="' + C.edge + '" stroke-width="2"/>';
-    h += '<path d="M' + P(0, ry).join(' ') + 'A' + rx + ' ' + rr + ' 0 0 1 ' + P(2 * r, ry).join(' ') + '" fill="none" stroke="#DD6673" stroke-width="1.2" stroke-dasharray="5 4"/>';
+    h += '<path d="M' + P(0, ry).join(' ') + 'A' + rx + ' ' + rr + ' 0 0 1 ' + P(2 * r, ry).join(' ') + '" fill="none" stroke="#D9946E" stroke-width="1.2" stroke-dasharray="5 4"/>';
     h += F.line(ap[0], ap[1], b[0], b[1], { c: C.red, w: 1.3, dash: '4 3' }) + F.line(b[0], b[1], b[0] + rx, b[1], { c: C.red, w: 1.6 });
     h += F.line(ap[0] + 4, ap[1], P(2 * r, 0)[0] + 42, ap[1], { c: C.dim, w: 1 });
     h += D(P(2 * r, ry), [P(2 * r, ry)[0], ap[1]], lab(o, 'h', hc, o.unit), 36, ask(o, 'h'));
@@ -254,7 +254,7 @@ module.exports = function (B, L) {
     const c = P(r, r), R = r * S;
     let h = F.circle(c[0], c[1], R, { fill: C.gold });
     h += '<path d="M' + (c[0] - R) + ' ' + c[1] + 'A' + R + ' ' + R * 0.25 + ' 0 0 0 ' + (c[0] + R) + ' ' + c[1] + '" fill="none" stroke="' + C.edge + '" stroke-width="1.2"/>';
-    h += '<path d="M' + (c[0] - R) + ' ' + c[1] + 'A' + R + ' ' + R * 0.25 + ' 0 0 1 ' + (c[0] + R) + ' ' + c[1] + '" fill="none" stroke="#DD6673" stroke-width="1.1" stroke-dasharray="4 3"/>';
+    h += '<path d="M' + (c[0] - R) + ' ' + c[1] + 'A' + R + ' ' + R * 0.25 + ' 0 0 1 ' + (c[0] + R) + ' ' + c[1] + '" fill="none" stroke="#D9946E" stroke-width="1.1" stroke-dasharray="4 3"/>';
     h += F.circle(c[0], c[1], 2.4, { fill: C.red, c: C.red, w: 1 }) + F.line(c[0], c[1], c[0] + R * 0.71, c[1] - R * 0.71, { c: C.red, w: 1.6 });
     const t = ask(o, 'r') ? 'r = ?' : 'r = ' + u(r, o.unit);
     h += o.rBelow ? F.label(c[0], c[1] + R + 16, t, { s: FS }) : call([c[0] + R * 0.45, c[1] - R * 0.45], [c[0] + R + 34, c[1] - R * 0.75], t);

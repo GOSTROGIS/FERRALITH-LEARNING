@@ -3,7 +3,7 @@
    Numbers stated in calculator boxes are checked against the TI-30Xa emulator, and the Sharp EL-531XT keys
    come from the hub translator and are checked to give the same value (engine/calc.js). */
 const path = require('path');
-const Shapes = require(path.join(__dirname, '..', '..', 'canvas', 'src', 'vendor', 'shapes-engine.js'));
+const Shapes = require(path.join(__dirname, '..', '..', '..', 'canvas-vendor', 'shapes-engine.js'));
 const CALC = require('./calc.js');
 
 function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
@@ -176,7 +176,7 @@ function Book(meta) {
       if (!opts.hide.includes(letters[i])) return all;
       const w = 26;
       const x = +(/x="([-\d.]+)"/.exec(ta) || [0, 0])[1], y = +(/y="([-\d.]+)"/.exec(ta) || [0, 0])[1];
-      return '<rect x="' + (x - 17) + '" y="' + (y - 20) + '" width="34" height="27" rx="4" fill="#FAE8E9" stroke="#D2181F" stroke-width="1.8"/><text x="' + x + '" y="' + (y + 2) + '" text-anchor="middle" font-family="Archivo, IBM Plex Sans, sans-serif" font-size="22" font-weight="800" fill="#D2181F">?</text>';
+      return '<rect x="' + (x - 17) + '" y="' + (y - 20) + '" width="34" height="27" rx="4" fill="#F8EDE6" stroke="#C25A2C" stroke-width="1.8"/><text x="' + x + '" y="' + (y + 2) + '" text-anchor="middle" font-family="Archivo, IBM Plex Sans, sans-serif" font-size="22" font-weight="800" fill="#C25A2C">?</text>';
     });
     if (i + 1 !== letters.length) throw new Error('label count mismatch hiding ' + sid);
     const missing = opts.hide.filter(h => !letters.includes(h));

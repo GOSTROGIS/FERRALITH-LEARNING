@@ -1,5 +1,5 @@
 /* Exercise Book, Appendix B: Practice Assessment (gap plan item E2). One set, Exercise B1, 40 problems, no calculator.
-   The skill order follows the skill areas of the Ferralith Learning math assessment materials listed in gap/INVENTORY-TEXT.md
+   The skill order follows the skill areas of the trades-entry math assessment materials listed in gap/INVENTORY-TEXT.md
    section 12: whole numbers by hand (long division by 1- and 2-digit divisors), rounding to hundredths and
    thousandths, fraction operations, decimal operations, conversions, and percent of a number.
    Every number here is new. No item from the Ferralith Learning assessment or its key is used. Answers are computed below. */
@@ -20,7 +20,7 @@ module.exports = function (B, L) {
   const pct = x => n(L.round(x * 100, 6)) + '%'
 
   const head = [
-    B.exChapter({ num: 'B', id: 'assess', title: 'Practice Assessment', intro: 'Forty problems in the same skill order as the Ferralith Learning math assessment: whole numbers, rounding, fractions, decimals, conversions and percent of a number. Work every problem by hand.' }),
+    B.exChapter({ num: 'B', id: 'assess', title: 'Practice Assessment', intro: 'Forty problems in the skill order of a trades-entry math assessment: whole numbers, rounding, fractions, decimals, conversions and percent of a number. Work every problem by hand.' }),
     B.worksheet({ title: 'Practice assessment', sub: 'No calculator. Whole numbers, rounding, fractions, decimals, conversions and percent', intro: '<span class="nocalc">No calculator</span>Show your work in each box. Write a remainder with R, for example 12 R 3. Give fractions in lowest terms, and as mixed numbers when they are more than 1.' })
   ]
   const P = (q, a, o) => B.prob(Object.assign({ q, a, lines: 2 }, o || {}))

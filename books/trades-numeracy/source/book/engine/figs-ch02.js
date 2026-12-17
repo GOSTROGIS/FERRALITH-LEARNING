@@ -12,7 +12,7 @@ const f = F.f, esc = F.esc;
 function key(x, y, w, h, lab, st, o) {
   o = o || {};
   let s = '<rect x="' + f(x) + '" y="' + f(y) + '" width="' + f(w) + '" height="' + f(h) + '" rx="' + (st.rx || 5) + '" fill="' + st.bg + '"' + (st.bd ? ' stroke="' + st.bd + '" stroke-width="1.4"' : ' stroke="#0B0C0D" stroke-width="0.8"') + '/>';
-  if (o.ask) s += '<rect x="' + f(x + w / 2 - 12) + '" y="' + f(y + h / 2 - 10) + '" width="24" height="20" rx="3" fill="#FAE8E9" stroke="' + F.C.red + '" stroke-width="1.6"/>' + F.t(x + w / 2, y + h / 2 + 6, o.ask === true ? '?' : o.ask, { s: 16, b: true, c: F.C.red });
+  if (o.ask) s += '<rect x="' + f(x + w / 2 - 12) + '" y="' + f(y + h / 2 - 10) + '" width="24" height="20" rx="3" fill="#F8EDE6" stroke="' + F.C.red + '" stroke-width="1.6"/>' + F.t(x + w / 2, y + h / 2 + 6, o.ask === true ? '?' : o.ask, { s: 16, b: true, c: F.C.red });
   else s += F.t(x + w / 2, y + h / 2 + st.fs * 0.36, lab, { s: st.fs, wgt: 600, c: st.fg });
   if (o.hl) s += '<rect x="' + f(x - 3) + '" y="' + f(y - 3) + '" width="' + f(w + 6) + '" height="' + f(h + 6) + '" rx="' + ((st.rx || 5) + 2) + '" fill="none" stroke="' + F.C.gold + '" stroke-width="3"/>';
   return s;

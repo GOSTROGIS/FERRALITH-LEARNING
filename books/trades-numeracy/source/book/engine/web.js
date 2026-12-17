@@ -180,13 +180,13 @@ module.exports = function (o) {
   const css = fontsInline(root) + '\n' + fs.readFileSync(path.join(root, 'styles', 'book.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'styles', 'web.css'), 'utf8')
   const title = meta.title + ' ' + meta.kind
   const desc = {
-    textbook: 'Trades numeracy for Ferralith Learning pre-apprentices: whole numbers to trigonometry, with TI-30Xa and Sharp EL-531XT key steps.',
-    exercise: 'Practice sets for every chapter of the Ferralith Learning Numeracy Textbook.',
-    answers: 'Answers to the Ferralith Learning Numeracy Textbook and Exercise Book.'
+    textbook: 'Trades numeracy for pre-apprentices: whole numbers to trigonometry, with TI-30Xa and Sharp EL-531XT key steps.',
+    exercise: 'Practice sets for every chapter of the Trades Numeracy Textbook.',
+    answers: 'Answers to the Trades Numeracy Textbook and Exercise Book.'
   }[kind] || title
   const bar = '<header class="wbar">' +
     '<button class="wbtn navbtn" type="button" aria-controls="wnav" aria-expanded="false">' + icon('menu') + '<span class="lbl">Contents</span></button>' +
-    '<a class="wbrand" href="#main"><span class="k">Ferralith Learning</span><span class="t">Numeracy ' + meta.kind + '</span></a>' +
+    '<a class="wbrand" href="#main"><span class="k">Ferralith Learning</span><span class="t">Trades Numeracy ' + meta.kind + '</span></a>' +
     '<span class="wsp"></span>' +
     '<button class="wbtn printbtn" type="button" aria-label="Print this book">' + icon('print') + '<span class="lbl">Print</span></button>' +
     '<button class="wbtn themebtn" type="button" aria-pressed="false" aria-label="Switch to dark mode">' + icon('moon', 'i-moon') + icon('sun', 'i-sun') + '<span class="lbl">Dark</span></button>' +
