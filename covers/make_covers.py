@@ -14,7 +14,7 @@ spine text only above 79 pages. The page count is read from the book's edition P
 Usage:  python3 covers/make_covers.py [--paper standard-colour|premium-colour|white|cream]
 Needs rsvg-convert, ImageMagick, PyMuPDF and the Inter font.
 """
-import argparse, math, os, subprocess
+import argparse, importlib.util, math, os, subprocess
 from html import escape
 import pymupdf
 
@@ -37,8 +37,12 @@ DEFS = ('<defs><linearGradient id="forge" x1="0" y1="0" x2="1" y2="0.3"><stop of
         '<stop offset="1" stop-color="#7A5CFF" stop-opacity="0"/></radialGradient>'
         '<radialGradient id="glowB" cx="0.05" cy="0.95" r="0.55"><stop offset="0" stop-color="#FF2E88" stop-opacity="0.28"/>'
         '<stop offset="1" stop-color="#FF2E88" stop-opacity="0"/></radialGradient></defs>')
-MARK = [(10, 7, 44, 12, "#ECE7DD"), (10, 21, 16, 7, "#CDC7BC"), (10, 30, 35, 9, None),
-        (10, 41, 15, 7, "#AAA59B"), (10, 50, 17, 7, "#88847C")]
+# The 3D Strata F comes from the company brand builder in the ferralith site repository.
+_spec = importlib.util.spec_from_file_location(
+    "brand", os.path.normpath(os.path.join(ROOT, "..", "ferralith", "_brand-src", "build.py")))
+BR = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(BR)
+DEFS = DEFS.replace("</defs>", BR.defs("cv", "dark") + "</defs>")
 
 TN = "url(#forge)"
 SFS = "url(#tide)"
@@ -106,12 +110,9 @@ def t(x, y, s, size, fill, weight=400, anchor="start", spacing=0, extra="", fami
 
 
 def mark(x, y, h, accent):
-    s = h / 50.0
-    out = ""
-    for mx, my, mw, mh, c in MARK:
-        out += '<rect x="%.2f" y="%.2f" width="%.2f" height="%.2f" fill="%s"/>' % (
-            x + (mx - 10) * s, y + (my - 7) * s, mw * s, mh * s, c or accent)
-    return out
+    """The 3D Strata F with its front face in the box the flat mark used: top-left (x, y), height h."""
+    s = h / 50.0 * 0.86          # the extruded side and top stay inside the flat mark's footprint
+    return BR.f_body("dark", p="cv", dx=x - 10 * s, dy=y - 7 * s + h * 0.08, s=s)
 
 
 def front(b, x0, y0, w, h):

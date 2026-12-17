@@ -7,7 +7,7 @@ SOURCE_PLATES_DIR is the original plate folder (one sub-folder per Section,
 files named <Article>.svg). Only the Articles that the chapter and exercise
 files quote are copied. Each copy is rebranded for Ferralith Learning:
 
-- the title-bar logo is replaced with the Ferralith mark,
+- the title-bar logo is replaced with the 3D Strata F (drawn by ferralith/_brand-src/build.py),
 - the embedded content-credential metadata is removed,
 - the footer credit line names Ferralith Learning,
 - the accent reds are replaced with Ferralith rust tones.
@@ -15,7 +15,7 @@ files quote are copied. Each copy is rebranded for Ferralith Learning:
 Output goes to programs/carpentry/bcbc-part-9/<Section>/<Article>.svg, the
 path the book engine (source/book/engine/plates.js) reads.
 """
-import os, re, sys
+import importlib.util, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 EDITION = os.path.normpath(os.path.join(HERE, ".."))
@@ -24,11 +24,10 @@ OUT = os.path.join(EDITION, "programs", "carpentry", "bcbc-part-9")
 
 RECOLOUR = {"#C60016": "#B4552D", "#8A0010": "#7F3A1E", "#D2181F": "#CF6A36"}
 
-# Ferralith mark, 64-unit grid, light theme (same geometry as the company mark).
-MARK = [
-    (10, 7, 44, 12, "#262A29"), (10, 21, 16, 7, "#454A48"), (10, 30, 35, 9, "#B4552D"),
-    (10, 41, 15, 7, "#636864"), (10, 50, 17, 7, "#80857F"),
-]
+_BRAND = os.path.normpath(os.path.join(EDITION, "..", "..", "..", "ferralith", "_brand-src", "build.py"))
+_spec = importlib.util.spec_from_file_location("brand", _BRAND)
+BR = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(BR)
 
 
 def cited_articles():
@@ -45,9 +44,10 @@ def logo(x, y, w, h):
     side = min(w, h)
     ox = x + w - side
     oy = y + (h - side) / 2
-    rects = "".join('<rect x="%d" y="%d" width="%d" height="%d" fill="%s"/>' % r for r in MARK)
-    return ('<svg x="%.2f" y="%.2f" width="%.2f" height="%.2f" viewBox="0 0 64 64" role="img" '
-            'aria-label="Ferralith Learning">%s</svg>') % (ox, oy, side, side, rects)
+    mx, my, mw, mh = BR.MARK_BOX
+    return ('<svg x="%.2f" y="%.2f" width="%.2f" height="%.2f" viewBox="%g %g %g %g" role="img" '
+            'aria-label="Ferralith Learning"><defs>%s</defs>%s</svg>') % (
+        ox, oy, side, side, mx, my, mw, mh, BR.defs("pl", "light"), BR.f_body("light", p="pl", detail=False))
 
 
 def rebrand(s):
