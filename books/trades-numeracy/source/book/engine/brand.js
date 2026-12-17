@@ -40,7 +40,6 @@ function titlePages(kind) {
     '<p>No part of this book may be reproduced or transmitted in any form or by any means without written permission from the publisher, except for brief quotations in a review.</p>' +
     '<p>Published by ' + NAME + ', an imprint of Ferralith Group Inc., British Columbia, Canada.</p>' +
     '<p>ferralith.com<br>hello@ferralith.com</p>' +
-    '<p>Skills for Success is the Government of Canada\u2019s skills framework. The name is used in this book to describe the skills it teaches.</p>' +
     '<p>Building code values in this book are quoted from the British Columbia Building Code 2024. The code text governs.</p>' +
     '</div></section>'
   return title + copy

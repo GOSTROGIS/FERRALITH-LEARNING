@@ -262,8 +262,7 @@ def build_book(book, manifest):
               '<p>&copy; 2026 Ferralith Group Inc. All rights reserved.</p>'
               '<p>No part of this book may be reproduced or transmitted in any form or by any means without written permission from the publisher, except for brief quotations in a review.</p>'
               '<p>Published by Ferralith Learning, an imprint of Ferralith Group Inc., British Columbia, Canada.</p>'
-              '<p>ferralith.com<br>hello@ferralith.com</p>'
-              '<p>Skills for Success is the Government of Canada\u2019s skills framework. The name is used in this book to describe the skills it teaches.</p></section>')
+              '<p>ferralith.com<br>hello@ferralith.com</p></section>')
     body = cover + rights + '<main id="content">' + intro + toc + ''.join(sections) + '</main>'
     companion = 'practitioner-guide' if book['name'] == 'learner-textbook' else 'learner-textbook'
     toolbar = f'<a class="primary" href="{book["name"]}.pdf">Download this PDF</a><a href="{companion}.html">Open companion book</a>'

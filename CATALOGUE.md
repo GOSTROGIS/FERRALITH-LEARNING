@@ -31,7 +31,7 @@ source, PDF text, PDF metadata, raw PDF bytes and web editions).
   `engine/`, `styles/`, `BOOK-BRIEF.md`)
 - Print edition: `Ferralith-Trades-Numeracy-Textbook.pdf`, 372 pages,
   9,272,449 bytes
-- Web edition: `Ferralith-Trades-Numeracy-Textbook-web.html`, 3,030,310 bytes,
+- Web edition: `Ferralith-Trades-Numeracy-Textbook-web.html`, 3,030,170 bytes,
   self-contained
 - Building-code plates: `books/trades-numeracy/programs/carpentry/bcbc-part-9/`
   (the 20 BCBC Part 9 plates the chapters cite)
@@ -48,7 +48,7 @@ source, PDF text, PDF metadata, raw PDF bytes and web editions).
 - Source: `books/trades-numeracy/source/book/`
 - Print edition: `Ferralith-Trades-Numeracy-Answer-Key.pdf`, 54 pages,
   263,458 bytes
-- Web edition: `Ferralith-Trades-Numeracy-Answer-Key-web.html`, 936,146 bytes,
+- Web edition: `Ferralith-Trades-Numeracy-Answer-Key-web.html`, 936,006 bytes,
   self-contained
 
 Trades Numeracy editions are in `books/trades-numeracy/editions/` and covers in

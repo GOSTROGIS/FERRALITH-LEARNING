@@ -43,8 +43,6 @@ web editions) and a `covers/` folder with print and ebook covers.
 
 - Ferralith Learning imprint and Ferralith Group Inc. publisher line on every
   cover, title page, copyright page, and listing.
-- "Skills for Success" is used only as the descriptive name of the Government
-  of Canada skills framework the books teach.
 - No legacy organization name, logo, badge, or branding anywhere: covers, pages,
   headers, footers, file names, metadata, media, or app listings.
 - No personal names or personal details in any edition.

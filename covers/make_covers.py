@@ -74,8 +74,6 @@ BOOKS = [
                 "observation tools and answer guidance."],
          series_list=["Skills for Success: Learner Textbook", "Skills for Success: Practitioner Guide"]),
 ]
-FRAMEWORK_NOTE = ("Skills for Success is the Government of Canada\u2019s skills framework. "
-                  "The name is used to describe the skills this book teaches.")
 
 
 def wrap(text, width_pt, size):
@@ -154,11 +152,6 @@ def back(b, x0, y0, w, h):
     for s in b["series_list"]:
         out += t(x0 + m, y, s, 0.018 * h, PAPER_INK, 500)
         y += 0.018 * h * 1.6
-    if b["folder"] == "skills-for-success":
-        y += size
-        for line in wrap(FRAMEWORK_NOTE, w - 2 * m, 0.014 * h):
-            out += t(x0 + m, y, line, 0.014 * h, MUTED, 400)
-            y += 0.014 * h * 1.45
     # imprint, bottom left. The bottom right stays clear for the printer's barcode.
     out += t(x0 + m, y0 + h - m - 0.03 * h, "Ferralith Learning, an imprint of Ferralith Group Inc.", 0.014 * h, PAPER_INK, 500)
     out += t(x0 + m, y0 + h - m, "ferralith.com", 0.014 * h, MUTED, 400)
