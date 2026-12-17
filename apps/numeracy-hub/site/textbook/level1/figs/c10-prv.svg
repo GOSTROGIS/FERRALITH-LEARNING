@@ -14,7 +14,7 @@
 <text x="350" y="224" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">gate</text>
 <circle cx="235" cy="110" r="12" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
 <circle cx="235" cy="110" r="4" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
-<text x="235" y="88" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#16338C">globe bypass (throttles by hand)</text>
+<text x="235" y="88" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#3F5563">globe bypass (throttles by hand)</text>
 <rect x="205" y="172" width="60" height="36" rx="6" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
 <rect x="215" y="132" width="40" height="40" rx="4" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
 <text x="235" y="230" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#C25A2C">PRV</text>
@@ -29,8 +29,8 @@
 <text x="470" y="180" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1A1512">low out</text>
 <text x="240" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">gauge and relief always on the low pressure side</text>
 <line x1="500" y1="60" x2="500" y2="370" stroke="#625D58" stroke-width="1"/>
-<rect x="540" y="150" width="140" height="10" rx="3" fill="#16338C" stroke="#1A1512" stroke-width="2"/>
-<text x="600" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#16338C">diaphragm</text>
+<rect x="540" y="150" width="140" height="10" rx="3" fill="#3F5563" stroke="#1A1512" stroke-width="2"/>
+<text x="600" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#3F5563">diaphragm</text>
 <line x1="590" y1="80" x2="630" y2="87" stroke="#1A1512" stroke-width="2"/>
 <line x1="590" y1="94" x2="630" y2="101" stroke="#1A1512" stroke-width="2"/>
 <line x1="590" y1="108" x2="630" y2="115" stroke="#1A1512" stroke-width="2"/>
@@ -40,12 +40,12 @@
 <line x1="560" y1="70" x2="560" y2="140" stroke="#C25A2C" stroke-width="3"/>
 <polygon points="554,132 566,132 560,146" fill="#C25A2C" stroke="#C25A2C" stroke-width="2"/>
 <text x="552" y="70" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="bold" fill="#C25A2C">F down</text>
-<line x1="660" y1="236" x2="660" y2="166" stroke="#16338C" stroke-width="3"/>
-<polygon points="654,174 666,174 660,160" fill="#16338C" stroke="#16338C" stroke-width="2"/>
-<text x="668" y="236" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#16338C">P x A up</text>
+<line x1="660" y1="236" x2="660" y2="166" stroke="#3F5563" stroke-width="3"/>
+<polygon points="654,174 666,174 660,160" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
+<text x="668" y="236" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#3F5563">P x A up</text>
 <text x="610" y="270" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">balanced when P x A = F</text>
 <text x="610" y="292" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">A = π x 2 x 2 = 12.57 sq in</text>
-<text x="610" y="312" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#16338C">750 ÷ 12.57 = 59.7 psi</text>
+<text x="610" y="312" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#3F5563">750 ÷ 12.57 = 59.7 psi</text>
 <text x="610" y="334" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">screw down: more F, more P</text>
 <text x="360" y="394" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">After PE 4th Class Part A Book 2, chapter 50. Values illustrative.</text>
 </svg>

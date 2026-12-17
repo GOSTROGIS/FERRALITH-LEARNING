@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440"><title>Schematic of a CSR compressor with potential relay, start capacitor and run capacitor</title><rect width="720" height="440" fill="#FFFFFF"/>
 <text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Potential relay starting a CSR compressor</text>
 <line x1="60" y1="70" x2="60" y2="340" stroke="#C25A2C" stroke-width="4"/>
-<line x1="660" y1="70" x2="660" y2="340" stroke="#16338C" stroke-width="4"/>
+<line x1="660" y1="70" x2="660" y2="340" stroke="#3F5563" stroke-width="4"/>
 <text x="60" y="60" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#C25A2C">L1</text>
-<text x="660" y="60" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#16338C">L2</text>
+<text x="660" y="60" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#3F5563">L2</text>
 <line x1="60" y1="110" x2="140" y2="110" stroke="#1A1512" stroke-width="2"/>
 <circle cx="140" cy="110" r="5" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
 <text x="140" y="98" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">C</text>
 <line x1="140" y1="110" x2="300" y2="110" stroke="#1A1512" stroke-width="2"/>
-<path d="M 300 110 a 8 8 0 0 1 16 0" stroke="#16338C" stroke-width="2.5" fill="none"/>
-<path d="M 316 110 a 8 8 0 0 1 16 0" stroke="#16338C" stroke-width="2.5" fill="none"/>
-<path d="M 332 110 a 8 8 0 0 1 16 0" stroke="#16338C" stroke-width="2.5" fill="none"/>
-<path d="M 348 110 a 8 8 0 0 1 16 0" stroke="#16338C" stroke-width="2.5" fill="none"/>
-<text x="332" y="94" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#16338C">run winding (C to R)</text>
+<path d="M 300 110 a 8 8 0 0 1 16 0" stroke="#3F5563" stroke-width="2.5" fill="none"/>
+<path d="M 316 110 a 8 8 0 0 1 16 0" stroke="#3F5563" stroke-width="2.5" fill="none"/>
+<path d="M 332 110 a 8 8 0 0 1 16 0" stroke="#3F5563" stroke-width="2.5" fill="none"/>
+<path d="M 348 110 a 8 8 0 0 1 16 0" stroke="#3F5563" stroke-width="2.5" fill="none"/>
+<text x="332" y="94" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#3F5563">run winding (C to R)</text>
 <line x1="364" y1="110" x2="600" y2="110" stroke="#1A1512" stroke-width="2"/>
 <circle cx="600" cy="110" r="5" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
 <text x="600" y="98" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">R</text>

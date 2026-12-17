@@ -33,7 +33,7 @@ export default function (ctx) {
   const flow = P.airStream({ from: V(-0.75, 0.7, 0), to: V(0.8, 0.7, 0), spread: [0.01, 0.01], n: 40, color: 0xff8a6b, size: 0.01, speed: 0.6 }); scene.add(flow);
   const sc = screen(0.45, 0.2); add(sc, 0.3, 1.1, -0.3); const lM = Lb('', V(0, 1.4, -0.3), 'lo');
   let mode = 'normal';
-  const gauge = (s, t) => s.draw((g, W, H) => { g.fillStyle = '#ffffff'; g.fillRect(0, 0, W, H); g.fillStyle = '#1a1a1a'; fitText(g, W, t, 0.55, H, true, H * 0.72, W / 2, 'center'); });
+  const gauge = (s, t) => s.draw((g, W, H) => { g.fillStyle = '#ffffff'; g.fillRect(0, 0, W, H); g.fillStyle = '#1A1512'; fitText(g, W, t, 0.55, H, true, H * 0.72, W / 2, 'center'); });
   const show = () => { const n = mode === 'normal'; spray.visible = !n;
     gauge(g1, n ? '12 psi' : '27 psi'); gauge(g2, n ? '20 psi' : '35 psi');
     panel(sc, n ? 'Δt 20 F, 20 gpm' : 'pressure climbing hot', n ? 'head 8 x 2.31 = 18.5 ft' : 'relief valve lifting', !n);

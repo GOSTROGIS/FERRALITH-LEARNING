@@ -21,17 +21,17 @@
 <line x1="698.0" y1="78" x2="698.0" y2="345" stroke="#CFC8C1" stroke-width="1"/>
 <text x="698.0" y="362" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">180</text>
 <text x="464.0" y="380" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">load rating, kg</text>
-<text x="30" y="102" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#16338C">Grade 1AA</text>
+<text x="30" y="102" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#3F5563">Grade 1AA</text>
 <text x="30" y="118" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">Special duty</text>
-<rect x="230" y="86" width="442.0" height="30" rx="3" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<rect x="230" y="86" width="442.0" height="30" rx="3" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
 <text x="242" y="107" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#FFFFFF">170 kg</text>
-<text x="30" y="154" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#16338C">Grade 1A</text>
+<text x="30" y="154" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#3F5563">Grade 1A</text>
 <text x="30" y="170" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">Extra heavy duty</text>
-<rect x="230" y="138" width="353.6" height="30" rx="3" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<rect x="230" y="138" width="353.6" height="30" rx="3" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
 <text x="242" y="159" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#FFFFFF">136 kg</text>
-<text x="30" y="206" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#16338C">Grade 1</text>
+<text x="30" y="206" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#3F5563">Grade 1</text>
 <text x="30" y="222" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">Heavy duty</text>
-<rect x="230" y="190" width="293.8" height="30" rx="3" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<rect x="230" y="190" width="293.8" height="30" rx="3" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
 <text x="242" y="211" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#FFFFFF">113 kg</text>
 <text x="30" y="258" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#C25A2C">Grade 2</text>
 <text x="30" y="274" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">Medium duty</text>
@@ -44,7 +44,7 @@
 <line x1="503.0" y1="70" x2="503.0" y2="350" stroke="#1A1512" stroke-width="2.5"/>
 <text x="509.0" y="52" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">load 105 kg</text>
 <text x="509.0" y="67" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">person 92 + PPE 4 + tools 9</text>
-<rect x="30" y="398" width="14" height="14" rx="2" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<rect x="30" y="398" width="14" height="14" rx="2" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
 <text x="52" y="410" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">carries the load</text>
 <rect x="200" y="398" width="14" height="14" rx="2" fill="#C25A2C" stroke="#C25A2C" stroke-width="2"/>
 <text x="222" y="410" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">too light for this load</text>

@@ -22,7 +22,27 @@ OWNER_DIR = "gab" + "riels-study"
 A = ORG.lower()   # the legacy preset and key word
 
 RECOLOUR = {"#D2181F": "#C25A2C", "#C60016": "#B4552D", "#940010": "#7F3A1E", "#DD6673": "#D9946E",
-            "#A30012": "#9A4524", "#FAE8E9": "#F8EDE6", "#F2BABC": "#EDC6B0", "#B5141B": "#9A4524"}
+            "#A30012": "#9A4524", "#FAE8E9": "#F8EDE6", "#F2BABC": "#EDC6B0", "#B5141B": "#9A4524",
+            # Ferralith earth and ferrous palette, the same map as the Numeracy Hub build
+            "#FFBC00": "#DDB15A", "#FFD766": "#E8C27A", "#FFEBB2": "#F1DDB0", "#FFF8E6": "#FAF3E4",
+            "#BF8D00": "#A8742A", "#FFE08A": "#ECCB86", "#FFE7A3": "#EFD59E", "#4A3C14": "#4A3519",
+            "#5A4716": "#5A4020", "#2B2412": "#2B2016", "#3A3020": "#3A2A1C", "#2C2414": "#2C2018",
+            "#16338C": "#3F5563", "#102364": "#2D3F4A", "#DDE8FF": "#DCE3E6", "#99C8EE": "#A9B8C0",
+            "#1A1A1A": "#1A1512", "#4A4E54": "#4B4F52", "#F4F5F6": "#F3EEE9", "#E5E7E9": "#E5E0DA",
+            "#EEF0F2": "#F1ECE6", "#D9DCE0": "#DDD6CE", "#8E9298": "#8D989C",
+            "#E47479": "#C9705A", "#F08F93": "#D9946E", "#F7B9BC": "#EDC6B0", "#F6C6C9": "#EDC6B0",
+            "#FDECEE": "#F8EDE6", "#9E1217": "#9E3B22", "#3A1517": "#3A1A12", "#07081A": "#15110E"}
+
+# The same colours written as rgb(): gold, the old red, the old focus blue and the cool ink.
+RECOLOUR_RGB = {("255", "188", "0"): ("221", "177", "90"), ("210", "24", "31"): ("196", "96", "43"),
+                ("0", "95", "204"): ("63", "85", "99"), ("26", "26", "26"): ("26", "21", "18")}
+
+
+def recolour_rgb(s):
+    for a, b in RECOLOUR_RGB.items():
+        s = re.sub(r"(rgba?\(\s*)%s(\s*[,)])" % r"\s*,\s*".join(a), lambda m: m.group(1) + ", ".join(b) + m.group(2), s)
+    return s
+
 
 # (old, new, expected minimum count). Ordered: longer phrases before their parts.
 RULES = [
@@ -98,6 +118,7 @@ def main():
             sys.exit("rule matched %d < %d: %r" % (c, n, old[:80]))
     for old, new in RECOLOUR.items():
         s = re.sub(re.escape(old), new, s, flags=re.I)
+    s = recolour_rgb(s)
     # touch screens: no keyboard popping up over the library when it opens
     focus = "setTimeout(function () { $('lib-search').focus(); }, 60);"
     if s.count(focus) != 1:
@@ -112,6 +133,7 @@ def main():
     js = open(os.path.join(src, "solid3d.js"), encoding="utf8").read()
     for old, new in RECOLOUR.items():
         js = re.sub(re.escape(old), new, js, flags=re.I)
+    js = recolour_rgb(js)
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     os.makedirs(os.path.join(OUT, "vendor", "three", "addons", "environments"))

@@ -21,7 +21,7 @@
 <rect x="555" y="92" width="14" height="58" rx="6" fill="#625D58" stroke="#1A1512" stroke-width="1"/>
 <line x1="500" y1="110" x2="456" y2="110" stroke="#C25A2C" stroke-width="2" marker-end="url(#arrD2181F)"/>
 <line x1="620" y1="132" x2="664" y2="132" stroke="#C25A2C" stroke-width="2" marker-end="url(#arrD2181F)"/>
-<line x1="540" y1="121" x2="590" y2="121" stroke="#16338C" stroke-width="1.5"/>
+<line x1="540" y1="121" x2="590" y2="121" stroke="#3F5563" stroke-width="1.5"/>
 <text x="456" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Single shear: one plane resists</text>
 <text x="456" y="190" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Double shear: two planes, twice the area</text>
 <rect x="440" y="236" width="260" height="190" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>

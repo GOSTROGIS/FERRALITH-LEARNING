@@ -33,17 +33,17 @@ export default function (ctx) {
   const bars = (g, W, H, vals, unit, lo, sc, avg, res) => {
     g.fillStyle = '#0b1a10'; g.fillRect(0, 0, W, H);
     vals.forEach((v, i) => { const h = (v - lo) * sc * H; g.fillStyle = Math.abs(v - avg) === Math.max(...vals.map(x => Math.abs(x - avg))) ? '#ff6b6b' : '#5aa9ff'; g.fillRect(W * (0.1 + i * 0.3), H * 0.8 - h, W * 0.18, h); g.fillStyle = '#7dff9a'; fitText(g, W * 0.28, v + ' ' + unit, 0.08, H, true, H * 0.8 - h - H * 0.03, W * (0.19 + i * 0.3), 'center'); });
-    g.strokeStyle = '#ffbc00'; g.setLineDash([10, 8]); g.lineWidth = 4; const y = H * 0.8 - (avg - lo) * sc * H; g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); g.setLineDash([]);
+    g.strokeStyle = '#DDB15A'; g.setLineDash([10, 8]); g.lineWidth = 4; const y = H * 0.8 - (avg - lo) * sc * H; g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); g.setLineDash([]);
     g.fillStyle = '#ffffff'; fitText(g, W, res, 0.09, H, true, H * 0.94, W / 2, 'center');
   };
-  const gauge = (d, txt, c) => d.draw((g, W, H) => { g.fillStyle = '#f4f5f6'; g.beginPath(); g.arc(W / 2, H / 2, W * 0.48, 0, 7); g.fill(); g.fillStyle = c; fitText(g, W, txt, 0.2, H, true, H * 0.58, W / 2, 'center'); });
+  const gauge = (d, txt, c) => d.draw((g, W, H) => { g.fillStyle = '#F3EEE9'; g.beginPath(); g.arc(W / 2, H / 2, W * 0.48, 0, 7); g.fill(); g.fillStyle = c; fitText(g, W, txt, 0.2, H, true, H * 0.58, W / 2, 'center'); });
   const show = () => {
     clamp.visible = mode === 'amps';
     if (mode === 'volts') scr.draw((g, W, H) => bars(g, W, H, [211, 204, 207], 'V', 195, 0.035, 207.33, 'avg 207.3 V, max dev 3.67 V, 1.77 %'));
     if (mode === 'amps') scr.draw((g, W, H) => bars(g, W, H, [14.2, 13.1, 13.6], 'A', 12, 0.25, 13.63, 'avg 13.63 A, max dev 0.57 A, 4.2 %'));
     if (mode === 'reverse') scr.draw((g, W, H) => { g.fillStyle = '#0b1a10'; g.fillRect(0, 0, W, H); g.fillStyle = '#ff6b6b'; fitText(g, W, 'LOW AMPS, NOISY', 0.14, H, true, H * 0.4, W / 2, 'center'); fitText(g, W, 'swap two leads at disconnect', 0.1, H, true, H * 0.7, W / 2, 'center'); });
     const rev = mode === 'reverse';
-    gauge(gS, rev ? '1050' : '820', '#16338c'); gauge(gD, rev ? '1100' : '2700', '#C25A2C');
+    gauge(gS, rev ? '1050' : '820', '#3F5563'); gauge(gD, rev ? '1100' : '2700', '#C25A2C');
     lM.setText({ volts: 'voltage imbalance 1.77 %: above NEMA 1 %, below the common 2 % compressor limit', amps: 'current imbalance 4.2 %: about 2.4 times the voltage imbalance, motor and connections fine', reverse: 'scroll running backwards: suction does not drop, discharge does not rise (kPa gauge)' }[mode]);
   };
   const SC = {

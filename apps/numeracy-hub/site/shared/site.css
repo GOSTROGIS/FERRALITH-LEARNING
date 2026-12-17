@@ -1,7 +1,7 @@
 :root{
-  --bg:#F7F4F1;--surface:#FFFFFF;--ink:#1A1512;--slate:#4A4E54;--muted:#625D58;
+  --bg:#F7F4F1;--surface:#FFFFFF;--ink:#1A1512;--slate:#4B4F52;--muted:#625D58;
   --line:#E5E0DA;--line-strong:#CFC8C0;--red:#C25A2C;--red-deep:#B4552D;--red-text:#9A4524;
-  --gold:#FFBC00;--gold-tint:#FFF8E6;--focus:#B4552D;--logo-tile:transparent;
+  --gold:#DDB15A;--gold-tint:#FAF3E4;--focus:#B4552D;--logo-tile:transparent;
   --font-display:"Archivo","Arial Narrow","Helvetica Neue",Arial,sans-serif;
   --font-body:"IBM Plex Sans","Segoe UI","Helvetica Neue",Arial,sans-serif;
   --radius:6px;color-scheme:light;
@@ -9,14 +9,14 @@
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
     --bg:#151210;--surface:#1F1B18;--ink:#F3EEE9;--slate:#C9C4BE;--muted:#ABA49D;
-    --line:#3A332E;--line-strong:#544B44;--red-text:#F08F93;--gold-tint:#2C2414;
-    --focus:#FFBC00;--logo-tile:#FFFFFF;color-scheme:dark;
+    --line:#3A332E;--line-strong:#544B44;--red-text:#D9946E;--gold-tint:#2C2018;
+    --focus:#DDB15A;--logo-tile:#FFFFFF;color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
   --bg:#151210;--surface:#1F1B18;--ink:#F3EEE9;--slate:#C9C4BE;--muted:#ABA49D;
-  --line:#3A332E;--line-strong:#544B44;--red-text:#F08F93;--gold-tint:#2C2414;
-  --focus:#FFBC00;--logo-tile:#FFFFFF;color-scheme:dark;
+  --line:#3A332E;--line-strong:#544B44;--red-text:#D9946E;--gold-tint:#2C2018;
+  --focus:#DDB15A;--logo-tile:#FFFFFF;color-scheme:dark;
 }
 *{box-sizing:border-box}
 html,body{margin:0}

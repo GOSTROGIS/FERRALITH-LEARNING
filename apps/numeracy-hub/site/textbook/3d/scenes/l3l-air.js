@@ -38,7 +38,7 @@ export default function (ctx) {
   let mode = 'run', t = 0;
   const show = () => {
     const r = mode === 'run'; leak.visible = !r;
-    g1.draw((g, W, H) => { g.fillStyle = '#f4f5f6'; g.beginPath(); g.arc(W / 2, H / 2, W * 0.48, 0, 7); g.fill(); g.fillStyle = r ? '#1a1a1a' : '#C25A2C'; fitText(g, W, r ? '690' : '620', 0.3, H, true, H * 0.55, W / 2, 'center'); fitText(g, W, 'kPa(g)', 0.14, H, false, H * 0.78, W / 2, 'center'); });
+    g1.draw((g, W, H) => { g.fillStyle = '#F3EEE9'; g.beginPath(); g.arc(W / 2, H / 2, W * 0.48, 0, 7); g.fill(); g.fillStyle = r ? '#1A1512' : '#C25A2C'; fitText(g, W, r ? '690' : '620', 0.3, H, true, H * 0.55, W / 2, 'center'); fitText(g, W, 'kPa(g)', 0.14, H, false, H * 0.78, W / 2, 'center'); });
     lM.setText(r ? 'running: compressor cycles on its pressure switch, PRV holds line pressure, duty 9 of 30 min = 30 %' : 'night test, compressor locked off: 690 to 620 kPa(g) in 10 min = 0.207 m³ free air, about 0.35 L/s lost');
   };
   const SC = {

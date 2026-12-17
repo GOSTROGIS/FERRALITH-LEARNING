@@ -6,20 +6,20 @@
     brand.classList.add('cnc-brand');
     const badge = document.createElement('img');
     badge.className = 'cnc-badge';
-    badge.src = '../brand/ferralith-learning-badge.svg';
+    badge.src = 'brand/ferralith-learning-badge.svg';
     badge.alt = 'Ferralith Learning';
     badge.width = 120; badge.height = 110;
     const copy = document.createElement('div'); copy.className = 'cnc-brand-copy';
     const title = document.createElement('h1'); title.textContent = 'CNC workshop';
     const subtitle = document.createElement('small'); subtitle.textContent = '3D mill · 3D lathe · program builder';
     const home = document.createElement('a'); home.className = 'cnc-home';
-    home.href = '../index.html#cnc'; home.target = '_top'; home.textContent = 'Numeracy Hub';
+    home.href = 'https://ferralith.com/learning/'; home.target = '_blank'; home.rel = 'noopener'; home.textContent = 'Ferralith Learning';
     copy.append(title, subtitle, home); brand.replaceChildren(badge, copy);
   }
-  document.title = 'CNC workshop · Numeracy Hub';
+  document.title = 'CNC workshop · Ferralith Learning';
   if (!document.querySelector('link[rel="icon"]')) {
     const icon = document.createElement('link'); icon.rel = 'icon';
-    icon.href = '../icons/favicon.svg'; icon.type = 'image/svg+xml';
+    icon.href = 'icons/favicon.svg'; icon.type = 'image/svg+xml';
     document.head.append(icon);
   }
   const help = document.getElementById('btn-help');

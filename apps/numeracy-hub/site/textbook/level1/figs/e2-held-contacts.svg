@@ -24,12 +24,12 @@
 <text x="566" y="108" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Moving contact</text>
 <text x="566" y="125" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">above, touching.</text>
 <rect x="20" y="220" width="330" height="158" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
-<text x="185" y="244" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#16338C">Normally open, held closed</text>
-<line x1="30" y1="294" x2="60" y2="294" stroke="#16338C" stroke-width="2"/>
-<circle cx="60" cy="294" r="4" fill="#FFFFFF" stroke="#16338C" stroke-width="2"/>
-<circle cx="110" cy="294" r="4" fill="#FFFFFF" stroke="#16338C" stroke-width="2"/>
-<line x1="114" y1="294" x2="144" y2="294" stroke="#16338C" stroke-width="2"/>
-<line x1="63" y1="298" x2="120" y2="300" stroke="#16338C" stroke-width="3"/>
+<text x="185" y="244" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#3F5563">Normally open, held closed</text>
+<line x1="30" y1="294" x2="60" y2="294" stroke="#3F5563" stroke-width="2"/>
+<circle cx="60" cy="294" r="4" fill="#FFFFFF" stroke="#3F5563" stroke-width="2"/>
+<circle cx="110" cy="294" r="4" fill="#FFFFFF" stroke="#3F5563" stroke-width="2"/>
+<line x1="114" y1="294" x2="144" y2="294" stroke="#3F5563" stroke-width="2"/>
+<line x1="63" y1="298" x2="120" y2="300" stroke="#3F5563" stroke-width="3"/>
 <text x="50" y="328" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">moving</text>
 <text x="110" y="328" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">stationary</text>
 <text x="216" y="278" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Below, so normally</text>
@@ -37,18 +37,18 @@
 <text x="216" y="312" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">something holds it</text>
 <text x="216" y="329" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">closed.</text>
 <rect x="370" y="220" width="330" height="158" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
-<text x="535" y="244" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#16338C">Normally closed, held open</text>
-<line x1="380" y1="294" x2="410" y2="294" stroke="#16338C" stroke-width="2"/>
-<circle cx="410" cy="294" r="4" fill="#FFFFFF" stroke="#16338C" stroke-width="2"/>
-<circle cx="460" cy="294" r="4" fill="#FFFFFF" stroke="#16338C" stroke-width="2"/>
-<line x1="464" y1="294" x2="494" y2="294" stroke="#16338C" stroke-width="2"/>
-<line x1="413" y1="291" x2="456" y2="276" stroke="#16338C" stroke-width="3"/>
+<text x="535" y="244" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#3F5563">Normally closed, held open</text>
+<line x1="380" y1="294" x2="410" y2="294" stroke="#3F5563" stroke-width="2"/>
+<circle cx="410" cy="294" r="4" fill="#FFFFFF" stroke="#3F5563" stroke-width="2"/>
+<circle cx="460" cy="294" r="4" fill="#FFFFFF" stroke="#3F5563" stroke-width="2"/>
+<line x1="464" y1="294" x2="494" y2="294" stroke="#3F5563" stroke-width="2"/>
+<line x1="413" y1="291" x2="456" y2="276" stroke="#3F5563" stroke-width="3"/>
 <text x="400" y="328" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">moving</text>
 <text x="460" y="328" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">stationary</text>
 <text x="566" y="278" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Above, so normally</text>
 <text x="566" y="295" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">closed. Apart, so</text>
 <text x="566" y="312" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">something holds it</text>
 <text x="566" y="329" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">open.</text>
-<rect x="20" y="392" width="680" height="30" rx="4" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<rect x="20" y="392" width="680" height="30" rx="4" fill="#FAF3E4" stroke="#DDB15A" stroke-width="2"/>
 <text x="360" y="412" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">Example: a low pressure switch on a charged system is normally open, held closed by the refrigerant.</text>
 </svg>

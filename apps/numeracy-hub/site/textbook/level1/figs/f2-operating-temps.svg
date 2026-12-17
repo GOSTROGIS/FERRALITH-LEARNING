@@ -16,27 +16,27 @@
 <circle cx="330" cy="85.0" r="6" fill="#C25A2C" stroke="#C25A2C" stroke-width="2"/>
 <line x1="338" y1="85.0" x2="370" y2="85.0" stroke="#C25A2C" stroke-width="2"/>
 <text x="376" y="89.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#C25A2C">condensing 40 °C</text>
-<circle cx="330" cy="189.0" r="6" fill="#BF8D00" stroke="#BF8D00" stroke-width="2"/>
-<line x1="338" y1="189.0" x2="370" y2="189.0" stroke="#BF8D00" stroke-width="2"/>
-<text x="376" y="193.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#BF8D00">outdoor air 24 °C</text>
-<circle cx="330" cy="332.0" r="6" fill="#16338C" stroke="#16338C" stroke-width="2"/>
-<line x1="338" y1="332.0" x2="370" y2="332.0" stroke="#16338C" stroke-width="2"/>
-<text x="376" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#16338C">box 2 °C</text>
-<circle cx="330" cy="384.0" r="6" fill="#16338C" stroke="#16338C" stroke-width="2"/>
-<line x1="338" y1="384.0" x2="370" y2="384.0" stroke="#16338C" stroke-width="2"/>
-<text x="376" y="388.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#16338C">evaporating −6 °C</text>
+<circle cx="330" cy="189.0" r="6" fill="#A8742A" stroke="#A8742A" stroke-width="2"/>
+<line x1="338" y1="189.0" x2="370" y2="189.0" stroke="#A8742A" stroke-width="2"/>
+<text x="376" y="193.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#A8742A">outdoor air 24 °C</text>
+<circle cx="330" cy="332.0" r="6" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
+<line x1="338" y1="332.0" x2="370" y2="332.0" stroke="#3F5563" stroke-width="2"/>
+<text x="376" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#3F5563">box 2 °C</text>
+<circle cx="330" cy="384.0" r="6" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
+<line x1="338" y1="384.0" x2="370" y2="384.0" stroke="#3F5563" stroke-width="2"/>
+<text x="376" y="388.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#3F5563">evaporating −6 °C</text>
 <path d="M 552 85.0 L 560 85.0 L 560 189.0 L 552 189.0" stroke="#C25A2C" stroke-width="2" fill="none"/>
 <text x="570" y="142.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#C25A2C">16 K</text>
-<path d="M 552 332.0 L 560 332.0 L 560 384.0 L 552 384.0" stroke="#16338C" stroke-width="2" fill="none"/>
-<text x="570" y="363.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#16338C">8 K</text>
-<rect x="20" y="60" width="210" height="150" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<path d="M 552 332.0 L 560 332.0 L 560 384.0 L 552 384.0" stroke="#3F5563" stroke-width="2" fill="none"/>
+<text x="570" y="363.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#3F5563">8 K</text>
+<rect x="20" y="60" width="210" height="150" rx="6" fill="#FAF3E4" stroke="#DDB15A" stroke-width="2"/>
 <text x="34" y="84" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">High side</text>
 <text x="34" y="101" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">The refrigerant must</text>
 <text x="34" y="118" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">condense hotter than</text>
 <text x="34" y="135" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">the air that cools it.</text>
 <text x="34" y="152" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Dirty coil or failed fan:</text>
 <text x="34" y="169" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">gap and head pressure rise.</text>
-<rect x="20" y="240" width="210" height="150" rx="6" fill="#FFFFFF" stroke="#16338C" stroke-width="2"/>
+<rect x="20" y="240" width="210" height="150" rx="6" fill="#FFFFFF" stroke="#3F5563" stroke-width="2"/>
 <text x="34" y="264" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Low side</text>
 <text x="34" y="281" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">The refrigerant must</text>
 <text x="34" y="298" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">boil colder than the box.</text>

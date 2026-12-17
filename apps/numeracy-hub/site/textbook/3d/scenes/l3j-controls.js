@@ -30,7 +30,7 @@ export default function (ctx) {
   const show = () => {
     const mA = { m4: 4, m12: 12, m20: 20 }[mode], pc = (mA - 4) / 16;
     boilers.forEach(f => { f.visible = true; f.scale.set(1, 0.4 + pc * 1.2, 1); });
-    d.draw((g, W, H) => { g.fillStyle = '#102364'; g.fillRect(0, 0, W, H); g.fillStyle = '#ffbc00'; fitText(g, W, mA + ' mA', 0.36, H, true, H * 0.45, W / 2, 'center'); g.fillStyle = '#9fd3ff'; fitText(g, W, Math.round(pc * 100) + '% firing', 0.24, H, false, H * 0.82, W / 2, 'center'); });
+    d.draw((g, W, H) => { g.fillStyle = '#2D3F4A'; g.fillRect(0, 0, W, H); g.fillStyle = '#DDB15A'; fitText(g, W, mA + ' mA', 0.36, H, true, H * 0.45, W / 2, 'center'); g.fillStyle = '#9fd3ff'; fitText(g, W, Math.round(pc * 100) + '% firing', 0.24, H, false, H * 0.82, W / 2, 'center'); });
     lM.setText('(' + mA + ' − 4) ÷ 16 × 100 = ' + Math.round(pc * 100) + '% of the firing range, lead boiler rotates');
   };
   const SC = {

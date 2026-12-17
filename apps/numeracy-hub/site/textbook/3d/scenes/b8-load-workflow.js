@@ -50,7 +50,7 @@ export default function (ctx) {
     const rows = [['Surface', 'Area m²', 'U', 'ΔT K', 'Loss W'], ['Wall W1 (west)', area.toFixed(1), '0.30', '41', String(q)], ['Window W1', '1.2', '1.60', '41', '79'], ['Wall N1', '14.0', '0.30', '41', '172'], ['Roof', '60.0', '0.15', '41', '369']];
     const xs = [0.03, 0.4, 0.58, 0.72, 0.86];
     rows.forEach((r, i) => { const y = Hh * (0.25 + i * 0.13);
-      if (i === 1) { g.fillStyle = bad ? '#F8EDE6' : '#fff8e6'; g.fillRect(0, y - Hh * 0.09, W, Hh * 0.12); }
+      if (i === 1) { g.fillStyle = bad ? '#F8EDE6' : '#FAF3E4'; g.fillRect(0, y - Hh * 0.09, W, Hh * 0.12); }
       g.fillStyle = i === 0 ? '#625d58' : (i === 1 && bad ? '#9A4524' : '#1a1512'); g.font = (i === 0 ? '' : 'bold ') + Math.round(Hh * 0.062) + 'px Arial';
       r.forEach((v, j) => g.fillText(v, W * xs[j], y)); });
     g.fillStyle = '#625d58'; g.font = Math.round(Hh * 0.05) + 'px Arial'; g.fillText('example values', W * 0.03, Hh * 0.95);

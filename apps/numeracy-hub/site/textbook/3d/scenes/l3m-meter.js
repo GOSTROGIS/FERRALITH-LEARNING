@@ -38,8 +38,8 @@ export default function (ctx) {
   const lE = Lb('', V(0.4, 0.3, 0.45), 'lo');
   const lM = Lb('', V(0.0, 1.35, 0), 'lo');
   let mode = 'clock', a = 0;
-  const dial = () => face.draw((g, W, H) => { g.fillStyle = '#f4f5f6'; g.fillRect(0, 0, W, H); g.fillStyle = '#1a1a1a'; fitText(g, W, '0.02 m³ per rev', 0.12, H, true, H * 0.16, W / 2, 'center');
-    const cx = W / 2, cy = H * 0.58, r = H * 0.33; g.strokeStyle = '#1a1a1a'; g.lineWidth = 3; g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2); g.stroke();
+  const dial = () => face.draw((g, W, H) => { g.fillStyle = '#F3EEE9'; g.fillRect(0, 0, W, H); g.fillStyle = '#1A1512'; fitText(g, W, '0.02 m³ per rev', 0.12, H, true, H * 0.16, W / 2, 'center');
+    const cx = W / 2, cy = H * 0.58, r = H * 0.33; g.strokeStyle = '#1A1512'; g.lineWidth = 3; g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2); g.stroke();
     for (let i = 0; i < 10; i++) { const q = i / 10 * Math.PI * 2; g.beginPath(); g.moveTo(cx + Math.sin(q) * r * 0.85, cy - Math.cos(q) * r * 0.85); g.lineTo(cx + Math.sin(q) * r, cy - Math.cos(q) * r); g.stroke(); }
     g.strokeStyle = '#C25A2C'; g.lineWidth = 5; g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + Math.sin(a) * r * 0.8, cy - Math.cos(a) * r * 0.8); g.stroke(); });
   const show = () => {

@@ -34,7 +34,7 @@ export default function (ctx) {
   const show = () => {
     for (const k in lines) { lines[k].material.emissive.setHex(k === mode ? 0x664400 : 0x000000); lines[k].material.opacity = 1; }
     const [a, b] = info[mode];
-    d.draw((g, W, H) => { g.fillStyle = '#102364'; g.fillRect(0, 0, W, H); g.fillStyle = '#9fd3ff'; fitText(g, W, a, 0.22, H, false, H * 0.36, W / 2, 'center'); g.fillStyle = '#ffbc00'; fitText(g, W, b, 0.38, H, true, H * 0.82, W / 2, 'center'); });
+    d.draw((g, W, H) => { g.fillStyle = '#2D3F4A'; g.fillRect(0, 0, W, H); g.fillStyle = '#9fd3ff'; fitText(g, W, a, 0.22, H, false, H * 0.36, W / 2, 'center'); g.fillStyle = '#DDB15A'; fitText(g, W, b, 0.38, H, true, H * 0.82, W / 2, 'center'); });
     lM.setText('288 MJ in an hour ÷ ' + a.replace(/^[a-z ]+ /, '') + ' = ' + b);
   };
   const SC = {

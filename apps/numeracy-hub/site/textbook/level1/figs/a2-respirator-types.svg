@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380"><title>Negative pressure and positive pressure respirators</title><rect width="720" height="380" fill="#FFFFFF"/>
 <text x="360" y="32" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Two families of respirator</text>
 <rect x="20" y="54" width="330" height="306" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
-<text x="185" y="84" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#16338C">Negative pressure</text>
+<text x="185" y="84" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#3F5563">Negative pressure</text>
 <path d="M 140 120 Q 185 100 230 120 L 236 180 Q 185 215 134 180 Z" stroke="#1A1512" stroke-width="2" fill="#FFFFFF"/>
-<circle cx="130" cy="175" r="18" fill="#DDE8FF" stroke="#1A1512" stroke-width="2"/>
-<circle cx="240" cy="175" r="18" fill="#DDE8FF" stroke="#1A1512" stroke-width="2"/>
+<circle cx="130" cy="175" r="18" fill="#DCE3E6" stroke="#1A1512" stroke-width="2"/>
+<circle cx="240" cy="175" r="18" fill="#DCE3E6" stroke="#1A1512" stroke-width="2"/>
 <text x="185" y="160" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">face piece</text>
 <text x="40" y="240" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">Your lungs pull air through the</text>
 <text x="40" y="259" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">cartridges. A leak at the seal pulls</text>
@@ -12,10 +12,10 @@
 <text x="40" y="297" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">seal check every time you put it on</text>
 <text x="40" y="316" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">are essential. Filters dust and</text>
 <text x="40" y="335" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">some vapours. Never for low oxygen.</text>
-<rect x="370" y="54" width="330" height="306" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<rect x="370" y="54" width="330" height="306" rx="6" fill="#FAF3E4" stroke="#DDB15A" stroke-width="2"/>
 <text x="535" y="84" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#C25A2C">Positive pressure</text>
 <path d="M 480 118 Q 525 100 570 118 L 576 178 Q 525 212 474 178 Z" stroke="#1A1512" stroke-width="2" fill="#FFFFFF"/>
-<rect x="600" y="120" width="46" height="76" rx="10" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<rect x="600" y="120" width="46" height="76" rx="10" fill="#DDB15A" stroke="#1A1512" stroke-width="2"/>
 <path d="M 576 160 C 590 160 590 170 600 170" stroke="#625D58" stroke-width="4" fill="none"/>
 <text x="623" y="214" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">air supply</text>
 <text x="390" y="240" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">A blower (PAPR) or a cylinder (SCBA)</text>

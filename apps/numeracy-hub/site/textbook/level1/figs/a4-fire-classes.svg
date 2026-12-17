@@ -8,11 +8,11 @@
 <text x="80" y="166" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#FFFFFF">B</text>
 <text x="140" y="154" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#1A1512">Flammable liquids and gases</text>
 <text x="140" y="176" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#625D58">gasoline, oil, propane, solvents</text>
-<circle cx="80" cy="228" r="27" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<circle cx="80" cy="228" r="27" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
 <text x="80" y="236" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#FFFFFF">C</text>
 <text x="140" y="224" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#1A1512">Energized electrical equipment</text>
 <text x="140" y="246" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#625D58">motors, panels, wiring</text>
-<polygon points="80.0,269.0 87.6,287.5 107.6,289.0 92.4,302.0 97.0,321.5 80.0,311.0 63.0,321.5 67.6,302.0 52.4,289.0 72.4,287.5" fill="#BF8D00" stroke="#BF8D00" stroke-width="2"/>
+<polygon points="80.0,269.0 87.6,287.5 107.6,289.0 92.4,302.0 97.0,321.5 80.0,311.0 63.0,321.5 67.6,302.0 52.4,289.0 72.4,287.5" fill="#A8742A" stroke="#A8742A" stroke-width="2"/>
 <text x="80" y="306" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#FFFFFF">D</text>
 <text x="140" y="294" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#1A1512">Combustible metals</text>
 <text x="140" y="316" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#625D58">magnesium, sodium, titanium</text>

@@ -30,7 +30,7 @@ export default function (ctx) {
   const lM = Lb('', V(-0.3, 1.45, 0.1), 'lo');
   let mode = 'trans';
   const show = () => { const tr = mode === 'trans'; gc.material.emissive.setHex(tr ? 0x401008 : 0x000000); heat.userData.speed = tr ? 0.8 : 0.3;
-    sc.draw((g, W, H) => { g.fillStyle = tr ? '#3a0b0b' : '#0b1a10'; g.fillRect(0, 0, W, H); g.fillStyle = tr ? '#ffbc00' : '#7dff9a';
+    sc.draw((g, W, H) => { g.fillStyle = tr ? '#3a0b0b' : '#0b1a10'; g.fillRect(0, 0, W, H); g.fillStyle = tr ? '#DDB15A' : '#7dff9a';
       fitText(g, W, tr ? 'HP 9000 kPa abs' : 'condensing 5000 kPa abs', 0.36, H, true, H * 0.42, W / 2, 'center'); fitText(g, W, tr ? 'above critical 7377 kPa: transcritical' : 'below critical: subcritical', 0.24, H, false, H * 0.8, W / 2, 'center'); });
     lM.setText(tr ? 'hot day: the gas cooler cools supercritical CO2 without condensing it, the high pressure valve throttles it into the flash tank. Ratio 9000 / 3045.9 = 2.95' : 'cold day: the same coil condenses the CO2 below its critical point, like any refrigerant. Every high side part is still rated for the high pressure'); };
   const SC = { camera: { pos: [0.3, 1.4, 2.4], target: [0.0, 0.55, -0.1], fov: 46 }, floorY: 0, minDistance: 0.5,

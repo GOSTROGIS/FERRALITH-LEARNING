@@ -11,25 +11,25 @@
 <line x1="172" y1="128" x2="172" y2="156" stroke="#1A1512" stroke-width="2"/>
 <line x1="172" y1="156" x2="163" y2="168" stroke="#1A1512" stroke-width="2"/>
 <line x1="172" y1="156" x2="181" y2="168" stroke="#1A1512" stroke-width="2"/>
-<text x="172" y="192" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#16338C">NOTC</text>
+<text x="172" y="192" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#3F5563">NOTC</text>
 <text x="172" y="208" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">normally open, time closing</text>
 <text x="78" y="260" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#1A1512">coil</text>
 <text x="78" y="275" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#625D58">off</text>
 <text x="78" y="243" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#625D58">on</text>
 <line x1="88" y1="268" x2="328" y2="268" stroke="#CFC8C1" stroke-width="1"/>
 <path d="M 88 268 L 120 268 L 120 238 L 232 238 L 232 268 L 328 268" stroke="#1A1512" stroke-width="3" fill="none"/>
-<text x="78" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#16338C">contact</text>
+<text x="78" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#3F5563">contact</text>
 <text x="78" y="345" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#625D58">off</text>
 <text x="78" y="313" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#625D58">on</text>
 <line x1="88" y1="338" x2="328" y2="338" stroke="#CFC8C1" stroke-width="1"/>
-<path d="M 88 338 L 200 338 L 200 308 L 232 308 L 232 338 L 328 338" stroke="#16338C" stroke-width="3" fill="none"/>
+<path d="M 88 338 L 200 338 L 200 308 L 232 308 L 232 338 L 328 338" stroke="#3F5563" stroke-width="3" fill="none"/>
 <text x="88" y="360" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">0 s</text>
 <text x="168" y="360" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">10 s</text>
 <text x="248" y="360" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">20 s</text>
 <text x="328" y="360" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">30 s</text>
 <line x1="120" y1="236" x2="200" y2="236" stroke="#C25A2C" stroke-width="2" marker-end="url(#arrD2181F)"/>
 <text x="160.0" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#C25A2C">10 s delay</text>
-<rect x="32" y="376" width="306" height="58" rx="4" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<rect x="32" y="376" width="306" height="58" rx="4" fill="#FAF3E4" stroke="#DDB15A" stroke-width="2"/>
 <text x="44" y="396" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Coil on: contact waits, then closes.</text>
 <text x="44" y="413" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Coil off: contact opens at once.</text>
 <rect x="370" y="46" width="330" height="398" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
@@ -44,25 +44,25 @@
 <line x1="522" y1="156" x2="522" y2="168" stroke="#1A1512" stroke-width="2"/>
 <line x1="515" y1="160" x2="522" y2="169" stroke="#1A1512" stroke-width="2"/>
 <line x1="529" y1="160" x2="522" y2="169" stroke="#1A1512" stroke-width="2"/>
-<text x="522" y="192" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#16338C">NOTO</text>
+<text x="522" y="192" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#3F5563">NOTO</text>
 <text x="522" y="208" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">normally open, time opening</text>
 <text x="428" y="260" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#1A1512">coil</text>
 <text x="428" y="275" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#625D58">off</text>
 <text x="428" y="243" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#625D58">on</text>
 <line x1="438" y1="268" x2="678" y2="268" stroke="#CFC8C1" stroke-width="1"/>
 <path d="M 438 268 L 470 268 L 470 238 L 582 238 L 582 268 L 678 268" stroke="#1A1512" stroke-width="3" fill="none"/>
-<text x="428" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#16338C">contact</text>
+<text x="428" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#3F5563">contact</text>
 <text x="428" y="345" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#625D58">off</text>
 <text x="428" y="313" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#625D58">on</text>
 <line x1="438" y1="338" x2="678" y2="338" stroke="#CFC8C1" stroke-width="1"/>
-<path d="M 438 338 L 470 338 L 470 308 L 662 308 L 662 338 L 678 338" stroke="#16338C" stroke-width="3" fill="none"/>
+<path d="M 438 338 L 470 338 L 470 308 L 662 308 L 662 338 L 678 338" stroke="#3F5563" stroke-width="3" fill="none"/>
 <text x="438" y="360" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">0 s</text>
 <text x="518" y="360" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">10 s</text>
 <text x="598" y="360" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">20 s</text>
 <text x="678" y="360" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">30 s</text>
 <line x1="582" y1="306" x2="662" y2="306" stroke="#C25A2C" stroke-width="2" marker-end="url(#arrD2181F)"/>
 <text x="622.0" y="300" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#C25A2C">10 s delay</text>
-<rect x="382" y="376" width="306" height="58" rx="4" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<rect x="382" y="376" width="306" height="58" rx="4" fill="#FAF3E4" stroke="#DDB15A" stroke-width="2"/>
 <text x="394" y="396" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Coil on: contact closes at once.</text>
 <text x="394" y="413" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Coil off: contact waits, then opens.</text>
 <text x="360" y="462" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">Example setting 10 s. Real timers are set on their dial or display, from the maker's instructions.</text>

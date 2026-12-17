@@ -9,11 +9,11 @@
 <text x="394" y="82" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">Soldered</text>
 <text x="394" y="100" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">drains, water, low pressure</text>
 <rect x="30" y="120" width="320" height="50" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
-<rect x="30" y="120" width="10" height="50" rx="0" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<rect x="30" y="120" width="10" height="50" rx="0" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
 <text x="54" y="142" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">Flared</text>
 <text x="54" y="160" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">service connections, mini splits</text>
 <rect x="370" y="120" width="320" height="50" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
-<rect x="370" y="120" width="10" height="50" rx="0" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<rect x="370" y="120" width="10" height="50" rx="0" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
 <text x="394" y="142" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">Swaged</text>
 <text x="394" y="160" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">copper to copper without a fitting</text>
 <rect x="30" y="180" width="320" height="50" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>

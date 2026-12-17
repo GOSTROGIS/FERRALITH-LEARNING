@@ -2,7 +2,7 @@
 <text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Head pressure control by flooding the condenser</text>
 <rect x="60" y="70" width="220" height="150" rx="6" fill="#F8EDE6" stroke="#C25A2C" stroke-width="2"/>
 <text x="170" y="94" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">condenser</text>
-<rect x="62" y="150" width="216" height="68" rx="0" fill="#FFEBB2" stroke="none" stroke-width="2"/>
+<rect x="62" y="150" width="216" height="68" rx="0" fill="#F1DDB0" stroke="none" stroke-width="2"/>
 <text x="170" y="192" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">backed up liquid</text>
 <rect x="480" y="250" width="160" height="60" rx="24" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
 <text x="560" y="286" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">receiver</text>

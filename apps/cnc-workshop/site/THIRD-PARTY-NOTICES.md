@@ -21,3 +21,15 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+# occt-import-js 0.0.23 and Open CASCADE Technology
+
+The STEP/IGES reader in `vendor/occt-import-js/` is occt-import-js 0.0.23 by Viktor Kovacs, built on
+Open CASCADE Technology. Both are distributed under the GNU Lesser General Public License 2.1. The
+full texts are `vendor/occt-import-js/license.occt-import-js.txt` and `vendor/occt-import-js/license.occt.txt`.
+The files are unmodified copies of the published npm package and load as separate files, so they
+can be replaced with another build of the same library. Source: https://github.com/kovacsv/occt-import-js
+
+# Fonts
+
+Space Grotesk, Inter and IBM Plex Mono are used under the SIL Open Font License 1.1. See `fonts/`.

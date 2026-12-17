@@ -33,7 +33,7 @@ export default function (ctx) {
   const vals = { cold: [-7, 70], mild: [5, 50.8], warm: [18, 30] };
   const show = () => {
     const [o, s] = vals[mode];
-    d.draw((g, W, H) => { g.fillStyle = '#102364'; g.fillRect(0, 0, W, H); g.fillStyle = '#9fd3ff'; fitText(g, W, 'OUT ' + o + '°C', 0.3, H, true, H * 0.38, W / 2, 'center'); g.fillStyle = '#ffbc00'; fitText(g, W, 'SUP ' + s.toFixed(1) + '°C', 0.3, H, true, H * 0.82, W / 2, 'center'); });
+    d.draw((g, W, H) => { g.fillStyle = '#2D3F4A'; g.fillRect(0, 0, W, H); g.fillStyle = '#9fd3ff'; fitText(g, W, 'OUT ' + o + '°C', 0.3, H, true, H * 0.38, W / 2, 'center'); g.fillStyle = '#DDB15A'; fitText(g, W, 'SUP ' + s.toFixed(1) + '°C', 0.3, H, true, H * 0.82, W / 2, 'center'); });
     const k = (s - 30) / 40; sup.material.color.setHSL(0.0 + 0.6 * (1 - k) * 0.25, 0.8, 0.35 + 0.15 * k);
     lM.setText(mode === 'mild' ? '30 + 1.6 × (18 − 5) = 50.8°C supply at 5°C outdoors' : (mode === 'cold' ? 'design day: 70°C supply at −7°C' : 'warm day: 30°C supply at 18°C'));
   };

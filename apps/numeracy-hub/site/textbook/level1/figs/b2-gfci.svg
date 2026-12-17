@@ -5,10 +5,10 @@
 <circle cx="140" cy="190" r="40" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
 <text x="140" y="195" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">sensor</text>
 <line x1="100" y1="170" x2="600" y2="170" stroke="#C25A2C" stroke-width="4"/>
-<line x1="100" y1="210" x2="600" y2="210" stroke="#16338C" stroke-width="4"/>
+<line x1="100" y1="210" x2="600" y2="210" stroke="#3F5563" stroke-width="4"/>
 <text x="380" y="160" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#C25A2C">hot: 5.000 A out</text>
-<text x="380" y="232" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#16338C">neutral: 4.994 A back</text>
-<rect x="600" y="150" width="80" height="80" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="380" y="232" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#3F5563">neutral: 4.994 A back</text>
+<rect x="600" y="150" width="80" height="80" rx="6" fill="#FAF3E4" stroke="#DDB15A" stroke-width="2"/>
 <text x="640" y="196" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">drill</text>
 <path d="M 520 210 C 520 250 500 280 470 296" stroke="#1D5E2C" stroke-width="3" fill="none" stroke-dasharray="6 4" marker-end="url(#arr1D5E2C)"/>
 <text x="440" y="318" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1D5E2C">6 mA leaking through a person to ground</text>

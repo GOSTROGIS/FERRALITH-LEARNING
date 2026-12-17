@@ -3,7 +3,7 @@
 <rect x="60" y="50" width="150" height="16" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
 <rect x="80" y="70" width="110" height="34" rx="6" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
 <rect x="80" y="266" width="110" height="34" rx="6" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
-<rect x="95" y="306" width="80" height="36" rx="3" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<rect x="95" y="306" width="80" height="36" rx="3" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
 <text x="135" y="329" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">10,000 lb</text>
 <line x1="90" y1="104" x2="90" y2="266" stroke="#1A1512" stroke-width="2.5"/>
 <line x1="120" y1="104" x2="120" y2="266" stroke="#1A1512" stroke-width="2.5"/>
@@ -11,10 +11,10 @@
 <line x1="180" y1="104" x2="180" y2="266" stroke="#1A1512" stroke-width="2.5"/>
 <line x1="200" y1="87" x2="235" y2="87" stroke="#C25A2C" stroke-width="2.5"/>
 <line x1="235" y1="87" x2="235" y2="260" stroke="#C25A2C" stroke-width="2.5"/>
-<text x="94" y="140" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#16338C">2,500</text>
-<text x="124" y="180" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#16338C">2,625</text>
-<text x="154" y="220" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#16338C">2,756</text>
-<text x="184" y="260" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#16338C">2,894</text>
+<text x="94" y="140" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#3F5563">2,500</text>
+<text x="124" y="180" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#3F5563">2,625</text>
+<text x="154" y="220" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#3F5563">2,756</text>
+<text x="184" y="260" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#3F5563">2,894</text>
 <text x="241" y="250" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#C25A2C">lead line</text>
 <text x="241" y="266" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#C25A2C">3,039 lb</text>
 <text x="90" y="118" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">becket</text>
@@ -25,25 +25,25 @@
 <line x1="354" y1="130" x2="500" y2="130" stroke="#1A1512" stroke-width="5"/>
 <text x="665" y="114" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">live end</text>
 <text x="505" y="152" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#625D58">dead end</text>
-<rect x="380" y="98" width="20" height="14" rx="2" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<rect x="380" y="98" width="20" height="14" rx="2" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
 <polygon points="382,112 382,138 390,144 398,138 398,112" fill="none" stroke="#C25A2C" stroke-width="3"/>
-<rect x="425" y="98" width="20" height="14" rx="2" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<rect x="425" y="98" width="20" height="14" rx="2" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
 <polygon points="427,112 427,138 435,144 443,138 443,112" fill="none" stroke="#C25A2C" stroke-width="3"/>
-<rect x="470" y="98" width="20" height="14" rx="2" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<rect x="470" y="98" width="20" height="14" rx="2" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
 <polygon points="472,112 472,138 480,144 488,138 488,112" fill="none" stroke="#C25A2C" stroke-width="3"/>
-<text x="435" y="86" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#16338C">saddle on the live end</text>
+<text x="435" y="86" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#3F5563">saddle on the live end</text>
 <text x="435" y="170" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#C25A2C">U-bolt on the dead end</text>
 <text x="490" y="200" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Never saddle a dead horse.</text>
 <text x="490" y="218" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">1/2 in rope: 3 clips, 9 in turn back, 65 ft lb, re-torque after loading</text>
 <text x="330" y="272" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Shouldered eyebolt, 1/2 in (module table)</text>
 <text x="330" y="305" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">vertical</text>
-<rect x="400" y="290" width="242.0" height="20" rx="2" fill="#16338C" stroke="none" stroke-width="2"/>
+<rect x="400" y="290" width="242.0" height="20" rx="2" fill="#3F5563" stroke="none" stroke-width="2"/>
 <text x="648.0" y="305" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">2,200 lb</text>
 <text x="330" y="335" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">75 deg</text>
-<rect x="400" y="320" width="133.1" height="20" rx="2" fill="#BF8D00" stroke="none" stroke-width="2"/>
+<rect x="400" y="320" width="133.1" height="20" rx="2" fill="#A8742A" stroke="none" stroke-width="2"/>
 <text x="539.1" y="335" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">1,210 lb</text>
 <text x="330" y="365" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">60 deg</text>
-<rect x="400" y="350" width="84.7" height="20" rx="2" fill="#BF8D00" stroke="none" stroke-width="2"/>
+<rect x="400" y="350" width="84.7" height="20" rx="2" fill="#A8742A" stroke="none" stroke-width="2"/>
 <text x="490.7" y="365" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">770 lb</text>
 <text x="330" y="395" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">45 deg</text>
 <rect x="400" y="380" width="60.5" height="20" rx="2" fill="#C25A2C" stroke="none" stroke-width="2"/>

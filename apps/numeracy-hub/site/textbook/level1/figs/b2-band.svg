@@ -5,8 +5,8 @@
 <circle cx="200" cy="130" r="5" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
 <circle cx="520" cy="130" r="46" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
 <circle cx="520" cy="130" r="5" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
-<line x1="200" y1="130" x2="520" y2="130" stroke="#16338C" stroke-width="1.5"/>
-<text x="360.0" y="122" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#16338C">C = 30 in (centres)</text>
+<line x1="200" y1="130" x2="520" y2="130" stroke="#3F5563" stroke-width="1.5"/>
+<text x="360.0" y="122" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#3F5563">C = 30 in (centres)</text>
 <line x1="154" y1="200" x2="246" y2="200" stroke="#1A1512" stroke-width="1"/>
 <line x1="474" y1="200" x2="566" y2="200" stroke="#1A1512" stroke-width="1"/>
 <text x="200" y="218" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">D = 14 in</text>

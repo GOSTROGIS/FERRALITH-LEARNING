@@ -40,7 +40,7 @@ export default function (ctx) {
     const m = mode === 'motor'; mot.visible = m; comp.visible = !m;
     lL.setText(m ? 'pump motor 5 hp 230 V, SF 1.15' : 'hermetic compressor, RLA 18.6 A');
     lC.setText(m ? 'conductors: 1.25 × 28 = 35 A' : 'conductors: sized by the motor-compressor rules');
-    plate.draw((g, W, H) => { g.fillStyle = '#e8eaed'; g.fillRect(0, 0, W, H); g.fillStyle = '#1a1a1a'; fitText(g, W, m ? 'FLA 26 A  SF 1.15' : 'RLA 18.6 A', 0.42, H, true, H * 0.62, W / 2, 'center'); });
+    plate.draw((g, W, H) => { g.fillStyle = '#e8eaed'; g.fillRect(0, 0, W, H); g.fillStyle = '#1A1512'; fitText(g, W, m ? 'FLA 26 A  SF 1.15' : 'RLA 18.6 A', 0.42, H, true, H * 0.62, W / 2, 'center'); });
     ols.draw((g, W, H) => { g.fillStyle = '#C25A2C'; g.fillRect(0, 0, W, H); g.fillStyle = '#ffffff'; fitText(g, W, m ? 'OL max 32.5 A' : 'OL relay max 26.0 A', 0.6, H, true, H * 0.72, W / 2, 'center'); });
     lM.setText(m ? 'pump motor: conductors from Table 45 (28 A × 1.25), overload 125% of nameplate 26 A = 32.5 A (Rule 28-306)' : 'compressor: overload relay not more than 140% of RLA 18.6 A = 26.0 A, a fuse as overload not more than 125% (Rule 28-710)');
   };

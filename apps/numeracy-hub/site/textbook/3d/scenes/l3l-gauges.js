@@ -32,7 +32,7 @@ export default function (ctx) {
   let mode = 'under';
   const DATA = { normal: ['NORMAL', '820', '4.6', '12.0', '7.4', '2700', '46.0', '38.0', '8.0', '#7dff9a', 'normal charge: superheat and subcooling at the targets'],
               under: ['UNDERCHARGE', '650', '-1.9', '18.0', '19.9', '2450', '42.1', '40.9', '1.2', '#ff6b6b', 'undercharge: high superheat, low subcooling. Find the leak before adding refrigerant'],
-              restrict: ['RESTRICTION', '640', '-2.3', '17.0', '19.3', '2700', '46.0', '33.0', '13.0', '#ffbc00', 'restriction: high superheat with high subcooling, cold drier outlet'] };
+              restrict: ['RESTRICTION', '640', '-2.3', '17.0', '19.3', '2700', '46.0', '33.0', '13.0', '#DDB15A', 'restriction: high superheat with high subcooling, cold drier outlet'] };
   const show = () => {
     const d = DATA[mode]; frost.visible = mode === 'restrict';
     scr.draw((g, W, H) => { g.fillStyle = '#0b1a10'; g.fillRect(0, 0, W, H); g.fillStyle = d[9]; fitText(g, W, d[0], 0.13, H, true, H * 0.15, W / 2, 'center');

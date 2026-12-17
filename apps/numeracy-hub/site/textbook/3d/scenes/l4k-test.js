@@ -28,7 +28,7 @@ export default function (ctx) {
   const lM = Lb('', V(0, 1.05, -0.2), 'lo'); const sc = screen(0.42, 0.18); add(sc, 0.45, 0.75, -0.5);
   let mode = 'stage1';
   const show = () => { const a = mode === 'stage1'; caps.forEach(c => c.visible = a); pump.visible = a; lP.setText(a ? 'air pump' : ''); lMe.setText(a ? '' : 'meter, valve closed after filling'); hose.visible = a; meter.visible = !a; apps.forEach(p => p.visible = !a);
-    gs.draw((g, W, H) => { g.fillStyle = '#ffffff'; g.fillRect(0, 0, W, H); g.fillStyle = '#1a1a1a'; fitText(g, W, a ? '15 psi' : '7 in.w.c.', 0.5, H, true, H * 0.7, W / 2, 'center'); });
+    gs.draw((g, W, H) => { g.fillStyle = '#ffffff'; g.fillRect(0, 0, W, H); g.fillStyle = '#1A1512'; fitText(g, W, a ? '15 psi' : '7 in.w.c.', 0.5, H, true, H * 0.7, W / 2, 'center'); });
     panel(sc, a ? 'stage 1: 15 psi held' : 'stage 2: gas trapped', a ? 'time from the B149.1 table' : 'hold at least 10 min, then bubble test', false);
     lM.setText(a ? 'stage 1: ends capped, line regulator removed, pressurized with air or nitrogen, never oxygen. Example 2 psi system 50 m long: 15 psi for 15 min' : 'stage 2: appliances connected, meter valve opened slowly while watching the test dial, then closed to trap gas for at least 10 minutes'); };
   const SC = { camera: { pos: [0.1, 1.2, 2.1], target: [0.0, 0.35, -0.1], fov: 46 }, floorY: 0, minDistance: 0.5,

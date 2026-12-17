@@ -16,8 +16,8 @@
 <polygon points="516.0,112 566.0,112 541.0,148" fill="#C25A2C" stroke="#1A1512" stroke-width="1.5"/>
 <polygon points="566.0,112 616.0,112 591.0,148" fill="#FFFFFF" stroke="#1A1512" stroke-width="1.5"/>
 <text x="535" y="70" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">32 pitch (fine)</text>
-<text x="535" y="268" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#16338C">32 x 0.065 = 2.08 teeth</text>
-<text x="535" y="288" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#16338C">enough teeth, use it</text>
+<text x="535" y="268" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#3F5563">32 x 0.065 = 2.08 teeth</text>
+<text x="535" y="288" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#3F5563">enough teeth, use it</text>
 <text x="190" y="318" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">14 pitch: soft, thick sections</text>
 <text x="530" y="318" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">18 pitch: general shop, iron pipe, light angle</text>
 <text x="190" y="340" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">24 pitch: drill rod, medium sheet, heavy tube</text>

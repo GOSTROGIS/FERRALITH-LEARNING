@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480"><title>Ladder diagram of a simple condensing unit with a contactor, pressure switches and a thermostat</title><rect width="720" height="480" fill="#FFFFFF"/>
 <text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Ladder diagram: condensing unit</text>
 <line x1="60" y1="70" x2="60" y2="220" stroke="#C25A2C" stroke-width="4"/>
-<line x1="660" y1="70" x2="660" y2="220" stroke="#16338C" stroke-width="4"/>
+<line x1="660" y1="70" x2="660" y2="220" stroke="#3F5563" stroke-width="4"/>
 <text x="60" y="60" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#C25A2C">L1</text>
-<text x="660" y="60" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#16338C">L2</text>
+<text x="660" y="60" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#3F5563">L2</text>
 <line x1="60" y1="110" x2="400" y2="110" stroke="#1A1512" stroke-width="2"/>
 <line x1="400" y1="110" x2="410" y2="110" stroke="#1A1512" stroke-width="2"/>
 <line x1="410" y1="98" x2="410" y2="122" stroke="#1A1512" stroke-width="2"/>
@@ -28,16 +28,16 @@
 <text x="690" y="174" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#625D58">2</text>
 <text x="360" y="212" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#625D58">Line voltage, 240 V</text>
 <path d="M 120 250 a 8 8 0 0 1 0 16" stroke="#C25A2C" stroke-width="2" fill="none"/>
-<path d="M 150 250 a 8 8 0 0 0 0 16" stroke="#16338C" stroke-width="2" fill="none"/>
+<path d="M 150 250 a 8 8 0 0 0 0 16" stroke="#3F5563" stroke-width="2" fill="none"/>
 <path d="M 120 266 a 8 8 0 0 1 0 16" stroke="#C25A2C" stroke-width="2" fill="none"/>
-<path d="M 150 266 a 8 8 0 0 0 0 16" stroke="#16338C" stroke-width="2" fill="none"/>
+<path d="M 150 266 a 8 8 0 0 0 0 16" stroke="#3F5563" stroke-width="2" fill="none"/>
 <path d="M 120 282 a 8 8 0 0 1 0 16" stroke="#C25A2C" stroke-width="2" fill="none"/>
-<path d="M 150 282 a 8 8 0 0 0 0 16" stroke="#16338C" stroke-width="2" fill="none"/>
+<path d="M 150 282 a 8 8 0 0 0 0 16" stroke="#3F5563" stroke-width="2" fill="none"/>
 <text x="135" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">TR</text>
 <line x1="60" y1="350" x2="60" y2="440" stroke="#C25A2C" stroke-width="4"/>
-<line x1="660" y1="350" x2="660" y2="440" stroke="#16338C" stroke-width="4"/>
+<line x1="660" y1="350" x2="660" y2="440" stroke="#3F5563" stroke-width="4"/>
 <text x="60" y="340" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#C25A2C">R</text>
-<text x="660" y="340" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#16338C">C</text>
+<text x="660" y="340" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#3F5563">C</text>
 <line x1="60" y1="400" x2="110" y2="400" stroke="#1A1512" stroke-width="2"/>
 <circle cx="116" cy="400" r="3" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
 <circle cx="148" cy="400" r="3" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>

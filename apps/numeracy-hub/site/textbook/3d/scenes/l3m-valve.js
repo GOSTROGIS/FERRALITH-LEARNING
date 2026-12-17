@@ -34,8 +34,8 @@ export default function (ctx) {
   const lM = Lb('', V(0.0, 1.15, 0), 'lo');
   let mode = 'reg', t = 0, pin = 7.0, pout = 3.5;
   const draw = () => {
-    mi.sc.draw((g, W, H) => { g.fillStyle = '#ffffff'; g.fillRect(0, 0, W, H); g.fillStyle = '#16338c'; fitText(g, W, pin.toFixed(1) + ' in. w.c.', 0.42, H, true, H * 0.6, W / 2, 'center'); });
-    mo.sc.draw((g, W, H) => { g.fillStyle = '#ffffff'; g.fillRect(0, 0, W, H); g.fillStyle = mode === 'reg' ? '#1d5e2c' : '#1a1a1a'; fitText(g, W, pout.toFixed(1) + ' in. w.c.', 0.42, H, true, H * 0.6, W / 2, 'center'); });
+    mi.sc.draw((g, W, H) => { g.fillStyle = '#ffffff'; g.fillRect(0, 0, W, H); g.fillStyle = '#3F5563'; fitText(g, W, pin.toFixed(1) + ' in. w.c.', 0.42, H, true, H * 0.6, W / 2, 'center'); });
+    mo.sc.draw((g, W, H) => { g.fillStyle = '#ffffff'; g.fillRect(0, 0, W, H); g.fillStyle = mode === 'reg' ? '#1d5e2c' : '#1A1512'; fitText(g, W, pout.toFixed(1) + ' in. w.c.', 0.42, H, true, H * 0.6, W / 2, 'center'); });
     mi.col.scale.y = pin / 7; mo.col.scale.y = Math.max(0.02, pout / 7);
   };
   const show = () => {

@@ -31,7 +31,7 @@ export default function (ctx) {
   const lM = Lb('', V(0, 1.15, -0.2), 'lo');
   let mode = 'run';
   const show = () => { const r = mode === 'run'; leak.visible = !r;
-    sc.draw((g, W, H) => { g.fillStyle = r ? '#0b1a10' : '#3a0b0b'; g.fillRect(0, 0, W, H); g.fillStyle = r ? '#7dff9a' : '#ffbc00';
+    sc.draw((g, W, H) => { g.fillStyle = r ? '#0b1a10' : '#3a0b0b'; g.fillRect(0, 0, W, H); g.fillStyle = r ? '#7dff9a' : '#DDB15A';
       fitText(g, W, r ? 'in 2 psig  out 8 in. w.c.' : 'diaphragm failed', 0.36, H, true, H * 0.42, W / 2, 'center'); fitText(g, W, r ? 'load 355 ft3/h' : 'escape limited to 2.5 ft3/h NG', 0.26, H, false, H * 0.8, W / 2, 'center'); });
     lM.setText(r ? 'running: 2 psig carries 355 ft3/h in 1/2 in pipe. The line regulator drops it to 8 in. w.c. for the appliance regulators' : 'diaphragm failure: the vent limiter ball check limits the escape (Maxitrol: 2.5 ft3/h natural gas, 1.0 propane). Replace the regulator'); };
   const SC = { camera: { pos: [0.0, 1.3, 2.3], target: [-0.1, 0.4, 0.0], fov: 46 }, floorY: 0, minDistance: 0.5,

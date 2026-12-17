@@ -21,7 +21,7 @@
 <text x="344" y="132" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">3</text>
 <line x1="366" y1="160" x2="366" y2="148" stroke="#1A1512" stroke-width="1.5"/>
 <line x1="388" y1="160" x2="388" y2="148" stroke="#1A1512" stroke-width="1.5"/>
-<rect x="388" y="110" width="150" height="100" rx="4" fill="#FFF8E6" stroke="#1A1512" stroke-width="2"/>
+<rect x="388" y="110" width="150" height="100" rx="4" fill="#FAF3E4" stroke="#1A1512" stroke-width="2"/>
 <line x1="388" y1="196" x2="404" y2="196" stroke="#1A1512" stroke-width="1.5"/>
 <text x="410" y="201" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">10</text>
 <line x1="388" y1="178" x2="404" y2="178" stroke="#1A1512" stroke-width="1.5"/>

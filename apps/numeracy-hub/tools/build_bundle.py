@@ -87,7 +87,23 @@ TEXT_EXT = (".html", ".js", ".css", ".json", ".md", ".nc", ".svg", ".mjs", ".cjs
 
 RECOLOUR = {"#D2181F": "#C25A2C", "#C60016": "#B4552D", "#940010": "#7F3A1E", "#DD6673": "#D9946E",
             "#A30012": "#9A4524", "#FAE8E9": "#F8EDE6", "#F2BABC": "#EDC6B0", "#B5141B": "#9A4524",
-            "#8A0010": "#7F3A1E"}
+            "#8A0010": "#7F3A1E",
+            # Ferralith earth and ferrous palette: the gold family becomes goethite and ochre,
+            # the royal blue becomes blued steel, cool greys turn warm, pink tints turn hematite.
+            "#FFBC00": "#DDB15A", "#FFD766": "#E8C27A", "#FFEBB2": "#F1DDB0", "#FFF8E6": "#FAF3E4",
+            "#BF8D00": "#A8742A", "#FFE08A": "#ECCB86", "#FFE7A3": "#EFD59E", "#4A3C14": "#4A3519",
+            "#5A4716": "#5A4020", "#2B2412": "#2B2016", "#3A3020": "#3A2A1C", "#2C2414": "#2C2018",
+            "#16338C": "#3F5563", "#102364": "#2D3F4A", "#DDE8FF": "#DCE3E6", "#99C8EE": "#A9B8C0",
+            "#9FB4C8": "#A9B8C0", "#7F93A8": "#7F8E96",
+            "#1A1A1A": "#1A1512", "#4A4E54": "#4B4F52", "#F4F5F6": "#F3EEE9", "#E5E7E9": "#E5E0DA",
+            "#E3E5E8": "#E5E0DA", "#8E9298": "#8D989C", "#B8BDC2": "#B8B2AA", "#5C6066": "#5C554E",
+            "#E47479": "#C9705A", "#F08F93": "#D9946E", "#F7B9BC": "#EDC6B0", "#F6C6C9": "#EDC6B0",
+            "#FDECEE": "#F8EDE6", "#F9E6E8": "#F8EDE6", "#EEB2B9": "#E3B49E", "#9E1217": "#9E3B22",
+            "#3A1B1D": "#3A1F16", "#3A1517": "#3A1A12", "#3A2224": "#3A2219", "#B00014": "#9E3B22",
+            "#6E000C": "#6E2A1A", "#07081A": "#15110E"}
+# The same colours written as rgb(): gold, the old red, the old focus blue and the cool ink.
+RECOLOUR_RGB = {("255", "188", "0"): ("221", "177", "90"), ("210", "24", "31"): ("196", "96", "43"),
+                ("0", "95", "204"): ("63", "85", "99"), ("26", "26", "26"): ("26", "21", "18")}
 
 # (old, new, minimum matches over the whole bundle). Longer phrases first.
 RULES = [
@@ -450,6 +466,8 @@ def main():
         if not path.startswith("cnc/"):
             for a, b in RECOLOUR.items():
                 s = re.sub(re.escape(a), b, s, flags=re.I)
+            for a, b in RECOLOUR_RGB.items():
+                s = re.sub(r"(rgba?\(\s*)%s(\s*[,)])" % r"\s*,\s*".join(a), lambda m: m.group(1) + ", ".join(b) + m.group(2), s)
         s = rewrite_paths(s, ldir, os.path.dirname(path), unknown)
         if s != o:
             open(full, "w", encoding="utf8").write(s)

@@ -2,22 +2,22 @@
 <text x="360" y="32" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Sling angle changes the load on each leg</text>
 <rect x="60" y="300" width="140" height="50" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
 <text x="130" y="331" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">1,000 kg</text>
-<line x1="60" y1="300" x2="130" y2="144.1154273188011" stroke="#FFBC00" stroke-width="5"/>
-<line x1="200" y1="300" x2="130" y2="144.1154273188011" stroke="#FFBC00" stroke-width="5"/>
+<line x1="60" y1="300" x2="130" y2="144.1154273188011" stroke="#DDB15A" stroke-width="5"/>
+<line x1="200" y1="300" x2="130" y2="144.1154273188011" stroke="#DDB15A" stroke-width="5"/>
 <circle cx="130" cy="144.1154273188011" r="6" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
 <text x="130" y="376" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">60 degrees: factor 1.155</text>
 <text x="130" y="394" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">each leg about 577 kg</text>
 <rect x="290" y="300" width="140" height="50" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
 <text x="360" y="331" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">1,000 kg</text>
-<line x1="290" y1="300" x2="360" y2="210.0" stroke="#FFBC00" stroke-width="5"/>
-<line x1="430" y1="300" x2="360" y2="210.0" stroke="#FFBC00" stroke-width="5"/>
+<line x1="290" y1="300" x2="360" y2="210.0" stroke="#DDB15A" stroke-width="5"/>
+<line x1="430" y1="300" x2="360" y2="210.0" stroke="#DDB15A" stroke-width="5"/>
 <circle cx="360" cy="210.0" r="6" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
 <text x="360" y="376" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">45 degrees: factor 1.414</text>
 <text x="360" y="394" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">each leg about 707 kg</text>
 <rect x="520" y="300" width="140" height="50" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
 <text x="590" y="331" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">1,000 kg</text>
-<line x1="520" y1="300" x2="590" y2="248.03847577293368" stroke="#FFBC00" stroke-width="5"/>
-<line x1="660" y1="300" x2="590" y2="248.03847577293368" stroke="#FFBC00" stroke-width="5"/>
+<line x1="520" y1="300" x2="590" y2="248.03847577293368" stroke="#DDB15A" stroke-width="5"/>
+<line x1="660" y1="300" x2="590" y2="248.03847577293368" stroke="#DDB15A" stroke-width="5"/>
 <circle cx="590" cy="248.03847577293368" r="6" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
 <text x="590" y="376" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">30 degrees: factor 2.000</text>
 <text x="590" y="394" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#C25A2C">each leg about 1,000 kg</text>

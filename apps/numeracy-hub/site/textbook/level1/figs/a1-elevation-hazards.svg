@@ -6,7 +6,7 @@
 <rect x="232" y="110" width="226" height="12" rx="1" fill="#625D58" stroke="#625D58" stroke-width="2"/>
 <text x="345" y="150" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#625D58">building</text>
 <text x="345" y="170" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#625D58">roof 3 m above grade</text>
-<rect x="300" y="80" width="80" height="30" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<rect x="300" y="80" width="80" height="30" rx="6" fill="#FAF3E4" stroke="#DDB15A" stroke-width="2"/>
 <text x="340" y="100" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">RTU</text>
 <line x1="150" y1="300" x2="190" y2="300" stroke="#1A1512" stroke-width="3"/>
 <line x1="156" y1="276" x2="196" y2="276" stroke="#1A1512" stroke-width="3"/>

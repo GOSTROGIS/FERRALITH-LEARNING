@@ -25,7 +25,7 @@ export default function (ctx) {
   const lead2 = wire([V(-0.6, 0.15, 0.32), V(-0.25, 0.3, 0.3), V(0.14, 0.33, 0.12)], 0x1a1a1a, 0.006);
   const cap = add(P.cyl(0.05, 0.14, std(0xb8bdc2, { metalness: 0.6 }), 24), 0.55, 0.11, 0.25);
   const cl = screen(0.09, 0.06); add(cl, 0.55, 0.11, 0.301);
-  cl.draw((g, W, H) => { g.fillStyle = '#e8eaed'; g.fillRect(0, 0, W, H); g.fillStyle = '#1a1a1a'; fitText(g, W, '30 µF ±6%', 0.4, H, true, H * 0.45, W / 2, 'center'); fitText(g, W, '440 VAC', 0.3, H, false, H * 0.85, W / 2, 'center'); });
+  cl.draw((g, W, H) => { g.fillStyle = '#e8eaed'; g.fillRect(0, 0, W, H); g.fillStyle = '#1A1512'; fitText(g, W, '30 µF ±6%', 0.4, H, true, H * 0.45, W / 2, 'center'); fitText(g, W, '440 VAC', 0.3, H, false, H * 0.85, W / 2, 'center'); });
   Lb('run capacitor', V(0.55, 0.3, 0.25));
   const clamp = add(P.box(0.06, 0.12, 0.04, std(0xffbc00), 0.01), 0.42, 0.18, 0.28);
   const lM = Lb('', V(0.0, 1.0, 0), 'lo');
@@ -33,7 +33,7 @@ export default function (ctx) {
   const show = () => {
     const o = mode === 'ohms'; lead1.visible = lead2.visible = o; clamp.visible = !o;
     scr.draw((g, W, H) => { g.fillStyle = '#0b1a10'; g.fillRect(0, 0, W, H); g.fillStyle = '#7dff9a';
-      if (o) { fitText(g, W, 'C-R 0.9 Ω', 0.2, H, true, H * 0.28, W / 2, 'center'); fitText(g, W, 'C-S 2.6 Ω', 0.2, H, true, H * 0.56, W / 2, 'center'); g.fillStyle = '#ffbc00'; fitText(g, W, 'R-S 3.5 Ω', 0.2, H, true, H * 0.86, W / 2, 'center'); }
+      if (o) { fitText(g, W, 'C-R 0.9 Ω', 0.2, H, true, H * 0.28, W / 2, 'center'); fitText(g, W, 'C-S 2.6 Ω', 0.2, H, true, H * 0.56, W / 2, 'center'); g.fillStyle = '#DDB15A'; fitText(g, W, 'R-S 3.5 Ω', 0.2, H, true, H * 0.86, W / 2, 'center'); }
       else { fitText(g, W, '4.0 A  380 V', 0.2, H, true, H * 0.33, W / 2, 'center'); g.fillStyle = '#ff6b6b'; fitText(g, W, '27.9 µF', 0.32, H, true, H * 0.78, W / 2, 'center'); } });
     lM.setText(o ? 'power locked out, leads off: R-S reads highest, and 0.9 + 2.6 = 3.5 Ω, windings good' : 'running: 2653 × 4.0 ÷ 380 = 27.9 µF, below 28.2 µF, replace the capacitor');
   };

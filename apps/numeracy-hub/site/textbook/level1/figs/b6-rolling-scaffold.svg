@@ -2,8 +2,8 @@
 <text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Rolling scaffold: height measured in base widths</text>
 <rect x="356" y="311.6" width="26" height="158.39999999999998" rx="0" fill="#1D5E2C" stroke="#1D5E2C" stroke-width="2"/>
 <text x="396" y="395.8" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1D5E2C">Up to 1.5 B: the worker on it may move it</text>
-<rect x="356" y="258.8" width="26" height="52.80000000000001" rx="0" fill="#BF8D00" stroke="#BF8D00" stroke-width="2"/>
-<text x="396" y="290.20000000000005" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#BF8D00">1.5 B to 2 B: only a person on the floor moves it</text>
+<rect x="356" y="258.8" width="26" height="52.80000000000001" rx="0" fill="#A8742A" stroke="#A8742A" stroke-width="2"/>
+<text x="396" y="290.20000000000005" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#A8742A">1.5 B to 2 B: only a person on the floor moves it</text>
 <rect x="356" y="153.20000000000005" width="26" height="105.59999999999997" rx="0" fill="#C25A2C" stroke="#C25A2C" stroke-width="2"/>
 <text x="396" y="211.00000000000003" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#C25A2C">Above 2 B: not moved with anyone on it</text>
 <rect x="356" y="89.83999999999997" width="26" height="63.36000000000007" rx="0" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
@@ -14,19 +14,19 @@
 <line x1="120" y1="336.93333333333334" x2="225.6" y2="336.93333333333334" stroke="#625D58" stroke-width="2"/>
 <line x1="120" y1="276.4" x2="225.6" y2="276.4" stroke="#625D58" stroke-width="2"/>
 <line x1="120" y1="458" x2="225.6" y2="276.4" stroke="#CFC8C1" stroke-width="1.5"/>
-<rect x="112" y="268.4" width="121.6" height="8" rx="1" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<rect x="112" y="268.4" width="121.6" height="8" rx="1" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
 <circle cx="120" cy="464" r="6" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
 <circle cx="225.6" cy="464" r="6" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
 <line x1="80" y1="470" x2="820" y2="470" stroke="#1A1512" stroke-width="2"/>
 <text x="172.8" y="492" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">least base dimension B = 1.2 m</text>
-<text x="108" y="262.4" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#16338C">platform 2.2 m</text>
+<text x="108" y="262.4" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#3F5563">platform 2.2 m</text>
 <line x1="346" y1="311.6" x2="386" y2="311.6" stroke="#1A1512" stroke-width="1.5"/>
 <text x="342" y="315.6" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#1A1512">1.5 B = 1.8 m</text>
 <line x1="346" y1="258.8" x2="386" y2="258.8" stroke="#1A1512" stroke-width="1.5"/>
 <text x="342" y="262.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#1A1512">2 B = 2.4 m</text>
 <line x1="346" y1="153.20000000000005" x2="386" y2="153.20000000000005" stroke="#1A1512" stroke-width="1.5"/>
 <text x="342" y="157.20000000000005" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#1A1512">3 B = 3.6 m</text>
-<line x1="235.6" y1="276.4" x2="382" y2="276.4" stroke="#16338C" stroke-width="1.5"/>
+<line x1="235.6" y1="276.4" x2="382" y2="276.4" stroke="#3F5563" stroke-width="1.5"/>
 <text x="360" y="512" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">Worked example 3: 2.2 / 1.2 = 1.83, so only a person on the floor may move it. Secure it above 3.6 m.</text>
 <text x="360" y="532" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">Limits from BC OHS Regulation Part 13. Many employers do not allow anyone on a rolling scaffold while it moves.</text>
 </svg>

@@ -30,13 +30,13 @@ export default function (ctx) {
   const mA = screen(0.16, 0.08); add(mA, 0.35, 0.7, 0.12);
   add(P.box(0.2, 0.15, 0.1, std(0x6c7075, { metalness: 0.4 }), 0.008), -0.6, 0.12, 0.3);
   const tx = screen(0.18, 0.08); add(tx, -0.6, 0.13, 0.351);
-  tx.draw((g, W, H) => { g.fillStyle = '#1a1a1a'; g.fillRect(0, 0, W, H); g.fillStyle = '#7dff9a'; fitText(g, W, '40 VA, 24 V: 1.67 A', 0.36, H, true, H * 0.4, W / 2, 'center'); fitText(g, W, 'load 1.2 A, 72 %', 0.32, H, true, H * 0.85, W / 2, 'center'); });
+  tx.draw((g, W, H) => { g.fillStyle = '#1A1512'; g.fillRect(0, 0, W, H); g.fillStyle = '#7dff9a'; fitText(g, W, '40 VA, 24 V: 1.67 A', 0.36, H, true, H * 0.4, W / 2, 'center'); fitText(g, W, 'load 1.2 A, 72 %', 0.32, H, true, H * 0.85, W / 2, 'center'); });
   Lb('control transformer on the 208 V tap', V(-0.6, 0.3, 0.3), 'lo');
   const lM = Lb('', V(0.1, 1.0, 0), 'lo');
   let mode = 'mid';
   const show = () => {
     const d = { low: [4, '0 Pa', 'bottom of range: 4 mA is a live zero, the loop is powered'], mid: [10.4, '200 Pa', '(10.4 − 4) ÷ 16 × 500 = 200 Pa, reference 196 Pa: 0.8 % of span high'], broken: [0, 'LOOP FAULT', '0 mA: below the live zero, the controller knows the wire is broken, not the pressure zero'] }[mode];
-    mA.draw((g, W, H) => { g.fillStyle = '#1a1a1a'; g.fillRect(0, 0, W, H); g.fillStyle = '#ffbc00'; fitText(g, W, d[0].toFixed(1) + ' mA', 0.6, H, true, H * 0.72, W / 2, 'center'); });
+    mA.draw((g, W, H) => { g.fillStyle = '#1A1512'; g.fillRect(0, 0, W, H); g.fillStyle = '#DDB15A'; fitText(g, W, d[0].toFixed(1) + ' mA', 0.6, H, true, H * 0.72, W / 2, 'center'); });
     sc.draw((g, W, H) => { g.fillStyle = '#0b1a10'; g.fillRect(0, 0, W, H); g.fillStyle = d[0] ? '#7dff9a' : '#ff6b6b'; fitText(g, W, 'duct static', 0.12, H, false, H * 0.22, W / 2, 'center'); fitText(g, W, d[1], 0.3, H, true, H * 0.62, W / 2, 'center'); if (!d[0]) fitText(g, W, 'ALARM', 0.16, H, true, H * 0.9, W / 2, 'center'); });
     air.visible = mode !== 'low'; w1.material.color.setHex(d[0] ? 0xd2181f : 0x555555);
     lM.setText(d[2]);

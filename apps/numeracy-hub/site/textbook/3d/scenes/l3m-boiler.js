@@ -21,7 +21,7 @@ export default function (ctx) {
   const lB = Lb('boiler, 30 kW input', V(-0.7, 0.85, 0));
   add(P.box(0.2, 0.12, 0.01, std(0x1a1a1a), 0.004), -0.7, 0.2, 0.105);
   const fl = screen(0.18, 0.1); add(fl, -0.7, 0.2, 0.112);
-  fl.draw((g, W, H) => { g.fillStyle = '#120a06'; g.fillRect(0, 0, W, H); for (let i = 0; i < 5; i++) { const x = W * (0.12 + i * 0.19); g.fillStyle = '#3a6cff'; g.beginPath(); g.moveTo(x - W * 0.06, H); g.quadraticCurveTo(x, H * 0.1, x + W * 0.06, H); g.fill(); g.fillStyle = '#ffbc00'; g.beginPath(); g.moveTo(x - W * 0.025, H); g.quadraticCurveTo(x, H * 0.55, x + W * 0.025, H); g.fill(); } });
+  fl.draw((g, W, H) => { g.fillStyle = '#120a06'; g.fillRect(0, 0, W, H); for (let i = 0; i < 5; i++) { const x = W * (0.12 + i * 0.19); g.fillStyle = '#3a6cff'; g.beginPath(); g.moveTo(x - W * 0.06, H); g.quadraticCurveTo(x, H * 0.1, x + W * 0.06, H); g.fill(); g.fillStyle = '#DDB15A'; g.beginPath(); g.moveTo(x - W * 0.025, H); g.quadraticCurveTo(x, H * 0.55, x + W * 0.025, H); g.fill(); } });
   Lb('sight glass', V(-0.88, 0.14, 0.12), 'lo');
   pipe([V(-0.7, 0.74, -0.1), V(-0.7, 1.1, -0.1)], 0x8a9096, 0.05);
   Lb('vent', V(-0.62, 1.12, -0.1), 'lo');

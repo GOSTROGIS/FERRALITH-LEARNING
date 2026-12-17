@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   const NS = 'http://www.w3.org/2000/svg';
-  const LO = [22, 51, 140];   // #16338C low pressure
+  const LO = [22, 51, 140];   // #3F5563 low pressure
   const HI = [210, 24, 31];   // #C25A2C high pressure
 
   function col(f) {

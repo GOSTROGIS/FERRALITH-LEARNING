@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 510" width="720" height="510"><title>Reactions of a simply supported beam</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C25A2C"/></marker></defs><rect width="720" height="510" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 510" width="720" height="510"><title>Reactions of a simply supported beam</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3F5563"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C25A2C"/></marker></defs><rect width="720" height="510" fill="#FFFFFF"/>
 <text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Reactions of a simply supported beam</text>
 <rect x="86" y="170" width="568" height="16" rx="2" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
 <polygon points="100,186 80,220 120,220" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
@@ -11,10 +11,10 @@
 <text x="370.0" y="114.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#C25A2C">200 N</text>
 <line x1="550.0" y1="138.0" x2="550.0" y2="166" stroke="#C25A2C" stroke-width="4" marker-end="url(#arrD2181F)"/>
 <text x="550.0" y="130.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#C25A2C">120 N</text>
-<line x1="100" y1="314.0" x2="100" y2="228" stroke="#16338C" stroke-width="4" marker-end="url(#arr16338C)"/>
-<text x="100" y="334.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#16338C">R1 = 420 N</text>
-<line x1="640" y1="290.0" x2="640" y2="228" stroke="#16338C" stroke-width="4" marker-end="url(#arr16338C)"/>
-<text x="640" y="310.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#16338C">R2 = 300 N</text>
+<line x1="100" y1="314.0" x2="100" y2="228" stroke="#3F5563" stroke-width="4" marker-end="url(#arr16338C)"/>
+<text x="100" y="334.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#3F5563">R1 = 420 N</text>
+<line x1="640" y1="290.0" x2="640" y2="228" stroke="#3F5563" stroke-width="4" marker-end="url(#arr16338C)"/>
+<text x="640" y="310.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#3F5563">R2 = 300 N</text>
 <line x1="100" y1="366" x2="235.0" y2="366" stroke="#625D58" stroke-width="1.5"/>
 <line x1="235.0" y1="360" x2="235.0" y2="372" stroke="#625D58" stroke-width="1.5"/>
 <text x="243.0" y="371" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">0.75 m</text>

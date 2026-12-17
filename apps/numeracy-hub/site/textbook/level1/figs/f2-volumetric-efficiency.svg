@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380"><title>Clearance gas re-expansion reduces volumetric efficiency</title><rect width="720" height="380" fill="#FFFFFF"/>
 <text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#1A1512">Volumetric efficiency: the stroke lost to re-expansion</text>
 <rect x="60" y="70" width="170" height="230" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
-<rect x="62" y="72" width="166" height="18" rx="6" fill="#FFF8E6" stroke="none" stroke-width="2"/>
+<rect x="62" y="72" width="166" height="18" rx="6" fill="#FAF3E4" stroke="none" stroke-width="2"/>
 <text x="145" y="84" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#625D58">clearance gas</text>
 <rect x="64" y="92" width="162" height="40" rx="6" fill="#D9D4CE" stroke="#1A1512" stroke-width="1.5"/>
 <text x="145" y="117" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">piston at top</text>
 <line x1="145" y1="132" x2="145" y2="300" stroke="#1A1512" stroke-width="3"/>
 <line x1="40" y1="70" x2="250" y2="70" stroke="#1A1512" stroke-width="3"/>
-<text x="90" y="62" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#16338C">suction valve</text>
+<text x="90" y="62" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#3F5563">suction valve</text>
 <text x="200" y="62" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#C25A2C">discharge valve</text>
 <text x="40" y="322" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">High pressure gas left above the piston</text>
 <text x="40" y="337" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">must expand to suction pressure before</text>
@@ -16,7 +16,7 @@
 <text x="300" y="120" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Low compression ratio</text>
 <rect x="300" y="130" width="380" height="30" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="1"/>
 <rect x="300" y="130" width="57.00000000000001" height="30" rx="6" fill="#D9D4CE" stroke="none" stroke-width="2"/>
-<rect x="357.0" y="130" width="323.0" height="30" rx="6" fill="#16338C" stroke="none" stroke-width="2"/>
+<rect x="357.0" y="130" width="323.0" height="30" rx="6" fill="#3F5563" stroke="none" stroke-width="2"/>
 <rect x="300" y="130" width="380" height="30" rx="6" fill="none" stroke="#1A1512" stroke-width="1"/>
 <text x="328.5" y="150" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">lost</text>
 <text x="518.5" y="150" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#FFFFFF">vapour drawn in, about 85 %</text>

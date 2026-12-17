@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Make a Ferralith Learning web app self-contained and installable.
 
-Usage:  python3 apps/tools/package_pwa.py <site folder> "<app name>" "<short name>" "<description>" [skip,prefixes]
+Usage:  python3 apps/tools/package_pwa.py <site folder> "<app name>" "<short name>" "<description>" [skip,prefixes] [own-fonts]
 In <site folder>/index.html it replaces Google Fonts links with local copies in fonts/
 (also inside pages embedded as strings, which load the fonts from the same folder),
 adds the manifest, icons, theme colour and a service-worker registration, then writes
@@ -9,7 +9,8 @@ manifest.webmanifest, icons/, fonts/ and sw.js. The service worker precaches eve
 in the folder under a cache named for their content hash, so each new build replaces
 the old cache and the app works offline after its first visit. Folders named in the
 optional fifth argument (comma separated) are not precached: their files are cached
-the first time they are opened.
+the first time they are opened. With own-fonts as the sixth argument the app keeps the
+fonts it already carries and no Google Fonts link is expected.
 """
 import hashlib, json, os, re, shutil, sys
 
@@ -46,6 +47,7 @@ self.addEventListener('fetch', e => {
 def main():
     site, name, short, desc = sys.argv[1:5]
     skip = [x for x in (sys.argv[5].split(",") if len(sys.argv) > 5 else []) if x]
+    own_fonts = len(sys.argv) > 6 and sys.argv[6] == "own-fonts"
     page = os.path.join(site, "index.html")
     s = open(page, encoding="utf8").read()
     # local fonts in place of Google Fonts
@@ -53,8 +55,8 @@ def main():
     css = "".join("@font-face{font-family:'%s';font-style:normal;font-weight:%d;font-display:swap;src:url(fonts/%s) format('woff2')}"
                   % (fam, w, f) for fam, w, _, f in FACES)
     s, m = re.subn(r'<link rel="stylesheet" href="https://fonts\.googleapis\.com/css2\?[^"]*">', "<style>%s</style>" % css, s)
-    if m != 1:
-        sys.exit("expected one Google Fonts stylesheet, found %d" % m)
+    if m != (0 if own_fonts else 1):
+        sys.exit("expected %d Google Fonts stylesheet, found %d" % (0 if own_fonts else 1, m))
     # the same inside pages carried as JavaScript strings (quotes escaped, </ written <\\/)
     s, e1 = re.subn(r'(?:\\n)?<link rel=\\"preconnect\\" href=\\"https://fonts\.(?:googleapis|gstatic)\.com\\"(?: crossorigin)?>', "", s)
     esc_css = "<style>%s<\\/style>" % css.replace('"', '\\"')
@@ -62,11 +64,12 @@ def main():
                     lambda mm: esc_css, s)
     if "fonts.googleapis.com" in s or "fonts.gstatic.com" in s:
         sys.exit("Google Fonts references remain after packaging")
-    os.makedirs(os.path.join(site, "fonts"), exist_ok=True)
-    for _, _, pkg, f in FACES:
-        shutil.copy(os.path.join(FONTS, pkg, "files", f), os.path.join(site, "fonts", f))
-    shutil.copy(os.path.join(FONTS, "fontsource-archivo-5.3.1", "LICENSE"), os.path.join(site, "fonts", "OFL-archivo.txt"))
-    shutil.copy(os.path.join(FONTS, "fontsource-ibm-plex-sans-5.3.1", "LICENSE"), os.path.join(site, "fonts", "OFL-ibm-plex.txt"))
+    if not own_fonts:
+        os.makedirs(os.path.join(site, "fonts"), exist_ok=True)
+        for _, _, pkg, f in FACES:
+            shutil.copy(os.path.join(FONTS, pkg, "files", f), os.path.join(site, "fonts", f))
+        shutil.copy(os.path.join(FONTS, "fontsource-archivo-5.3.1", "LICENSE"), os.path.join(site, "fonts", "OFL-archivo.txt"))
+        shutil.copy(os.path.join(FONTS, "fontsource-ibm-plex-sans-5.3.1", "LICENSE"), os.path.join(site, "fonts", "OFL-ibm-plex.txt"))
     # icons
     os.makedirs(os.path.join(site, "icons"), exist_ok=True)
     for px in (180, 192, 512):

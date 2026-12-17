@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>A dual element time delay fuse: fast short circuit link and slow spring and solder overload link</title><rect width="720" height="400" fill="#FFFFFF"/>
 <text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Dual element time delay fuse</text>
-<rect x="60" y="70" width="600" height="130" rx="14" fill="#FFF8E6" stroke="#1A1512" stroke-width="2"/>
-<rect x="30" y="105" width="34" height="60" rx="4" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
-<rect x="656" y="105" width="34" height="60" rx="4" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<rect x="60" y="70" width="600" height="130" rx="14" fill="#FAF3E4" stroke="#1A1512" stroke-width="2"/>
+<rect x="30" y="105" width="34" height="60" rx="4" fill="#DDB15A" stroke="#1A1512" stroke-width="2"/>
+<rect x="656" y="105" width="34" height="60" rx="4" fill="#DDB15A" stroke="#1A1512" stroke-width="2"/>
 <text x="47" y="190" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">cap</text>
 <text x="673" y="190" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">cap</text>
 <path d="M64 135 L120 135 L130 128 L140 135 L170 135 L180 128 L190 135 L240 135" stroke="#C25A2C" stroke-width="4" fill="none"/>
@@ -12,17 +12,17 @@
 <rect x="380" y="122" width="30" height="26" rx="3" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
 <text x="395" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">solder</text>
 <line x1="410" y1="135" x2="440" y2="135" stroke="#1A1512" stroke-width="4"/>
-<path d="M440 135 L450 125 L462 145 L474 125 L486 145 L498 125 L510 145 L522 125 L534 145 L546 125 L558 145 L570 125 L582 145 L594 125 L606 145 L640 135 L656 135" stroke="#16338C" stroke-width="3" fill="none"/>
-<text x="540" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#16338C">spring (pulls to the right)</text>
-<rect x="300" y="108" width="345" height="54" rx="4" fill="none" stroke="#16338C" stroke-width="1.5" stroke-dasharray="5 4"/>
-<text x="470" y="98" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#16338C">overload section</text>
+<path d="M440 135 L450 125 L462 145 L474 125 L486 145 L498 125 L510 145 L522 125 L534 145 L546 125 L558 145 L570 125 L582 145 L594 125 L606 145 L640 135 L656 135" stroke="#3F5563" stroke-width="3" fill="none"/>
+<text x="540" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#3F5563">spring (pulls to the right)</text>
+<rect x="300" y="108" width="345" height="54" rx="4" fill="none" stroke="#3F5563" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="470" y="98" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#3F5563">overload section</text>
 <text x="360" y="228" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">Motor current flows through both sections in series.</text>
 <rect x="20" y="250" width="220" height="100" rx="6" fill="#FFFFFF" stroke="#C25A2C" stroke-width="2"/>
 <text x="130" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#C25A2C">Short circuit or ground fault</text>
 <text x="34" y="306" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Huge current melts the thin</text>
 <text x="34" y="323" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">necks almost at once.</text>
-<rect x="252" y="250" width="220" height="100" rx="6" fill="#FFFFFF" stroke="#16338C" stroke-width="2"/>
-<text x="362" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#16338C">Sustained overload</text>
+<rect x="252" y="250" width="220" height="100" rx="6" fill="#FFFFFF" stroke="#3F5563" stroke-width="2"/>
+<text x="362" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#3F5563">Sustained overload</text>
 <text x="266" y="306" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">The solder heats slowly, melts,</text>
 <text x="266" y="323" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">and the spring pulls the link apart.</text>
 <rect x="484" y="250" width="220" height="100" rx="6" fill="#FFFFFF" stroke="#1D5E2C" stroke-width="2"/>

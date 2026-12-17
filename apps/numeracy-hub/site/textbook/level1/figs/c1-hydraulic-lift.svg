@@ -2,9 +2,9 @@
 <text x="360" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Mechanical advantage in fluid power</text>
 <path d="M 120 120 L 120 260 L 540 260 L 540 120" stroke="#1A1512" stroke-width="3" fill="none"/>
 <path d="M 160 120 L 160 220 L 440 220 L 440 120" stroke="#1A1512" stroke-width="3" fill="none"/>
-<rect x="122" y="224" width="416" height="34" rx="0" fill="#DDE8FF" stroke="none" stroke-width="2"/>
-<rect x="122" y="150" width="36" height="74" rx="0" fill="#DDE8FF" stroke="none" stroke-width="2"/>
-<rect x="442" y="170" width="96" height="54" rx="0" fill="#DDE8FF" stroke="none" stroke-width="2"/>
+<rect x="122" y="224" width="416" height="34" rx="0" fill="#DCE3E6" stroke="none" stroke-width="2"/>
+<rect x="122" y="150" width="36" height="74" rx="0" fill="#DCE3E6" stroke="none" stroke-width="2"/>
+<rect x="442" y="170" width="96" height="54" rx="0" fill="#DCE3E6" stroke="none" stroke-width="2"/>
 <rect x="122" y="140" width="36" height="10" rx="0" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
 <rect x="442" y="160" width="96" height="10" rx="0" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
 <line x1="140" y1="80" x2="140" y2="136" stroke="#C25A2C" stroke-width="3" marker-end="url(#arrD2181F)"/>
@@ -13,6 +13,6 @@
 <text x="490" y="82" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1D5E2C">3,200 N out</text>
 <text x="140" y="300" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">25 mm piston</text>
 <text x="490" y="300" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">100 mm piston</text>
-<text x="330" y="300" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#16338C">same pressure everywhere</text>
+<text x="330" y="300" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#3F5563">same pressure everywhere</text>
 <text x="360" y="330" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">MA = (100 ÷ 25)² = 16, but the small piston moves 16 times as far.</text>
 </svg>

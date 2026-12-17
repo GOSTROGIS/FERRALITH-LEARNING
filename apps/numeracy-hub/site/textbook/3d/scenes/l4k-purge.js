@@ -27,7 +27,7 @@ export default function (ctx) {
   const sc = screen(0.42, 0.18); add(sc, -0.4, 0.85, -0.4); const lM = Lb('', V(0, 1.2, -0.3), 'lo');
   let mode = 'inert';
   const show = () => { const i = mode === 'inert'; n2.visible = i; gas.visible = !i; flame.visible = !i; cyl.forEach(c => c.visible = true);
-    cs.draw((g, W, H) => { g.fillStyle = '#0b1a10'; g.fillRect(0, 0, W, H); g.fillStyle = i ? '#7dff9a' : '#ffbc00'; fitText(g, W, i ? '0 %' : 'GAS', 0.6, H, true, H * 0.72, W / 2, 'center'); });
+    cs.draw((g, W, H) => { g.fillStyle = '#0b1a10'; g.fillRect(0, 0, W, H); g.fillStyle = i ? '#7dff9a' : '#DDB15A'; fitText(g, W, i ? '0 %' : 'GAS', 0.6, H, true, H * 0.72, W / 2, 'center'); });
     panel(sc, i ? 'step 1: nitrogen pushes the air out' : 'step 2: fuel gas behind the nitrogen', i ? 'no fuel gas meets air in the pipe' : 'lit at the supervised purge burner', false);
     lM.setText(i ? 'inert purge: nitrogen separates the air from the incoming gas. B149.1-20 Table 6.4 lengths: 4 in to under 6 in, over 15 ft' : 'gas in: the gas indicator shows fuel gas at the outlet, the purge burner lights and is supervised, flow controlled with gauges and a regulator'); };
   const SC = { camera: { pos: [0.0, 1.2, 2.3], target: [0.0, 0.35, 0.0], fov: 48 }, floorY: 0, minDistance: 0.5,

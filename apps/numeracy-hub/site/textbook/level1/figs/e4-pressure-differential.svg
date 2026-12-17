@@ -4,7 +4,7 @@
 <line x1="80" y1="280" x2="80" y2="60" stroke="#1A1512" stroke-width="2"/>
 <text x="380" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">time</text>
 <text x="40" y="170" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">kPa</text>
-<path d="M 80 120 L 200 210 L 260 120 L 380 210 L 440 120 L 560 210" stroke="#16338C" stroke-width="3" fill="none"/>
+<path d="M 80 120 L 200 210 L 260 120 L 380 210 L 440 120 L 560 210" stroke="#3F5563" stroke-width="3" fill="none"/>
 <line x1="80" y1="120" x2="680" y2="120" stroke="#C25A2C" stroke-width="2" stroke-dasharray="8 5"/>
 <text x="690" y="116" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#C25A2C">cut in</text>
 <line x1="80" y1="210" x2="680" y2="210" stroke="#1D5E2C" stroke-width="2" stroke-dasharray="8 5"/>

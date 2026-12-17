@@ -13,8 +13,8 @@
 <line x1="180" y1="90" x2="455" y2="90" stroke="#625D58" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="174" y="95" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#1A1512">791.3 kPa (a)</text>
 <text x="472" y="95" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">690 kPa (g)</text>
-<rect x="300" y="230" width="60" height="100" rx="6" fill="#DDE8FF" stroke="#16338C" stroke-width="2"/>
-<text x="330" y="290" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#16338C">vacuum</text>
+<rect x="300" y="230" width="60" height="100" rx="6" fill="#DCE3E6" stroke="#3F5563" stroke-width="2"/>
+<text x="330" y="290" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#3F5563">vacuum</text>
 <rect x="300" y="90" width="60" height="140" rx="6" fill="#F8EDE6" stroke="#C25A2C" stroke-width="2"/>
 <text x="330" y="166" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#C25A2C">gauge</text>
 <text x="360" y="370" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">kPa (a) = kPa (g) + 101.3     psia = psig + 14.7</text>

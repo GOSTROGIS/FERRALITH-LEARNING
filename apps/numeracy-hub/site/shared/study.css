@@ -33,7 +33,7 @@
 .picker button[aria-pressed="true"]{color:var(--ink)}
 .rate button[aria-pressed="true"]{color:var(--surface)}
 .drill .why{margin-top:10px;font-size:16px}
-.picker button.wrong{background:var(--no-bg,#F8EDE6);border-color:var(--no-line,#E47479);text-decoration:line-through}
+.picker button.wrong{background:var(--no-bg,#F8EDE6);border-color:var(--no-line,#C9705A);text-decoration:line-through}
 .diagram{width:100%;max-width:560px;height:auto;display:block;margin:12px 0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
 .diagram .w{fill:none;stroke:var(--ink);stroke-width:2}
 .diagram .w.thick{stroke-width:3}
@@ -49,8 +49,8 @@
 .diagram .pipe{fill:none;stroke-width:5;stroke-linejoin:round}
 .diagram .pipe.hi{stroke:var(--red)}
 .diagram .pipe.liq{stroke:var(--red);stroke-dasharray:14 6}
-.diagram .pipe.lo{stroke:#16338C;stroke-dasharray:10 5}
-.diagram .pipe.suc{stroke:#16338C}
+.diagram .pipe.lo{stroke:#3F5563;stroke-dasharray:10 5}
+.diagram .pipe.suc{stroke:#3F5563}
 .diagram .arr.hi{fill:var(--red-deep)}.diagram .arr.liq{fill:var(--ink)}.diagram .arr.lo,.diagram .arr.suc{fill:var(--ink)}
 .diagram .box{fill:var(--surface);stroke:var(--ink);stroke-width:2}
 .diagram .valve{fill:var(--gold-tint)}
@@ -82,15 +82,15 @@
 .lv-switch a[aria-current="page"]{background:var(--red, #C25A2C);border-color:var(--red, #C25A2C);color:var(--on-red, #FFFFFF)}
 .content-list{margin:.25rem 0 .5rem 1.6rem;font-size:.92rem;color:var(--muted, #625D58)}
 .content-list li{margin:.1rem 0}
-.practical{border-left:4px solid var(--gold, #FFBC00);padding:.4rem .8rem;background:var(--gold-tint, #FFF8E6)}
+.practical{border-left:4px solid var(--gold, #DDB15A);padding:.4rem .8rem;background:var(--gold-tint, #FAF3E4)}
 .chatter{max-width:900px}
 .chatter li{margin:.45rem 0}
 
-.drill .study-3d-btn{display:block;margin:10px 0 0;background:var(--slate,#4A4E54)}
+.drill .study-3d-btn{display:block;margin:10px 0 0;background:var(--slate,#4B4F52)}
 .drill .study-3d{margin-top:10px}
 
 /* textbooks by level */
-.tb-grid .tb-lv.is-current{outline:2px solid var(--gold, #FFBC00);outline-offset:2px}
+.tb-grid .tb-lv.is-current{outline:2px solid var(--gold, #DDB15A);outline-offset:2px}
 .tb-lv details{margin:.4rem 0}
 .tb-lv summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
 .tb-ch{padding-left:1.2rem;margin:.2rem 0 .6rem;font-size:.92rem}

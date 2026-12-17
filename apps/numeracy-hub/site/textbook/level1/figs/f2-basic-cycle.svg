@@ -1,22 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420"><title>The four components of a vapour compression refrigeration system</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C25A2C"/></marker></defs><rect width="720" height="420" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420"><title>The four components of a vapour compression refrigeration system</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3F5563"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C25A2C"/></marker></defs><rect width="720" height="420" fill="#FFFFFF"/>
 <text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Closed cycle: four components, four processes</text>
-<rect x="60" y="70" width="180" height="280" rx="6" fill="#DDE8FF" stroke="#16338C" stroke-width="2"/>
-<text x="150" y="210" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#16338C">EVAPORATOR</text>
+<rect x="60" y="70" width="180" height="280" rx="6" fill="#DCE3E6" stroke="#3F5563" stroke-width="2"/>
+<text x="150" y="210" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#3F5563">EVAPORATOR</text>
 <text x="150" y="232" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">absorbs heat</text>
 <rect x="480" y="70" width="180" height="280" rx="6" fill="#F8EDE6" stroke="#C25A2C" stroke-width="2"/>
 <text x="570" y="210" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#C25A2C">CONDENSER</text>
 <text x="570" y="232" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">rejects heat</text>
-<circle cx="360" cy="100" r="36" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<circle cx="360" cy="100" r="36" fill="#DDB15A" stroke="#1A1512" stroke-width="2"/>
 <text x="360" y="105" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">COMP</text>
 <rect x="330" y="300" width="60" height="40" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
 <text x="360" y="325" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">TXV</text>
-<path d="M 240 100 L 324 100" stroke="#16338C" stroke-width="5" fill="none" marker-end="url(#arr16338C)"/>
-<text x="282" y="90" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#16338C">suction</text>
+<path d="M 240 100 L 324 100" stroke="#3F5563" stroke-width="5" fill="none" marker-end="url(#arr16338C)"/>
+<text x="282" y="90" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#3F5563">suction</text>
 <path d="M 396 100 L 474 100" stroke="#C25A2C" stroke-width="5" fill="none" marker-end="url(#arrD2181F)"/>
 <text x="436" y="90" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#C25A2C">discharge</text>
 <path d="M 480 320 L 396 320" stroke="#C25A2C" stroke-width="5" fill="none" stroke-dasharray="14 6" marker-end="url(#arrD2181F)"/>
 <text x="436" y="356" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#C25A2C">liquid line</text>
-<path d="M 330 320 L 246 320" stroke="#16338C" stroke-width="5" fill="none" stroke-dasharray="10 5" marker-end="url(#arr16338C)"/>
-<text x="288" y="356" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#16338C">mixture</text>
+<path d="M 330 320 L 246 320" stroke="#3F5563" stroke-width="5" fill="none" stroke-dasharray="10 5" marker-end="url(#arr16338C)"/>
+<text x="288" y="356" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#3F5563">mixture</text>
 <text x="360" y="396" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">Low side: metering device outlet to compressor inlet. High side: compressor outlet to metering device.</text>
 </svg>

@@ -31,7 +31,7 @@ export default function (ctx) {
   const lM = Lb('', V(0, 0.7, -0.3), 'lo');
   const DATA = { '100': [3.0, 3.0, 'PF 100 %: both wattmeters read half the total, 3.0 + 3.0 = 6.0 kW'], '87': [4.0, 2.0, 'PF 87 %: tan θ = 1.732 × (4.0 − 2.0) ÷ 6.0 = 0.577, θ = 30°. Total 6.0 kW'], '50': [6.0, 0.0, 'PF 50 %: W2 reads zero and W1 reads the whole 6.0 kW'] };
   let mode = '87';
-  const rd = (sc, v) => sc.draw((g, W, H) => { g.fillStyle = '#0b1a10'; g.fillRect(0, 0, W, H); g.fillStyle = v === 0 ? '#ffbc00' : '#7dff9a'; fitText(g, W, v.toFixed(1) + ' kW', 0.55, H, true, H * 0.7, W / 2, 'center'); });
+  const rd = (sc, v) => sc.draw((g, W, H) => { g.fillStyle = '#0b1a10'; g.fillRect(0, 0, W, H); g.fillStyle = v === 0 ? '#DDB15A' : '#7dff9a'; fitText(g, W, v.toFixed(1) + ' kW', 0.55, H, true, H * 0.7, W / 2, 'center'); });
   const show = () => { const d = DATA[mode]; rd(s1, d[0]); rd(s2, d[1]); lM.setText(d[2] + ' (example values)'); };
   const SC = {
     camera: { pos: [-0.1, 1.2, 1.5], target: [0.0, 0.2, 0.0], fov: 46 },

@@ -46,7 +46,7 @@ export default function (ctx) {
     lB.setText(r ? 'shipping bolts relaxed as the manual instructs, compressor floats' : 'shipping bolts tight: compressor rigid, vibration goes into the frame');
     lK.setText(r ? '' : 'shipping block still under the blower');
     lW.setText(r ? 'trap primed: water seal holds against blower suction' : 'trap dry: blower pulls air up the drain, pan overflows');
-    tap.draw((g, W, H) => { g.fillStyle = '#1a1a1a'; g.fillRect(0, 0, W, H); g.fillStyle = r ? '#7dff9a' : '#ff6b6b'; fitText(g, W, r ? '208 V tap: 24 V' : '240 V tap: 20.8 V', 0.5, H, true, H * 0.66, W / 2, 'center'); });
+    tap.draw((g, W, H) => { g.fillStyle = '#1A1512'; g.fillRect(0, 0, W, H); g.fillStyle = r ? '#7dff9a' : '#ff6b6b'; fitText(g, W, r ? '208 V tap: 24 V' : '240 V tap: 20.8 V', 0.5, H, true, H * 0.66, W / 2, 'center'); });
     lT.setText(r ? 'transformer on the 208 V tap to match the supply' : 'control transformer on the 240 V tap, 208 V supply');
   };
   const SC = {

@@ -25,7 +25,7 @@
 <line x1="222.69999999999993" y1="158.0" x2="235.29999999999995" y2="146.0" stroke="#1A1512" stroke-width="1"/>
 <line x1="235.29999999999993" y1="158.0" x2="247.89999999999995" y2="146.0" stroke="#1A1512" stroke-width="1"/>
 <text x="264" y="150" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">yarn</text>
-<text x="264" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#16338C">right hand twist</text>
+<text x="264" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#3F5563">right hand twist</text>
 <text x="145" y="194" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#625D58">↓</text>
 <rect x="40" y="212.0" width="210" height="24" rx="12.0" fill="#D9B45A" stroke="#1A1512" stroke-width="2"/>
 <line x1="50.8" y1="213.0" x2="72.4" y2="235.0" stroke="#1A1512" stroke-width="1"/>
@@ -47,19 +47,19 @@
 <line x1="166.0" y1="315.0" x2="202.0" y2="277.0" stroke="#1A1512" stroke-width="1"/>
 <line x1="202.0" y1="315.0" x2="238.0" y2="277.0" stroke="#1A1512" stroke-width="1"/>
 <text x="264" y="294" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">rope</text>
-<text x="264" y="312" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#16338C">right hand lay</text>
+<text x="264" y="312" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#3F5563">right hand lay</text>
 <text x="40" y="372" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">The twist reverses at each stage so the rope does not turn under load.</text>
 <text x="40" y="390" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">Reverse the order for a left lay rope.</text>
 <line x1="420" y1="60" x2="420" y2="395" stroke="#625D58" stroke-width="1"/>
 <text x="450" y="68" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">Strength left (module table)</text>
 <text x="450" y="106" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">straight rope</text>
-<rect x="545" y="90" width="130.0" height="24" rx="3" fill="#16338C" stroke="none" stroke-width="2"/>
+<rect x="545" y="90" width="130.0" height="24" rx="3" fill="#3F5563" stroke="none" stroke-width="2"/>
 <text x="681.0" y="107" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">100%</text>
 <text x="450" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">splice</text>
-<rect x="545" y="140" width="110.5" height="24" rx="3" fill="#16338C" stroke="none" stroke-width="2"/>
+<rect x="545" y="140" width="110.5" height="24" rx="3" fill="#3F5563" stroke="none" stroke-width="2"/>
 <text x="661.5" y="157" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">85%</text>
 <text x="450" y="206" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">hitch</text>
-<rect x="545" y="190" width="97.5" height="24" rx="3" fill="#BF8D00" stroke="none" stroke-width="2"/>
+<rect x="545" y="190" width="97.5" height="24" rx="3" fill="#A8742A" stroke="none" stroke-width="2"/>
 <text x="648.5" y="207" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">75%</text>
 <text x="450" y="256" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">knot</text>
 <rect x="545" y="240" width="65.0" height="24" rx="3" fill="#C25A2C" stroke="none" stroke-width="2"/>

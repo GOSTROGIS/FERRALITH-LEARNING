@@ -15,7 +15,7 @@
 <text x="50" y="216" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">I = 120 ÷ 40 = 3 A</text>
 <text x="50" y="236" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">The coil overheats and burns out</text>
 <rect x="370" y="46" width="330" height="230" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
-<text x="535" y="70" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#16338C">On 120 V, 60 Hz AC</text>
+<text x="535" y="70" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#3F5563">On 120 V, 60 Hz AC</text>
 <circle cx="465" cy="130" r="14" fill="none" stroke="#1A1512" stroke-width="2.5"/>
 <circle cx="493" cy="130" r="14" fill="none" stroke="#1A1512" stroke-width="2.5"/>
 <circle cx="521" cy="130" r="14" fill="none" stroke="#1A1512" stroke-width="2.5"/>

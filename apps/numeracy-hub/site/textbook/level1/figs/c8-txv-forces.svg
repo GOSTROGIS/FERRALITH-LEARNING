@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430"><title>Three pressures balance a thermostatic expansion valve</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker><marker id="arr1D5E2C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1D5E2C"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C25A2C"/></marker></defs><rect width="720" height="430" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430"><title>Three pressures balance a thermostatic expansion valve</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3F5563"/></marker><marker id="arr1D5E2C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1D5E2C"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C25A2C"/></marker></defs><rect width="720" height="430" fill="#FFFFFF"/>
 <text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">The thermostatic expansion valve</text>
-<rect x="220" y="60" width="160" height="40" rx="18" fill="#FFF8E6" stroke="#1A1512" stroke-width="2"/>
+<rect x="220" y="60" width="160" height="40" rx="18" fill="#FAF3E4" stroke="#1A1512" stroke-width="2"/>
 <text x="300" y="86" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">diaphragm</text>
 <rect x="280" y="100" width="40" height="160" rx="2" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
 <rect x="250" y="200" width="100" height="70" rx="4" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
@@ -9,19 +9,19 @@
 <text x="300" y="236" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">needle and seat</text>
 <line x1="110" y1="236" x2="250" y2="236" stroke="#C25A2C" stroke-width="6" stroke-dasharray="14 6"/>
 <text x="110" y="226" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#C25A2C">liquid in</text>
-<line x1="350" y1="236" x2="470" y2="236" stroke="#16338C" stroke-width="6" stroke-dasharray="10 5"/>
-<text x="470" y="226" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#16338C">to evaporator</text>
+<line x1="350" y1="236" x2="470" y2="236" stroke="#3F5563" stroke-width="6" stroke-dasharray="10 5"/>
+<text x="470" y="226" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#3F5563">to evaporator</text>
 <path d="M 300 60 L 300 44 L 560 44 L 560 330" stroke="#625D58" stroke-width="2" fill="none"/>
-<rect x="540" y="330" width="40" height="60" rx="8" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<rect x="540" y="330" width="40" height="60" rx="8" fill="#DDB15A" stroke="#1A1512" stroke-width="2"/>
 <text x="560" y="408" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">sensing bulb</text>
-<line x1="470" y1="350" x2="680" y2="350" stroke="#16338C" stroke-width="6"/>
-<text x="680" y="340" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#16338C">suction line</text>
+<line x1="470" y1="350" x2="680" y2="350" stroke="#3F5563" stroke-width="6"/>
+<text x="680" y="340" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#3F5563">suction line</text>
 <line x1="200" y1="70" x2="200" y2="98" stroke="#C25A2C" stroke-width="3" marker-end="url(#arrD2181F)"/>
 <text x="40" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#C25A2C">P1 bulb pressure</text>
 <text x="40" y="88" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#C25A2C">opens the valve</text>
-<line x1="400" y1="140" x2="400" y2="104" stroke="#16338C" stroke-width="3" marker-end="url(#arr16338C)"/>
-<text x="410" y="130" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#16338C">P2 evaporator pressure</text>
-<text x="410" y="148" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#16338C">closes</text>
+<line x1="400" y1="140" x2="400" y2="104" stroke="#3F5563" stroke-width="3" marker-end="url(#arr16338C)"/>
+<text x="410" y="130" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#3F5563">P2 evaporator pressure</text>
+<text x="410" y="148" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#3F5563">closes</text>
 <line x1="230" y1="300" x2="230" y2="274" stroke="#1D5E2C" stroke-width="3" marker-end="url(#arr1D5E2C)"/>
 <text x="40" y="300" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1D5E2C">P3 spring pressure</text>
 <text x="40" y="318" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1D5E2C">closes</text>

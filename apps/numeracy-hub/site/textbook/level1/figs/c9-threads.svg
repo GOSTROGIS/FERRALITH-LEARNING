@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430"><title>Thread terms and the tap drill</title><rect width="720" height="430" fill="#FFFFFF"/>
 <text x="360" y="26" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Parts of a 60° thread</text>
 <polygon points="60,150 71.25,150 103.12319896088249,205.206 118.12680103911751,205.206 150,150 161.25,150 193.1231989608825,205.206 208.1268010391175,205.206 240,150 251.25,150 283.12319896088246,205.206 298.12680103911754,205.206 330,150 330,330 60,330" fill="#CFC8C1" stroke="#1A1512" stroke-width="1.5"/>
-<line x1="50" y1="150" x2="350" y2="150" stroke="#16338C" stroke-width="1"/>
+<line x1="50" y1="150" x2="350" y2="150" stroke="#3F5563" stroke-width="1"/>
 <line x1="50" y1="205.206" x2="350" y2="205.206" stroke="#C25A2C" stroke-width="1"/>
-<line x1="50" y1="177.603" x2="350" y2="177.603" stroke="#BF8D00" stroke-width="1"/>
-<text x="356" y="154" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#16338C">major diameter</text>
-<text x="356" y="181.603" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#BF8D00">pitch diameter</text>
+<line x1="50" y1="177.603" x2="350" y2="177.603" stroke="#A8742A" stroke-width="1"/>
+<text x="356" y="154" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#3F5563">major diameter</text>
+<text x="356" y="181.603" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#A8742A">pitch diameter</text>
 <text x="356" y="209.206" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#C25A2C">minor diameter</text>
 <line x1="60" y1="120" x2="150" y2="120" stroke="#1A1512" stroke-width="1"/>
 <line x1="60" y1="114" x2="60" y2="126" stroke="#1A1512" stroke-width="1"/>
@@ -38,7 +38,7 @@
 <polygon points="644,274 654,287 644,300" fill="#FFFFFF" stroke="#1A1512" stroke-width="1"/>
 <polygon points="576,300 566,313 576,326" fill="#FFFFFF" stroke="#1A1512" stroke-width="1"/>
 <polygon points="644,300 654,313 644,326" fill="#FFFFFF" stroke="#1A1512" stroke-width="1"/>
-<text x="610" y="352" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#16338C">tap drill = major − pitch</text>
+<text x="610" y="352" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#3F5563">tap drill = major − pitch</text>
 <text x="610" y="370" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">0.375 − 0.0625 = 0.3125 in (5/16)</text>
 <text x="610" y="388" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">leaves about 75% thread</text>
 <text x="360" y="424" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">Formulas from the Millwright Level 1 Threaded Fasteners and Locking Devices module.</text>

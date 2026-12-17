@@ -1,5 +1,5 @@
 /* HVAC/R Lab. Blue = low pressure, red = high pressure. */
-:root{--lo:#16338C;--hi:var(--red)}
+:root{--lo:#3F5563;--hi:var(--red)}
 .key-lohi{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:8px 0 4px;font-weight:600}
 .key-lohi .sw{display:inline-block;width:28px;height:12px;border-radius:3px;vertical-align:middle;margin-right:6px}
 .key-lohi .sw.lo{background:var(--lo)}.key-lohi .sw.hi{background:var(--hi)}
@@ -28,7 +28,7 @@
 .diagram .reed{stroke:var(--gold);stroke-width:5;stroke-linecap:round}
 .diagram .part{fill:#D9DCDF;stroke:var(--ink);stroke-width:2}
 .diagram .case{fill:var(--surface);stroke:var(--ink);stroke-width:2}
-.diagram .web{fill:#B8BDC2;stroke:var(--ink);stroke-width:1.5}
+.diagram .web{fill:#B8B2AA;stroke:var(--ink);stroke-width:1.5}
 .diagram .rod{stroke:var(--slate);stroke-width:10;stroke-linecap:round}
 .diagram .pinpt{fill:var(--ink)}
 .diagram .plate{fill:var(--slate)}
@@ -54,7 +54,7 @@
 .diagram .ck-w.lvr,.diagram .ck-w.lvc{stroke:var(--gold)}
 .diagram .ck-w.lvc{stroke-dasharray:8 5}
 .diagram .ck-w.hot2{stroke-dasharray:8 5}
-.diagram .ck-w.dead{stroke:#B8BDC2}
+.diagram .ck-w.dead{stroke:#B8B2AA}
 .diagram .ck-w.jump{stroke:var(--ink);stroke-width:2}
 .diagram .ck-sw{stroke:var(--ink);stroke-width:4;stroke-linecap:round}
 .diagram .ck-dot{fill:var(--ink)}

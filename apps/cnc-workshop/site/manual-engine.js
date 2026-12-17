@@ -247,8 +247,8 @@
         ? { x: inch(c.stock.x), y: inch(c.stock.y), z: inch(c.stock.z) }
         : { dia: inch(c.stock.diameter), stickout: inch(c.stock.length), extra: 0 },
       tools: { 1: mill
-        ? { name: fTool(c.tool.diameter, c.units) + ' flat end mill', type: 'endmill', shape: 'flat', dia: inch(c.tool.diameter), len: inch(c.tool.length), color: '#D2181F' }
-        : { name: c.tool.type === 'part' ? 'Parting tool' : 'Turning tool', type: c.tool.type, dia: 0, len: 0, width: inch(c.tool.width), color: '#D2181F' } },
+        ? { name: fTool(c.tool.diameter, c.units) + ' flat end mill', type: 'endmill', shape: 'flat', dia: inch(c.tool.diameter), len: inch(c.tool.length), color: '#9e3b22' }
+        : { name: c.tool.type === 'part' ? 'Parting tool' : 'Turning tool', type: c.tool.type, dia: 0, len: 0, width: inch(c.tool.width), color: '#9e3b22' } },
       setup: mill
         ? { method: 'vise', params: { grip: Math.max(0.05, Math.min(inch(c.stock.z) * 0.25, 0.5)), parallels: 'jaws' } }
         : { method: 'chuck3', params: {} },

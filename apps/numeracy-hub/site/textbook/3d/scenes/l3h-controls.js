@@ -21,7 +21,7 @@ export default function (ctx) {
   Lb('inside wall', V(-0.5, 1.22, 0.5), 'lo'); Lb('north outside wall', V(-1.3, 1.22, 0.5), 'lo');
   const tst = add(P.box(0.02, 0.12, 0.09, std(0xf4f5f6), 0.01), -0.45, 0.65, 0.2);
   const ts = screen(0.06, 0.05); ts.rotation.y = Math.PI / 2; add(ts, -0.438, 0.67, 0.2);
-  ts.draw((g, W, H) => { g.fillStyle = '#102364'; g.fillRect(0, 0, W, H); g.fillStyle = '#fff'; fitText(g, W, '21.0°', 0.5, H, true, H * 0.65, W / 2, 'center'); });
+  ts.draw((g, W, H) => { g.fillStyle = '#2D3F4A'; g.fillRect(0, 0, W, H); g.fillStyle = '#fff'; fitText(g, W, '21.0°', 0.5, H, true, H * 0.65, W / 2, 'center'); });
   Lb('thermostat 1.5 m up, hole sealed', V(-0.3, 0.85, 0.25));
   add(new THREE.Mesh(new THREE.SphereGeometry(0.03, 16, 12), glow(0x16338c)), -0.45, 0.65, -0.35);
   Lb('room sensor', V(-0.35, 0.78, -0.35), 'lo');

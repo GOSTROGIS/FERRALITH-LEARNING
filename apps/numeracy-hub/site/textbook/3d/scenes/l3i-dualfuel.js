@@ -37,7 +37,7 @@ export default function (ctx) {
     gv.forEach(v => v.material.emissive.setHex(g ? 0x335500 : 0x000000)); ov.forEach(v => v.material.emissive.setHex(g ? 0x000000 : 0x335500));
     gas.material.emissive.setHex(g ? 0x664400 : 0); oil.material.emissive.setHex(g ? 0 : 0x552200);
     flameMat.color.setHex(g ? 0x4f8cff : 0xff8a30);
-    sel.draw((c, W, H) => { c.fillStyle = '#102364'; c.fillRect(0, 0, W, H); c.fillStyle = '#ffbc00'; fitText(c, W, g ? 'GAS' : 'OIL', 0.6, H, true, H * 0.72, W / 2, 'center'); });
+    sel.draw((c, W, H) => { c.fillStyle = '#2D3F4A'; c.fillRect(0, 0, W, H); c.fillStyle = '#DDB15A'; fitText(c, W, g ? 'GAS' : 'OIL', 0.6, H, true, H * 0.72, W / 2, 'center'); });
     lM.setText(g ? 'firing on gas: oil safety valve closed, gas air setting' : 'firing on oil: gas safety valves closed, purge before light-off, oil air setting');
   };
   const SC = {

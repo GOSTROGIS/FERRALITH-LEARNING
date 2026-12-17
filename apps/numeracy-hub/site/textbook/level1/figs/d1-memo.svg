@@ -17,33 +17,33 @@
 <text x="40" y="395" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">JM</text>
 <text x="40" y="438" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">cc: A. Lee, Facilities Manager</text>
 <rect x="20" y="44" width="420" height="423" rx="4" fill="none" stroke="#1A1512" stroke-width="2"/>
-<line x1="426" y1="105.0" x2="470" y2="105.0" stroke="#16338C" stroke-width="1.5"/>
-<circle cx="426" cy="105.0" r="3" fill="#16338C" stroke="#16338C" stroke-width="2"/>
-<text x="478" y="103.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#16338C">TO, FROM, DATE</text>
+<line x1="426" y1="105.0" x2="470" y2="105.0" stroke="#3F5563" stroke-width="1.5"/>
+<circle cx="426" cy="105.0" r="3" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
+<text x="478" y="103.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#3F5563">TO, FROM, DATE</text>
 <text x="478" y="119.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">who, from whom, when</text>
 <line x1="426" y1="152.5" x2="470" y2="152.5" stroke="#C25A2C" stroke-width="1.5"/>
 <circle cx="426" cy="152.5" r="3" fill="#C25A2C" stroke="#C25A2C" stroke-width="2"/>
 <text x="478" y="150.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#C25A2C">SUBJECT</text>
 <text x="478" y="166.5" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">what, and that action is coming</text>
-<line x1="426" y1="216.0" x2="470" y2="216.0" stroke="#16338C" stroke-width="1.5"/>
-<circle cx="426" cy="216.0" r="3" fill="#16338C" stroke="#16338C" stroke-width="2"/>
-<text x="478" y="214.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#16338C">Beginning</text>
+<line x1="426" y1="216.0" x2="470" y2="216.0" stroke="#3F5563" stroke-width="1.5"/>
+<circle cx="426" cy="216.0" r="3" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
+<text x="478" y="214.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#3F5563">Beginning</text>
 <text x="478" y="230.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">main message: who, what, when</text>
-<line x1="426" y1="283.0" x2="470" y2="283.0" stroke="#16338C" stroke-width="1.5"/>
-<circle cx="426" cy="283.0" r="3" fill="#16338C" stroke="#16338C" stroke-width="2"/>
-<text x="478" y="281.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#16338C">Middle</text>
+<line x1="426" y1="283.0" x2="470" y2="283.0" stroke="#3F5563" stroke-width="1.5"/>
+<circle cx="426" cy="283.0" r="3" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
+<text x="478" y="281.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#3F5563">Middle</text>
 <text x="478" y="297.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">details, numbered because order matters</text>
-<line x1="426" y1="345.0" x2="470" y2="345.0" stroke="#16338C" stroke-width="1.5"/>
-<circle cx="426" cy="345.0" r="3" fill="#16338C" stroke="#16338C" stroke-width="2"/>
-<text x="478" y="343.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#16338C">Closing</text>
+<line x1="426" y1="345.0" x2="470" y2="345.0" stroke="#3F5563" stroke-width="1.5"/>
+<circle cx="426" cy="345.0" r="3" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
+<text x="478" y="343.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#3F5563">Closing</text>
 <text x="478" y="359.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">invite questions, give a contact</text>
-<line x1="426" y1="388.0" x2="470" y2="388.0" stroke="#16338C" stroke-width="1.5"/>
-<circle cx="426" cy="388.0" r="3" fill="#16338C" stroke="#16338C" stroke-width="2"/>
-<text x="478" y="386.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#16338C">Initials</text>
+<line x1="426" y1="388.0" x2="470" y2="388.0" stroke="#3F5563" stroke-width="1.5"/>
+<circle cx="426" cy="388.0" r="3" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
+<text x="478" y="386.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#3F5563">Initials</text>
 <text x="478" y="402.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">you stand behind it</text>
-<line x1="426" y1="431.0" x2="470" y2="431.0" stroke="#16338C" stroke-width="1.5"/>
-<circle cx="426" cy="431.0" r="3" fill="#16338C" stroke="#16338C" stroke-width="2"/>
-<text x="478" y="429.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#16338C">cc</text>
+<line x1="426" y1="431.0" x2="470" y2="431.0" stroke="#3F5563" stroke-width="1.5"/>
+<circle cx="426" cy="431.0" r="3" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
+<text x="478" y="429.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#3F5563">cc</text>
 <text x="478" y="445.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">informed, no action needed</text>
 <text x="360" y="485" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">Illustrative example. One subject, main message first, short and numbered where order matters.</text>
 </svg>

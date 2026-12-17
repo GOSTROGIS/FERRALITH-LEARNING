@@ -92,7 +92,7 @@ export default function (ctx) {
     g.lineWidth = 6; g.beginPath(); const aS = ticks[0][1], aE = ticks[ticks.length - 1][1];
     g.arc(N / 2, N / 2, (0.0535 / RO) * N / 2, -aS, -aE, false); g.stroke();
     // red band over the top tenth of the range
-    g.strokeStyle = 'rgb(210,24,31)'; g.lineWidth = 16; g.beginPath(); g.arc(N / 2, N / 2, (0.0512 / RO) * N / 2, -ticks[45][1], -aE, false); g.stroke();
+    g.strokeStyle = 'rgb(196, 96, 43)'; g.lineWidth = 16; g.beginPath(); g.arc(N / 2, N / 2, (0.0512 / RO) * N / 2, -ticks[45][1], -aE, false); g.stroke();
     g.strokeStyle = 'rgb(26,21,18)';
     for (const [v, a] of ticks) {
       const major = v % 100 === 0, [x1, y1] = px(0.0535, a), [x2, y2] = px(major ? 0.046 : 0.0495, a);

@@ -9,7 +9,7 @@
 <text x="260" y="235" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">R</text>
 <line x1="200" y1="121" x2="200" y2="180" stroke="#625D58" stroke-width="2"/>
 <line x1="200" y1="180" x2="152" y2="220" stroke="#C25A2C" stroke-width="3"/>
-<line x1="200" y1="180" x2="248" y2="220" stroke="#16338C" stroke-width="3"/>
+<line x1="200" y1="180" x2="248" y2="220" stroke="#3F5563" stroke-width="3"/>
 <text x="340" y="90" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">R to S</text>
 <text x="470" y="90" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#C25A2C">7.0 Ω</text>
 <text x="340" y="108" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">highest: both windings in series</text>

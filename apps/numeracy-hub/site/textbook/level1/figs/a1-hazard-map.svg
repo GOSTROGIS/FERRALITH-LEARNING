@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430"><title>Short term and long term hazards on an HVAC/R job site</title><rect width="720" height="430" fill="#FFFFFF"/>
 <text x="360" y="34" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Two kinds of hazard</text>
-<rect x="20" y="56" width="330" height="350" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<rect x="20" y="56" width="330" height="350" rx="6" fill="#FAF3E4" stroke="#DDB15A" stroke-width="2"/>
 <text x="185" y="86" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#C25A2C">Short term: hurts you today</text>
 <circle cx="44" cy="117" r="7" fill="#C25A2C" stroke="#C25A2C" stroke-width="2"/>
 <text x="60" y="122" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">Confined space</text>
@@ -21,17 +21,17 @@
 <text x="60" y="352" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">Air quality</text>
 <text x="60" y="371" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#625D58">refrigerant displaces oxygen</text>
 <rect x="370" y="56" width="330" height="350" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
-<text x="535" y="86" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#16338C">Long term: hurts you over years</text>
-<circle cx="394" cy="117" r="7" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<text x="535" y="86" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#3F5563">Long term: hurts you over years</text>
+<circle cx="394" cy="117" r="7" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
 <text x="410" y="122" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">Respiratory disease</text>
 <text x="410" y="141" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#625D58">dust, fumes, mould, solvents</text>
-<circle cx="394" cy="163" r="7" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<circle cx="394" cy="163" r="7" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
 <text x="410" y="168" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">Repetitive strain</text>
 <text x="410" y="187" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#625D58">awkward lifts, vibration, reaching</text>
-<circle cx="394" cy="209" r="7" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<circle cx="394" cy="209" r="7" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
 <text x="410" y="214" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">Hearing loss</text>
 <text x="410" y="233" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#625D58">compressors, saws, grinders</text>
-<circle cx="394" cy="255" r="7" fill="#16338C" stroke="#16338C" stroke-width="2"/>
+<circle cx="394" cy="255" r="7" fill="#3F5563" stroke="#3F5563" stroke-width="2"/>
 <text x="410" y="260" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">Chemical exposure</text>
 <text x="410" y="279" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#625D58">oils, acids, cleaners, fluxes</text>
 <text x="390" y="330" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512" font-style="italic">The damage builds slowly and</text>

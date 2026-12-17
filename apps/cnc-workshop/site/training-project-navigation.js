@@ -6,7 +6,7 @@
  if(!picker)throw Error('Native project selector missing');
  const choose=document.createElement('button');choose.type='button';choose.textContent='Projects';
  choose.className='studio-project-picker';choose.setAttribute('aria-label','Return to the 40-project selector');
- choose.style.cssText='position:absolute;left:800px;top:16px;pointer-events:auto;background:#FFBC00;color:#1A1A1A;border:1px solid #FFEBB2;border-radius:4px;padding:7px 14px;font:600 14px Segoe UI';
+ choose.style.cssText='position:absolute;left:800px;top:16px;pointer-events:auto;background:#ddb15a;color:#15110e;border:1px solid #e8c27a;border-radius:4px;padding:7px 14px;font:600 14px Segoe UI';
  choose.onclick=()=>{C.end();picker.focus();};document.getElementById('studio').append(choose);
  picker.style.cssText='max-width:460px;min-width:260px';
  function operationAt(p,state){
@@ -26,7 +26,7 @@
  const fitStyle=document.createElement('style');fitStyle.textContent=`
  body.teaching-view:not(.recording) #studio{inset:auto;left:var(--project-left);top:var(--project-top);width:1280px;height:720px;transform-origin:0 0;transform:scale(var(--project-scale))}
  body.teaching-view:not(.recording) .viewport{position:fixed!important;left:var(--project-left);top:var(--project-viewport-top);width:840px;height:556px;transform-origin:0 0;transform:scale(var(--project-scale))}
- body.teaching-view:not(.recording){background:#171719}`;
+ body.teaching-view:not(.recording){background:#15110e}`;
  document.head.append(fitStyle);
  function layoutFor(w,h){
   if(!(Number.isFinite(w)&&Number.isFinite(h)&&w>0&&h>0))throw Error('Invalid viewport');
