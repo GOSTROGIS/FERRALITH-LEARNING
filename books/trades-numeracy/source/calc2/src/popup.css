@@ -4,7 +4,7 @@
 .ti-msel-w { display: inline-flex; }
 .ti-msel { font: 600 13px/1 var(--font-body, sans-serif); min-height: 32px; max-width: 130px; padding: 4px 6px; border-radius: 8px; cursor: pointer;
   border: 1px solid rgb(126, 130, 134); background: rgb(40, 43, 46); color: rgb(240, 240, 240); }
-.ti-msel:focus-visible { outline: 3px solid rgb(255, 188, 0); outline-offset: 2px; }
+.ti-msel:focus-visible { outline: 3px solid rgb(221, 177, 90); outline-offset: 2px; }
 .ti-notes { margin: 6px 0 0; font-size: 12.5px; line-height: 1.4; color: rgb(255, 214, 102); }
 .ti-notes[hidden] { display: none; }
 .ti-tape .tk-sh-2ndf, .ti-last .tk-sh-2ndf { background: rgb(240, 150, 40); color: rgb(20, 22, 24); border-color: rgb(150, 80, 10); }
@@ -39,8 +39,8 @@
 .sh-pad { display: grid; grid-template-columns: 1fr 1fr 1fr; grid-template-rows: 1fr 1fr 1fr; height: 76px; align-self: center; border-radius: 36px; background: rgb(236, 236, 234); border: 1px solid rgb(20, 22, 24); }
 .sh-ar { border: 0; background: transparent; color: rgb(36, 38, 42); font: 700 11px/1 var(--font-body, sans-serif); cursor: pointer; min-width: 24px; min-height: 24px; border-radius: 6px; touch-action: manipulation; }
 .sh-ar:hover { background: rgb(214, 214, 212); }
-.sh-ar:focus-visible { outline: 3px solid rgb(255, 188, 0); outline-offset: 1px; }
-.sh-ar.is-hit { background: rgb(255, 188, 0); }
+.sh-ar:focus-visible { outline: 3px solid rgb(221, 177, 90); outline-offset: 1px; }
+.sh-ar.is-hit { background: rgb(221, 177, 90); }
 .sh-up { grid-column: 2; grid-row: 1; } .sh-left { grid-column: 1; grid-row: 2; } .sh-right { grid-column: 3; grid-row: 2; } .sh-down { grid-column: 2; grid-row: 3; }
 .sh-row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px 10px; margin: 6px 0 2px; }
 .sh-fn { display: grid; grid-template-columns: repeat(6, 1fr); gap: 2px 5px; }
@@ -94,5 +94,5 @@
 }
 .ti-pop.ti-standalone.calc-hp15c { width: 600px; }
 /* the floating Calculator button in Ferralith gold with Ferralith ink (about 11:1), the same in light and dark */
-.ti-fab { background: rgb(255, 188, 0); color: rgb(26, 21, 18); border-color: rgb(26, 21, 18); }
+.ti-fab { background: rgb(221, 177, 90); color: rgb(26, 21, 18); border-color: rgb(26, 21, 18); }
 .ti-fab:hover { background: rgb(255, 205, 64); }

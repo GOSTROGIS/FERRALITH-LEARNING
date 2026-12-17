@@ -1,7 +1,7 @@
 /* Ferralith Learning Numeracy books: print styles (US Letter, mirrored margins for binding) */
 :root{
-  --red:#C25A2C; --deep:#B4552D; --deep8:#7F3A1E; --deep4:#D9946E; --gold:#FFBC00; --gold1:#FFF8E6; --gold2:#FFEBB2; --gold4:#FFD766;
-  --red1:#F8EDE6; --red2:#EDC6B0; --ink:#1A1A1A; --slate:#4A4E54; --mist:#F4F5F6; --line:#D9DCDF; --muted:#6B7076;
+  --red:#C25A2C; --deep:#B4552D; --deep8:#7F3A1E; --deep4:#D9946E; --gold:#DDB15A; --gold1:#FAF3E4; --gold2:#F1DDB0; --gold4:#E8C27A;
+  --red1:#F8EDE6; --red2:#EDC6B0; --ink:#1A1512; --slate:#4B4F52; --mist:#F3EEE9; --line:#D9DCDF; --muted:#6B7076;
 }
 @page{ size: 8.5in 11in; margin: 0.78in 0.7in 0.85in 0.7in;
   @bottom-center{ content: none } }
@@ -106,7 +106,7 @@ ul,ol{ margin:2pt 0 8pt; padding-left:16pt } li{ margin:1.5pt 0 }
 .kc-num{ background:var(--mist) }
 .kc-op{ background:#fff; border-color:var(--slate) }
 .kc-fn{ background:#fff }
-.kc-shift{ background:var(--gold); border-color:#BF8D00; color:var(--ink) }
+.kc-shift{ background:var(--gold); border-color:#A8742A; color:var(--ink) }
 .kc-alpha{ background:#E7F2E4; border-color:#5B7F52 }
 .kc-gap{ display:inline-block; width:3pt }
 .kc-note{ display:block; font-size:8.5pt; color:var(--slate); font-style:italic }

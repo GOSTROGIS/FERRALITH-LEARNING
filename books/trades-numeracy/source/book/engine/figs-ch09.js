@@ -21,7 +21,7 @@ function rectSemi(l, w, o) {
   }
   h += F.dim(x0, y0, xr, y0, ask.includes('l') ? '?' : num(l) + ' mm', -22, { s: 12.5, ask: ask.includes('l') });
   if (!o.both) h += F.dim(x0, yb, x0, y0, ask.includes('w') ? '?' : num(w) + ' mm', -26, { s: 12.5, ask: ask.includes('w') });
-  else h += F.dim(xr + R2 + 50, yb, xr + R2 + 50, y0, num(w) + ' mm', -0.001, { s: 12.5 }).replace(/<path d="M[^"]*" stroke="#4A4E54" stroke-width="1.1"[^>]*\/>/g, '');
+  else h += F.dim(xr + R2 + 50, yb, xr + R2 + 50, y0, num(w) + ' mm', -0.001, { s: 12.5 }).replace(/<path d="M[^"]*" stroke="#4B4F52" stroke-width="1.1"[^>]*\/>/g, '');
   const W = xr + R2 + (o.both ? 130 : 30);
   return readable(F.svg(W, yb + 30, h, { max: o.max || '3in' }), parseFloat(o.max || '3'), 12.5);
 }

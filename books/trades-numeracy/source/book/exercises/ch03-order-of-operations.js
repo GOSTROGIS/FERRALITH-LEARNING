@@ -15,7 +15,7 @@ module.exports = function (B, L) {
     const S = 240 / Math.max(W, H), x0 = 92, y0 = 40, fs = o.fs || 19;
     const Pt = (x, y) => [x0 + x * S, y0 + (H - y) * S];
     let h = F.poly([Pt(0, 0), Pt(W, 0), Pt(W, b), Pt(a, b), Pt(a, H), Pt(0, H)]);
-    h += F.line(Pt(0, b)[0], Pt(0, b)[1], Pt(a, b)[0], Pt(a, b)[1], { c: '#4A4E54', w: 1.4, dash: '6 4' });
+    h += F.line(Pt(0, b)[0], Pt(0, b)[1], Pt(a, b)[0], Pt(a, b)[1], { c: '#4B4F52', w: 1.4, dash: '6 4' });
     h += F.t(Pt(a / 2, (H + b) / 2)[0], Pt(a / 2, (H + b) / 2)[1] + 8, 'A', { s: 24, b: true, c: F.C.edge });
     h += F.t(Pt(W / 2, b / 2)[0], Pt(W / 2, b / 2)[1] + 8, 'B', { s: 24, b: true, c: F.C.edge });
     h += F.dim(Pt(0, 0)[0], Pt(0, 0)[1], Pt(W, 0)[0], Pt(W, 0)[1], n(W) + ' mm', 30, { s: fs });

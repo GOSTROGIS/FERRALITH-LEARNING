@@ -84,7 +84,7 @@ function sharpPlate(o) {
   h += F.t(150, 178, '▲', { s: 10, c: '#24262A' }) + F.t(150, 214, '▼', { s: 10, c: '#24262A' }) + F.t(120, 195, '◀', { s: 10, c: '#24262A' }) + F.t(180, 195, '▶', { s: 10, c: '#24262A' });
   pos.cursor = { x: 150, y: 191, x0: 104, x1: 196, y0: 162, y1: 220 };
   L.rows[0].forEach((k, c) => { h += cell(k, 20 + c * 84, 232, 70, 20); });
-  h += '<circle cx="264" cy="252" r="3" fill="#121315" stroke="#8E9298" stroke-width="1"/>' + F.t(279, 241, 'RESET', { s: 9.5, wgt: 600, c: '#D8D8D6', a: 'middle' });
+  h += '<circle cx="264" cy="252" r="3" fill="#121315" stroke="#8D989C" stroke-width="1"/>' + F.t(279, 241, 'RESET', { s: 9.5, wgt: 600, c: '#D8D8D6', a: 'middle' });
   for (let r = 1; r <= 3; r++) L.rows[r].forEach((k, c) => { h += cell(k, 20 + c * 44, 268 + (r - 1) * 36, 38, 22); });
   for (let r = 4; r <= 7; r++) L.rows[r].forEach((k, c) => { h += cell(k, 20 + c * 53, 380 + (r - 4) * 49, k[0] === 'eq' ? 98 : 45, 32); });
   return { body: h, W, H, pos };
@@ -130,7 +130,7 @@ function lcd(model, main, o) {
   if (o.top) h += '<text x="12" y="32" font-family="' + MONO + '" font-size="11.5" font-weight="700" fill="#181C18">' + esc(o.top) + '</text>';
   h += '<text x="' + (W - (o.exp ? 34 : 14)) + '" y="58" text-anchor="end" font-family="' + MONO + '" font-size="24" font-weight="600" fill="#181C18">' + esc(main) + '</text>';
   if (o.exp) h += '<text x="' + (W - 12) + '" y="42" text-anchor="end" font-family="' + MONO + '" font-size="13" font-weight="600" fill="#181C18">' + esc(o.exp) + '</text>';
-  h += F.t(W / 2, 84, sharp ? 'Sharp EL-531XT' : 'TI-30Xa', { s: 11, b: true, c: '#4A4E54' });
+  h += F.t(W / 2, 84, sharp ? 'Sharp EL-531XT' : 'TI-30Xa', { s: 11, b: true, c: '#4B4F52' });
   return F.svg(W, 90, h, { max: o.max || '2.6in' });
 }
 

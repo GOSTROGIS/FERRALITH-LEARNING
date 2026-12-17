@@ -22,7 +22,10 @@ EDITION = os.path.normpath(os.path.join(HERE, ".."))
 BOOK = os.path.join(EDITION, "source", "book")
 OUT = os.path.join(EDITION, "programs", "carpentry", "bcbc-part-9")
 
-RECOLOUR = {"#C60016": "#B4552D", "#8A0010": "#7F3A1E", "#D2181F": "#CF6A36"}
+RECOLOUR = {"#C60016": "#B4552D", "#8A0010": "#7F3A1E", "#D2181F": "#CF6A36",
+            # the gold family to goethite and ochre (Ferralith earth and ferrous palette)
+            "#FFBC00": "#DDB15A", "#FFD766": "#E8C27A", "#FFEBB2": "#F1DDB0", "#FFF8E6": "#FAF3E4",
+            "#BF8D00": "#A8742A", "#1A1A1A": "#1A1512", "#4A4E54": "#4B4F52", "#F4F5F6": "#F3EEE9"}
 
 _BRAND = os.path.normpath(os.path.join(EDITION, "..", "..", "..", "ferralith", "_brand-src", "build.py"))
 _spec = importlib.util.spec_from_file_location("brand", _BRAND)

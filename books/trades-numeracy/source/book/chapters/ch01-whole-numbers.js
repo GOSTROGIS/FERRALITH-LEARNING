@@ -11,8 +11,8 @@ module.exports = function (B, L) {
     let h = F.rect(x0, y, len * sc, H);
     for (let i = 0; i < holes; i++) h += F.circle(x0 + (end + i * sp) * sc, y + H / 2, 9, { fill: '#FFFFFF', w: 1.8 });
     const endDim = (xa, xb, lab, ask, side) => {
-      let d = F.line(xa, y + H + 3, xa, y + H + 32, { c: '#4A4E54', w: 1.1 }) + F.line(xb, y + H + 3, xb, y + H + 32, { c: '#4A4E54', w: 1.1 }) +
-        F.line(xa, y + H + 26, xb, y + H + 26, { c: '#4A4E54', w: 1.2 }) + F.arrowHead(xa, y + H + 26, Math.PI) + F.arrowHead(xb, y + H + 26, 0);
+      let d = F.line(xa, y + H + 3, xa, y + H + 32, { c: '#4B4F52', w: 1.1 }) + F.line(xb, y + H + 3, xb, y + H + 32, { c: '#4B4F52', w: 1.1 }) +
+        F.line(xa, y + H + 26, xb, y + H + 26, { c: '#4B4F52', w: 1.2 }) + F.arrowHead(xa, y + H + 26, Math.PI) + F.arrowHead(xb, y + H + 26, 0);
       const lx = side < 0 ? xa - 34 : xb + 34;
       return d + F.label(lx, y + H + 31, lab, { ask, s: 12 });
     };
@@ -36,7 +36,7 @@ module.exports = function (B, L) {
     h += D('b', P(W, 0), P(W, b), b, 52);
     h += D('c', P(a, H), P(W, H), W - a, -24);
     h += D('d', P(W, b), P(W, H), H - b, 52);
-    if (o.split) h += F.line(P(a, 0)[0], P(a, 0)[1], P(a, b)[0], P(a, b)[1], { c: '#4A4E54', w: 1.4, dash: '6 4' }) + F.t(P(a / 2, H / 2)[0], P(a / 2, H / 2)[1] + 5, 'A', { s: 16, b: true, c: '#7F3A1E' }) + F.t(P((a + W) / 2, b / 2)[0], P((a + W) / 2, b / 2)[1] + 5, 'B', { s: 16, b: true, c: '#7F3A1E' });
+    if (o.split) h += F.line(P(a, 0)[0], P(a, 0)[1], P(a, b)[0], P(a, b)[1], { c: '#4B4F52', w: 1.4, dash: '6 4' }) + F.t(P(a / 2, H / 2)[0], P(a / 2, H / 2)[1] + 5, 'A', { s: 16, b: true, c: '#7F3A1E' }) + F.t(P((a + W) / 2, b / 2)[0], P((a + W) / 2, b / 2)[1] + 5, 'B', { s: 16, b: true, c: '#7F3A1E' });
     return F.svg(x0 + W * S + 100, y0 + H * S + 52, h, { max: o.max || '3.8in' });
   }
   /* rows of holes in a plate for counting problems */

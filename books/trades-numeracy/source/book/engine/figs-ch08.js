@@ -54,7 +54,7 @@ function balance(left, right, max) { return F.svg(400, 204, balanceBody(left, ri
 function circleCallout(note, mx) {
   const cx = 130, cy = 112, r = 86;
   let h = F.circle(cx, cy, r) + '<circle cx="' + cx + '" cy="' + cy + '" r="3.2" fill="' + C.edge + '"/>';
-  h += F.dim(cx - r, cy, cx + r, cy, '?', 0, { ask: true, s: 13 }).replace(/<path d="M[^"]*" stroke="#4A4E54" stroke-width="1.1"[^>]*\/>/g, '');
+  h += F.dim(cx - r, cy, cx + r, cy, '?', 0, { ask: true, s: 13 }).replace(/<path d="M[^"]*" stroke="#4B4F52" stroke-width="1.1"[^>]*\/>/g, '');
   h += F.callout(cx + r * Math.cos(-0.7), cy + r * Math.sin(-0.7), 300, 40, note, { s: 12.5 });
   return readable(F.svg(370, 210, h, { max: mx || '2.7in' }), parseFloat(mx || '2.7'), 12.5);
 }
@@ -152,7 +152,7 @@ function stairFig(n, o) {
   h += F.t(xR + 12, yb + 20, 'lower floor', { s: ls * 0.9, a: 'end', c: C.dim });
   h += F.t(xR + 12, yT - 8, 'upper floor', { s: ls * 0.9, a: 'end', c: C.dim });
   const ask = s => s === '?';
-  if (o.rise) h += F.dim(xR - 18, yb, xR - 18, yT + 12, o.rise, 0.001, { ask: ask(o.rise), s: ls }).replace(/<path d="M[^"]*" stroke="#4A4E54" stroke-width="1.1"[^>]*\/>/g, '');
+  if (o.rise) h += F.dim(xR - 18, yb, xR - 18, yT + 12, o.rise, 0.001, { ask: ask(o.rise), s: ls }).replace(/<path d="M[^"]*" stroke="#4B4F52" stroke-width="1.1"[^>]*\/>/g, '');
   if (o.run) h += F.dim(x0, yb, xL, yb, o.run, 30, { ask: ask(o.run), s: ls });
   /* one riser and one tread marked in red, each with a callout */
   const k = Math.min(3, n - 2), xr = x0 + k * rx, y1 = yb - k * ry, y2 = yb - (k + 1) * ry;

@@ -2,7 +2,7 @@
 
 **Edition 3 · 29 October 2026.**
 
-The palette, badge and typography follow the Ferralith Learning Numeracy Hub: warm cream #F7F4F1, ink #1A1512, rust #C25A2C and gold #FFBC00. Archivo headings, IBM Plex Sans text and IBM Plex Mono figures are bundled locally, with Fontsource provenance and licences in fonts/. The badge is preserved unchanged.
+The palette, badge and typography follow the Ferralith Learning Numeracy Hub: warm cream #F7F4F1, ink #1A1512, rust #C25A2C and goethite ochre #DDB15A, the Ferralith earth and ferrous palette. Archivo headings, IBM Plex Sans text and IBM Plex Mono figures are bundled locally, with Fontsource provenance and licences in fonts/. The badge is preserved unchanged.
 
 ## Diagrams lead the teaching
 

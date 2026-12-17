@@ -51,8 +51,8 @@
 
   var PI = Math.PI, D2R = PI / 180, SQ3 = Math.sqrt(3), SQ2 = Math.SQRT2;
   var COL = {
-    edge: '#7F3A1E', hidden: '#D9946E', flat: '#FFEBB2', fold: '#4A4E54', dim: '#4A4E54',
-    ink: '#1A1A1A', red: '#C25A2C', white: '#FFFFFF', ramp: ['#FFBC00', '#FFD766', '#FFF8E6']
+    edge: '#7F3A1E', hidden: '#D9946E', flat: '#F1DDB0', fold: '#4B4F52', dim: '#4B4F52',
+    ink: '#1A1512', red: '#C25A2C', white: '#FFFFFF', ramp: ['#DDB15A', '#E8C27A', '#FAF3E4']
   };
   var FONT = 'IBM Plex Sans, Segoe UI, Arial, sans-serif';
   var FS = 15, AH = 9, AW = 3.3;

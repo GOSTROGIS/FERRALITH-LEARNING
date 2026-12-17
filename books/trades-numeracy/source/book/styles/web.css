@@ -3,31 +3,31 @@
    layouts down to 390 px with no sideways scroll. Print still works: the menu and bar are hidden and the light
    theme is used. Drawings keep their print colours, so in dark mode they sit on a white plate. */
 
-:root{ --red:#C25A2C; --deep:#B4552D; --deep8:#7F3A1E; --deep4:#D9946E; --gold:#FFBC00; --gold1:#FFF8E6; --gold2:#FFEBB2; --gold4:#FFD766;
-  --red1:#F8EDE6; --red2:#EDC6B0; --ink:#1A1A1A; --slate:#4A4E54; --mist:#F4F5F6; --line:#D9DCDF; --muted:#6B7076;
+:root{ --red:#C25A2C; --deep:#B4552D; --deep8:#7F3A1E; --deep4:#D9946E; --gold:#DDB15A; --gold1:#FAF3E4; --gold2:#F1DDB0; --gold4:#E8C27A;
+  --red1:#F8EDE6; --red2:#EDC6B0; --ink:#1A1512; --slate:#4B4F52; --mist:#F3EEE9; --line:#D9DCDF; --muted:#6B7076;
   color-scheme:light;
   --w-page:#EEF0F2; --w-paper:#FFFFFF; --w-surface:#FFFFFF; --w-zebra:#FAFAFA; --w-bar:#FFFFFF; --w-nav:#FFFFFF;
-  --w-hover:#F4F5F6; --w-active:#FFF8E6; --w-active-fg:#7F3A1E; --w-hdbg:#1A1A1A; --w-hdfg:#FFFFFF; --w-tag:#B4552D;
-  --w-key:#FFFFFF; --w-keynum:#F4F5F6; --w-keyfg:#1A1A1A; --w-wb:#FFFFFF; --w-wbline:#DDE1E5; --w-wbedge:#B8BDC2;
-  --w-figbg:transparent; --w-figpad:0px; --w-scrim:rgba(26,26,26,.45); --w-shadow:0 1px 2px rgba(26,26,26,.06), 0 6px 22px rgba(26,26,26,.07);
+  --w-hover:#F3EEE9; --w-active:#FAF3E4; --w-active-fg:#7F3A1E; --w-hdbg:#1A1512; --w-hdfg:#FFFFFF; --w-tag:#B4552D;
+  --w-key:#FFFFFF; --w-keynum:#F3EEE9; --w-keyfg:#1A1512; --w-wb:#FFFFFF; --w-wbline:#DDE1E5; --w-wbedge:#B8BDC2;
+  --w-figbg:transparent; --w-figpad:0px; --w-scrim:rgba(26, 21, 18,.45); --w-shadow:0 1px 2px rgba(26, 21, 18,.06), 0 6px 22px rgba(26, 21, 18,.07);
   --w-focus:#B4552D; --w-sun:none; --w-moon:inline-block;
   --w-barh:56px }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ color-scheme:dark;
-  --red:#F0646C; --deep:#EE7D87; --deep8:#F6B3B9; --deep4:#D9946E; --gold1:#2B2414; --gold2:#4A3B12; --gold4:#FFD766;
+  --red:#F0646C; --deep:#EE7D87; --deep8:#F6B3B9; --deep4:#D9946E; --gold1:#2B2414; --gold2:#4A3B12; --gold4:#E8C27A;
   --red1:#3A1A1E; --red2:#5A2026; --ink:#ECEDEE; --slate:#B9BEC4; --mist:#24262A; --line:#3A3D42; --muted:#9AA0A6;
   --w-page:#0E0F10; --w-paper:#17181A; --w-surface:#1D1F22; --w-zebra:#1A1C1F; --w-bar:#141517; --w-nav:#141517;
-  --w-hover:#24272B; --w-active:#2B2414; --w-active-fg:#FFD766; --w-hdbg:#2A2C30; --w-hdfg:#FFFFFF; --w-tag:#9A4524;
-  --w-key:#E9EBED; --w-keynum:#D3D7DB; --w-keyfg:#1A1A1A; --w-wb:#1D1F22; --w-wbline:#2E3135; --w-wbedge:#4A4E54;
+  --w-hover:#24272B; --w-active:#2B2414; --w-active-fg:#E8C27A; --w-hdbg:#2A2C30; --w-hdfg:#FFFFFF; --w-tag:#9A4524;
+  --w-key:#E9EBED; --w-keynum:#D3D7DB; --w-keyfg:#1A1512; --w-wb:#1D1F22; --w-wbline:#2E3135; --w-wbedge:#4B4F52;
   --w-figbg:#FFFFFF; --w-figpad:6px; --w-scrim:rgba(0,0,0,.6); --w-shadow:none;
-  --w-focus:#FFD766; --w-sun:inline-block; --w-moon:none; } }
+  --w-focus:#E8C27A; --w-sun:inline-block; --w-moon:none; } }
 :root[data-theme="dark"]{ color-scheme:dark;
-  --red:#F0646C; --deep:#EE7D87; --deep8:#F6B3B9; --deep4:#D9946E; --gold1:#2B2414; --gold2:#4A3B12; --gold4:#FFD766;
+  --red:#F0646C; --deep:#EE7D87; --deep8:#F6B3B9; --deep4:#D9946E; --gold1:#2B2414; --gold2:#4A3B12; --gold4:#E8C27A;
   --red1:#3A1A1E; --red2:#5A2026; --ink:#ECEDEE; --slate:#B9BEC4; --mist:#24262A; --line:#3A3D42; --muted:#9AA0A6;
   --w-page:#0E0F10; --w-paper:#17181A; --w-surface:#1D1F22; --w-zebra:#1A1C1F; --w-bar:#141517; --w-nav:#141517;
-  --w-hover:#24272B; --w-active:#2B2414; --w-active-fg:#FFD766; --w-hdbg:#2A2C30; --w-hdfg:#FFFFFF; --w-tag:#9A4524;
-  --w-key:#E9EBED; --w-keynum:#D3D7DB; --w-keyfg:#1A1A1A; --w-wb:#1D1F22; --w-wbline:#2E3135; --w-wbedge:#4A4E54;
+  --w-hover:#24272B; --w-active:#2B2414; --w-active-fg:#E8C27A; --w-hdbg:#2A2C30; --w-hdfg:#FFFFFF; --w-tag:#9A4524;
+  --w-key:#E9EBED; --w-keynum:#D3D7DB; --w-keyfg:#1A1512; --w-wb:#1D1F22; --w-wbline:#2E3135; --w-wbedge:#4B4F52;
   --w-figbg:#FFFFFF; --w-figpad:6px; --w-scrim:rgba(0,0,0,.6); --w-shadow:none;
-  --w-focus:#FFD766; --w-sun:inline-block; --w-moon:none; }
+  --w-focus:#E8C27A; --w-sun:inline-block; --w-moon:none; }
 
 /* page machinery of the printed book is not used on screen */
 .chline, .sechd{ display:none !important }
@@ -38,23 +38,23 @@ body.wb{ background:var(--w-page); color:var(--ink) }
 .calc>.hd, table.t th{ background:var(--w-hdbg); color:var(--w-hdfg) }
 .ch-open .card, .keyidea, .formula, .calc, .try{ background:var(--w-surface) }
 table.t tr:nth-child(even) td{ background:var(--w-zebra) }
-.try>.hd{ color:#1A1A1A }
+.try>.hd{ color:#1A1512 }
 .ws-head .tag{ background:var(--w-tag); color:#FFFFFF }
 ol.how>li::before{ background:var(--w-tag); color:#FFFFFF }
 .ch-open .band, .cover .top, .ex-band{ border-top-color:var(--w-tag) }
 .kc{ background:var(--w-key); color:var(--w-keyfg) }
 .kc-num{ background:var(--w-keynum) }
 .kc-op, .kc-fn{ background:var(--w-key) }
-.kc-shift{ background:#FFBC00; border-color:#BF8D00; color:#1A1A1A }
-.kc-alpha{ background:#E7F2E4; color:#1A1A1A }
-.lcd{ color:#1A1A1A }
+.kc-shift{ background:#DDB15A; border-color:#A8742A; color:#1A1512 }
+.kc-alpha{ background:#E7F2E4; color:#1A1512 }
+.lcd{ color:#1A1512 }
 .workbox{ border-color:var(--w-wbedge); background:repeating-linear-gradient(to bottom, var(--w-wb) 0, var(--w-wb) 17pt, var(--w-wbline) 17pt, var(--w-wbline) 17.7pt) }
 .workbox .ansrow{ background:var(--w-wb) }
 /* the Shape Canvas ground stays light like the app, so its labels keep the print colours */
-.canvas{ color:#1A1A1A }
-.canvas .cv-bar{ color:#4A4E54 }
+.canvas{ color:#1A1512 }
+.canvas .cv-bar{ color:#4B4F52 }
 .canvas .cv-bar .mode{ color:#B4552D }
-.paper svg:not(.ui){ box-sizing:border-box; background:var(--w-figbg); padding:var(--w-figpad); border-radius:6px; color:#1A1A1A }
+.paper svg:not(.ui){ box-sizing:border-box; background:var(--w-figbg); padding:var(--w-figpad); border-radius:6px; color:#1A1512 }
 .canvas svg:not(.ui){ background:transparent; padding:0 }
 .cover .foot svg{ background:var(--w-figbg) }
 /* the Ferralith Learning badge keeps its own white circle on every theme, with no plate behind it */
@@ -199,13 +199,13 @@ ol.how>li::before{ background:var(--w-tag); color:#FFFFFF }
 
 /* ---------- print from the web file ---------- */
 @media print{
-  :root, :root[data-theme], :root:not([data-theme="light"]){ --red:#C25A2C; --deep:#B4552D; --deep8:#7F3A1E; --deep4:#D9946E; --gold:#FFBC00; --gold1:#FFF8E6; --gold2:#FFEBB2; --gold4:#FFD766;
-  --red1:#F8EDE6; --red2:#EDC6B0; --ink:#1A1A1A; --slate:#4A4E54; --mist:#F4F5F6; --line:#D9DCDF; --muted:#6B7076;
+  :root, :root[data-theme], :root:not([data-theme="light"]){ --red:#C25A2C; --deep:#B4552D; --deep8:#7F3A1E; --deep4:#D9946E; --gold:#DDB15A; --gold1:#FAF3E4; --gold2:#F1DDB0; --gold4:#E8C27A;
+  --red1:#F8EDE6; --red2:#EDC6B0; --ink:#1A1512; --slate:#4B4F52; --mist:#F3EEE9; --line:#D9DCDF; --muted:#6B7076;
     color-scheme:light;
   --w-page:#EEF0F2; --w-paper:#FFFFFF; --w-surface:#FFFFFF; --w-zebra:#FAFAFA; --w-bar:#FFFFFF; --w-nav:#FFFFFF;
-  --w-hover:#F4F5F6; --w-active:#FFF8E6; --w-active-fg:#7F3A1E; --w-hdbg:#1A1A1A; --w-hdfg:#FFFFFF; --w-tag:#B4552D;
-  --w-key:#FFFFFF; --w-keynum:#F4F5F6; --w-keyfg:#1A1A1A; --w-wb:#FFFFFF; --w-wbline:#DDE1E5; --w-wbedge:#B8BDC2;
-  --w-figbg:transparent; --w-figpad:0px; --w-scrim:rgba(26,26,26,.45); --w-shadow:0 1px 2px rgba(26,26,26,.06), 0 6px 22px rgba(26,26,26,.07);
+  --w-hover:#F3EEE9; --w-active:#FAF3E4; --w-active-fg:#7F3A1E; --w-hdbg:#1A1512; --w-hdfg:#FFFFFF; --w-tag:#B4552D;
+  --w-key:#FFFFFF; --w-keynum:#F3EEE9; --w-keyfg:#1A1512; --w-wb:#FFFFFF; --w-wbline:#DDE1E5; --w-wbedge:#B8BDC2;
+  --w-figbg:transparent; --w-figpad:0px; --w-scrim:rgba(26, 21, 18,.45); --w-shadow:0 1px 2px rgba(26, 21, 18,.06), 0 6px 22px rgba(26, 21, 18,.07);
   --w-focus:#B4552D; --w-sun:none; --w-moon:inline-block; }
   .wbar, .wnav, .scrim, .skip{ display:none !important }
   html, body.wb{ background:#FFFFFF }

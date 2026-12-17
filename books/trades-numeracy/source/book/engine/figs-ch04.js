@@ -105,7 +105,7 @@ function rule(o) {
   const x0 = 26, y0 = anyName ? 34 : 16, bh = 58
   const X = v => x0 + (v - from) * ppi
   const W = (to - from) * ppi + 2 * x0
-  let h = '<rect x="' + ff(x0 - 14) + '" y="' + y0 + '" width="' + ff((to - from) * ppi + 28) + '" height="' + bh + '" rx="3" fill="#FFF8E6" stroke="' + C.ink + '" stroke-width="1.2"/>'
+  let h = '<rect x="' + ff(x0 - 14) + '" y="' + y0 + '" width="' + ff((to - from) * ppi + 28) + '" height="' + bh + '" rx="3" fill="#FAF3E4" stroke="' + C.ink + '" stroke-width="1.2"/>'
   const N = Math.round((to - from) * den)
   for (let i = 0; i <= N; i++) {
     const v = from + i / den, x = X(v), L = tickLen(v) * (o.tick || 1)

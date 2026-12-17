@@ -1,6 +1,6 @@
 /* Small SVG toolkit for the book's own drawings, in the Shapes engine palette.
    Units are SVG user units (1 unit = 1 px at 96 dpi when drawn at natural size). */
-const C = { edge: '#7F3A1E', fill: '#FFEBB2', fill2: '#FFF8E6', dim: '#4A4E54', ink: '#1A1A1A', red: '#C25A2C', gold: '#FFBC00', grey: '#8E9298', light: '#E5E7E9', white: '#FFFFFF', deep: '#B4552D', green: '#2E7D32' };
+const C = { edge: '#7F3A1E', fill: '#F1DDB0', fill2: '#FAF3E4', dim: '#4B4F52', ink: '#1A1512', red: '#C25A2C', gold: '#DDB15A', grey: '#8D989C', light: '#E5E0DA', white: '#FFFFFF', deep: '#B4552D', green: '#2E7D32' };
 const FONT = 'IBM Plex Sans, DejaVu Sans, sans-serif';
 function f(n) { return Math.round(n * 100) / 100; }
 function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
@@ -86,7 +86,7 @@ function numberLine(a, b, step, lstep, marks, o) {
 function inchRuler(len, den, marks, o) {
   o = o || {};
   const ppi = o.ppi || 150, W = len * ppi + 40, H = 92, x0 = 20, y0 = 16;
-  let h = '<rect x="' + (x0 - 8) + '" y="' + y0 + '" width="' + (len * ppi + 16) + '" height="56" rx="3" fill="#FFF8E6" stroke="' + C.ink + '" stroke-width="1.2"/>';
+  let h = '<rect x="' + (x0 - 8) + '" y="' + y0 + '" width="' + (len * ppi + 16) + '" height="56" rx="3" fill="#FAF3E4" stroke="' + C.ink + '" stroke-width="1.2"/>';
   for (let i = 0; i <= len * den; i++) {
     const x = x0 + i / den * ppi;
     let L;
@@ -104,7 +104,7 @@ function inchRuler(len, den, marks, o) {
 function mmRuler(a, b, marks, o) {
   o = o || {};
   const ppm = o.ppm || 8, W = (b - a) * ppm + 40, x0 = 20, y0 = 16;
-  let h = '<rect x="' + (x0 - 8) + '" y="' + y0 + '" width="' + ((b - a) * ppm + 16) + '" height="56" rx="3" fill="#FFF8E6" stroke="' + C.ink + '" stroke-width="1.2"/>';
+  let h = '<rect x="' + (x0 - 8) + '" y="' + y0 + '" width="' + ((b - a) * ppm + 16) + '" height="56" rx="3" fill="#FAF3E4" stroke="' + C.ink + '" stroke-width="1.2"/>';
   for (let v = a; v <= b + 1e-9; v++) {
     const x = x0 + (v - a) * ppm, L = v % 10 === 0 ? 30 : v % 5 === 0 ? 20 : 12;
     h += line(x, y0, x, y0 + L, { c: C.ink, w: v % 10 === 0 ? 1.5 : 1 });

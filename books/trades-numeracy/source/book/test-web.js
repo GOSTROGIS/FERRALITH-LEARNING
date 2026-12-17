@@ -192,7 +192,7 @@ async function main() {
         if (vp.n === 'desktop') {
           await page.emulateMedia({ media: 'print' })
           const pr = await page.evaluate(() => [getComputedStyle(document.querySelector('.wbar')).display, getComputedStyle(document.querySelector('.wnav')).display, getComputedStyle(document.body).backgroundColor, getComputedStyle(document.querySelector('.paper')).color])
-          ok(pr[0] === 'none' && pr[1] === 'none' && pr[2] === 'rgb(255, 255, 255)' && pr[3] === 'rgb(26, 26, 26)', tag + ' print view hides the bar and menu and prints light: ' + JSON.stringify(pr))
+          ok(pr[0] === 'none' && pr[1] === 'none' && pr[2] === 'rgb(255, 255, 255)' && pr[3] === 'rgb(26, 21, 18)', tag + ' print view hides the bar and menu and prints light: ' + JSON.stringify(pr))
           await page.emulateMedia({ media: 'screen' })
         }
 

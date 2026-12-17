@@ -1,5 +1,5 @@
 /* Response fields use the book's existing light/dark palette and print the complete entered text. */
-.response-tools{box-sizing:border-box;max-width:820px;margin:0 auto 22px;padding:24px;background:var(--w-paper,#fff);border:1px solid var(--line,#c6cbd0);border-radius:10px;color:var(--ink,#1a1a1a);font:16px/1.5 "IBM Plex Sans",sans-serif;scroll-margin-top:90px}
+.response-tools{box-sizing:border-box;max-width:820px;margin:0 auto 22px;padding:24px;background:var(--w-paper,#fff);border:1px solid var(--line,#c6cbd0);border-radius:10px;color:var(--ink,#1a1512);font:16px/1.5 "IBM Plex Sans",sans-serif;scroll-margin-top:90px}
 .response-tools h2{font:700 25px/1.2 "Archivo",sans-serif;margin:0;color:var(--ink)}
 .response-tools p{font:inherit;margin:12px 0;max-width:68ch}
 .response-tools-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}

@@ -27,7 +27,7 @@ module.exports = function (B, L) {
       h += '<rect x="' + (x + 4) + '" y="' + y + '" width="74" height="' + sh + '" rx="6" fill="' + F.C.deep + '"/>';
       h += F.t(x + 41, y + sh / 2 + 9, s[0], { s: 24, b: true, c: '#FFFFFF' });
       h += F.t(x + 92, y + (o.compact ? 35 : 23), s[1], { s: o.compact ? 24 : 17, b: true, c: F.C.ink, a: 'start' });
-      if (!o.compact) h += F.t(x + 92, y + 43, s[2], { s: 13.5, c: '#4A4E54', a: 'start' });
+      if (!o.compact) h += F.t(x + 92, y + 43, s[2], { s: 13.5, c: '#4B4F52', a: 'start' });
       h += F.t(x + 4 + w - 14, y + sh / 2 + 7, String(i + 1), { s: 20, b: true, c: F.C.edge, a: 'end' });
     });
     return F.svg(W + 4, 10 + 4 * (sh + gap), h, { max: o.max || '5.6in' });
@@ -38,7 +38,7 @@ module.exports = function (B, L) {
     const S = 240 / Math.max(W, H), x0 = 92, y0 = 40, fs = o.fs || 19;
     const P = (x, y) => [x0 + x * S, y0 + (H - y) * S];
     let h = F.poly([P(0, 0), P(W, 0), P(W, b), P(a, b), P(a, H), P(0, H)]);
-    h += F.line(P(0, b)[0], P(0, b)[1], P(a, b)[0], P(a, b)[1], { c: '#4A4E54', w: 1.4, dash: '6 4' });
+    h += F.line(P(0, b)[0], P(0, b)[1], P(a, b)[0], P(a, b)[1], { c: '#4B4F52', w: 1.4, dash: '6 4' });
     h += F.t(P(a / 2, (H + b) / 2)[0], P(a / 2, (H + b) / 2)[1] + 6, 'A', { s: 24, b: true, c: F.C.edge });
     h += F.t(P(W / 2, b / 2)[0], P(W / 2, b / 2)[1] + 8, 'B', { s: 24, b: true, c: F.C.edge });
     h += F.dim(P(0, 0)[0], P(0, 0)[1], P(W, 0)[0], P(W, 0)[1], n(W) + ' mm', 30, { s: fs });

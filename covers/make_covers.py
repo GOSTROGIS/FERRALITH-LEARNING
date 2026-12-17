@@ -24,19 +24,19 @@ TRIM_W, TRIM_H = 8.5 * PT, 11 * PT
 BLEED = 0.125 * PT
 PAPER = {"standard-colour": 0.002252, "premium-colour": 0.002347, "white": 0.002252, "cream": 0.0025}
 
-BG = "#07081A"
-PAPER_INK = "#F6F4FF"
-MUTED = "#AEB0D6"
-STRATA = ["#1B1F4D", "#2A2F66", "#232860", "#13163A"]
+BG = "#15110E"
+PAPER_INK = "#F2EBE0"
+MUTED = "#BCAB97"
+STRATA = ["#2F261F", "#4A3B2F", "#3A2F27", "#241D18"]
 # Ferralith design system gradients: forge (molten, ember, cobalt) and tide (malachite, sky, cobalt)
-DEFS = ('<defs><linearGradient id="forge" x1="0" y1="0" x2="1" y2="0.3"><stop offset="0" stop-color="#FF6A2B"/>'
-        '<stop offset="0.48" stop-color="#FF2E88"/><stop offset="1" stop-color="#7A5CFF"/></linearGradient>'
-        '<linearGradient id="tide" x1="0" y1="0" x2="1" y2="0.3"><stop offset="0" stop-color="#16E0B0"/>'
-        '<stop offset="0.55" stop-color="#3AB8FF"/><stop offset="1" stop-color="#7A5CFF"/></linearGradient>'
-        '<radialGradient id="glowA" cx="0.92" cy="0.05" r="0.6"><stop offset="0" stop-color="#7A5CFF" stop-opacity="0.45"/>'
-        '<stop offset="1" stop-color="#7A5CFF" stop-opacity="0"/></radialGradient>'
-        '<radialGradient id="glowB" cx="0.05" cy="0.95" r="0.55"><stop offset="0" stop-color="#FF2E88" stop-opacity="0.28"/>'
-        '<stop offset="1" stop-color="#FF2E88" stop-opacity="0"/></radialGradient></defs>')
+DEFS = ('<defs><linearGradient id="forge" x1="0" y1="0" x2="1" y2="0.3"><stop offset="0" stop-color="#9E3B22"/>'
+        '<stop offset="0.5" stop-color="#C4602B"/><stop offset="1" stop-color="#C98D3A"/></linearGradient>'
+        '<linearGradient id="tide" x1="0" y1="0" x2="1" y2="0.3"><stop offset="0" stop-color="#8C9A5A"/>'
+        '<stop offset="0.55" stop-color="#BFA774"/><stop offset="1" stop-color="#8D989C"/></linearGradient>'
+        '<radialGradient id="glowA" cx="0.92" cy="0.05" r="0.6"><stop offset="0" stop-color="#C4602B" stop-opacity="0.34"/>'
+        '<stop offset="1" stop-color="#C4602B" stop-opacity="0"/></radialGradient>'
+        '<radialGradient id="glowB" cx="0.05" cy="0.95" r="0.55"><stop offset="0" stop-color="#8C9A5A" stop-opacity="0.2"/>'
+        '<stop offset="1" stop-color="#8C9A5A" stop-opacity="0"/></radialGradient></defs>')
 # The 3D Strata F comes from the company brand builder in the ferralith site repository.
 _spec = importlib.util.spec_from_file_location(
     "brand", os.path.normpath(os.path.join(ROOT, "..", "ferralith", "_brand-src", "build.py")))
