@@ -1,3 +1,4 @@
 node_modules/
 books/*/source/book/out/
 __pycache__/
+.tokenize/
