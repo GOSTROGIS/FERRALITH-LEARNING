@@ -1,0 +1,83 @@
+{
+  "duration_seconds": 58.54,
+  "width": 1280,
+  "height": 720,
+  "captions": "burned in and separate SRT/WebVTT",
+  "files": [
+    {
+      "name": "file-formats-study.mp3",
+      "bytes": 706291,
+      "sha256": "9f81c849d3cdcf129c6dd831ee116830d0c9a5f4a6d09cbec0081adc803055a0"
+    },
+    {
+      "name": "file-formats-study.mp4",
+      "bytes": 1290757,
+      "sha256": "b6ca1d1ec2c2f87c1377486931c9b7ccc6504980cf3e702dd7f0720c3bdab21e"
+    },
+    {
+      "name": "file-formats-study.srt",
+      "bytes": 1285,
+      "sha256": "7793d3a5a141cfbe4a712379764b1df5bced777ed123186ca1bf20f4c78b7ac8"
+    },
+    {
+      "name": "file-formats-study.vtt",
+      "bytes": 1260,
+      "sha256": "43223a2a17c6f8589ff4160aa5712ede08f6c5baa2e7dba8bf7f3910bb142042"
+    },
+    {
+      "name": "file-formats-study.wav",
+      "bytes": 5185614,
+      "sha256": "e9c5f6edc85dd42f6d9ca2154fd2f85623a6a68ea7df8db5e2a59ced7783a4a4"
+    },
+    {
+      "name": "file-formats-transcript.txt",
+      "bytes": 1446,
+      "sha256": "3c39e3b211b19604f733a7f803b6ff6f884dedb526d87c87cd05c4780919662d"
+    },
+    {
+      "name": "storyboard.json",
+      "bytes": 2719,
+      "sha256": "db4327272041c4f1b92a7171cfdb8e541eb8021e354e65e3702ea164460b5ed0"
+    },
+    {
+      "name": "study-flashcards.csv",
+      "bytes": 446,
+      "sha256": "05b76c4a3dcea674c79929fd13417cd94b7a7e5fae9fceaf642b2c4f1ede19dd"
+    },
+    {
+      "name": "study-scene-1.svg",
+      "bytes": 1846,
+      "sha256": "8790b210c5bc2780886023918c9b344734b526bfdb346a62154bf6660e5a7660"
+    },
+    {
+      "name": "study-scene-2.svg",
+      "bytes": 1842,
+      "sha256": "19d9731faf60725310d1bb427f53bac55ca4d90e1f88858e3c70930205014327"
+    },
+    {
+      "name": "study-scene-3.svg",
+      "bytes": 1858,
+      "sha256": "5fd6bbcda35e2621f2800b9b3be020527d124c6cbb48737e174ea6a8db80558b"
+    },
+    {
+      "name": "study-scene-4.svg",
+      "bytes": 1831,
+      "sha256": "57fa84634c16b4c17ac31f5590886d948e349170ba78cf39d3b8986da6288a4c"
+    },
+    {
+      "name": "study-scene-5.svg",
+      "bytes": 1800,
+      "sha256": "a1c850c3cd517fbec7792d592c36f0aa2bd4562c7147f45a5753ceb371dd02b6"
+    },
+    {
+      "name": "study-scene-6.svg",
+      "bytes": 1811,
+      "sha256": "100b2968fce94cd34e5bf5ca05e35143912521685db2b0ef44e84171cb215de5"
+    },
+    {
+      "name": "study-scene-7.svg",
+      "bytes": 1813,
+      "sha256": "cbfb2c06a3306a51c49e2e12cb7504da08ee1aa7a92faebd54c0233920c7d486"
+    }
+  ]
+}

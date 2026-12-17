@@ -1,0 +1,44 @@
+{
+  "pages": [
+    {
+      "book": "learner-textbook.pdf",
+      "page": 1,
+      "label": "Redesigned nine-skills cover"
+    },
+    {
+      "book": "learner-textbook.pdf",
+      "page": 15,
+      "label": "Reading component map"
+    },
+    {
+      "book": "learner-textbook.pdf",
+      "page": 61,
+      "label": "Whole packs and the complete order cost"
+    },
+    {
+      "book": "learner-textbook.pdf",
+      "page": 132,
+      "label": "Communication in one visible exchange"
+    },
+    {
+      "book": "learner-textbook.pdf",
+      "page": 93,
+      "label": "AI and useful file formats"
+    },
+    {
+      "book": "learner-textbook.pdf",
+      "page": 55,
+      "label": "Fraction strips and regrouping one whole"
+    },
+    {
+      "book": "practitioner-guide.pdf",
+      "page": 98,
+      "label": "Audit an AI draft against confirmed facts"
+    },
+    {
+      "book": "practitioner-guide.pdf",
+      "page": 204,
+      "label": "Annotated email specimen"
+    }
+  ]
+}

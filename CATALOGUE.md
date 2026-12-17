@@ -1,78 +1,84 @@
-# Catalogue and source audit
+# Catalogue
 
-Audited 2026-12-17. Source repositories are read-only for this
-programme; rebranded editions are built here.
+Updated 2026-12-17. Every edition listed here is built from the source in this
+repository and passes its release audit (zero legacy-name occurrences across
+source, PDF text, PDF metadata, raw PDF bytes and web editions).
 
 ## Books
 
-### 1. Skills for Success — Learner Textbook
-- Source: `GOSTROGIS/Business` → `curriculum/skills-for-success/`
-  (authoring source; chapters in `learner/`, manifest
-  `book-manifest.json`, builder `tools/build_books.py`,
-  verifier `tools/verify_books.py`)
-- Synced copy: `GOSTROGIS/LEGACY_oldb` → `textbook/`
-  (`source/textbook/sync.py`, provenance in
-  `source/textbook/SOURCE.json`, Business commit 917ba2a, 2026-10-30)
-- Current edition: Edition 4, 30 October 2026
-- Built files: `learner-textbook.pdf` 7,234,642 bytes;
-  `learner-textbook.html` 582,842 bytes
-- Working title in manifest: "Nine skills for learning, work and
-  community" (Book 1 · Learner textbook)
+### 1. Skills for Success: Learner Textbook
+- Subtitle: Nine skills for learning, work and community
+- Source: `books/skills-for-success/source/` (chapters in `learner/`, manifest
+  `book-manifest.json`, builder `tools/build_books.py`, verifier
+  `tools/verify_books.py`)
+- Print edition: `books/skills-for-success/editions/Ferralith-Skills-for-Success-Learner-Textbook.pdf`,
+  217 pages, 7,217,793 bytes
+- Web edition: `books/skills-for-success/source/learner-textbook.html` (loads
+  `source/assets/`)
+- Covers: `books/skills-for-success/covers/`
 
-### 2. Skills for Success — Practitioner Guide
-- Source: same Business curriculum tree (`practitioner/`, `answers/`)
-- Synced copy: `LEGACY_oldb/textbook/`
-- Built files: `practitioner-guide.pdf` 15,897,271 bytes;
-  `practitioner-guide.html` 801,354 bytes
-- Working title in manifest: "Teaching the nine Skills for Success"
-  (Book 2 · Practitioner guide)
+### 2. Skills for Success: Practitioner Guide
+- Subtitle: Teaching the nine Skills for Success
+- Source: same tree (`practitioner/`, `answers/`)
+- Print edition: `books/skills-for-success/editions/Ferralith-Skills-for-Success-Practitioner-Guide.pdf`,
+  288 pages, 15,968,980 bytes
+- Web edition: `books/skills-for-success/source/practitioner-guide.html` (loads
+  `source/assets/`)
+- Covers: `books/skills-for-success/covers/`
 
-### 3. Trades Numeracy — Textbook
-- Source: `LEGACY_oldb/source/book/` (`build.js`, `chapters/`,
+### 3. Trades Numeracy: Textbook
+- Source: `books/trades-numeracy/source/book/` (`build.js`, `chapters/`,
   `engine/`, `styles/`, `BOOK-BRIEF.md`)
-- Built files: `skills/numeracy/books/LEGACY-Trades-Numeracy-Textbook.pdf`
-  9,566,131 bytes; web edition 3,153,569 bytes
+- Print edition: `Ferralith-Trades-Numeracy-Textbook.pdf`, 372 pages,
+  9,272,449 bytes
+- Web edition: `Ferralith-Trades-Numeracy-Textbook-web.html`, 3,030,310 bytes,
+  self-contained
+- Building-code plates: `books/trades-numeracy/programs/carpentry/bcbc-part-9/`
+  (the 20 BCBC Part 9 plates the chapters cite)
 
-### 4. Trades Numeracy — Exercise Book
-- Source: `LEGACY_oldb/source/book/` (`exercises/`,
+### 4. Trades Numeracy: Exercise Book
+- Source: `books/trades-numeracy/source/book/` (`exercises/`,
   `fillable-pdf.py`, `EXERCISE-BRIEF.md`)
-- Built files: `LEGACY-Trades-Numeracy-Exercise-Book.pdf`
-  4,334,514 bytes (fillable); web edition 1,608,569 bytes
+- Print edition: `Ferralith-Trades-Numeracy-Exercise-Book.pdf`, 143 pages,
+  4,377,795 bytes, fillable (1,826 fields, 848 questions, 65 sets)
+- Web edition: `Ferralith-Trades-Numeracy-Exercise-Book-web.html`,
+  1,486,162 bytes, self-contained
 
-### 5. Trades Numeracy — Answer Key
-- Source: `LEGACY_oldb/source/book/`
-- Built files: `LEGACY-Trades-Numeracy-Answer-Key.pdf`
-  308,341 bytes; web edition 1,058,631 bytes
+### 5. Trades Numeracy: Answer Key
+- Source: `books/trades-numeracy/source/book/`
+- Print edition: `Ferralith-Trades-Numeracy-Answer-Key.pdf`, 54 pages,
+  263,458 bytes
+- Web edition: `Ferralith-Trades-Numeracy-Answer-Key-web.html`, 936,146 bytes,
+  self-contained
+
+Trades Numeracy editions are in `books/trades-numeracy/editions/` and covers in
+`books/trades-numeracy/covers/`.
+
+## Covers
+
+`covers/make_covers.py` writes, for each book, a front cover at trim size
+(8.5 x 11 in), a full paperback wrap (back, spine, front, 0.125 in bleed), a
+1600 x 2560 ebook cover and a preview. The spine is page count x paper
+thickness, from the KDP published figures: 0.002252 in per page for white or
+standard colour, 0.0025 in for cream, 0.002347 in for premium colour. The page
+count is read from the edition PDF and rounded up to an even number. Spine text
+is printed only above 79 pages. The back cover keeps its lower right corner
+clear for the printer's barcode. Rebuild the covers whenever an edition's page
+count changes or the paper choice is settled.
 
 ## Apps
 
-- **Shape Canvas** — source `LEGACY_oldb/source/canvas/`, live at
-  `skills/numeracy/shape-canvas/`.
-- **Numeracy Hub** — source `LEGACY_oldb/source/hub/`, live at
-  `skills/numeracy/hub/` (includes CNC trainer, calculators under
-  `source/calculators/`, exam builder under `source/exam/`).
+- **Shape Canvas**: in development, not yet in this repository.
+- **Numeracy Hub** (calculators, CNC trainer, exam builder): in development,
+  not yet in this repository.
 
-## Legacy branding to strip
+## Release route
 
-- `LEGACY_oldb/brand/`: LEGACY lockups/symbol SVGs, OLDB badge
-  SVG/PNG set, `access-project.css/js`, `BRAND.md`.
-- File names carrying the LEGACY prefix (Trades Numeracy set).
-- In-text LEGACY / OLDB references throughout chapters, headers,
-  footers, and metadata (thousands of occurrences repo-wide;
-  per-edition audit required, zero is the gate).
-
-## Build route for rebranded editions
-
-1. Copy authoring sources (Business curriculum tree for the two
-   Skills for Success books; `source/book/` for Trades Numeracy;
-   `source/canvas/` + `source/hub/` for apps) into this repo —
-   never edit the originals.
-2. Apply Ferralith Learning identity: covers, title/copyright
-   pages, headers/footers, file names, metadata.
-3. Rebuild with the existing builders (`build_books.py`,
-   `source/book/build.js`) and run the existing verifiers.
-4. Assign one ISBN per format per book once the ISBN Canada
-   publisher account is approved; print ISBNs on copyright pages
-   and back covers.
-5. Release paperback (print-on-demand) and ebook editions;
-   wrap apps for Google Play, App Store, and Steam.
+1. Keep each book's source in this repository. Build from it with the existing
+   builders (`build_books.py`, `source/book/build.js`) and run the existing
+   verifiers.
+2. Run the release audit (`books/*/tools/audit.py`). Zero occurrences is the
+   gate.
+3. Assign one ISBN per format per book once the publisher account is approved.
+   Print ISBNs on copyright pages and back covers, then rebuild the covers.
+4. Release paperback (print-on-demand) and ebook editions.

@@ -1,0 +1,110 @@
+{
+  "purpose": "Fictional Community Learning Day; no actual event or personal records",
+  "files": [
+    {
+      "name": "audit-template.csv",
+      "bytes": 107,
+      "sha256": "c4f8124882bc3f2cb40d8f78ee0a3c8605802596ab34960e0b32c2f9459f3fa2"
+    },
+    {
+      "name": "event-brief.docx",
+      "bytes": 36937,
+      "sha256": "72692d7024a571bfeadf6843a07439707441b919262e20108689d220dbd9c9b5"
+    },
+    {
+      "name": "event-brief.html",
+      "bytes": 1332,
+      "sha256": "7a9428b08940a4e05d85bfe97fa13906b7d9230ed24dfa9e3a1995058630b2ca"
+    },
+    {
+      "name": "event-brief.pdf",
+      "bytes": 3954,
+      "sha256": "138888765c462b5c46ef9dd40266e78ddfc0fb5b918b53529f1a66aa00879ab6"
+    },
+    {
+      "name": "event-budget.csv",
+      "bytes": 101,
+      "sha256": "b194c763738c68011f32bf99e5fefb3999b57e6bb2e54424cd8265db38f7b434"
+    },
+    {
+      "name": "event-budget.xlsx",
+      "bytes": 5450,
+      "sha256": "906204a8313e195f60a415222e7d456cc524117a267fb4a3f8df894bd0411b1d"
+    },
+    {
+      "name": "file-formats-study.mp3",
+      "bytes": 706291,
+      "sha256": "9f81c849d3cdcf129c6dd831ee116830d0c9a5f4a6d09cbec0081adc803055a0"
+    },
+    {
+      "name": "file-formats-study.mp4",
+      "bytes": 1290757,
+      "sha256": "b6ca1d1ec2c2f87c1377486931c9b7ccc6504980cf3e702dd7f0720c3bdab21e"
+    },
+    {
+      "name": "file-formats-study.srt",
+      "bytes": 1285,
+      "sha256": "7793d3a5a141cfbe4a712379764b1df5bced777ed123186ca1bf20f4c78b7ac8"
+    },
+    {
+      "name": "file-formats-study.vtt",
+      "bytes": 1260,
+      "sha256": "43223a2a17c6f8589ff4160aa5712ede08f6c5baa2e7dba8bf7f3910bb142042"
+    },
+    {
+      "name": "file-formats-study.wav",
+      "bytes": 5185614,
+      "sha256": "e9c5f6edc85dd42f6d9ca2154fd2f85623a6a68ea7df8db5e2a59ced7783a4a4"
+    },
+    {
+      "name": "file-formats-transcript.txt",
+      "bytes": 1446,
+      "sha256": "3c39e3b211b19604f733a7f803b6ff6f884dedb526d87c87cd05c4780919662d"
+    },
+    {
+      "name": "simulated-draft.txt",
+      "bytes": 187,
+      "sha256": "b76f10aa7d13d4912d46d21a3049e44e2e563f99c9f769eb3b420223131dbca5"
+    },
+    {
+      "name": "study-flashcards.csv",
+      "bytes": 446,
+      "sha256": "05b76c4a3dcea674c79929fd13417cd94b7a7e5fae9fceaf642b2c4f1ede19dd"
+    },
+    {
+      "name": "study-scene-1.svg",
+      "bytes": 1846,
+      "sha256": "8790b210c5bc2780886023918c9b344734b526bfdb346a62154bf6660e5a7660"
+    },
+    {
+      "name": "study-scene-2.svg",
+      "bytes": 1842,
+      "sha256": "19d9731faf60725310d1bb427f53bac55ca4d90e1f88858e3c70930205014327"
+    },
+    {
+      "name": "study-scene-3.svg",
+      "bytes": 1858,
+      "sha256": "5fd6bbcda35e2621f2800b9b3be020527d124c6cbb48737e174ea6a8db80558b"
+    },
+    {
+      "name": "study-scene-4.svg",
+      "bytes": 1831,
+      "sha256": "57fa84634c16b4c17ac31f5590886d948e349170ba78cf39d3b8986da6288a4c"
+    },
+    {
+      "name": "study-scene-5.svg",
+      "bytes": 1800,
+      "sha256": "a1c850c3cd517fbec7792d592c36f0aa2bd4562c7147f45a5753ceb371dd02b6"
+    },
+    {
+      "name": "study-scene-6.svg",
+      "bytes": 1811,
+      "sha256": "100b2968fce94cd34e5bf5ca05e35143912521685db2b0ef44e84171cb215de5"
+    },
+    {
+      "name": "study-scene-7.svg",
+      "bytes": 1813,
+      "sha256": "cbfb2c06a3306a51c49e2e12cb7504da08ee1aa7a92faebd54c0233920c7d486"
+    }
+  ]
+}

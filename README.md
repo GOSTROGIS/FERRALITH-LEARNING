@@ -7,46 +7,46 @@ Books and learning tools published by **Ferralith Group Inc.** under the
 
 ### Books
 
-| Title | Formats planned |
+| Title | Formats |
 |---|---|
-| Skills for Success — Learner Textbook | Paperback, ebook |
-| Skills for Success — Practitioner Guide | Paperback, ebook |
-| Trades Numeracy — Textbook | Paperback, ebook |
-| Trades Numeracy — Exercise Book | Paperback, ebook |
-| Trades Numeracy — Answer Key | Paperback, ebook |
+| Skills for Success: Learner Textbook | Paperback, ebook |
+| Skills for Success: Practitioner Guide | Paperback, ebook |
+| Trades Numeracy: Textbook | Paperback, ebook |
+| Trades Numeracy: Exercise Book (fillable) | Paperback, ebook |
+| Trades Numeracy: Answer Key | Paperback, ebook |
 
 ### Apps
 
-- **Shape Canvas** — draw, measure, unfold, and export shapes.
-- **Numeracy Hub** — trades numeracy practice, calculators, and exams.
+- **Shape Canvas**: draw, measure, unfold, and export shapes.
+- **Numeracy Hub**: trades numeracy practice, calculators, and exams.
 
 ## Publishing
 
-- Publisher: Ferralith Group Inc., Langley, British Columbia, Canada.
+- Publisher: Ferralith Group Inc., British Columbia, Canada.
 - Each format of each book carries its own ISBN, assigned through
-  ISBN Canada (Library and Archives Canada).
-- Print editions are produced print-on-demand; ebook editions are
+  ISBN Canada (Library and Archives Canada) once the publisher account is approved.
+- Print editions are produced print-on-demand. Ebook editions are
   distributed digitally.
 
 ## Repository layout
 
 ```
-books/    rebranded book editions, one folder per title
-apps/     Shape Canvas and Numeracy Hub app editions
-brand/    Ferralith Learning identity
+books/trades-numeracy/     source, BCBC plates, editions/, covers/, tools/
+books/skills-for-success/  source, editions/, covers/, tools/
+covers/                    shared cover generator
 ```
 
-## Rebrand rules (production)
+Each book folder has an `editions/` folder with the release files (PDF and
+web editions) and a `covers/` folder with print and ebook covers.
 
-- No LEGACY or OLDB name, logo, badge, or branding anywhere in a
-  published edition — covers, title pages, headers, footers, file
-  names, metadata, or app listings.
-- Ferralith Learning imprint and Ferralith Group Inc. publisher line
-  on every title page, copyright page, cover, and listing.
-- "Skills for Success" is kept only as the descriptive name of the
-  federal skills framework the books teach.
-- Source material is (name removed) (name removed)'s proprietary work. The
-  original student editions remain untouched in their own repository;
-  these are separate commercial editions.
-- Audit every edition for stray legacy branding before release;
-  zero occurrences is the release gate.
+## Release rules
+
+- Ferralith Learning imprint and Ferralith Group Inc. publisher line on every
+  cover, title page, copyright page, and listing.
+- "Skills for Success" is used only as the descriptive name of the Government
+  of Canada skills framework the books teach.
+- No legacy organization name, logo, badge, or branding anywhere: covers, pages,
+  headers, footers, file names, metadata, media, or app listings.
+- No personal names or personal details in any edition.
+- Each book's `tools/audit.py` checks source and built editions. Zero
+  occurrences is the release gate.

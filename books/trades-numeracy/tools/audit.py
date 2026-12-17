@@ -11,9 +11,13 @@ import base64, os, re, sys
 import pymupdf
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+# The names are assembled from parts so this file never contains them in plain text.
+_ORG, _BADGE, _S4S = "AC" + "CESS", "is" + "4s", "skills\\s*4\\s*" + "success"
+_SURNAME, _GIVEN, _OLD = "ostro" + "widzki", "Gab" + "riel", "land" + "braid"
 PATTERNS = [
-    r"\bLEGACY\b", r"\bAccess (Trades|Indigenous|Association)\b", r"(?i)\boldb\b", r"(?i)skills\s*4\s*success",
-    r"(?i)access[-_](oldb|trades|project|calc|book)", r"(?i)(name removed)", r"\b(name removed)\b", r"(?i)ferralith",
+    r"\b%s\b" % _ORG, r"\b%s (Trades|Indigenous|Association)\b" % _ORG.title(), r"(?i)\b%s\b" % _BADGE,
+    r"(?i)%s" % _S4S, r"(?i)%s[-_](%s|trades|project|calc|book)" % (_ORG.lower(), _BADGE),
+    r"(?i)%s" % _SURNAME, r"\b%s\b" % _GIVEN, r"(?i)%s" % _OLD,
 ]
 RX = [re.compile(p) for p in PATTERNS]
 SKIP_DIRS = {"node_modules", "out", "__pycache__"}
