@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.23.5.1 Holes Drilled in Framing Members">
+<title>BCBC 2024 · 9.23.5.1 Holes Drilled in Framing Members</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.23 WOOD-FRAME CONSTRUCTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.23.5.1</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Holes Drilled in Framing Members</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="0 0 64 64" role="img" aria-label="Ferralith Learning"><rect x="10" y="7" width="44" height="12" fill="#262A29"/><rect x="10" y="21" width="16" height="7" fill="#454A48"/><rect x="10" y="30" width="35" height="9" fill="#B4552D"/><rect x="10" y="41" width="15" height="7" fill="#636864"/><rect x="10" y="50" width="17" height="7" fill="#80857F"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="60.0,315.0 478.6,556.7 478.6,475.6 60.0,233.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="490.0,550.1 478.6,556.7 478.6,475.6 490.0,469.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="71.4,227.3 490.0,469.0 478.6,475.6 60.0,233.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="277.4,400.1 277.1,397.5 276.3,394.7 275.0,392.0 273.3,389.5 271.3,387.4 269.2,385.9 267.0,385.0 265.1,384.8 263.4,385.3 262.0,386.5 261.2,388.3 260.9,390.6 261.2,393.2 262.0,396.0 263.4,398.7 265.1,401.2 267.0,403.3 269.2,404.9 271.3,405.8 273.3,406.0 275.0,405.4 276.3,404.2 277.1,402.4" fill="#3B3631" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="261.1" y1="390.5" x2="261.1" y2="454.8" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="277.5" y1="400.0" x2="277.5" y2="464.3" stroke="#5C554E" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="261.1" y1="442.3" x2="277.5" y2="451.8" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="256.1" y1="447.3" x2="266.1" y2="437.3" stroke="#1A1512" stroke-width="2"/>
+<line x1="272.5" y1="456.8" x2="282.5" y2="446.8" stroke="#1A1512" stroke-width="2"/>
+<text x="269.3" y="467.1" font-size="12.5" font-weight="500" fill="#1A1512" text-anchor="middle" class="fb h"><tspan class="fb" font-weight="700" fill="#B4552D">≤ ¼ depth</tspan></text>
+<line x1="287.3" y1="396.1" x2="287.3" y2="365.1" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="282.3" y1="401.1" x2="292.3" y2="391.1" stroke="#1A1512" stroke-width="2"/>
+<line x1="282.3" y1="370.1" x2="292.3" y2="360.1" stroke="#1A1512" stroke-width="2"/>
+<text x="295.3" y="384.6" font-size="12.5" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">≥ 50 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="10.25"> (1 15/16″)</tspan></text>
+<circle cx="90.0" cy="365.0" r="15" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M83.2 365.0 l4.5 5.2 l8.2 -10.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68.0" y="609.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Hole not more than one-quarter of the</text>
+<text x="68.0" y="624.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">depth, 50 mm or more from the edges, (1)</text><rect x="42" y="152" width="466" height="508" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Hole in a 38 × 235 joist</text><polygon points="540.0,315.0 958.6,556.7 958.6,475.6 540.0,233.9" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="970.0,550.1 958.6,556.7 958.6,475.6 970.0,469.0" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="551.4,227.3 970.0,469.0 958.6,475.6 540.0,233.9" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="762.6,417.8 762.2,413.5 760.8,409.0 758.7,404.5 755.9,400.5 752.7,397.0 749.2,394.5 745.7,393.0 742.4,392.7 739.7,393.6 737.5,395.5 736.2,398.5 735.7,402.3 736.2,406.6 737.5,411.1 739.7,415.5 742.4,419.6 745.7,423.0 749.2,425.6 752.7,427.1 755.9,427.4 758.7,426.5 760.8,424.5 762.2,421.6" fill="#3B3631" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="767.3" y1="446.2" x2="767.3" y2="435.9" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="762.3" y1="451.2" x2="772.3" y2="441.2" stroke="#1A1512" stroke-width="2"/>
+<line x1="762.3" y1="440.9" x2="772.3" y2="430.9" stroke="#1A1512" stroke-width="2"/>
+<text x="775.3" y="445.0" font-size="12.5" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">30 mm</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="10.25"> (1 3/16″)</tspan></text>
+<circle cx="570.0" cy="365.0" r="15" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<path d="M564.0 359.0 L576.0 371.0 M576.0 359.0 L564.0 371.0" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="548.0" y="609.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Hole larger than one-quarter of the depth</text>
+<text x="548.0" y="624.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">and too close to the bottom edge</text><rect x="522" y="152" width="466" height="508" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="562" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Hole too large, too low</text><rect x="42" y="682" width="952" height="246" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="704" font-size="12" font-weight="700" fill="#5C554E" letter-spacing="1.2" class="fb">LARGEST HOLE, ONE-QUARTER OF THE DEPTH, EXAMPLE, ILLUSTRATION ONLY</text>
+<text x="66" y="744" font-size="15" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">38 × 140 joist</text>
+<text x="66" y="772" font-size="14" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">140 ÷ 4 = 35.0 mm</text>
+<text x="296" y="744" font-size="15" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">38 × 184 joist</text>
+<text x="296" y="772" font-size="14" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">184 ÷ 4 = 46.0 mm</text>
+<text x="526" y="744" font-size="15" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">38 × 235 joist</text>
+<text x="526" y="772" font-size="14" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">235 ÷ 4 = 58.8 mm</text>
+<text x="756" y="744" font-size="15" font-weight="800" fill="#1A1512" text-anchor="start" class="fb">38 × 286 joist</text>
+<text x="756" y="772" font-size="14" font-weight="600" fill="#5C554E" text-anchor="start" class="fb">286 ÷ 4 = 71.5 mm</text>
+<text x="66" y="830" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Holes also stay 50 mm or more from the top and bottom edges.</text>
+<text x="66" y="856" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">A larger hole is allowed only where the member depth is increased by the size of the hole.</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Holes drilled in roof, floor or ceiling</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">framing members are not larger than</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">one-quarter the depth of the member and are</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">located not less than 50 mm (1 15/16″) from</text>
+<text x="1092" y="319.6" font-size="18" font-weight="600" fill="#1A1512" class="fb">the edges, unless the depth of the member is</text>
+<text x="1092" y="343" font-size="18" font-weight="600" fill="#1A1512" class="fb">increased by the size of the hole.</text>
+<text x="1092" y="367.4" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.23.5.1.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: holes shown dark on the face of a joist. Hole sizes and positions are illustration only.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.23.5.1. (page 9-175)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

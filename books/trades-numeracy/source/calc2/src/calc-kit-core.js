@@ -5,7 +5,7 @@
 var CalcKit = (function (G) {
   'use strict';
   var T = G.TI30, S = G.SharpEL, H = G.HP15C, X = G.CalcTranslate;
-  var STORE = 'access-calc-model';
+  var STORE = 'ferralith-calc-model';
   var MODELS = [
     { id: 'ti30xa', name: 'TI-30Xa', logic: 'algebraic', maker: 'Texas Instruments' },
     { id: 'el531xt', name: 'Sharp EL-531XT', logic: 'dal', maker: 'Sharp' },

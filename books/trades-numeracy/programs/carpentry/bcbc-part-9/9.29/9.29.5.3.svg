@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.29.5.3 Maximum Spacing of Supports">
+<title>BCBC 2024 · 9.29.5.3 Maximum Spacing of Supports</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.29 INTERIOR WALL AND CEILING FINISHES</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.29.5.3</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Maximum Spacing of Supports</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="0 0 64 64" role="img" aria-label="Ferralith Learning"><rect x="10" y="7" width="44" height="12" fill="#262A29"/><rect x="10" y="21" width="16" height="7" fill="#454A48"/><rect x="10" y="30" width="35" height="9" fill="#B4552D"/><rect x="10" y="41" width="15" height="7" fill="#636864"/><rect x="10" y="50" width="17" height="7" fill="#80857F"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><rect x="42" y="152" width="956" height="392" rx="10" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Table 9.29.5.3., Spacing of Supports for Gypsum Board</text>
+<text x="145" y="247" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Thickness, mm</text>
+<text x="335" y="247" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Orientation of Board to Framing</text>
+<text x="710" y="217" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Maximum Spacing of Supports, mm o.c.</text>
+<text x="535" y="262" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Walls</text>
+<text x="785" y="247" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Ceilings</text>
+<text x="685" y="277" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Painted Finish</text>
+<text x="860" y="277" font-size="12" font-weight="700" fill="#5C554E" text-anchor="middle" class="fb">Water-Based Texture Finish</text>
+<line x1="460" y1="228" x2="960" y2="228" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="610" y1="258" x2="960" y2="258" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="210" y1="198" x2="210" y2="288" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="460" y1="198" x2="460" y2="288" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="610" y1="228" x2="610" y2="288" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="760" y1="258" x2="760" y2="288" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="80" y1="288" x2="960" y2="288" stroke="#1A1512" stroke-width="1.2"/>
+<text x="88" y="306" font-size="12" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Gypsum board conforming to Sentence 9.29.5.2.(1) (except Sections 9 and 12 of ASTM C1396/C1396M)</text>
+<line x1="80" y1="314" x2="960" y2="314" stroke="#D9D2C7" stroke-width="1"/>
+<text x="335" y="331" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">parallel</text>
+<text x="535" y="331" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">-</text>
+<text x="685" y="331" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">-</text>
+<text x="860" y="331" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">-</text>
+<line x1="210" y1="338" x2="960" y2="338" stroke="#D9D2C7" stroke-width="1"/>
+<text x="335" y="355" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">perpendicular</text>
+<text x="535" y="355" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="685" y="355" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="860" y="355" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">-</text>
+<text x="145" y="343" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">9.5</text>
+<line x1="80" y1="362" x2="960" y2="362" stroke="#B9B1A8" stroke-width="1"/>
+<line x1="210" y1="314" x2="210" y2="362" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="460" y1="314" x2="460" y2="362" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="610" y1="314" x2="610" y2="362" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="760" y1="314" x2="760" y2="362" stroke="#D9D2C7" stroke-width="1"/>
+<text x="335" y="379" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">parallel</text>
+<text x="535" y="379" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="685" y="379" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="860" y="379" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">-</text>
+<line x1="210" y1="386" x2="960" y2="386" stroke="#D9D2C7" stroke-width="1"/>
+<text x="335" y="403" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">perpendicular</text>
+<text x="535" y="403" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="685" y="403" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="860" y="403" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="145" y="391" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">12.7</text>
+<line x1="80" y1="410" x2="960" y2="410" stroke="#B9B1A8" stroke-width="1"/>
+<line x1="210" y1="362" x2="210" y2="410" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="460" y1="362" x2="460" y2="410" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="610" y1="362" x2="610" y2="410" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="760" y1="362" x2="760" y2="410" stroke="#D9D2C7" stroke-width="1"/>
+<text x="335" y="427" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">parallel</text>
+<text x="535" y="427" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="685" y="427" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="860" y="427" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">-</text>
+<line x1="210" y1="434" x2="960" y2="434" stroke="#D9D2C7" stroke-width="1"/>
+<text x="335" y="451" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">perpendicular</text>
+<text x="535" y="451" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="685" y="451" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="860" y="451" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="145" y="439" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">15.9</text>
+<line x1="80" y1="458" x2="960" y2="458" stroke="#B9B1A8" stroke-width="1"/>
+<line x1="210" y1="410" x2="210" y2="458" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="460" y1="410" x2="460" y2="458" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="610" y1="410" x2="610" y2="458" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="760" y1="410" x2="760" y2="458" stroke="#D9D2C7" stroke-width="1"/>
+<text x="88" y="476" font-size="12" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Gypsum ceiling board conforming to Clause 9.29.5.2.(1)(b) (only Section 12 of ASTM C1396/C1396M)</text>
+<line x1="80" y1="484" x2="960" y2="484" stroke="#D9D2C7" stroke-width="1"/>
+<text x="335" y="501" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">parallel</text>
+<text x="535" y="501" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="685" y="501" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">400</text>
+<text x="860" y="501" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">-</text>
+<line x1="210" y1="508" x2="960" y2="508" stroke="#D9D2C7" stroke-width="1"/>
+<text x="335" y="525" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">perpendicular</text>
+<text x="535" y="525" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="685" y="525" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="860" y="525" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">600</text>
+<text x="145" y="513" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="middle" class="fb">12.7</text>
+<line x1="80" y1="532" x2="960" y2="532" stroke="#B9B1A8" stroke-width="1"/>
+<line x1="210" y1="484" x2="210" y2="532" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="460" y1="484" x2="460" y2="532" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="610" y1="484" x2="610" y2="532" stroke="#D9D2C7" stroke-width="1"/>
+<line x1="760" y1="484" x2="760" y2="532" stroke="#D9D2C7" stroke-width="1"/>
+<rect x="80" y="198" width="880" height="334" fill="none" stroke="#1A1512" stroke-width="1.2"/><polygon points="101.3,728.3 104.6,730.2 104.6,600.3 101.3,598.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="112.3,725.7 104.6,730.2 104.6,600.3 112.3,595.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="109.0,594.0 112.3,595.9 104.6,600.3 101.3,598.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="135.9,748.2 139.2,750.1 139.2,620.3 135.9,618.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="146.9,745.7 139.2,750.1 139.2,620.3 146.9,615.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="143.6,614.0 146.9,615.9 139.2,620.3 135.9,618.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="170.5,768.2 173.8,770.1 173.8,640.3 170.5,638.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="181.4,765.7 173.8,770.1 173.8,640.3 181.4,635.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="178.2,633.9 181.4,635.8 173.8,640.3 170.5,638.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="205.1,788.2 208.3,790.1 208.3,660.3 205.1,658.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="216.0,785.6 208.3,790.1 208.3,660.3 216.0,655.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="212.8,653.9 216.0,655.8 208.3,660.3 205.1,658.4" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="239.7,808.2 242.9,810.1 242.9,680.2 239.7,678.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="250.6,805.6 242.9,810.1 242.9,680.2 250.6,675.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="247.3,673.9 250.6,675.8 242.9,680.2 239.7,678.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="274.2,828.1 277.5,830.0 277.5,700.2 274.2,698.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="285.2,825.6 277.5,830.0 277.5,700.2 285.2,695.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="281.9,693.9 285.2,695.8 277.5,700.2 274.2,698.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="308.8,848.1 312.1,850.0 312.1,720.2 308.8,718.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="319.8,845.6 312.1,850.0 312.1,720.2 319.8,715.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="316.5,713.8 319.8,715.7 312.1,720.2 308.8,718.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="308.8,848.1 312.1,850.0 312.1,720.2 308.8,718.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="319.8,845.6 312.1,850.0 312.1,720.2 319.8,715.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="316.5,713.8 319.8,715.7 312.1,720.2 308.8,718.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="100.2,723.9 307.7,843.7 307.7,723.9 100.2,604.1" fill="#E3E0D8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="308.8,843.1 307.7,843.7 307.7,723.9 308.8,723.3" fill="#D2CEC4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="101.3,603.4 308.8,723.3 307.7,723.9 100.2,604.1" fill="#F1EFEA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="101.8" y1="724.9" x2="101.8" y2="605.0" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="136.4" y1="744.8" x2="136.4" y2="625.0" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="171.0" y1="764.8" x2="171.0" y2="645.0" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="205.6" y1="784.8" x2="205.6" y2="664.9" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="240.2" y1="804.8" x2="240.2" y2="684.9" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="274.8" y1="824.7" x2="274.8" y2="704.9" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="309.4" y1="844.7" x2="309.4" y2="724.9" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="309.4" y1="844.7" x2="309.4" y2="724.9" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="6 5"/>
+<circle cx="106.8" cy="597.2" r="3.2" fill="#1A1512"/>
+<path d="M106.8 597.2 L358.0 614.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="358.0" cy="614.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="358.0" y="614.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="378.0" y="619.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Framing</text>
+<circle cx="205.6" cy="724.9" r="3.2" fill="#1A1512"/>
+<path d="M205.6 724.9 L358.0 694.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="358.0" cy="694.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="358.0" y="694.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="378.0" y="699.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Board across the</text>
+<text x="378.0" y="714.2" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">framing</text>
+<text x="62.0" y="877.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Perpendicular to the framing</text><rect x="42" y="550" width="466" height="368" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="570.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="570.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="82" y="575" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Orientation, perpendicular</text><polygon points="643.9,799.9 646.6,801.4 646.6,599.1 643.9,597.6" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="652.8,797.8 646.6,801.4 646.6,599.1 652.8,595.5" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="650.2,594.0 652.8,595.5 646.6,599.1 643.9,597.6" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="672.0,816.1 674.6,817.6 674.6,615.3 672.0,613.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="680.9,814.0 674.6,817.6 674.6,615.3 680.9,611.7" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="678.2,610.2 680.9,611.7 674.6,615.3 672.0,613.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="700.0,832.3 702.7,833.8 702.7,631.5 700.0,630.0" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="708.9,830.2 702.7,833.8 702.7,631.5 708.9,627.9" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="706.2,626.4 708.9,627.9 702.7,631.5 700.0,630.0" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="728.0,848.5 730.7,850.0 730.7,647.7 728.0,646.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="736.9,846.4 730.7,850.0 730.7,647.7 736.9,644.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="734.3,642.6 736.9,644.1 730.7,647.7 728.0,646.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="728.0,848.5 730.7,850.0 730.7,647.7 728.0,646.2" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="736.9,846.4 730.7,850.0 730.7,647.7 736.9,644.1" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="734.3,642.6 736.9,644.1 730.7,647.7 728.0,646.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="643.1,796.4 727.2,844.9 727.2,650.7 643.1,602.2" fill="#E3E0D8" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="728.0,844.4 727.2,844.9 727.2,650.7 728.0,650.2" fill="#D2CEC4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="643.9,601.6 728.0,650.2 727.2,650.7 643.1,602.2" fill="#F1EFEA" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="644.4" y1="797.1" x2="644.4" y2="602.9" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="672.4" y1="813.3" x2="672.4" y2="619.1" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="700.4" y1="829.5" x2="700.4" y2="635.3" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="728.5" y1="845.7" x2="728.5" y2="651.5" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="728.5" y1="845.7" x2="728.5" y2="651.5" stroke="#5C554E" stroke-width="1" stroke-linecap="round" stroke-dasharray="6 5"/>
+<circle cx="648.4" cy="596.6" r="3.2" fill="#1A1512"/>
+<path d="M648.4 596.6 L838.0 614.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="838.0" cy="614.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="838.0" y="614.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="858.0" y="619.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Framing</text>
+<circle cx="686.4" cy="704.1" r="3.2" fill="#1A1512"/>
+<path d="M686.4 704.1 L838.0 694.0" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="838.0" cy="694.0" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="838.0" y="694.5" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">2</text>
+<text x="858.0" y="699.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Board along the</text>
+<text x="858.0" y="714.2" font-size="10.75" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">framing</text>
+<text x="542.0" y="877.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Parallel to the framing</text><rect x="522" y="550" width="466" height="368" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="542.0" cy="570.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="542.0" y="570.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="562" y="575" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Orientation, parallel</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Maximum spacing of supports for gypsum board</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">applied as a single layer conforms to Table</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">9.29.5.3.</text>
+<text x="1092" y="297.2" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.29.5.3.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Table as printed, metric only. Orientation is read as the board's long dimension to the framing. B and C are schematic.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.29.5.3. (page 9-275)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

@@ -3,7 +3,7 @@
    Worked solutions are written as canonical TI-30Xa key sequences, for example "2 x 3.5 x² =" written with the
    calculator's own key labels: 2 × 3.5 x² =. CalcKit translates them for the selected model.
      CalcKit.models()               [{id, name, logic}]
-     CalcKit.getModel(), setModel(id)   saved per viewer in localStorage 'access-calc-model'
+     CalcKit.getModel(), setModel(id)   saved per viewer in localStorage 'ferralith-calc-model'
      CalcKit.onChange(fn)           fn(id) after every model change
      CalcKit.keysFor(seq, id)       [{label, key, shift}] one entry per chip group
      CalcKit.notesFor(seq, id)      "not on this model" notes for the sequence
@@ -2195,7 +2195,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcTransl
 var CalcKit = (function (G) {
   'use strict';
   var T = G.TI30, S = G.SharpEL, H = G.HP15C, X = G.CalcTranslate;
-  var STORE = 'access-calc-model';
+  var STORE = 'ferralith-calc-model';
   var MODELS = [
     { id: 'ti30xa', name: 'TI-30Xa', logic: 'algebraic', maker: 'Texas Instruments' },
     { id: 'el531xt', name: 'Sharp EL-531XT', logic: 'dal', maker: 'Sharp' },

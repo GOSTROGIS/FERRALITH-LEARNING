@@ -186,7 +186,7 @@ async function main() {
         await page.waitForTimeout(80)
         const kept = await page.evaluate(() => document.documentElement.getAttribute('data-theme'))
         ok(kept === after[1], tag + ' theme choice kept after reload (' + kept + ')')
-        await page.evaluate(() => { try { localStorage.removeItem('access-book-theme') } catch (e) { } })
+        await page.evaluate(() => { try { localStorage.removeItem('ferralith-book-theme') } catch (e) { } })
 
         /* print media: bar and menu hidden, light colours */
         if (vp.n === 'desktop') {

@@ -63,7 +63,7 @@ function webBody(body) {
 /* runs in the head before the page paints: a saved theme choice */
 function themeInit() {
   try {
-    const t = localStorage.getItem('access-book-theme')
+    const t = localStorage.getItem('ferralith-book-theme')
     if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t)
   } catch (e) { }
 }
@@ -127,7 +127,7 @@ function uiScript() {
   themeBtn.addEventListener('click', () => {
     const next = current() === 'dark' ? 'light' : 'dark'
     root.setAttribute('data-theme', next)
-    try { localStorage.setItem('access-book-theme', next) } catch (e) { }
+    try { localStorage.setItem('ferralith-book-theme', next) } catch (e) { }
     paintTheme()
   })
   darkQ.addEventListener('change', paintTheme)

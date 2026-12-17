@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.23.5.3 Wall Studs">
+<title>BCBC 2024 · 9.23.5.3 Wall Studs</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.23 WOOD-FRAME CONSTRUCTION</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.23.5.3</text>
+<text x="272.08" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Wall Studs</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="0 0 64 64" role="img" aria-label="Ferralith Learning"><rect x="10" y="7" width="44" height="12" fill="#262A29"/><rect x="10" y="21" width="16" height="7" fill="#454A48"/><rect x="10" y="30" width="35" height="9" fill="#B4552D"/><rect x="10" y="41" width="15" height="7" fill="#636864"/><rect x="10" y="50" width="17" height="7" fill="#80857F"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="83.9,622.5 232.0,708.0 232.0,686.3 83.9,600.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="306.1,665.2 232.0,708.0 232.0,686.3 306.1,643.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="158.0,558.0 306.1,643.6 232.0,686.3 83.9,600.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="148.6,620.5 148.6,449.4 167.3,460.3 167.3,631.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="148.6,449.4 160.9,442.3 179.7,453.1 167.3,460.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="160.9,442.3 160.9,396.7 179.7,407.5 179.7,453.1" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="148.6,403.8 148.6,221.4 167.3,232.2 167.3,414.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="148.6,221.4 192.5,196.0 211.3,206.8 167.3,232.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="211.3,605.9 167.3,631.3 167.3,460.3 179.7,453.1 179.7,407.5 167.3,414.7 167.3,232.2 211.3,206.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="211.3" y1="412.1" x2="179.7" y2="430.3" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="206.3" y1="417.1" x2="216.3" y2="407.1" stroke="#1A1512" stroke-width="2"/>
+<line x1="174.7" y1="435.3" x2="184.7" y2="425.3" stroke="#1A1512" stroke-width="2"/>
+<text x="221.3" y="416.1" font-size="12.5" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">64 mm left</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="10.25"> (2½″)</tspan></text>
+<circle cx="98.6" cy="301.2" r="15" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M91.8 301.2 l4.5 5.2 l8.2 -10.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68.0" y="729.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Loadbearing: 64 mm left, at least two-</text>
+<text x="68.0" y="744.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">thirds of 89 mm (59.3 mm), (1)</text><rect x="42" y="152" width="306" height="628" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="62.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="62.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">A</text>
+<text x="82" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Loadbearing stud</text><polygon points="403.9,622.5 552.0,708.0 552.0,686.3 403.9,600.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="626.1,665.2 552.0,708.0 552.0,686.3 626.1,643.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="478.0,558.0 626.1,643.6 552.0,686.3 403.9,600.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="468.6,620.5 468.6,449.4 487.3,460.3 487.3,631.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="468.6,449.4 490.8,436.6 509.6,447.4 487.3,460.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="490.8,436.6 490.8,391.0 509.6,401.8 509.6,447.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="468.6,403.8 468.6,221.4 487.3,232.2 487.3,414.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="468.6,221.4 512.5,196.0 531.3,206.8 487.3,232.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="531.3,605.9 487.3,631.3 487.3,460.3 509.6,447.4 509.6,401.8 487.3,414.7 487.3,232.2 531.3,206.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="531.3" y1="412.1" x2="509.6" y2="424.6" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="526.3" y1="417.1" x2="536.3" y2="407.1" stroke="#1A1512" stroke-width="2"/>
+<line x1="504.6" y1="429.6" x2="514.6" y2="419.6" stroke="#1A1512" stroke-width="2"/>
+<text x="541.3" y="416.1" font-size="12.5" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">44 mm left</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="10.25"> (1¾″)</tspan></text>
+<circle cx="418.6" cy="301.2" r="15" fill="#2E7D32" stroke="#fff" stroke-width="2"/>
+<path d="M411.8 301.2 l4.5 5.2 l8.2 -10.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="388.0" y="729.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Non-loadbearing: 44 mm left, at least</text>
+<text x="388.0" y="744.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">40 mm, (1)</text><rect x="362" y="152" width="306" height="628" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="382.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="382.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">B</text>
+<text x="402" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Non-loadbearing stud</text><polygon points="723.9,622.5 872.0,708.0 872.0,686.3 723.9,600.8" fill="#DDB683" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="946.1,665.2 872.0,708.0 872.0,686.3 946.1,643.6" fill="#C99E68" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="798.0,558.0 946.1,643.6 872.0,686.3 723.9,600.8" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="788.6,620.5 788.6,449.4 807.3,460.3 807.3,631.3" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="788.6,449.4 810.8,436.6 829.6,447.4 807.3,460.3" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="810.8,436.6 810.8,391.0 829.6,401.8 829.6,447.4" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="788.6,403.8 788.6,221.4 807.3,232.2 807.3,414.7" fill="#DDB683" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="788.6,221.4 832.5,196.0 851.3,206.8 807.3,232.2" fill="#EFD1A4" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="851.3,605.9 807.3,631.3 807.3,460.3 829.6,447.4 829.6,401.8 807.3,414.7 807.3,232.2 851.3,206.8" fill="#C99E68" stroke="#1A1512" stroke-width="0.8" stroke-linejoin="round"/>
+<line x1="851.3" y1="412.1" x2="829.6" y2="424.6" stroke="#1A1512" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="846.3" y1="417.1" x2="856.3" y2="407.1" stroke="#1A1512" stroke-width="2"/>
+<line x1="824.6" y1="429.6" x2="834.6" y2="419.6" stroke="#1A1512" stroke-width="2"/>
+<text x="861.3" y="416.1" font-size="12.5" font-weight="500" fill="#1A1512" text-anchor="start" class="fb h"><tspan class="fm" font-weight="600" fill="#B4552D">44 mm left</tspan><tspan class="fb" font-weight="500" fill="#5C554E" font-size="10.25"> (1¾″)</tspan></text>
+<circle cx="738.6" cy="301.2" r="15" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<path d="M732.6 295.2 L744.6 307.2 M744.6 295.2 L732.6 307.2" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="708.0" y="729.0" font-size="12.5" font-weight="600" fill="#1A1512" text-anchor="start" class="fb h">Loadbearing: 44 mm left, less than</text>
+<text x="708.0" y="744.6" font-size="11.25" font-weight="500" fill="#5C554E" text-anchor="start" class="fb h">two-thirds, unless suitably reinforced</text><rect x="682" y="152" width="306" height="628" rx="8" fill="none" stroke="#E4DED8" stroke-width="1"/>
+<circle cx="702.0" cy="172.0" r="12" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="702.0" y="172.5" font-size="13.8" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">C</text>
+<text x="722" y="177" font-size="14" font-weight="700" fill="#1A1512" text-anchor="start" class="fb">Loadbearing, cut too deep</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<circle cx="1068" cy="220" r="13" fill="#B4552D"/>
+<text x="1068" y="220.5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">1</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">Wall studs are not notched, drilled or</text>
+<text x="1092" y="249.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">otherwise damaged so that the undamaged</text>
+<text x="1092" y="272.8" font-size="18" font-weight="600" fill="#1A1512" class="fb">portion is less than two-thirds the depth of</text>
+<text x="1092" y="296.2" font-size="18" font-weight="600" fill="#1A1512" class="fb">the stud if loadbearing, or 40 mm if</text>
+<text x="1092" y="319.6" font-size="18" font-weight="600" fill="#1A1512" class="fb">non-loadbearing, unless the weakened studs are</text>
+<text x="1092" y="343" font-size="18" font-weight="600" fill="#1A1512" class="fb">suitably reinforced.</text>
+<text x="1092" y="367.4" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.23.5.3.(1)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: 38 × 89 studs with a notch for a service. Example, illustration only: two-thirds of 89 mm is 59.3 mm.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.23.5.3. (page 9-176)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>

@@ -30,7 +30,7 @@ out = '''/* CalcKit standalone build (calc2/calc-kit.js). Dependency-free: no ot
    Worked solutions are written as canonical TI-30Xa key sequences, for example "2 x 3.5 x² =" written with the
    calculator's own key labels: 2 × 3.5 x² =. CalcKit translates them for the selected model.
      CalcKit.models()               [{id, name, logic}]
-     CalcKit.getModel(), setModel(id)   saved per viewer in localStorage 'access-calc-model'
+     CalcKit.getModel(), setModel(id)   saved per viewer in localStorage 'ferralith-calc-model'
      CalcKit.onChange(fn)           fn(id) after every model change
      CalcKit.keysFor(seq, id)       [{label, key, shift}] one entry per chip group
      CalcKit.notesFor(seq, id)      "not on this model" notes for the sequence

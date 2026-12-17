@@ -1,6 +1,6 @@
 /* Header calculator selector: "Calculator: TI-30Xa / Sharp EL-531XT / HP-15C" at the top right of the hub header, on
    every tab. It is the same switch as the menu inside the calculator: both call CalcKit.setModel, and both follow
-   every model change (the saved 'access-calc-model' choice included), so the tabs, the Exam builder and its exports
+   every model change (the saved 'ferralith-calc-model' choice included), so the tabs, the Exam builder and its exports
    are drawn again exactly as from the calculator's own menu. */
 (function (G) {
   'use strict';

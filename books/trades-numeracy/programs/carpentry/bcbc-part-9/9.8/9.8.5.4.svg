@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="BCBC 2024 Article 9.8.5.4 Ramp Slope">
+<title>BCBC 2024 · 9.8.5.4 Ramp Slope</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap');
+.fd{font-family:Archivo,'Segoe UI',Arial,sans-serif}
+.fb{font-family:'IBM Plex Sans','Segoe UI',Arial,sans-serif}
+.fm{font-family:'IBM Plex Mono',Consolas,'Courier New',monospace}
+.h{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+</style>
+<rect width="1600" height="1000" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="13" font-weight="600" fill="#5C554E" letter-spacing="1.6" class="fb">BCBC 2024 · DIVISION B · PART 9 HOUSING AND SMALL BUILDINGS · SECTION 9.8 STAIRS, RAMPS, LANDINGS, HANDRAILS AND GUARDS</text>
+<text x="40" y="100" font-size="46" font-weight="800" fill="#B4552D" class="fd">9.8.5.4</text>
+<text x="246.32" y="100" font-size="38" font-weight="700" fill="#1A1512" class="fd">Ramp Slope</text>
+<svg x="1488.79" y="24.00" width="71.21" height="71.21" viewBox="0 0 64 64" role="img" aria-label="Ferralith Learning"><rect x="10" y="7" width="44" height="12" fill="#262A29"/><rect x="10" y="21" width="16" height="7" fill="#454A48"/><rect x="10" y="30" width="35" height="9" fill="#B4552D"/><rect x="10" y="41" width="15" height="7" fill="#636864"/><rect x="10" y="50" width="17" height="7" fill="#80857F"/></svg>
+<rect x="40" y="120" width="1520" height="5" fill="#FFBC00"/>
+<g id="drawing"><polygon points="270.0,601.9 482.8,724.8 482.8,723.5 270.0,600.7" fill="#D1A86F" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="830.0,524.3 482.8,724.8 482.8,723.5 830.0,523.1" fill="#BE955C" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="617.2,400.2 830.0,523.1 482.8,723.5 270.0,600.7" fill="#E2BC86" stroke="#1A1512" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="790.8,519.8 622.8,403.4 572.4,432.5 740.4,548.9" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="572.4,451.9 740.4,548.9 572.4,432.5" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<text x="676.6" y="498.7" font-size="15" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb h">1 in 10</text>
+<circle cx="631.2" cy="441.3" r="3.2" fill="#1A1512"/>
+<path d="M631.2 441.3 L591.2 321.3" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="591.2" cy="321.3" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="591.2" y="321.8" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">a</text>
+<text x="571.2" y="326.3" font-size="15" font-weight="600" fill="#1A1512" text-anchor="end" class="fb h">Exterior ramps</text>
+<polygon points="706.8,568.3 538.8,451.9 488.4,481.0 656.4,597.4" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="488.4,500.4 656.4,597.4 488.4,481.0" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<text x="592.6" y="547.2" font-size="15" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb h">1 in 10</text>
+<circle cx="547.2" cy="489.8" r="3.2" fill="#1A1512"/>
+<path d="M547.2 489.8 L507.2 369.8" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="507.2" cy="369.8" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="507.2" y="370.3" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">b</text>
+<text x="487.2" y="374.8" font-size="15" font-weight="600" fill="#1A1512" text-anchor="end" class="fb h">Interior, residential</text>
+<polygon points="622.8,616.8 454.8,487.5 404.4,516.6 572.4,645.9" fill="#FFE7A3" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="404.4,548.9 572.4,645.9 404.4,516.6" fill="#FFD873" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<text x="508.6" y="590.8" font-size="15" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb h">1 in 6</text>
+<circle cx="463.2" cy="527.9" r="3.2" fill="#1A1512"/>
+<path d="M463.2 527.9 L423.2 417.9" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="423.2" cy="417.9" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="423.2" y="418.4" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">c</text>
+<text x="403.2" y="422.9" font-size="15" font-weight="600" fill="#1A1512" text-anchor="end" class="fb h">Industrial occupancies</text>
+<polygon points="538.8,665.3 370.8,544.1 320.4,573.2 488.4,694.4" fill="#DEDAD4" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="320.4,597.4 488.4,694.4 320.4,573.2" fill="#C4BFB8" stroke="#1A1512" stroke-width="1" stroke-linejoin="round"/>
+<text x="424.6" y="642.3" font-size="15" font-weight="800" fill="#B4552D" text-anchor="middle" class="fb h">1 in 8</text>
+<circle cx="379.2" cy="582.9" r="3.2" fill="#1A1512"/>
+<path d="M379.2 582.9 L339.2 472.9" stroke="#1A1512" stroke-width="1.2" fill="none"/>
+<circle cx="339.2" cy="472.9" r="13" fill="#B4552D" stroke="#fff" stroke-width="2"/>
+<text x="339.2" y="473.4" font-size="14.95" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">d</text>
+<text x="319.2" y="477.9" font-size="15" font-weight="600" fill="#1A1512" text-anchor="end" class="fb h">All other occupancies</text></g>
+<rect x="1030" y="150" width="530" height="785" rx="10" fill="#F7F4F1"/>
+<text x="1054" y="188" font-size="13" font-weight="700" fill="#B4552D" letter-spacing="1.8" class="fb">WHAT THE CODE REQUIRES</text>
+<text x="1092" y="226" font-size="18" font-weight="600" fill="#1A1512" class="fb">The slope of ramps is not more than</text>
+<text x="1092" y="250.4" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.8.5.4.(1)</text>
+<circle cx="1068" cy="286.75" r="13" fill="#B4552D"/>
+<text x="1068" y="287.25" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">a</text>
+<text x="1092" y="292.75" font-size="18" font-weight="600" fill="#1A1512" class="fb">1 in 10 for exterior ramps</text>
+<text x="1092" y="317.15" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.8.5.4.(1)(a)</text>
+<circle cx="1068" cy="353.5" r="13" fill="#B4552D"/>
+<text x="1068" y="354" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">b</text>
+<text x="1092" y="359.5" font-size="18" font-weight="600" fill="#1A1512" class="fb">1 in 10 for interior ramps serving residential</text>
+<text x="1092" y="382.9" font-size="18" font-weight="600" fill="#1A1512" class="fb">occupancies</text>
+<text x="1092" y="407.3" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.8.5.4.(1)(b)</text>
+<circle cx="1068" cy="443.65" r="13" fill="#B4552D"/>
+<text x="1068" y="444.15" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">c</text>
+<text x="1092" y="449.65" font-size="18" font-weight="600" fill="#1A1512" class="fb">1 in 6 for industrial occupancies</text>
+<text x="1092" y="474.05" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.8.5.4.(1)(c)</text>
+<circle cx="1068" cy="510.4" r="13" fill="#B4552D"/>
+<text x="1068" y="510.9" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" class="fd">d</text>
+<text x="1092" y="516.4" font-size="18" font-weight="600" fill="#1A1512" class="fb">1 in 8 for all other occupancies</text>
+<text x="1092" y="540.8" font-size="14.62" font-weight="600" fill="#7F3A1E" class="fm">9.8.5.4.(1)(d)</text>
+<text x="40" y="945" font-size="12.5" font-weight="500" fill="#5C554E" class="fb">Drawn: four ramps with the same 3 m run, each at its steepest permitted slope.</text>
+<line x1="40" y1="952" x2="1560" y2="952" stroke="#E4DED8" stroke-width="1"/>
+<text x="40" y="978" font-size="13" font-weight="500" fill="#5C554E" class="fb">Source: BCBC 2024, Division B, Article 9.8.5.4. (page 9-33)</text>
+<text x="1560" y="978" font-size="13" font-weight="600" fill="#5C554E" text-anchor="end" class="fb">Metric values quoted from the code · imperial in brackets converted · Ferralith Learning</text>
+</svg>
