@@ -64,7 +64,10 @@ def rebrand(s):
         s = s[:i] + new + s[end:]
         count += 1
         i = s.find("<svg", i + len(new))
-    s = s.replace("LEGACY Indigenous legacy-badge", "Ferralith Learning")
+    # the footer credit: whatever follows the fixed phrase becomes the imprint name
+    s, k = re.subn(r"(imperial in brackets converted \u00b7 )[^<]*(</text>)", r"\1Ferralith Learning\2", s)
+    if k != 1:
+        sys.exit("expected one footer credit line, found %d" % k)
     for old, new in RECOLOUR.items():
         s = re.sub(re.escape(old), new, s, flags=re.I)
     return s, count

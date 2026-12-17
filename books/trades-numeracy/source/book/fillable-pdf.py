@@ -75,7 +75,10 @@ def field_id(section: str, number: str | None, kind: str) -> str:
 
 
 def exact_labels(page, text):
-    return [r for r in page.search_for(text) if page.get_textbox(r).strip() == text]
+    # A 1 pt horizontal pad, because the search box of a letter-spaced label can
+    # end just inside its last glyph, which would read WORKING as WORKIN.
+    return [r for r in page.search_for(text)
+            if page.get_textbox(fitz.Rect(r.x0 - 1, r.y0, r.x1 + 1, r.y1)).strip() == text]
 
 
 def discover(doc, inventory):
@@ -166,12 +169,9 @@ def add_field(page, name, tooltip, rect, multiline=False):
 
 
 def form_font(doc):
-    # Reuse the full, licensed DejaVu font already shipped for lecture PDFs.
-    # Keeping the full font (not a subset) lets later answers add new glyphs.
-    root = Path(__file__).resolve().parents[2]
-    bundle = root / 'programs/carpentry/intake-142/Quizzes/vendor/pdf-resources.js'
-    data = bundle.read_text().split('window.LectureQuizPDFResources=', 1)[1].strip().removesuffix(';')
-    font_bytes = base64.b64decode(json.loads(data)['vendor/DejaVuSans.ttf'])
+    # The full DejaVu Sans font (see fonts/DejaVu-LICENSE.txt). Keeping the full
+    # font, not a subset, lets later answers add new glyphs.
+    font_bytes = (Path(__file__).resolve().parent / 'fonts' / 'DejaVuSans.ttf').read_bytes()
     return doc[0].insert_font(fontname='ExerciseForm', fontbuffer=font_bytes)
 
 
