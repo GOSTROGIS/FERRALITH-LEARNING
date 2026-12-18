@@ -36,7 +36,7 @@ var FerralithN99 = (function (G) {
   var VARKEY = { neg: 'A', dms: 'B', hyp: 'C', sin: 'D', cos: 'E', tan: 'F', rp: 'X', sd: 'Y', mplus: 'M' };
 
   function Err(name) { this.name = name; }
-  var MATH = 'Math ERROR', SYNTAX = 'Syntax ERROR', ARG = 'Argument ERROR';
+  var MATH = 'Math ERROR', SYNTAX = 'Syntax ERROR', ARG = 'Argument ERROR', DIM = 'Dimension ERROR';
 
   /* ---------- exact numbers ----------
      A rational is [n, d] with d > 0 and gcd 1. An exact value is either a sum of terms c·√r (r square-free,
@@ -422,7 +422,7 @@ var FerralithN99 = (function (G) {
     sinh: 'sinh(', cosh: 'cosh(', tanh: 'tanh(', asinh: 'sinh⁻¹(', acosh: 'cosh⁻¹(', atanh: 'tanh⁻¹(',
     log: 'log(', ln: 'ln(', pol: 'Pol(', rec: 'Rec(', arg: 'arg(', conjg: 'Conjg(', gcd: 'GCD(', lcm: 'LCM(', int: 'Int(', intg: 'Intg(', ranint: 'RanInt#(', rnd: 'Rnd(',
     sqrtl: '√(', cbrtl: '∛(', tenl: '10^(', expl: 'e^(', absl: 'Abs(', powl: '^(', rootl: 'ˣ√(',
-    integl: '∫(', derivl: 'd/dx(', suml: 'Σ(', prodl: 'Π(', normP: 'P(', normQ: 'Q(', normR: 'R(', bnot: 'Not(', bneg: 'Neg('
+    det: 'det(', trn: 'Trn(', ref: 'Ref(', rref: 'Rref(', integl: '∫(', derivl: 'd/dx(', suml: 'Σ(', prodl: 'Π(', normP: 'P(', normQ: 'Q(', normR: 'R(', bnot: 'Not(', bneg: 'Neg('
   };
   var POST = { x2: '²', x3: '³', xinv: '⁻¹', fact: '!', pct: '%', dmsm: '°', ru: 'ʳ', gu: 'ᵍ', du: '°' };
 
@@ -568,7 +568,7 @@ var FerralithN99 = (function (G) {
     var v = this.prod();
     while (this.at('+') || this.at('−')) {
       var op = this.next().a, r = this.prod();
-      v = op === '+' ? add(v, r) : sub(v, r);
+      v = op === '+' ? madd(v, r) : madd(v, mneg(r));
     }
     return v;
   };
@@ -576,8 +576,8 @@ var FerralithN99 = (function (G) {
     var v = this.perm();
     while (this.at('×') || this.at('÷') || this.at('÷R')) {
       var op = this.next().a, r = this.perm();
-      if (op === '×') v = mul(v, r);
-      else if (op === '÷') v = div(v, r);
+      if (op === '×') v = mmul(v, r);
+      else if (op === '÷') v = mdiv(v, r);
       else v = this.c.divR(v, r);
     }
     return v;
@@ -594,12 +594,12 @@ var FerralithN99 = (function (G) {
   function startsValue(t) {
     if (!t) return false;
     if (t.k === 'tpl') return t.a !== 'pow' && t.a !== 'sq';
-    return /^[0-9.]$/.test(t.a) || t.a === '(' || t.a === 'π' || t.a === 'e' || t.a === 'i' || t.a === 'Ans' || t.a === 'PreAns' || t.a === 'Ran#' || t.a === 'var' || t.a === 'fn' || t.a === 'const' || t.a === 'sv';
+    return /^[0-9.]$/.test(t.a) || t.a === '(' || t.a === 'π' || t.a === 'e' || t.a === 'i' || t.a === 'Ans' || t.a === 'PreAns' || t.a === 'Ran#' || t.a === 'var' || t.a === 'fn' || t.a === 'const' || t.a === 'sv' || t.a === 'mat';
   }
   /* implied multiplication binds tighter than nPr, × and ÷ */
   P.prototype.impl = function () {
     var v = this.conv();
-    while (startsValue(this.peek())) v = mul(v, this.conv());
+    while (startsValue(this.peek())) v = mmul(v, this.conv());
     return v;
   };
   /* metric conversion commands come after the value they convert */
@@ -612,7 +612,7 @@ var FerralithN99 = (function (G) {
     return v;
   };
   P.prototype.neg = function () {
-    if (this.at('(−)')) { this.next(); return neg(this.neg()); }
+    if (this.at('(−)')) { this.next(); return mneg(this.neg()); }
     return this.lfrac();
   };
   /* fractions keyed on one line: a⌟b or a⌟b⌟c */
@@ -635,6 +635,13 @@ var FerralithN99 = (function (G) {
       if (t.k === 'ch' && t.a === 'rootl') { this.next(); var ar = this.sum(); this.close(); v = xroot(v, ar); continue; }
       if (t.k !== 'ch' || !POST[t.a]) return v;
       this.next();
+      if (v.mat) {
+        if (t.a === 'x2') v = mmul(v, v);
+        else if (t.a === 'x3') v = mmul(mmul(v, v), v);
+        else if (t.a === 'xinv') v = matInv(v);
+        else throw new Err(SYNTAX);
+        continue;
+      }
       switch (t.a) {
         case 'x2': v = pow(v, vint(2)); break;
         case 'x3': v = pow(v, vint(3)); break;
@@ -754,6 +761,7 @@ var FerralithN99 = (function (G) {
       case 'var': return c.mem[t.v];
       case 'const': return V(CONST[t.n - 1][1]);
       case 'sv': return c.statVar(t.f);
+      case 'mat': { var mm = c.mats[t.n]; if (!mm) throw new Err(DIM); return { mat: mm.map(function (r) { return r.slice(); }), v: 0 }; }
       case '(': { var v = this.sum(); this.close(); return v; }
       case 'fn': if (LAZY[t.f]) return c.calculus(LAZY[t.f], this.rawArgs()); return c.fn(t.f, this.args());
     }
@@ -771,6 +779,7 @@ var FerralithN99 = (function (G) {
       this.stat = null;
       this.editor = null;
       this.eqn = null;
+      this.mats = {}; this.mated = null; this.matSto = false; this.matView = null;
     }
     if (what === 'all' || what === 'memory') {
       this.mem = {};
@@ -828,6 +837,7 @@ var FerralithN99 = (function (G) {
   };
   C.modulus = function (z) { return sqrtv(add(mul(reP(z), reP(z)), mul(imP(z), imP(z)))); };
   C.fn = function (f, a) {
+    if (MATFN[f] || a.some(function (x) { return x.mat; })) return matFn(f, a);
     if (f === 'abs' || f === 'absl') { if (a.length !== 1) throw new Err(SYNTAX); if (a[0].iv) return this.modulus(a[0]); }
     if (f === 'arg') { if (a.length !== 1) throw new Err(SYNTAX); return this.angleOf(reP(a[0]), imP(a[0])); }
     if (f === 'conjg') { if (a.length !== 1) throw new Err(SYNTAX); return cx(reP(a[0]), rNeg(imP(a[0]))); }
@@ -1069,6 +1079,14 @@ var FerralithN99 = (function (G) {
     if (last && last.k === 'ch' && (last.a === 'torq' || last.a === 'toab')) { cform = last.a === 'torq' ? 'r∠θ' : 'a+bi'; stmt = stmt.slice(0, -1); }
     try {
       var v = this.evalStmt(stmt);
+      if (v.mat) {
+        this.mats.Ans = v.mat;
+        this.matView = { r: 0, c: 0 };
+        this.res = { v: v, shown: 'dec', eng: null, more: 0, mat: true };
+        this.res.first = 'dec';
+        this.editing = false; this.view = null; this.path = []; this.i = row.length;
+        return;
+      }
       if (sto) this.mem[sto] = keep(v);
       this.preV = this.ansV;
       this.ansV = keep(v);
@@ -1094,7 +1112,8 @@ var FerralithN99 = (function (G) {
     }
   };
   C.startNew = function (keepAns) {
-    this.root = keepAns ? [ch('Ans')] : [];
+    var matAns = keepAns && this.res && this.res.v && this.res.v.mat;
+    this.root = keepAns ? [matAns ? matTok('Ans') : ch('Ans')] : [];
     this.path = []; this.i = this.root.length;
     this.res = null; this.editing = true; this.view = null;
   };
@@ -1494,6 +1513,184 @@ var FerralithN99 = (function (G) {
     return false;
   };
   C.baseEval = function (row) { return vint(new BP(this, row).all()); };
+
+  /* ---------- MATRIX mode ----------
+     Matrices of up to 3 rows by 3 columns held as rows of values. A result that is a matrix goes to MatAns. */
+  var MATFN = { det: 1, trn: 1, ref: 1, rref: 1 };
+  function mdims(a) { return [a.mat.length, a.mat[0].length]; }
+  function mmap(a, f) { return { mat: a.mat.map(function (r) { return r.map(f); }), v: 0 }; }
+  function madd(a, b) {
+    if (!a.mat && !b.mat) return add(a, b);
+    if (!a.mat || !b.mat) throw new Err(SYNTAX);
+    var da = mdims(a), db = mdims(b);
+    if (da[0] !== db[0] || da[1] !== db[1]) throw new Err(DIM);
+    return { mat: a.mat.map(function (r, i) { return r.map(function (x, j) { return rAdd(x, b.mat[i][j]); }); }), v: 0 };
+  }
+  function mneg(a) { return a.mat ? mmap(a, rNeg) : neg(a); }
+  function mmul(a, b) {
+    if (!a.mat && !b.mat) return mul(a, b);
+    if (!a.mat) return mmap(b, function (x) { return rMul(a, x); });
+    if (!b.mat) return mmap(a, function (x) { return rMul(x, b); });
+    var da = mdims(a), db = mdims(b);
+    if (da[1] !== db[0]) throw new Err(DIM);
+    var out = [];
+    for (var i = 0; i < da[0]; i++) {
+      out.push([]);
+      for (var j = 0; j < db[1]; j++) {
+        var s = vint(0);
+        for (var k = 0; k < da[1]; k++) s = rAdd(s, rMul(a.mat[i][k], b.mat[k][j]));
+        out[i].push(s);
+      }
+    }
+    return { mat: out, v: 0 };
+  }
+  function mdiv(a, b) {
+    if (!a.mat && !b.mat) return div(a, b);
+    if (b.mat) throw new Err(SYNTAX);
+    return mmap(a, function (x) { return rDiv(x, b); });
+  }
+  function matDet(a) {
+    var d = mdims(a), m = a.mat;
+    if (d[0] !== d[1]) throw new Err(DIM);
+    if (d[0] === 1) return m[0][0];
+    if (d[0] === 2) return det2(m[0][0], m[0][1], m[1][0], m[1][1]);
+    return det3(m);
+  }
+  function matInv(a) {
+    var D = matDet(a), m = a.mat, n = m.length;
+    if (vzero(D)) throw new Err(MATH);
+    if (n === 1) return { mat: [[rDiv(vint(1), m[0][0])]], v: 0 };
+    if (n === 2) return mmap({ mat: [[m[1][1], rNeg(m[0][1])], [rNeg(m[1][0]), m[0][0]]] }, function (x) { return rDiv(x, D); });
+    var out = [];
+    for (var i = 0; i < 3; i++) {
+      out.push([]);
+      for (var j = 0; j < 3; j++) {
+        /* the cofactor of element (j, i), for the adjugate */
+        var r = [0, 1, 2].filter(function (k) { return k !== j; }), c = [0, 1, 2].filter(function (k) { return k !== i; });
+        var cf = det2(m[r[0]][c[0]], m[r[0]][c[1]], m[r[1]][c[0]], m[r[1]][c[1]]);
+        out[i].push(rDiv((i + j) % 2 ? rNeg(cf) : cf, D));
+      }
+    }
+    return { mat: out, v: 0 };
+  }
+  /* row echelon form by Gaussian elimination with partial pivoting, the pivots made 1; reduced also clears above */
+  function matRef(a, reduced) {
+    var m = a.mat.map(function (r) { return r.slice(); }), rows = m.length, cols = m[0].length, lead = 0;
+    for (var c = 0; c < cols && lead < rows; c++) {
+      var piv = lead;
+      for (var i = lead + 1; i < rows; i++) if (Math.abs(m[i][c].v) > Math.abs(m[piv][c].v)) piv = i;
+      if (vzero(m[piv][c]) || Math.abs(m[piv][c].v) < 1e-12) continue;
+      var t = m[piv]; m[piv] = m[lead]; m[lead] = t;
+      var p = m[lead][c];
+      m[lead] = m[lead].map(function (x) { return rDiv(x, p); });
+      for (var j = 0; j < rows; j++) {
+        if (j === lead || (!reduced && j < lead)) continue;
+        var f = m[j][c];
+        if (vzero(f)) continue;
+        m[j] = m[j].map(function (x, k) { var y = rAdd(x, rNeg(rMul(f, m[lead][k]))); return vzero(y) || Math.abs(y.v) < 1e-12 ? vint(0) : y; });
+      }
+      lead++;
+    }
+    return { mat: m, v: 0 };
+  }
+  function matFn(f, a) {
+    if (a.length !== 1) throw new Err(SYNTAX);
+    var x = a[0];
+    if (!x.mat) throw new Err(SYNTAX);
+    switch (f) {
+      case 'det': return matDet(x);
+      case 'trn': return { mat: x.mat[0].map(function (_, j) { return x.mat.map(function (r) { return r[j]; }); }), v: 0 };
+      case 'ref': return matRef(x, false);
+      case 'rref': return matRef(x, true);
+      case 'abs': case 'absl': return mmap(x, function (y) { return y.v < 0 ? rNeg(y) : y; });
+    }
+    throw new Err(MATH);
+  }
+  /* the dimension menu, 1:3×3 to 9:1×1 */
+  var MATDIMS = [[3, 3], [3, 2], [3, 1], [2, 3], [2, 2], [2, 1], [1, 3], [1, 2], [1, 1]];
+  function matTok(n) { return { k: 'ch', a: 'mat', n: n, t: 'Mat' + n }; }
+  C.matDim = function (n, k) {
+    var d = MATDIMS[k - 1], g = [];
+    for (var r = 0; r < d[0]; r++) { g.push([]); for (var c = 0; c < d[1]; c++) g[r].push(vint(0)); }
+    this.mats[n] = g;
+    this.matEdit(n);
+  };
+  C.matEdit = function (n) {
+    if (!this.mats[n]) return;
+    this.mated = { n: n, r: 0, c: 0 };
+    this.startNew(false); this.res = null;
+  };
+  /* STO in the Matrix Editor or on the MatAns screen copies the matrix: (−) MatA, °'" MatB, hyp MatC */
+  var MATSTO = { neg: 'A', dms: 'B', hyp: 'C' };
+  C.matCopy = function (src, id) {
+    var to = MATSTO[id];
+    if (!to || !src) return;
+    this.mats[to] = src.map(function (r) { return r.slice(); });
+    this.matEdit(to);
+  };
+  C.matedKey = function (id, sh, al) {
+    var e = this.mated, g = this.mats[e.n], plain = !sh && !al;
+    if (this.matSto) { this.matSto = false; this.matCopy(g, id); return true; }
+    if (id === 'mode' || id === 'on' || (sh && (id === 'mode' || id === 'd4'))) return false;
+    if (sh && id === 'rcl') { this.matSto = true; return true; }
+    if ((plain && id === 'mplus') || (sh && id === 'mplus') || (al && id === 'integ')) return true;
+    if (!plain) return false;
+    if (id === 'ac') {
+      if (this.root.length) { this.startNew(false); this.res = null; return true; }
+      this.mated = null; this.startNew(false); this.res = null; return true;
+    }
+    if (id === 'eq') {
+      if (!this.root.length) return true;
+      var v;
+      try { checkInner(this.root, true); v = this.evalRow(this.root); } catch (x) { if (!(x instanceof Err)) throw x; this.err = x.name; return true; }
+      if (v.mat || v.iv) { this.err = MATH; return true; }
+      g[e.r][e.c] = V(v.v, v.x);
+      this.startNew(false); this.res = null;
+      if (e.c < g[0].length - 1) e.c++;
+      else if (e.r < g.length - 1) { e.r++; e.c = 0; }
+      return true;
+    }
+    if (this.root.length && (id === 'lt' || id === 'rt' || id === 'del')) return false;
+    if (id === 'dn') { if (e.r < g.length - 1) e.r++; return true; }
+    if (id === 'up') { if (e.r > 0) e.r--; return true; }
+    if (id === 'lt') { if (e.c > 0) e.c--; return true; }
+    if (id === 'rt') { if (e.c < g[0].length - 1) e.c++; return true; }
+    if (id === 'del') return true;
+    return false;
+  };
+  /* the MatAns screen: arrows move over the cells, STO copies, an operator key starts a calculation with MatAns */
+  C.matAnsKey = function (id, sh, al) {
+    var e = this.matView, g = this.res.v.mat;
+    if (this.matSto) { this.matSto = false; this.matCopy(g, id); return true; }
+    if (sh && id === 'rcl') { this.matSto = true; return true; }
+    if (sh || al) return false;
+    if (id === 'dn') { if (e.r < g.length - 1) e.r++; return true; }
+    if (id === 'up') { if (e.r > 0) e.r--; return true; }
+    if (id === 'lt') { if (e.c > 0) e.c--; return true; }
+    if (id === 'rt') { if (e.c < g[0].length - 1) e.c++; return true; }
+    return false;
+  };
+  function matCell(v) {
+    var t = trim(Number(v.v.toPrecision(10)).toString());
+    if (/e/.test(t)) return v.v.toExponential(0).replace('e+', 'e');
+    if (t.length <= 6) return t;
+    var neg = t.charAt(0) === '-', body = neg ? t.slice(1) : t, ip = body.split('.')[0];
+    if (ip.length + (neg ? 1 : 0) > 6) return v.v.toExponential(0).replace('e+', 'e');
+    return t.slice(0, 6).replace(/\.$/, '');
+  }
+  C.matGrid = function (label, g, cr, cc) {
+    var h = '<div class="n99-ed n99-mx n99-ed' + g[0].length + '">';
+    g.forEach(function (row, r) {
+      h += '<span class="n99-edn">' + (r === 0 ? esc(label) : '') + '</span>';
+      row.forEach(function (x, c) { h += '<span class="n99-edc' + (r === cr && c === cc ? ' is-cur' : '') + '">' + esc(matCell(x)) + '</span>'; });
+    });
+    return h + '</div>';
+  };
+  C.matDisplay = function (ind, label, g, cr, cc, typing) {
+    var cur = this.result({ v: g[cr][cc], shown: 'dec' });
+    return { main: cur.main, exp: cur.exp, ind: ind, top: label, inHtml: this.matGrid(label, g, cr, cc), outHtml: typing ? this.lineHtml() : cur.html,
+      matrix: g.map(function (r) { return r.map(function (x) { return matCell(x); }).join(' '); }).join(';'), cell: [cr, cc], result: !typing && label === 'Ans' };
+  };
 
   /* ---------- EQN mode ----------
      The Coefficient Editor takes a value with = and moves to the next cell. = with nothing typed solves.
@@ -1897,6 +2094,9 @@ var FerralithN99 = (function (G) {
     reg: [STATSUB.reg.map(function (e) { return e[0]; })], regq: [STATSUB.regq.map(function (e) { return e[0]; })],
     mm1: [STATSUB.mm1.map(function (e) { return e[0]; })], mm2: [STATSUB.mm2.map(function (e) { return e[0]; })],
     distr: [STATSUB.distr.map(function (e) { return e[0]; })],
+    matsel: [['1:MatA', '2:MatB', '3:MatC']],
+    matdim: [['1:3×3', '2:3×2', '3:3×1', '4:2×3', '5:2×2', '6:2×1', '7:1×3', '8:1×2', '9:1×1']],
+    matmenu: [['1:Dim', '2:Data', '3:MatA', '4:MatB', '5:MatC', '6:MatAns', '7:det', '8:Trn'], ['1:Ref', '2:Rref']],
     eqntype: [['1:aₙX+bₙY=cₙ', '2:aₙX+bₙY+cₙZ=dₙ', '3:aX²+bX+c=0', '4:aX³+bX²+cX+d=0']],
     basemenu: [['1:and', '2:or', '3:xor', '4:xnor', '5:Not', '6:Neg'], ['1:d', '2:h', '3:b', '4:o']],
     table: [['1:f(x)', '2:f(x),g(x)']],
@@ -1907,7 +2107,8 @@ var FerralithN99 = (function (G) {
   C.enterMode = function (name) {
     if (this.ioForced) { this.set.io = this.ioForced; this.ioForced = null; }
     this.mode = name;
-    this.stat = null; this.editor = null; this.eqn = null;
+    this.stat = null; this.editor = null; this.eqn = null; this.mated = null; this.matSto = false; this.matView = null;
+    if (name !== 'MATRIX') this.mats = {};
     this.hist = []; this.preV = vint(0); this.clearEntry();
     if (FORCE_LINE[name]) { this.ioForced = this.set.io; this.set.io = 'line'; }
     if (name === 'BASE-N') {
@@ -1965,9 +2166,25 @@ var FerralithN99 = (function (G) {
         this.enterMode(page === 0 ? ['COMP', 'CMPLX', 'STAT', 'BASE-N', 'EQN', 'MATRIX', 'TABLE', 'VECTOR'][k - 1] : ['INEQ', 'VERIF', 'DIST'][k - 1]);
         if (this.mode === 'STAT') this.openMenu('stattype');
         if (this.mode === 'EQN') this.openMenu('eqntype');
+        if (this.mode === 'MATRIX') this.openMenu('matsel', 'dim');
         return;
       case 'stattype': this.setStatType(k); return;
       case 'eqntype': if (k <= 4) this.setEqnType(k); return;
+      case 'matsel':
+        if (k > 3) return;
+        if (extra === 'dim') this.openMenu('matdim', 'ABC'.charAt(k - 1));
+        /* Data on a matrix with no dimension yet asks for one, as the guide's MatB example keys it */
+        else if (this.mats['ABC'.charAt(k - 1)]) this.matEdit('ABC'.charAt(k - 1));
+        else this.openMenu('matdim', 'ABC'.charAt(k - 1));
+        return;
+      case 'matdim': if (k <= 9) this.matDim(extra, k); return;
+      case 'matmenu':
+        if (page === 1) { if (k <= 2) this.type(fnItem(k === 1 ? 'ref' : 'rref')); return; }
+        if (k === 1) { this.openMenu('matsel', 'dim'); return; }
+        if (k === 2) { this.openMenu('matsel', 'data'); return; }
+        if (k <= 6) { this.type(matTok(['A', 'B', 'C', 'Ans'][k - 3])); return; }
+        if (k <= 8) this.type(fnItem(k === 7 ? 'det' : 'trn'));
+        return;
       case 'statmenu': {
         var two = this.stat.type !== '1-VAR', q2 = this.stat.type === '_+CX²';
         if (k === 1) { this.openMenu('stattype'); return; }
@@ -2043,6 +2260,9 @@ var FerralithN99 = (function (G) {
     if (this.ask && this.askKey(id, sh, al)) return;
     if (this.editor && this.editorKey(id, sh, al)) return;
     if (this.eqn && this.eqnKey(id, sh, al)) return;
+    if (this.mated && this.matedKey(id, sh, al)) return;
+    if (this.mode === 'MATRIX' && sh && id === 'd4') { this.openMenu('matmenu'); return; }
+    if (this.mode === 'MATRIX' && this.done() && this.res.v.mat && this.matAnsKey(id, sh, al)) return;
     if (sh && id === 'd1' && this.mode === 'STAT') { this.openMenu('statmenu', null); return; }
     if (this.mode === 'BASE-N' && this.baseKey(id, sh, al)) return;
     if (this.recall) { this.recall = null; if (id === 'ac') return; }
@@ -2355,6 +2575,8 @@ var FerralithN99 = (function (G) {
     if (this.ask) { var ad = this.askDisplay(ind); if (ad) return ad; }
     if (this.editor && !this.err) return this.editorDisplay(ind);
     if (this.eqn && !this.err) return this.eqnDisplay(ind);
+    if (this.mated && !this.err) { var me = this.mated; return this.matDisplay(ind, me.n, this.mats[me.n], me.r, me.c, this.root.length > 0); }
+    if (this.done() && this.res.v.mat) return this.matDisplay(ind, 'Ans', this.res.v.mat, this.matView.r, this.matView.c, false);
     if (this.recall) {
       var rv = this.result({ v: this.mem[this.recall], shown: this.mem[this.recall].x ? 'exact' : 'dec' });
       return { main: rv.main, exp: rv.exp, ind: ind, top: this.recall + '=', inHtml: esc(this.recall) + '=', outHtml: rv.html };

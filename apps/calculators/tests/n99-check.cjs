@@ -286,6 +286,31 @@ expect('EQN no solution', 'mode d5 d1 d1 eq d1 eq d1 eq d1 eq d1 eq d2 eq eq', '
 expect('EQN infinite solution', 'mode d5 d1 d1 eq d1 eq d1 eq d2 eq d2 eq d2 eq eq', 'Infinite Solution');
 expect('EQN AC clears the coefficients', EQ1 + 'ac', '0');
 expect('EQN changing the type clears the coefficients', EQ1 + 'mode d5 d1', '0');
+/* MATRIX, examples 1 to 10 from the user's guide pages E-37 to E-39 */
+var MX = 'mode d6 d1 d5 d2 eq d1 eq d1 eq d1 eq shift d4 d2 d2 d5 d2 eq neg d1 eq neg d1 eq d2 eq ac shift d4 d1 d3 d4 d1 eq d0 eq neg d1 eq d0 eq neg d1 eq d1 eq ac ';
+var mA = 'shift d4 d3 ', mB = 'shift d4 d4 ', mC = 'shift d4 d5 ';
+expect('MATRIX editor label', 'mode d6 d1 d5', 'A', 'top');
+expect('MATRIX editor MatC', 'mode d6 d3 d4 d1 eq d0 eq neg d1 eq d0 eq neg d1 eq d1 eq', '1 0 -1;0 -1 1', 'matrix');
+expect('MATRIX MatA×MatB', MX + mA + 'mul ' + mB + 'eq', '3 0;1 1', 'matrix');
+expect('MATRIX MatAns label', MX + mA + 'mul ' + mB + 'eq', 'Ans', 'top');
+expect('MATRIX MatAns cell', MX + mA + 'mul ' + mB + 'eq', '3');
+expect('MATRIX MatA+MatB', MX + mA + 'add ' + mB + 'eq', '4 0;0 3', 'matrix');
+expect('MATRIX 3×MatA', MX + 'd3 mul ' + mA + 'eq', '6 3;3 3', 'matrix');
+expect('MATRIX det', MX + 'shift d4 d7 ' + mA + 'rp eq', '1');
+expect('MATRIX Trn', MX + 'shift d4 d8 ' + mC + 'rp eq', '1 0;0 -1;-1 1', 'matrix');
+expect('MATRIX inverse', MX + mA + 'inv eq', '1 -1;-1 2', 'matrix');
+expect('MATRIX Abs', MX + 'shift hyp ' + mB + 'rp eq', '2 1;1 2', 'matrix');
+expect('MATRIX square', MX + mA + 'sq eq', '5 3;3 2', 'matrix');
+expect('MATRIX cube', MX + mA + 'shift sq eq', '13 8;8 5', 'matrix');
+var M9 = 'mode d6 d1 d1 d1 eq d2 eq d3 eq d4 eq d5 eq d6 eq d7 eq d8 eq d9 eq ac ';
+expect('MATRIX Ref', M9 + 'shift d4 dn d1 ' + mA + 'rp eq', '1 1.1428 1.2857;0 1 2;0 0 0', 'matrix');
+expect('MATRIX Rref', M9 + 'shift d4 dn d2 ' + mA + 'rp eq', '1 0 -1;0 1 2;0 0 0', 'matrix');
+expect('MATRIX MatAns then an operator', MX + mA + 'mul ' + mB + 'eq add ' + mA + 'eq', '5 1;2 2', 'matrix');
+expect('MATRIX copy MatA to MatB', MX + 'shift d4 d2 d1 shift rcl dms', '2 1;1 1', 'matrix');
+expect('MATRIX copy MatA to MatB label', MX + 'shift d4 d2 d1 shift rcl dms', 'B', 'top');
+expect('MATRIX undefined matrix', 'mode d6 ac ' + mA + 'eq', 'Dimension ERROR', 'error');
+expect('MATRIX sizes that do not add', MX + mA + 'add ' + mC + 'eq', 'Dimension ERROR', 'error');
+expect('MATRIX det of a 2×3', MX + 'shift d4 d7 ' + mC + 'rp eq', 'Dimension ERROR', 'error');
 /* ---------- S-30 sequences on the N-99 ---------- */
 /* an exact N-99 form (roots, π, fractions) worked out */
 function exact(s) {
