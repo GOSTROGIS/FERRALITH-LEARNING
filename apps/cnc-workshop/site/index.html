@@ -345,7 +345,7 @@ table.ofs input { width: 64px; background: transparent; border: 1px solid var(--
 <dialog class="wdlg" id="dlg-file" aria-labelledby="dlg-file-h">
   <header><h2 id="dlg-file-h">Open a file</h2><button type="button" class="small-btn" data-close>Close</button></header>
   <div class="wbody">
-    <label class="drop" id="file-drop"><input type="file" id="file-input" accept=".nc,.ngc,.tap,.txt,.cnc,.eia,.gcode,.min,.mpf,.iso,.prg,.dxf,.dwg,.svg,.csv,.stl,.step,.stp,.iges,.igs"><span><b>Choose a file</b> or drop it here</span><small>G-code, AutoCAD DXF and DWG, SVG, CSV hole list, STL, STEP and IGES 3D models.</small></label>
+    <label class="drop" id="file-drop"><input type="file" id="file-input" accept=".nc,.ngc,.tap,.txt,.cnc,.eia,.gcode,.min,.mpf,.iso,.prg,.dxf,.svg,.csv,.stl,.step,.stp,.iges,.igs"><span><b>Choose a file</b> or drop it here</span><small>G-code, AutoCAD DXF, SVG, CSV hole list, STL, STEP and IGES 3D models.</small></label>
     <div id="file-body"></div>
   </div>
 </dialog>
@@ -3915,95 +3915,13 @@ const CAD = (() => {
 })();
 if (typeof module !== 'undefined') module.exports = CAD;
 
-/* loaders.js: DWG and STEP readers, loaded only when such a file is opened.
- * DWG: @mlightcad/libredwg-web (GPL-3.0), downloaded from jsDelivr, not bundled.
- * STEP/IGES: occt-import-js (LGPL-2.1), bundled unmodified in vendor/occt-import-js/.
- *   const { entities, layers } = await CadLoaders.readDwg(await file.arrayBuffer());
+/* loaders.js: the STEP/IGES reader, loaded only when such a file is opened.
+ * occt-import-js (LGPL-2.1), bundled unmodified in vendor/occt-import-js/. DWG drawings are not
+ * read in this app: they are saved as DXF first, which opens offline.
  *   const { meshes, root }     = await CadLoaders.readStep(await file.arrayBuffer());
  */
 (function (global) {
   'use strict';
-
-  // ---------- DWG: @mlightcad/libredwg-web 0.7.15 (GPL-3.0, ESM only) ----------
-  var DWG_BASE = 'https://cdn.jsdelivr.net/npm/@mlightcad/libredwg-web@0.7.15';
-  var dwgMod = null, dwgWasm = null;
-
-  function dwgWrapper() {
-    if (!dwgMod) {
-      dwgMod = import(DWG_BASE + '/dist/libredwg-web.js'); // dynamic import works in classic scripts
-      dwgMod.catch(function () { dwgMod = null; });
-    }
-    return dwgMod;
-  }
-  function dwgCompile() {
-    if (!dwgWasm) {
-      var url = DWG_BASE + '/wasm/libredwg-web.wasm';
-      dwgWasm = WebAssembly.compileStreaming(fetch(url)).catch(function () {
-        return fetch(url).then(function (r) {
-          if (!r.ok) throw new Error('wasm fetch failed: ' + r.status);
-          return r.arrayBuffer();
-        }).then(function (b) { return WebAssembly.compile(b); });
-      });
-      dwgWasm.catch(function () { dwgWasm = null; });
-    }
-    return dwgWasm;
-  }
-  // A fresh wasm instance per file: re-using one instance crashed on the 2nd
-  // read of some files (R2018) in testing. Compilation is cached, so this is cheap.
-  async function dwgFresh() {
-    var both = await Promise.all([dwgWrapper(), dwgCompile()]);
-    var mod = both[0], wasmModule = both[1];
-    var inst = await mod.createModule({
-      instantiateWasm: function (imports, receiveInstance) {
-        // must RETURN a promise of receiveInstance(...) for this emscripten glue
-        return WebAssembly.instantiate(wasmModule, imports).then(function (i) {
-          return receiveInstance(i, wasmModule);
-        });
-      }
-    });
-    return { mod: mod, lib: mod.LibreDwg.createByWasmInstance(inst) };
-  }
-
-  function p3(p) { return p ? [p.x, p.y, p.z || 0] : null; }
-
-  async function readDwg(arrayBuffer) {
-    var r = await dwgFresh(), mod = r.mod, lib = r.lib;
-    var dwg = lib.dwg_read_data(arrayBuffer, mod.Dwg_File_Type.DWG);
-    if (!dwg) throw new Error('Could not read DWG');
-    var db;
-    try { db = lib.convert(dwg); } finally { lib.dwg_free(dwg); }
-    var out = [];
-    db.entities.forEach(function (e) {
-      var o = { type: e.type, layer: e.layer, handle: e.handle };
-      switch (e.type) {
-        case 'LINE': o.points = [p3(e.startPoint), p3(e.endPoint)]; break;
-        case 'CIRCLE': o.center = p3(e.center); o.radius = e.radius; break;
-        case 'ARC': // radians, CCW
-          o.center = p3(e.center); o.radius = e.radius;
-          o.startAngle = e.startAngle; o.endAngle = e.endAngle; break;
-        case 'LWPOLYLINE':
-          o.points = e.vertices.map(function (v) { return [v.x, v.y, e.elevation || 0]; });
-          o.bulges = e.vertices.map(function (v) { return v.bulge || 0; });
-          o.closed = (e.flag & 0x200) !== 0; break; // raw DWG flag: 512 = closed
-        case 'POLYLINE2D': case 'POLYLINE3D':
-          o.points = e.vertices.map(function (v) { return [v.x, v.y, v.z || 0]; });
-          o.bulges = e.vertices.map(function (v) { return v.bulge || 0; });
-          o.closed = (e.flag & 1) !== 0; break;
-        case 'ELLIPSE':
-          o.center = p3(e.center); o.majorAxisEndPoint = p3(e.majorAxisEndPoint); // relative to center
-          o.axisRatio = e.axisRatio; o.startAngle = e.startAngle; o.endAngle = e.endAngle; break;
-        case 'SPLINE':
-          o.degree = e.degree; o.controlPoints = e.controlPoints.map(p3);
-          o.fitPoints = e.fitPoints.map(p3); o.knots = e.knots; break;
-        case 'POINT': o.points = [p3(e.position)]; break;
-        case 'INSERT':
-          o.block = e.name; o.insertionPoint = p3(e.insertionPoint);
-          o.scale = [e.xScale, e.yScale, e.zScale]; o.rotation = e.rotation; break;
-      }
-      out.push(o);
-    });
-    return { entities: out, layers: (db.tables.LAYER ? db.tables.LAYER.entries : []).map(function (l) { return l.name; }), db: db };
-  }
 
   // ---------- STEP: occt-import-js 0.0.23 (LGPL-2.1, UMD/emscripten) ----------
   var OCCT_BASE = 'vendor/occt-import-js/';
@@ -4044,7 +3962,7 @@ if (typeof module !== 'undefined') module.exports = CAD;
     return res; // { success, root:{name, meshes:[idx], children:[...]}, meshes:[...] }
   }
 
-  global.CadLoaders = { readDwg: readDwg, readStep: readStep };
+  global.CadLoaders = { readStep: readStep };
 })(typeof window !== 'undefined' ? window : globalThis);
 
 /* ===================================================================
@@ -6654,7 +6572,7 @@ const Scene3D = (() => {
       '<h3>' + esc(g.label) + '</h3><p>' + esc(g.era) + '. Machine: ' + esc(m.name) + ', ' + esc(m.note) + '.</p>' +
       '<h3>Running a program</h3><ul><li>Pick a program at the top, then press <b>Cycle start</b>.</li><li><b>Single block</b> stops after every line. <b>Feed hold</b> pauses, <b>Reset</b> rewinds and restores the stock.</li><li><b>Run to end</b> finishes the program instantly so you can inspect the part.</li><li>Every tool paints the surfaces it cuts in its own colour. Red lines are rapid moves.</li></ul>' +
       '<h3>Editing</h3><p>Press <b>EDIT</b>, type in the program window, and the trainer re-checks the code after you pause typing. Warnings and alarms list on the alarm tab, with line numbers.</p>' +
-      '<h3>Your own files</h3><p><b>Open file</b> loads G-code (.nc, .tap, .ngc, .txt, .eia and similar) to run as it is, or a drawing (AutoCAD DXF, SVG, or a CSV list of holes) to turn into a program. Pick an operation for each layer, check the warnings, then press Generate. DWG and STEP/IGES use an optional reader downloaded when first needed. DXF and STL work offline.</p>' +
+      '<h3>Your own files</h3><p><b>Open file</b> loads G-code (.nc, .tap, .ngc, .txt, .eia and similar) to run as it is, or a drawing (AutoCAD DXF, SVG, or a CSV list of holes) to turn into a program. Pick an operation for each layer, check the warnings, then press Generate. DXF, STL and STEP/IGES all open offline. Save a DWG drawing as DXF first.</p>' +
       '<h3>Tool library</h3><p><b>Tools</b> sets T1, T2 and so on for your files and generated programs. Choose a cutter type, then a maker’s product family from the catalogue list, and enter the size. The catalogue links to each maker’s page. Look up feeds and speeds there. The sample programs keep their own fixed tool tables.</p>' +
       '<h3>What the trainer checks</h3><ul><li>Overtravel against the machine envelope</li><li>Rapid moves into the stock, cutting with the spindle stopped</li><li>Tool hitting the vise jaws or chuck</li><li>Missing programs for G65 and M98 calls, syntax errors</li><li>Characters a control may reject (tabs, curly quotes) and a "/" in the middle of a block</li></ul>' +
       (S.gen === 'mazatrol' ? '<h3>Conversational mode</h3><p>Choose a conversational program, then build it from units (common, face, pocket, drill or facing, bar turning, groove, cut-off). The trainer turns the units into EIA/ISO G-code you can read with the EIA output key. This is a simplified teaching version, not a copy of any control’s screens.</p>' : '') +
@@ -7023,6 +6941,13 @@ const Scene3D = (() => {
     previewManual,
     replayManual: previewManual,
 
+    removedVolume() {
+      const st = Scene3D.M && Scene3D.M.stock; if (!st) return null;
+      let v = 0;
+      if (st.r && st.dz) { for (let k = 0; k < st.n; k++) v += Math.max(0, st.R * st.R - st.r[k] * st.r[k]) * st.dz; return v * Math.PI; }
+      if (st.h && st.b) { for (let k = 0; k < st.h.length; k++) v += Math.max(0, st.sz - (st.h[k] - st.b[k])); return v * st.dx * st.dy; }
+      return null;
+    },
     loadTrainingProject(e) {
       if (!e || !/^CNC-\d{3}$/.test(e.id) || !['mill','lathe'].includes(e.machine) || !e.tools || !e.stock || typeof e.text !== 'string') throw Error('Invalid training project');
       S.running=false;S.skipStops=false;
@@ -7148,18 +7073,14 @@ const Scene3D = (() => {
     Object.assign(W, { file: file.name, kind: sn.kind, sniff: sn, raw: null, layers: null, units: 'auto', ops: {}, result: null, msg: null, ono: undefined, latheLayer: undefined, mesh: null, fromDwg: false, loaderErr: null });
     W.machine = T.S.machine;
     try {
-      if (sn.kind === 'dwg' || sn.kind === 'step' || sn.kind === 'iges') {
+      if (sn.kind === 'dwg') { W.loaderErr = 'DWG drawings are not opened in this app.'; renderFile(); return; }
+      if (sn.kind === 'step' || sn.kind === 'iges') {
         if (typeof CadLoaders === 'undefined') throw new Error('The reader for this format is not part of this page.');
-        W.busy = sn.kind === 'dwg' ? 'Loading the DWG reader (LibreDWG, about 1.5 MB) and reading the drawing...' : 'Loading the STEP/IGES reader (OpenCascade, about 3 MB) and meshing the solid...';
+        W.busy = 'Loading the STEP/IGES reader (OpenCascade, about 3 MB) and meshing the solid...';
         renderFile();
         try {
-          if (sn.kind === 'dwg') {
-            const r = await CadLoaders.readDwg(bytes.buffer.slice(0));
-            W.raw = CAD.parseDXF(CAD.dwgToPairs(r.db)); W.kind = 'dxf'; W.fromDwg = true;
-          } else {
-            const r = await CadLoaders.readStep(bytes.buffer.slice(0), null, sn.kind === 'iges');
-            W.mesh = { tris: CAD.meshFromOcct(r).tris, src: sn.kind.toUpperCase() }; W.kind = 'mesh'; W.units = 'mm';
-          }
+          const r = await CadLoaders.readStep(bytes.buffer.slice(0), null, sn.kind === 'iges');
+          W.mesh = { tris: CAD.meshFromOcct(r).tris, src: sn.kind.toUpperCase() }; W.kind = 'mesh'; W.units = 'mm';
         } catch (err) { W.loaderErr = err && err.message ? err.message : String(err); }
         W.busy = null;
         if (W.loaderErr) { renderFile(); return; }
@@ -7297,13 +7218,13 @@ const Scene3D = (() => {
     if (W.msg) h += '<p class="w-msg alarm">' + esc(W.msg) + '</p>';
     if (W.busy) h += '<p class="w-msg">' + esc(W.busy) + '</p>';
     if (!W.file) {
-      h += '<p class="w-help">Drawings: AutoCAD DXF (ASCII or binary) and DWG, SVG, or a CSV list of holes (X, Y and an optional diameter). 3D models: STL, STEP and IGES. Programs: .nc .ngc .tap .txt .cnc .eia .gcode .min and similar text files.</p>';
+      h += '<p class="w-help">Drawings: AutoCAD DXF (ASCII or binary), SVG, or a CSV list of holes (X, Y and an optional diameter). 3D models: STL, STEP and IGES. Programs: .nc .ngc .tap .txt .cnc .eia .gcode .min and similar text files.</p>';
     } else if (W.busy) {
       /* reader still loading */
     } else if (W.loaderErr) {
       const isDwg = W.sniff.kind === 'dwg';
       h += '<div class="w-card"><h3>' + esc(W.file) + ' could not be read here</h3><p>' + esc(W.loaderErr) + '</p>' +
-        (isDwg ? '<p>The DWG reader is downloaded from cdn.jsdelivr.net the first time it is needed. If this computer is offline, or the page blocks downloads, it cannot load.</p>' : '<p>The STEP/IGES reader that comes with this app could not start in this browser.</p>') +
+        (isDwg ? '<p>Save the drawing as DXF in AutoCAD, then open the DXF here. DXF opens offline.</p>' : '<p>The STEP/IGES reader that comes with this app could not start in this browser.</p>') +
         (isDwg ? '<ol><li>Open the drawing in AutoCAD.</li><li>Choose <b>Save As</b>.</li><li>Under <b>Files of type</b> pick a DXF type, for example <b>AutoCAD 2018 DXF (*.dxf)</b>.</li><li>Open the new .dxf file here. DXF needs no extra reader.</li></ol>'
           : '<p>Export the part as STL from your CAD program and open that instead. STL needs no extra reader.</p>') + '</div>';
     } else if (W.kind === 'mesh') {

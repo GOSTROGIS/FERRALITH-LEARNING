@@ -11,4 +11,4 @@ python3 "$HERE/../tools/package_pwa.py" "$HERE/site" "Numeracy Hub · Ferralith 
   "bcbc-part-9/,fabrication/study-guides/audio/,textbook/"
 python3 "$HERE/../tools/package_pwa.py" "$CNC/site" "CNC workshop · Ferralith Learning" "CNC workshop" \
   "3D CNC mill and lathe simulator with a manual program builder, project demonstrations and CAD imports." \
-  "samples/" own-fonts
+  "samples/,vendor/" own-fonts

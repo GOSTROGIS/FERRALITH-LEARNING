@@ -124,15 +124,57 @@ def main():
          '<link rel="stylesheet" href="manual-builder.css">\n<link rel="stylesheet" href="ferralith.css">', 1),
         ("/* loaders.js: on-demand DWG and STEP readers, loaded from jsDelivr only when such a file is opened.\n"
          " * DWG: @mlightcad/libredwg-web (GPL-3.0). STEP/IGES: occt-import-js (LGPL-2.1). Neither is bundled.\n"
-         " * Lazily loads DWG and STEP readers from jsDelivr only when a file is opened.",
-         "/* loaders.js: DWG and STEP readers, loaded only when such a file is opened.\n"
-         " * DWG: @mlightcad/libredwg-web (GPL-3.0), downloaded from jsDelivr, not bundled.\n"
-         " * STEP/IGES: occt-import-js (LGPL-2.1), bundled unmodified in vendor/occt-import-js/.", 1),
+         " * Lazily loads DWG and STEP readers from jsDelivr only when a file is opened.\n"
+         " *   const { entities, layers } = await CadLoaders.readDwg(await file.arrayBuffer());\n",
+         "/* loaders.js: the STEP/IGES reader, loaded only when such a file is opened.\n"
+         " * occt-import-js (LGPL-2.1), bundled unmodified in vendor/occt-import-js/. DWG drawings are not\n"
+         " * read in this app: they are saved as DXF first, which opens offline.\n", 1),
+        ("  global.CadLoaders = { readDwg: readDwg, readStep: readStep };", "  global.CadLoaders = { readStep: readStep };", 1),
+        # DWG: no reader. A DWG file explains how to save it as DXF.
+        (".dxf,.dwg,.svg,", ".dxf,.svg,", 1),
+        ("<small>G-code, AutoCAD DXF and DWG, SVG, CSV hole list, STL, STEP and IGES 3D models.</small>",
+         "<small>G-code, AutoCAD DXF, SVG, CSV hole list, STL, STEP and IGES 3D models.</small>", 1),
+        ("if (sn.kind === 'dwg' || sn.kind === 'step' || sn.kind === 'iges') {\n"
+         "        if (typeof CadLoaders === 'undefined') throw new Error('The reader for this format is not part of this page.');\n"
+         "        W.busy = sn.kind === 'dwg' ? 'Loading the DWG reader (LibreDWG, about 1.5 MB) and reading the drawing...' : 'Loading the STEP/IGES reader (OpenCascade, about 3 MB) and meshing the solid...';\n"
+         "        renderFile();\n"
+         "        try {\n"
+         "          if (sn.kind === 'dwg') {\n"
+         "            const r = await CadLoaders.readDwg(bytes.buffer.slice(0));\n"
+         "            W.raw = CAD.parseDXF(CAD.dwgToPairs(r.db)); W.kind = 'dxf'; W.fromDwg = true;\n"
+         "          } else {\n"
+         "            const r = await CadLoaders.readStep(bytes.buffer.slice(0), null, sn.kind === 'iges');\n"
+         "            W.mesh = { tris: CAD.meshFromOcct(r).tris, src: sn.kind.toUpperCase() }; W.kind = 'mesh'; W.units = 'mm';\n"
+         "          }\n"
+         "        } catch (err)",
+         "if (sn.kind === 'dwg') { W.loaderErr = 'DWG drawings are not opened in this app.'; renderFile(); return; }\n"
+         "      if (sn.kind === 'step' || sn.kind === 'iges') {\n"
+         "        if (typeof CadLoaders === 'undefined') throw new Error('The reader for this format is not part of this page.');\n"
+         "        W.busy = 'Loading the STEP/IGES reader (OpenCascade, about 3 MB) and meshing the solid...';\n"
+         "        renderFile();\n"
+         "        try {\n"
+         "          const r = await CadLoaders.readStep(bytes.buffer.slice(0), null, sn.kind === 'iges');\n"
+         "          W.mesh = { tris: CAD.meshFromOcct(r).tris, src: sn.kind.toUpperCase() }; W.kind = 'mesh'; W.units = 'mm';\n"
+         "        } catch (err)", 1),
+        ("DWG and STEP/IGES use an optional reader downloaded when first needed. DXF and STL work offline.",
+         "DXF, STL and STEP/IGES all open offline. Save a DWG drawing as DXF first.", 1),
+        ("Drawings: AutoCAD DXF (ASCII or binary) and DWG, SVG, or a CSV list of holes",
+         "Drawings: AutoCAD DXF (ASCII or binary), SVG, or a CSV list of holes", 1),
         ("var OCCT_BASE = 'https://cdn.jsdelivr.net/npm/occt-import-js@0.0.23/dist/';",
          "var OCCT_BASE = 'vendor/occt-import-js/';", 1),
         ("'<p>The ' + (isDwg ? 'DWG' : 'STEP/IGES') + ' reader is downloaded from cdn.jsdelivr.net the first time it is needed. If this computer is offline, or the page blocks downloads, it cannot load.</p>' +",
-         "(isDwg ? '<p>The DWG reader is downloaded from cdn.jsdelivr.net the first time it is needed. If this computer is offline, or the page blocks downloads, it cannot load.</p>'"
+         "(isDwg ? '<p>Save the drawing as DXF in AutoCAD, then open the DXF here. DXF opens offline.</p>'"
          " : '<p>The STEP/IGES reader that comes with this app could not start in this browser.</p>') +", 1),
+        # read-only measure of the material the run removed, used by tests/run-projects.py
+        ("    loadTrainingProject(e) {\n",
+         "    removedVolume() {\n"
+         "      const st = Scene3D.M && Scene3D.M.stock; if (!st) return null;\n"
+         "      let v = 0;\n"
+         "      if (st.r && st.dz) { for (let k = 0; k < st.n; k++) v += Math.max(0, st.R * st.R - st.r[k] * st.r[k]) * st.dz; return v * Math.PI; }\n"
+         "      if (st.h && st.b) { for (let k = 0; k < st.h.length; k++) v += Math.max(0, st.sz - (st.h[k] - st.b[k])); return v * st.dx * st.dy; }\n"
+         "      return null;\n"
+         "    },\n"
+         "    loadTrainingProject(e) {\n", 1),
         # 3D shop: iron-black floor and background, hematite enamel, goethite trim
         ("renderer.setClearColor(0x15191e, 1);", "renderer.setClearColor(0x15110e, 1);", 1),
         ("scene.fog = new THREE.Fog(0x15191e, 160, 320);", "scene.fog = new THREE.Fog(0x15110e, 160, 320);", 1),
@@ -158,6 +200,15 @@ def main():
         ("MAT.hit = new THREE.MeshStandardMaterial({ color: 0xd4473b, roughness: 0.5, metalness: 0.2, emissive: 0x5a0d08 });",
          "MAT.hit = new THREE.MeshStandardMaterial({ color: 0xc4602b, roughness: 0.5, metalness: 0.2, emissive: 0x4a1f12 });", 1),
     ])
+
+    # ---- the DWG reader code goes: nothing in the app loads from another site ----
+    s = open(page, encoding="utf8").read()
+    a0, b0 = s.find("  // ---------- DWG: @mlightcad/libredwg-web"), s.find("  // ---------- STEP: occt-import-js")
+    if a0 < 0 or b0 < a0 or s.count("// ---------- DWG: @mlightcad/libredwg-web") != 1:
+        MISSES.append("index.html: DWG loader block not found once")
+    else:
+        s = s[:a0] + s[b0:]
+        open(page, "w", encoding="utf8").write(s)
 
     # ---- machine badge decal from the current badge ----
     png = os.path.join(tempfile.gettempdir(), "cnc-decal.png")
@@ -237,13 +288,13 @@ def main():
          "Open `index.html`, or choose **CNC machining** in Numeracy Hub, which opens this app. "
          "The CNC workshop is a stand-alone Ferralith Learning app: it installs on its own and works offline after the first visit.", 1),
         ("The simulator, manual builder, examples, DXF/SVG/CSV and STL imports work locally without a network. Optional DWG and STEP/IGES readers download on demand and need internet access.",
-         "The simulator, manual builder, examples, and DXF/SVG/CSV, STL and STEP/IGES imports work locally without a network. The optional DWG reader downloads on demand and needs internet access.", 1),
+         "The simulator, manual builder, examples, and DXF/SVG/CSV, STL and STEP/IGES imports work locally without a network. DWG drawings are not opened: save them as DXF first.", 1),
         ("The machine models and interface carry the Ferralith Learning badge from `../brand/`, using the Ferralith colour palette.",
          "The machine models and interface carry the Ferralith Learning badge from `brand/`, in the Ferralith earth and ferrous palette "
          "(hematite, rust, limonite, goethite, steel and lichen on iron-black) with Space Grotesk and Inter type from `fonts/`.", 1),
         ("Optional external readers are `@mlightcad/libredwg-web` 0.7.15 (GPL-3.0) and `occt-import-js` 0.0.23 (LGPL-2.1); they are not bundled.",
          "`occt-import-js` 0.0.23 (LGPL-2.1) is bundled unmodified in `vendor/occt-import-js/` with its licence files. "
-         "The optional DWG reader `@mlightcad/libredwg-web` 0.7.15 (GPL-3.0) is not bundled.", 1),
+         "No DWG reader is included.", 1),
         ("Shared branding is in `theme.css` and `brand.js`.",
          "Shared branding is in `theme.css`, `ferralith.css` and `brand.js`.", 1),
     ])
@@ -266,7 +317,7 @@ def main():
                 p = os.path.join(root, f)
                 t = open(p, encoding="utf8", errors="replace").read()
                 rel = os.path.relpath(p, OUT)
-                for bad in ("'../", '"../', "../index.html", "../brand/", "../icons/", "occt-import-js@"):
+                for bad in ("'../", '"../', "../index.html", "../brand/", "../icons/", "occt-import-js@", "jsdelivr", "libredwg", "readDwg"):
                     if bad in t:
                         MISSES.append("%s still contains %r" % (rel, bad))
                 hits = sorted(set(m.group(0) for m in old.finditer(t)))
