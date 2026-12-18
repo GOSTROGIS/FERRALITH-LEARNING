@@ -87,6 +87,10 @@ The app ID is `com.ferralith.shapecanvas` on both stores. It cannot be changed a
 | | Calculator answers | **Fixed and tested.** After a switch to the S-50 or R-15 RPN and back, the S-30 used the other model's key order, so its key sequences and answers were wrong for the rest of the visit (for example 10 ÷ √3 showed 3.33). The fault was in the original app. A build patch in `tools/rebrand.py` now gives the S-30 its own keys. `tests/calc-check.py` keys every formula row of all 58 shapes on all three calculators, switching model row by row: 7,242 checks, no failures |
 | | Brand check | **Clean.** No IS4S, ACCESS Trades, Skills4Success or Skills for Success wording in `src/`, `site/`, `native/www`, the Android and iOS app folders, the files inside the debug APK, or the website demonstration |
 
+| 2 | Calculator brand names | **Two more calculators, renamed.** The Ferralith S-32 and Ferralith N-99 joined the S-30, S-50 and R-15 RPN, with Ferralith as the maker. As with the first three, the key layouts follow the original models, so the IP review in gap 2 covers them too |
+| 3 | Store listing assets | **Two screenshots added.** `android-phone-4-calculator-s32.png` and `android-phone-5-calculator-n99.png` (1080x1920) show the S-32 and N-99 with a worked key sequence. The earlier nine are unchanged |
+| 7, 14 | Native wrapper and Android project | **Rebuilt with the new calculators.** `npm run sync` copied them into `www/` and the Android app, and the debug APK rebuilt with no errors |
+
 New since 17 December: the law of sines and cosines on 25 shapes, six new shapes (circle segment, regular polygon, pipe offset, rolling offset, ASA and SSA triangles), inverse trig keyed on all three calculators, labels that keep a steady size at any zoom and move apart when they overlap, a Help panel with every keyboard shortcut, and shapes placed with Enter that no longer land on top of other shapes. The details are in `GAP-ANALYSIS.md`.
 
 ## Decisions for the owner

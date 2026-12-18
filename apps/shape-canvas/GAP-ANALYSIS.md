@@ -89,6 +89,10 @@ The three emulators carry other companies' names and model numbers.
 | TI-30Xa | Ferralith S-30 |
 | Sharp EL-531XT | Ferralith S-50 |
 | HP-15C | Ferralith R-15 RPN |
+| TI-30XIIS | Ferralith S-32 |
+| fx-991ES PLUS C (2nd edition) | Ferralith N-99 |
+
+**Added, 18 December 2026:** the Ferralith S-32 and Ferralith N-99 are in the app's calculator menu, the help panel and the website demonstration, which now plays all five calculators. The N-99 covers every mode on its MODE menu: COMP, CMPLX, STAT, BASE-N, EQN, MATRIX, TABLE, VECTOR, INEQ, VERIF and DIST. `tests/n99-check.cjs` runs 362 checks taken from the worked examples in the original user guide and `tests/s32-check.cjs` runs 101. Both pass. A short list of N-99 behaviours the guide does not show (some error messages and edge cases) was built to match the guide's pattern and is waiting for a check against a real unit.
 
 ## 7. Demo and video
 
