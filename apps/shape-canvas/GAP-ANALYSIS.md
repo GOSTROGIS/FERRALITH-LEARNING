@@ -39,12 +39,14 @@ Today 3 of 52 shapes use either law: scalene triangle (angles by the law of cosi
 
 ## 3. Missing shapes
 
+**Done, 18 December 2026:** six new shapes in the Unusual flat shapes group (`src/engine-shapes.js`, added inside the shape engine at build time). Every value was checked against formulas worked out separately, at the starting sizes and 300 random sizes each (8,729 values, no differences, `tests/new-shapes-check.js`), and all 34 formula rows run on the calculator.
+
 | Shape | Why it matters | Value | Effort | |
 | --- | --- | --- | --- | --- |
-| Circle segment (chord and rise) | Layout of arcs, tank heads and cut plates. Chord, rise and area are everyday trade math | High | S | **Building now** |
-| Regular polygon, any number of sides | Flat polygons exist only with 5, 6 and 8 sides | High | S | **Building now** |
-| Pipe offset (set, travel, run, angle) | The most used calculation in pipe fitting, rolling offsets included | High | M | **Building now** |
-| General triangle from any three facts (SSS, SAS, ASA, AAS, SSA with the ambiguous case) | The full law of sines and cosines tool | High | M | **Building now** |
+| Circle segment (chord and rise) | Layout of arcs, tank heads and cut plates. Chord, rise and area are everyday trade math | High | S | **Done**: radius, centre angle (law of cosines), arc, area, perimeter |
+| Regular polygon, any number of sides | Flat polygons exist only with 5, 6 and 8 sides | High | S | **Done**: 3 to 24 sides, radius by the law of sines, apothem, angles, area |
+| Pipe offset (set, travel, run, angle) | The most used calculation in pipe fitting, rolling offsets included | High | M | **Done** as two shapes, pipe offset and rolling pipe offset: travel by the law of sines, run by TOA and checked by the law of cosines, travel multiplier |
+| General triangle from any three facts (SSS, SAS, ASA, AAS, SSA with the ambiguous case) | The full law of sines and cosines tool | High | M | **Done**: two new shapes, two angles and a side (ASA, AAS), and two sides and an angle not between them (SSA, both triangles when two fit). SSS and SAS were already in the scalene triangle |
 | Rounded rectangle (plate with corner radii) | Base plates, gaskets, cover plates | Medium | S | Next round |
 | Triangular and hexagonal pyramids | Completes the pyramid family | Medium | M | Next round |
 | Square-to-round transition (flat pattern) | Core sheet metal layout piece | High | L | Later: needs a triangulated net |

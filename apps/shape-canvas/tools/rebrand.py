@@ -171,6 +171,12 @@ def main():
         if s.count(old) != 1:
             sys.exit("calculator key builder changed: check the inverse trig patch by hand")
         s = s.replace(old, old + add)
+    # more shapes inside the shape engine (src/engine-shapes.js), registered with the engine's own reg() just before
+    # its public API is made, so every part of the app sees them like the shapes that were there before
+    api_at = "  var api = {\n    version: '1.0.0',\n"
+    if s.count(api_at) != 1:
+        sys.exit("shape engine API changed: check the added shapes by hand")
+    s = s.replace(api_at, open(os.path.join(APP, "src", "engine-shapes.js"), encoding="utf8").read() + api_at)
     # labels (src/labels.js) and placement (src/placement.js): small hooks into the canvas
     HOOKS = [
         ("    return S.labelScale * Math.round(U.clamp(0.8 / S.z, 1, 2.4) * 5) / 5;\n",
