@@ -1,0 +1,173 @@
+/* Shape Canvas: a watch-only demonstration, for the copy published on ferralith.com. Loaded only in that copy
+   (tools/deploy_demo.sh). It runs through every shape in the library, one after another, forever:
+   places the shape, changes its sizes, turns and unfolds the solids, and plays one calculation on the calculator,
+   with a short caption for each step. It takes no input and keeps nothing between visits. */
+(function () {
+  'use strict';
+  var SC = window.SC, E = window.Shapes;
+  if (!SC || !E || !SC.M || !SC.V) return;
+  var M = SC.M, V = SC.V, RM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var MODELS = ['ti30xa', 'el531xt', 'hp15c'];
+  document.body.classList.add('sc-demo');
+  document.body.setAttribute('inert', '');
+  /* labels a little larger, as when presenting, so they read in a small frame */
+  if (SC.S) SC.S.labelScale = 1.45;
+
+  /* the demo's own pieces: a caption on the sheet and a card with the formula and the calculator keys */
+  var wrap = document.getElementById('stage-wrap'), main = document.getElementById('main');
+  var cap = document.createElement('div'); cap.className = 'dm-cap'; cap.setAttribute('aria-live', 'off');
+  cap.innerHTML = '<p class="dm-name"></p><p class="dm-say"></p>';
+  main.appendChild(cap);
+  var card = document.createElement('div'); card.className = 'dm-card';
+  card.innerHTML = '<div class="dm-idle"><p class="dm-brand">Shape Canvas</p><p>See a shape, change its sizes, and follow every calculation step by step, down to the keys on the calculator.</p></div><p class="dm-k">Formula</p><p class="dm-title"></p><div class="dm-lines"></div><p class="dm-k dm-on">On the <span class="dm-model"></span></p><div class="dm-chips"></div><div class="dm-screen"></div>';
+  main.appendChild(card);
+  function $(c) { return card.querySelector(c); }
+  function say(name, text) { cap.querySelector('.dm-name').textContent = name || ''; cap.querySelector('.dm-say').textContent = text || ''; }
+  function wait(ms) { return new Promise(function (r) { setTimeout(r, RM ? Math.min(ms, 1800) : ms); }); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+  function clearPage() {
+    var objs = M.objs();
+    objs.splice(0, objs.length);
+    if (SC.I && SC.I.select) SC.I.select([]);
+    M.emit('change', {});
+    if (V.invalidate) V.invalidate();
+    V.render();
+  }
+  function centre() { var r = V.rect(); return V.toWorld(r.left + r.width / 2, r.top + r.height / 2); }
+  /* fit the drawings themselves, with room around them for the labels (fitting to the labels too would shrink the
+     drawing as the labels keep their size on screen) */
+  function fit() {
+    try {
+      var b = [Infinity, Infinity, -Infinity, -Infinity];
+      M.objs().forEach(function (o) { var x = V.objBox(o); if (x && isFinite(x[0])) b = [Math.min(b[0], x[0]), Math.min(b[1], x[1]), Math.max(b[2], x[2]), Math.max(b[3], x[3])]; });
+      var r = V.rect(), pad = Math.max(48, Math.min(r.width, r.height) * 0.16);
+      if (isFinite(b[0])) V.fitTo(b, pad); else V.fit();
+    } catch (e) { /* keep the view */ }
+  }
+
+  /* a few sizes on the way from the starting sizes to a new set, applied in small steps */
+  function tween(o, to, ms) {
+    var from = {}, k, keys = Object.keys(to), steps = RM ? 1 : Math.max(6, Math.round(ms / 90)), i = 0;
+    for (k in o.params) from[k] = o.params[k];
+    var ints = {};
+    (E.info(o.shape).params || []).forEach(function (q) { if (q.int) ints[q.k] = true; });
+    return new Promise(function (res) {
+      function step() {
+        i++;
+        var t = i / steps, e = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2, p = {};
+        keys.forEach(function (k) { var v = from[k] + (to[k] - from[k]) * e; p[k] = ints[k] ? Math.round(v) : Math.round(v * 10) / 10; });
+        if (!E.validate(o.shape, p, o.ao)) M.setParams(o, p);
+        /* keep the drawing filling the frame as it grows or shrinks */
+        if (i % 3 === 0) fit();
+        if (i >= steps) return res();
+        setTimeout(step, ms / steps);
+      }
+      step();
+    });
+  }
+  function newSizes(id, ao) {
+    for (var n = 0; n < 30; n++) { var p = E.random(id, 'tenth'); if (!E.validate(id, p, ao)) return p; }
+    return null;
+  }
+  function turn(o, ms) {
+    var steps = RM ? 1 : Math.round(ms / 60), i = 0, y0 = o.yaw || -32;
+    return new Promise(function (res) {
+      function step() {
+        i++; o.yaw = y0 + 70 * i / steps;
+        if (V.invalidate) V.invalidate(o.id);
+        V.render();
+        if (i >= steps) return res();
+        setTimeout(step, 60);
+      }
+      step();
+    });
+  }
+
+  /* one formula to show: a law of sines or cosines row now and then, otherwise area, volume or another main size */
+  var turnLaw = 0;
+  function pick(o) {
+    var laws = SC.Laws ? SC.Laws.items(o) : [], full = M.calcFull(o.shape, o.params, o.ao).items;
+    /* short enough to follow key by key in the card */
+    var keyed = function (it) { var q = it && it.lines && SC.Calc.seqFor(it.lines, it.value); return q && q.split(/\s+/).length <= 18; };
+    if (laws.length && (turnLaw++ % 2 === 0)) { var l = laws.filter(keyed)[0]; if (l) return { it: l, law: true }; }
+    var pref = ['V', 'A', 'SA', 'L', 'c', 'R', 'T', 'P'];
+    for (var i = 0; i < pref.length; i++) { var f = full.filter(function (x) { return x.key === pref[i] && keyed(x); })[0]; if (f) return { it: f }; }
+    var any = full.filter(keyed)[0];
+    return any ? { it: any } : null;
+  }
+  function showFormula(f) {
+    $('.dm-title').textContent = f.it.name;
+    $('.dm-lines').innerHTML = f.it.lines.map(function (l, i) { return '<p class="dm-l' + (i === f.it.lines.length - 1 ? ' dm-ans' : '') + '">' + esc(l) + '</p>'; }).join('');
+    $('.dm-chips').innerHTML = ''; $('.dm-screen').innerHTML = '';
+    card.classList.add('dm-show');
+    document.body.classList.add('dm-formula');
+    refit();
+  }
+  /* the sheet changes size when the card comes and goes on a narrow screen: fit the drawing to it again */
+  function refit() { window.dispatchEvent(new Event('resize')); setTimeout(fit, 60); }
+  function playKeys(seq, ms) {
+    var box = $('.dm-chips');
+    SC.Calc.renderChips(box, seq);
+    $('.dm-model').textContent = SC.Calc.name();
+    var chips = Array.prototype.slice.call(box.querySelectorAll('kbd, .tk, .chip, button, span[class*="tk"]'));
+    if (!chips.length) chips = Array.prototype.slice.call(box.children);
+    chips.forEach(function (c) { c.classList.add('dm-dim'); });
+    var i = 0, per = RM ? 0 : Math.max(120, Math.min(380, ms / Math.max(1, chips.length)));
+    return new Promise(function (res) {
+      function step() {
+        if (i > 0) chips[i - 1].classList.remove('dm-hot');
+        if (i >= chips.length) { $('.dm-screen').innerHTML = SC.Calc.screenHtml(seq); return res(); }
+        chips[i].classList.remove('dm-dim'); chips[i].classList.add('dm-hot');
+        i++; setTimeout(step, per);
+      }
+      if (RM) { chips.forEach(function (c) { c.classList.remove('dm-dim'); }); i = chips.length; }
+      step();
+    });
+  }
+
+  async function show(info, n) {
+    clearPage();
+    card.classList.remove('dm-show');
+    if (document.body.classList.contains('dm-formula')) { document.body.classList.remove('dm-formula'); window.dispatchEvent(new Event('resize')); }
+    try { SC.Calc.setModel(MODELS[n % 3]); } catch (e) { /* the calculator stays */ }
+    var w = centre(), o = M.addShape(info.id, w[0], w[1]);
+    V.render(); fit();
+    var solid = info.kind !== 'flat';
+    say(info.name, solid ? 'A solid, drawn in 3D with its sizes on it.' : 'Each size is drawn on the shape and labelled.');
+    await wait(2200);
+    var to = newSizes(info.id, o.ao);
+    if (to) {
+      say(info.name, 'Change a size and every worked-out size follows.');
+      await tween(o, to, 2400); await wait(120); fit(); await wait(800);
+    }
+    if (solid) {
+      say(info.name, 'Turn the 3D view to see the solid from any side.');
+      await turn(o, 2400);
+      if (info.hasNet) {
+        say(info.name, 'Unfold it to the flat pattern, laid out the way it is cut from sheet.');
+        try { M.unfold(o); V.render(); } catch (e) { /* no net */ }
+        await wait(150); fit();
+        await wait(2700);
+      }
+    }
+    var f = pick(o);
+    if (f) {
+      showFormula(f);
+      say(info.name, f.law ? 'The law of sines and cosines finds the same sizes another way.' : 'Every formula shows the numbers put in and the answer.');
+      await wait(2600);
+      var seq = SC.Calc.seqFor(f.it.lines, f.it.value);
+      say(info.name, 'The keys to press on the ' + SC.Calc.name() + ', played one at a time.');
+      await playKeys(seq, 3200);
+      await wait(2200);
+    }
+  }
+  async function loop() {
+    var list = E.list().filter(function (s) { return !s.added; });
+    for (var n = 0; ; n = (n + 1) % list.length) {
+      try { await show(list[n], n); } catch (e) { await wait(500); }
+    }
+  }
+  /* start once the app has drawn its first page */
+  setTimeout(loop, 600);
+})();
