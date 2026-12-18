@@ -346,6 +346,33 @@ var ANG = VC + 'shift mode d6 d3 ac lp ' + vA + 'shift d5 d7 ' + vB + 'rp div lp
 expect('VECTOR angle cosine (Fix 3)', ANG, '0.984');
 expect('VECTOR angle (Fix 3)', ANG + 'shift cos ans rp eq', '10.305');
 expect('VECTOR sizes that do not add', VC + vA + 'add ' + vC + 'eq', 'Dimension ERROR', 'error');
+/* INEQ, examples from the user's guide pages E-44 and E-45 */
+var IQ2 = 'mode dn d1 d1 ';
+expect('INEQ symbol menu', IQ2, '1:aX²+bX+c>0', 'menu.items.0');
+expect('INEQ x²+2x−3<0', IQ2 + 'd2 d1 eq d2 eq neg d3 eq eq', '-3<X<1');
+expect('INEQ x²+2x−3<0 pattern', IQ2 + 'd2 d1 eq d2 eq neg d3 eq eq', 'A<X<B', 'top');
+expect('INEQ x²+2x−3≥0', IQ2 + 'd3 d1 eq d2 eq neg d3 eq eq', 'X≤-3,1≤X');
+expect('INEQ x²+2x−3≥0 pattern', IQ2 + 'd3 d1 eq d2 eq neg d3 eq eq', 'X≤A,B≤X', 'top');
+expect('INEQ Linear display', 'shift mode d2 ' + IQ2 + 'd3 d1 eq d2 eq neg d3 eq eq', 'A=-3,B=1');
+expect('INEQ 2x³−3x²≥0', 'mode dn d1 d2 d3 d2 eq neg d3 eq eq', 'X=0,3⌟2≤X');
+expect('INEQ 2x³−3x²≥0 pattern', 'mode dn d1 d2 d3 d2 eq neg d3 eq eq', 'X=A,B≤X', 'top');
+expect('INEQ 3x³+3x²−x>0', 'mode dn d1 d2 d1 d3 eq d3 eq neg d1 eq eq', '(-3-√21)⌟6<X<0,(-3+√21)⌟6<X');
+expect('INEQ 3x³+3x²−x>0 pattern', 'mode dn d1 d2 d1 d3 eq d3 eq neg d1 eq eq', 'A<X<B,C<X', 'top');
+expect('INEQ 3x³+3x²−x>0 Linear', 'shift mode d2 mode dn d1 d2 d1 d3 eq d3 eq neg d1 eq eq', 'A=-1.263762616,B=0,C=0.2637626158');
+expect('INEQ All Real Numbers', IQ2 + 'd3 d1 eq d0 eq d0 eq eq', 'All Real Numbers');
+expect('INEQ No-Solution', IQ2 + 'd2 d1 eq d0 eq d0 eq eq', 'No-Solution');
+expect('INEQ AC returns to the editor', IQ2 + 'd2 d1 eq d2 eq neg d3 eq eq ac', 'editor', 'top');
+/* VERIFY, examples from the user's guide pages E-45 to E-47 */
+var VF = 'mode dn d2 ';
+expect('VERIFY 4√9=12 TRUE', VF + 'd4 sqrt d9 rt shift d6 d1 d1 d2 eq', 'TRUE');
+expect('VERIFY Ans is 1 for TRUE', VF + 'd4 sqrt d9 rt shift d6 d1 d1 d2 eq mode d1 ans eq', '1');
+expect('VERIFY log2<log3<log4', VF + 'log d2 rp shift d6 d4 log d3 rp shift d6 d4 log d4 rp eq', 'TRUE');
+expect('VERIFY 0<(8/9)²−8/9', VF + 'd0 shift d6 d4 frac d8 dn d9 rt sq sub frac d8 dn d9 rt eq', 'FALSE');
+expect('VERIFY 5²=25=√625', VF + 'd5 sq shift d6 d1 d2 d5 shift d6 d1 sqrt d6 d2 d5 eq', 'TRUE');
+expect('VERIFY empty side', VF + 'shift d6 d1 d5 eq', 'Syntax ERROR', 'error');
+expect('VERIFY both directions', VF + 'd5 shift d6 d6 d6 shift d6 d5 d4 eq', 'Syntax ERROR', 'error');
+expect('VERIFY ≠ with <', VF + 'd4 shift d6 d4 d6 shift d6 d2 d8 eq', 'Syntax ERROR', 'error');
+expect('VERIFY consecutive symbols', VF + 'd5 shift d6 d5 shift d6 d3 d9 eq', 'Syntax ERROR', 'error');
 /* ---------- S-30 sequences on the N-99 ---------- */
 /* an exact N-99 form (roots, π, fractions) worked out */
 function exact(s) {

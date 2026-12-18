@@ -109,3 +109,6 @@
 .n99-ed.n99-ed4 { grid-template-columns: 14px repeat(4, minmax(0, 1fr)); }
 .n99-msg { font-weight: 700; }
 .n99-ed.n99-mx { width: 100%; max-width: 260px; }
+.n99-iq { text-align: right; font-weight: 600; font-size: 12px; }
+.n99-iqs { white-space: nowrap; }
+.n99-iqw { display: block; width: 100%; }

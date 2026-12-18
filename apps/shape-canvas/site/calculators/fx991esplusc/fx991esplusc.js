@@ -1063,6 +1063,7 @@ var FerralithN99 = (function (G) {
   /* a statement: an expression, or (in CALC) a variable = an expression */
   C.evalStmt = function (row) {
     if (this.mode === 'BASE-N') return this.baseEval(row);
+    if (this.mode === 'VERIF') return this.verify(row);
     var lr = splitTop(row, 'EQ');
     if (lr.length === 1) return this.evalRow(row);
     if (lr.length !== 2 || !this.ask || lr[0].length !== 1 || lr[0][0].a !== 'var') throw new Err(SYNTAX);
@@ -1804,6 +1805,39 @@ var FerralithN99 = (function (G) {
       matrix: g.map(function (r) { return r.map(function (x) { return matCell(x); }).join(' '); }).join(';'), cell: [cr, cc], result: !typing && label === 'Ans' };
   };
 
+  /* ---------- VERIFY mode ----------
+     The sides between the relational symbols are worked out and each pair compared. TRUE puts 1 in Ans,
+     FALSE puts 0. Symbols inside brackets, fractions or functions, an empty side, symbols pointing both ways
+     and ≠ with an order symbol are a Syntax ERROR. */
+  var VREL = ['=', '≠', '>', '<', '≥', '≤'];
+  C.verify = function (row) {
+    var sides = [[]], rels = [];
+    row.forEach(function (it, i) {
+      if (it.k === 'ch' && it.a === 'rel') { rels.push(it.r); sides.push([]); return; }
+      sides[sides.length - 1].push(it);
+    });
+    if (!rels.length || sides.some(function (sd) { return !sd.length; })) throw new Err(SYNTAX);
+    var up = rels.some(function (r) { return r === '<' || r === '≤'; }), down = rels.some(function (r) { return r === '>' || r === '≥'; });
+    if ((up && down) || (rels.indexOf('≠') >= 0 && (up || down))) throw new Err(SYNTAX);
+    var self = this, vals = sides.map(function (sd) { checkInner(sd, true); var v = self.evalRow(sd); if (v.mat) throw new Err(SYNTAX); return v; });
+    var truth = rels.every(function (r, i) {
+      var a = vals[i], b = vals[i + 1], d = sub(a, b), zero;
+      if (d.iv) zero = false;
+      else if (d.x && exRational(d.x)) zero = exRational(d.x)[0] === 0;
+      else zero = Math.abs(d.v) <= 1e-10 * Math.max(Math.abs(a.v), Math.abs(b.v), 1e-99);
+      if (r === '=') return zero;
+      if (r === '≠') return !zero;
+      if (d.iv || a.iv || b.iv) throw new Err(MATH);
+      if (r === '>') return !zero && d.v > 0;
+      if (r === '<') return !zero && d.v < 0;
+      if (r === '≥') return zero || d.v > 0;
+      return zero || d.v < 0;
+    });
+    var out = vint(truth ? 1 : 0);
+    out.verdict = truth ? 'TRUE' : 'FALSE';
+    return out;
+  };
+
   /* ---------- EQN mode ----------
      The Coefficient Editor takes a value with = and moves to the next cell. = with nothing typed solves.
      Each = shows the next solution, ▲ ▼ scroll them, and AC or = after the last one returns to the editor. */
@@ -1811,12 +1845,15 @@ var FerralithN99 = (function (G) {
     1: { rows: 2, cols: ['a', 'b', 'c'], sim: true },
     2: { rows: 3, cols: ['a', 'b', 'c', 'd'], sim: true },
     3: { rows: 1, cols: ['a', 'b', 'c'], deg: 2 },
-    4: { rows: 1, cols: ['a', 'b', 'c', 'd'], deg: 3 }
+    4: { rows: 1, cols: ['a', 'b', 'c', 'd'], deg: 3 },
+    5: { rows: 1, cols: ['a', 'b', 'c'], deg: 2, ineq: 'aX²+bX+c' },
+    6: { rows: 1, cols: ['a', 'b', 'c', 'd'], deg: 3, ineq: 'aX³+bX²+cX+d' }
   };
-  C.setEqnType = function (k) {
+  var IREL = ['>', '<', '≥', '≤'];
+  C.setEqnType = function (k, rel) {
     var t = EQNTYPES[k], g = [];
     for (var r = 0; r < t.rows; r++) { g.push([]); for (var c = 0; c < t.cols.length; c++) g[r].push(vint(0)); }
-    this.eqn = { type: k, g: g, r: 0, c: 0, sol: null, si: 0 };
+    this.eqn = { type: k, g: g, r: 0, c: 0, sol: null, si: 0, rel: rel || null };
     this.startNew(false); this.res = null;
   };
   function vzero(a) {
@@ -1893,27 +1930,31 @@ var FerralithN99 = (function (G) {
     return null;
   }
   function cubicRoots(a, b, c, d) {
-    /* one real root first (the smallest when there are three), then the quadratic left after dividing it out */
+    /* one real root first, then the quadratic left after dividing it out. The first root is the smallest
+       rational root when there is one, so the rest stay exact, else the smallest real root. */
     var A = b.v / a.v, B = c.v / a.v, Cc = d.v / a.v, p = B - A * A / 3, qq = 2 * A * A * A / 27 - A * B / 3 + Cc;
-    var disc = qq * qq / 4 + p * p * p / 27, t;
-    if (disc > 0) {
-      var u = Math.cbrt(-qq / 2 + Math.sqrt(disc)), w = Math.cbrt(-qq / 2 - Math.sqrt(disc));
-      t = u + w;
-    } else if (p === 0) t = Math.cbrt(-qq);
+    var disc = qq * qq / 4 + p * p * p / 27, ts = [];
+    if (disc > 0) ts.push(Math.cbrt(-qq / 2 + Math.sqrt(disc)) + Math.cbrt(-qq / 2 - Math.sqrt(disc)));
+    else if (p === 0) ts.push(Math.cbrt(-qq));
     else {
-      var m = 2 * Math.sqrt(-p / 3), th = Math.acos(Math.max(-1, Math.min(1, 3 * qq / (p * m)))) / 3, ts = [];
+      var m = 2 * Math.sqrt(-p / 3), th = Math.acos(Math.max(-1, Math.min(1, 3 * qq / (p * m)))) / 3;
       for (var k = 0; k < 3; k++) ts.push(m * Math.cos(th - 2 * Math.PI * k / 3));
-      t = Math.min.apply(null, ts);
     }
-    var x = t - A / 3, cs = [a, b, c, d];
-    for (var it = 0; it < 50; it++) {
-      var f = ((a.v * x + b.v) * x + c.v) * x + d.v, fp = (3 * a.v * x + 2 * b.v) * x + c.v;
-      if (!fp) break;
-      var nx = x - f / fp;
-      if (Math.abs(nx - x) <= 1e-16 * Math.max(1, Math.abs(x))) { x = nx; break; }
-      x = nx;
-    }
-    var r1 = rationalRoot(cs, x) || V(x);
+    var cs = [a, b, c, d];
+    var xs = ts.map(function (t) {
+      var x = t - A / 3;
+      for (var it = 0; it < 50; it++) {
+        var f = ((a.v * x + b.v) * x + c.v) * x + d.v, fp = (3 * a.v * x + 2 * b.v) * x + c.v;
+        if (!fp) break;
+        var nx = x - f / fp;
+        if (Math.abs(nx - x) <= 1e-16 * Math.max(1, Math.abs(x))) { x = nx; break; }
+        x = nx;
+      }
+      return x;
+    }).sort(function (u, w) { return u - w; });
+    var r1 = null;
+    for (var j = 0; j < xs.length && !r1; j++) r1 = rationalRoot(cs, xs[j]);
+    if (!r1) r1 = V(xs[0]);
     /* synthetic division by (X − r1) */
     var q1 = a, q2 = rAdd(b, rMul(q1, r1)), q3 = rAdd(c, rMul(q2, r1));
     return [r1].concat(quadRoots(q1, q2, q3));
@@ -1934,9 +1975,53 @@ var FerralithN99 = (function (G) {
     }
     return { list: out };
   };
+  /* INEQ: the real roots in order, the sign of the polynomial between them, then the parts of the answer:
+     X<A, A<X<B, B<X (≤ with a non-strict symbol) and X=A for a lone point */
+  C.solveIneq = function (e) {
+    var cs = e.g[0], t = EQNTYPES[e.type];
+    if (vzero(cs[0])) throw new Err(MATH);
+    var all = t.deg === 2 ? quadRoots(cs[0], cs[1], cs[2]) : cubicRoots(cs[0], cs[1], cs[2], cs[3]), roots = [];
+    all.forEach(function (r) { if (!r.iv && !roots.some(function (u) { return sameRoot(u, r); })) roots.push(r); });
+    roots.sort(function (a, b) { return a.v - b.v; });
+    var gt = e.rel === '>' || e.rel === '≥', strict = e.rel === '>' || e.rel === '<';
+    function ok(x) { var f = 0; cs.forEach(function (k) { f = f * x + k.v; }); return gt ? f > 0 : f < 0; }
+    /* gaps: before the first root, between roots, after the last */
+    var n = roots.length, gaps = [];
+    for (var i = 0; i <= n; i++) {
+      var lo = i === 0 ? -Infinity : roots[i - 1].v, hi = i === n ? Infinity : roots[i].v;
+      var mid = i === 0 ? (n ? hi - 1 - Math.abs(hi) : 0) : i === n ? lo + 1 + Math.abs(lo) : (lo + hi) / 2;
+      gaps.push(ok(mid));
+    }
+    /* the real line as gap 0, root 0, gap 1, ... gap n; a root belongs to the answer with ≥ and ≤ */
+    var seq = [];
+    for (var q = 0; q <= n; q++) { seq.push(gaps[q]); if (q < n) seq.push(!strict); }
+    var pieces = [], st = -1;
+    for (var k = 0; k <= seq.length; k++) {
+      if (k < seq.length && seq[k]) { if (st < 0) st = k; continue; }
+      if (st >= 0) {
+        var en = k - 1;
+        if (st === en && st % 2 === 1) pieces.push({ point: true, from: (st - 1) / 2 });
+        else pieces.push({ from: st === 0 ? -1 : st % 2 ? (st - 1) / 2 : st / 2 - 1, to: en === seq.length - 1 ? n : en % 2 ? (en - 1) / 2 : en / 2 });
+        st = -1;
+      }
+    }
+    if (!pieces.length) return { msg: 'No-Solution' };
+    if (pieces.length === 1 && pieces[0].from === -1 && pieces[0].to === n) return { msg: 'All Real Numbers' };
+    var lt = strict ? '<' : '≤', letters = 'ABC', used = [], parts = [];
+    function name(k) { var j = used.indexOf(k); if (j < 0) { used.push(k); j = used.length - 1; } return letters.charAt(j); }
+    pieces.forEach(function (pc) {
+      if (pc.point) { parts.push(['X=', pc.from]); return; }
+      var hasLo = pc.from >= 0, hasHi = pc.to < n;
+      if (hasLo && hasHi) parts.push([pc.from, lt + 'X' + lt, pc.to]);
+      else if (hasHi) parts.push(['X' + lt, pc.to]);
+      else parts.push([pc.from, lt + 'X']);
+    });
+    var pattern = parts.map(function (pt) { return pt.map(function (x) { return typeof x === 'number' ? name(x) : x; }).join(''); }).join(',');
+    return { ineq: { parts: parts, roots: roots, order: used, pattern: pattern } };
+  };
   C.eqnSolve = function () {
     var e = this.eqn, t = EQNTYPES[e.type];
-    try { e.sol = t.sim ? this.solveSim(e.g) : this.solvePoly(t.deg); }
+    try { e.sol = t.ineq ? this.solveIneq(e) : t.sim ? this.solveSim(e.g) : this.solvePoly(t.deg); }
     catch (x) { if (!(x instanceof Err)) throw x; this.err = x.name; return; }
     e.si = 0;
   };
@@ -1945,6 +2030,7 @@ var FerralithN99 = (function (G) {
     if (id === 'mode' || id === 'on' || (sh && id === 'mode')) return false;
     if (e.sol) {
       if (!plain) return true;
+      if (e.sol.ineq || (t.ineq && e.sol.msg)) { if (id === 'ac') e.sol = null; return true; }
       var last = e.sol.msg ? 0 : e.sol.list.length - 1;
       if (id === 'ac' || (id === 'eq' && e.si >= last)) { e.sol = null; return true; }
       if (id === 'eq' || id === 'dn') { if (e.si < last) e.si++; return true; }
@@ -1978,9 +2064,27 @@ var FerralithN99 = (function (G) {
     if (id === 'del') return true;
     return false;
   };
+  C.ineqDisplay = function (ind, q) {
+    var self = this, math = this.set.io === 'math';
+    if (math) {
+      var html = '', text = '';
+      q.parts.forEach(function (pt, i) {
+        if (i) { html += ','; text += ','; }
+        pt.forEach(function (x) {
+          if (typeof x === 'number') { var r = self.result({ v: q.roots[x], shown: 'exact' }); html += r.html; text += r.main + (r.exp ? 'E' + r.exp : ''); }
+          else { html += esc(x); text += x; }
+        });
+      });
+      return { main: text, exp: '', ind: ind, top: q.pattern, inHtml: esc(q.pattern), outHtml: '<span class="n99-iqs">' + html + '</span>', result: true, ineq: q.pattern };
+    }
+    var lines = q.order.map(function (k, i) { var r = self.result({ v: q.roots[k], shown: 'dec' }); return { n: 'ABC'.charAt(i), r: r }; });
+    return { main: lines.map(function (l) { return l.n + '=' + l.r.main + (l.r.exp ? 'E' + l.r.exp : ''); }).join(','), exp: '', ind: ind, top: q.pattern, inHtml: esc(q.pattern),
+      outHtml: lines.map(function (l) { return '<div class="n99-sl"><span>' + l.n + '=</span><span>' + l.r.html + '</span></div>'; }).join(''), result: true, ineq: q.pattern };
+  };
   C.eqnDisplay = function (ind) {
     var e = this.eqn, t = EQNTYPES[e.type];
     if (e.sol) {
+      if (e.sol.ineq) return this.ineqDisplay(ind, e.sol.ineq);
       if (e.sol.msg) return { main: e.sol.msg, exp: '', ind: ind, top: e.sol.msg, inHtml: '<span class="n99-msg">' + esc(e.sol.msg) + '</span>', outHtml: '', eqn: { msg: e.sol.msg } };
       var s = e.sol.list[e.si], math = this.set.io === 'math';
       var r = this.result({ v: s.v, shown: s.exact && s.v.x && math ? 'exact' : s.v.x && exRational(s.v.x) ? 'exact' : 'dec', eng: null });
@@ -1993,6 +2097,7 @@ var FerralithN99 = (function (G) {
       for (var ci = 0; ci < t.cols.length; ci++) h += '<span class="n99-edc' + (k === e.r && ci === e.c ? ' is-cur' : '') + '">' + esc(cellText(e.g[k][ci])) + '</span>';
     }
     h += '</div>';
+    if (t.ineq) h = '<div class="n99-iqw">' + h + '<div class="n99-iq">' + esc(t.ineq + e.rel + '0') + '</div></div>';
     var cur = e.g[e.r][e.c], cr = this.result({ v: cur, shown: 'dec' });
     return { main: cr.main, exp: cr.exp, ind: ind, top: 'editor', inHtml: h, outHtml: this.root.length ? this.lineHtml() : cr.html, eqn: { r: e.r, c: t.cols[e.c] } };
   };
@@ -2212,6 +2317,10 @@ var FerralithN99 = (function (G) {
     matsel: [['1:MatA', '2:MatB', '3:MatC']],
     matdim: [['1:3×3', '2:3×2', '3:3×1', '4:2×3', '5:2×2', '6:2×1', '7:1×3', '8:1×2', '9:1×1']],
     matmenu: [['1:Dim', '2:Data', '3:MatA', '4:MatB', '5:MatC', '6:MatAns', '7:det', '8:Trn'], ['1:Ref', '2:Rref']],
+    ineqtype: [['1:aX²+bX+c', '2:aX³+bX²+cX+d']],
+    ineqrel2: [['1:aX²+bX+c>0', '2:aX²+bX+c<0', '3:aX²+bX+c≥0', '4:aX²+bX+c≤0']],
+    ineqrel3: [['1:aX³+bX²+cX+d>0', '2:aX³+bX²+cX+d<0', '3:aX³+bX²+cX+d≥0', '4:aX³+bX²+cX+d≤0']],
+    verify: [['1:=', '2:≠', '3:>', '4:<', '5:≥', '6:≤']],
     eqntype: [['1:aₙX+bₙY=cₙ', '2:aₙX+bₙY+cₙZ=dₙ', '3:aX²+bX+c=0', '4:aX³+bX²+cX+d=0']],
     basemenu: [['1:and', '2:or', '3:xor', '4:xnor', '5:Not', '6:Neg'], ['1:d', '2:h', '3:b', '4:o']],
     table: [['1:f(x)', '2:f(x),g(x)']],
@@ -2266,7 +2375,7 @@ var FerralithN99 = (function (G) {
       if (id === 'ac') this.menu = null;
       return;
     }
-    if (id === 'ac') { if (!((m.id === 'stattype' && !this.stat) || (m.id === 'eqntype' && !this.eqn))) this.menu = null; return; }
+    if (id === 'ac') { if (!((m.id === 'stattype' && !this.stat) || ((m.id === 'eqntype' || m.id === 'ineqtype' || m.id === 'ineqrel2' || m.id === 'ineqrel3') && !this.eqn))) this.menu = null; return; }
     if (id === 'dn' && MENUS[m.id].length > m.page + 1) { m.page++; return; }
     if (id === 'up' && m.page > 0) { m.page--; return; }
     if (!/^d[1-9]$/.test(id)) return;
@@ -2283,11 +2392,15 @@ var FerralithN99 = (function (G) {
         this.enterMode(page === 0 ? ['COMP', 'CMPLX', 'STAT', 'BASE-N', 'EQN', 'MATRIX', 'TABLE', 'VECTOR'][k - 1] : ['INEQ', 'VERIF', 'DIST'][k - 1]);
         if (this.mode === 'STAT') this.openMenu('stattype');
         if (this.mode === 'EQN') this.openMenu('eqntype');
+        if (this.mode === 'INEQ') this.openMenu('ineqtype');
         if (this.mode === 'MATRIX') this.openMenu('matsel', 'dim');
         if (this.mode === 'VECTOR') this.openMenu('vctsel', 'dim');
         return;
       case 'stattype': this.setStatType(k); return;
       case 'eqntype': if (k <= 4) this.setEqnType(k); return;
+      case 'ineqtype': if (k <= 2) this.openMenu(k === 1 ? 'ineqrel2' : 'ineqrel3'); return;
+      case 'ineqrel2': case 'ineqrel3': if (k <= 4) this.setEqnType(id === 'ineqrel2' ? 5 : 6, IREL[k - 1]); return;
+      case 'verify': if (k <= 6) this.type({ k: 'ch', a: 'rel', r: VREL[k - 1], t: VREL[k - 1] }); return;
       case 'matsel':
         if (k > 3) return;
         if (extra === 'dim') this.openMenu('matdim', 'ABC'.charAt(k - 1));
@@ -2393,6 +2506,7 @@ var FerralithN99 = (function (G) {
     if (this.mated && this.matedKey(id, sh, al)) return;
     if (this.tbl && this.tblKey(id, sh, al)) return;
     if (this.mode === 'MATRIX' && sh && id === 'd4') { this.openMenu('matmenu'); return; }
+    if (this.mode === 'VERIF' && sh && id === 'd6') { this.openMenu('verify'); return; }
     if (this.mode === 'VECTOR' && sh && id === 'd5') { this.openMenu('vctmenu'); return; }
     if ((this.mode === 'MATRIX' || this.mode === 'VECTOR') && this.done() && this.res.v.mat && this.matAnsKey(id, sh, al)) return;
     if (sh && id === 'd1' && this.mode === 'STAT') { this.openMenu('statmenu', null); return; }
@@ -2635,6 +2749,7 @@ var FerralithN99 = (function (G) {
       return { main: r.pair[0] + parts[0].main + (parts[0].exp ? 'E' + parts[0].exp : '') + (comma ? ';' : ',') + r.pair[1] + parts[1].main + (parts[1].exp ? 'E' + parts[1].exp : ''),
         exp: '', html: esc(r.pair[0]) + parts[0].html + (comma ? '; ' : ', ') + esc(r.pair[1]) + parts[1].html, pair: [parts[0].main + (parts[0].exp ? 'E' + parts[0].exp : ''), parts[1].main] };
     }
+    if (v.verdict) return { main: v.verdict, exp: '', html: esc(v.verdict) };
     if (v.iv) return this.cplxResult(r);
     if (this.mode === 'BASE-N' && !r.factors) { var bt = baseText(Math.trunc(v.v), this.base); return { main: bt, exp: '', html: esc(bt) }; }
     if (r.dms) { var d = fmtDMS(v.v); return { main: d, exp: '', html: esc(d) }; }
