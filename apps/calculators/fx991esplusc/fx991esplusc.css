@@ -112,3 +112,6 @@
 .n99-iq { text-align: right; font-weight: 600; font-size: 12px; }
 .n99-iqs { white-space: nowrap; }
 .n99-iqw { display: block; width: 100%; }
+.n99-dl { display: flex; align-items: flex-start; gap: 8px; width: 100%; }
+.n99-dl .n99-ed { flex: 1 1 auto; max-width: 200px; }
+.n99-dtag { font-weight: 700; margin-left: auto; }

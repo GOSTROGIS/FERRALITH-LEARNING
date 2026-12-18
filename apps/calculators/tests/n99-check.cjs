@@ -373,6 +373,34 @@ expect('VERIFY empty side', VF + 'shift d6 d1 d5 eq', 'Syntax ERROR', 'error');
 expect('VERIFY both directions', VF + 'd5 shift d6 d6 d6 shift d6 d5 d4 eq', 'Syntax ERROR', 'error');
 expect('VERIFY ≠ with <', VF + 'd4 shift d6 d4 d6 shift d6 d2 d8 eq', 'Syntax ERROR', 'error');
 expect('VERIFY consecutive symbols', VF + 'd5 shift d6 d5 shift d6 d3 d9 eq', 'Syntax ERROR', 'error');
+/* DIST, examples from the user's guide pages E-48 and E-49 */
+var DS = 'mode dn d3 ';
+expect('DIST type menu', DS, '1:Normal PD', 'menu.items.0');
+expect('DIST Normal PD x prompt', DS + 'd1', 'Normal PD:x?', 'top');
+expect('DIST Normal PD x default', DS + 'd1', '0');
+expect('DIST Normal PD σ prompt', DS + 'd1 d3 d6 eq', 'Normal PD:σ?', 'top');
+expect('DIST Normal PD σ default', DS + 'd1 d3 d6 eq', '1');
+expect('DIST Normal PD μ prompt', DS + 'd1 d3 d6 eq d2 eq', 'Normal PD:μ?', 'top');
+expect('DIST Normal PD μ default', DS + 'd1 d3 d6 eq d2 eq', '0');
+expect('DIST Normal PD result', DS + 'd1 d3 d6 eq d2 eq d3 d5 eq', '0.1760326634');
+expect('DIST Normal PD result label', DS + 'd1 d3 d6 eq d2 eq d3 d5 eq', 'p=', 'top');
+expect('DIST = returns to x', DS + 'd1 d3 d6 eq d2 eq d3 d5 eq eq', 'Normal PD:x?', 'top');
+expect('DIST AC returns to x', DS + 'd1 d3 d6 eq d2 eq d3 d5 eq ac', 'Normal PD:x?', 'top');
+var BL = DS + 'd4 d1 d1 d0 eq d1 d1 eq d1 d2 eq d1 d3 eq d1 d4 eq ';
+expect('DIST List/Var menu', DS + 'd4', '1:List', 'menu.items.0');
+expect('DIST Binomial N prompt', BL + 'eq', 'Binomial PD:N?', 'top');
+expect('DIST Binomial N default', BL + 'eq', '0');
+expect('DIST Binomial p prompt', BL + 'eq d1 d5 eq', 'Binomial PD:p?', 'top');
+var BR = BL + 'eq d1 d5 eq d0 dot d6 eq ';
+expect('DIST Binomial list results', BR, '10 0.1859;11 0.1267;12 0.0633;13 0.0219;14 4.7E-3', 'list');
+expect('DIST Binomial cursor value', BR, '10');
+expect('DIST Binomial p(10)', BR + 'rt', '0.1859378448');
+expect('DIST Binomial p(14)', BR + 'rt dn dn dn dn', '4.701849846E-3');
+expect('DIST = returns to N', BR + 'eq', 'Binomial PD:N?', 'top');
+expect('DIST AC returns to the list', BR + 'ac', 'Bpd', 'top');
+expect('DIST Binomial Var', DS + 'd4 d2 d1 d0 eq d1 d5 eq d0 dot d6 eq', '0.1859378448');
+expect('DIST Var result goes to Ans', DS + 'd4 d2 d1 d0 eq d1 d5 eq d0 dot d6 eq mode d1 ans eq', '0.1859378448');
+expect('DIST σ of 0', DS + 'd1 d1 eq d0 eq d0 eq', 'Math ERROR', 'error');
 /* ---------- S-30 sequences on the N-99 ---------- */
 /* an exact N-99 form (roots, π, fractions) worked out */
 function exact(s) {

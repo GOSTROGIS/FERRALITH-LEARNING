@@ -1516,6 +1516,165 @@ var FerralithN99 = (function (G) {
   };
   C.baseEval = function (row) { return vint(new BP(this, row).all()); };
 
+  /* ---------- DIST mode ----------
+     Normal PD, Normal CD and Inverse Normal ask for their values in turn and show the answer. Binomial and
+     Poisson take one x (Var) or a list of up to 25 (List), whose answers fill the Ans column. */
+  var DTYPES = {
+    npd: { name: 'Normal PD', vars: ['x', 's', 'm'], res: 'p=' },
+    ncd: { name: 'Normal CD', vars: ['lo', 'hi', 's', 'm'], res: 'P=' },
+    inv: { name: 'Inverse Normal', vars: ['area', 's', 'm'], res: 'xInv=' },
+    bpd: { name: 'Binomial PD', vars: ['x', 'N', 'p'], res: 'p=', tag: 'Bpd', list: true },
+    bcd: { name: 'Binomial CD', vars: ['x', 'N', 'p'], res: 'P=', tag: 'Bcd', list: true },
+    ppd: { name: 'Poisson PD', vars: ['x', 'm'], res: 'p=', tag: 'Ppd', list: true },
+    pcd: { name: 'Poisson CD', vars: ['x', 'm'], res: 'P=', tag: 'Pcd', list: true }
+  };
+  var DVNAME = { x: 'x', s: 'σ', m: 'μ', lo: 'Lower', hi: 'Upper', area: 'Area', N: 'N', p: 'p' };
+  function lnFact(n) { var r = 0; for (var i = 2; i <= n; i++) r += Math.log(i); return r; }
+  function wholeNum(v) { return Math.abs(v - Math.round(v)) < 1e-9 && v >= 0; }
+  function invNorm(area) {
+    if (area <= 0 || area >= 1) throw new Err(MATH);
+    var lo = -40, hi = 40;
+    for (var i = 0; i < 200; i++) { var mid = (lo + hi) / 2; if (phiCdf(mid) < area) lo = mid; else hi = mid; }
+    return (lo + hi) / 2;
+  }
+  /* one answer for the type, x being a number; out-of-range values are a Math ERROR */
+  function distValue(type, x, v) {
+    var s = v.s.v, m = v.m.v, N = v.N.v, p = v.p.v, k, r;
+    switch (type) {
+      case 'npd': if (s <= 0) throw new Err(MATH); return Math.exp(-Math.pow((x - m) / s, 2) / 2) / (s * Math.sqrt(2 * Math.PI));
+      case 'ncd': if (s <= 0) throw new Err(MATH); return phiCdf((v.hi.v - m) / s) - phiCdf((v.lo.v - m) / s);
+      case 'inv': if (s <= 0) throw new Err(MATH); return m + s * invNorm(v.area.v);
+      case 'bpd': case 'bcd':
+        if (!wholeNum(N) || !wholeNum(x) || x > N || p < 0 || p > 1) throw new Err(MATH);
+        N = Math.round(N); x = Math.round(x);
+        function b(j) { if (p === 0) return j === 0 ? 1 : 0; if (p === 1) return j === N ? 1 : 0; return Math.exp(lnFact(N) - lnFact(j) - lnFact(N - j) + j * Math.log(p) + (N - j) * Math.log(1 - p)); }
+        if (type === 'bpd') return b(x);
+        for (r = 0, k = 0; k <= x; k++) r += b(k);
+        return Math.min(1, r);
+      default:
+        if (!wholeNum(x) || m <= 0) throw new Err(MATH);
+        x = Math.round(x);
+        function q(j) { return Math.exp(-m + j * Math.log(m) - lnFact(j)); }
+        if (type === 'ppd') return q(x);
+        for (r = 0, k = 0; k <= x; k++) r += q(k);
+        return Math.min(1, r);
+    }
+  }
+  C.distType = function (dt) {
+    var D = this.dist;
+    D.type = dt; D.ans = null; D.list = []; D.r = 0; D.c = 0; D.top = 0;
+    if (DTYPES[dt].list) { D.stage = 'menu'; this.openMenu('distlv'); return; }
+    this.distStart(false);
+  };
+  C.distStart = function (useList) {
+    var D = this.dist;
+    D.useList = useList;
+    D.ans = null;
+    if (useList) { D.stage = 'list'; D.r = 0; D.c = 0; D.top = 0; }
+    else this.distAsk(0);
+    this.root = []; this.path = []; this.i = 0; this.res = null; this.editing = true;
+  };
+  C.distVars = function () { var t = DTYPES[this.dist.type]; return this.dist.useList ? t.vars.slice(1) : t.vars; };
+  C.distAsk = function (k) { var D = this.dist; D.stage = 'ask'; D.k = k; this.root = []; this.path = []; this.i = 0; this.res = null; this.editing = true; };
+  C.distRun = function () {
+    var D = this.dist, t = DTYPES[D.type], vals = D.vals;
+    if (D.useList) {
+      if (!D.list.length) throw new Err(MATH);
+      D.ans = D.list.map(function (x) { try { return V(distValue(D.type, x.v, vals)); } catch (e) { if (!(e instanceof Err)) throw e; return null; } });
+      D.stage = 'listres'; D.r = 0; D.c = 0; D.top = 0;
+      return;
+    }
+    var y = V(distValue(D.type, vals.x.v, vals));
+    this.ansV = y;
+    D.result = y; D.stage = 'result';
+  };
+  function distCell(v) {
+    if (!v) return 'ERROR';
+    var a = Math.abs(v.v);
+    if (a !== 0 && a < 0.01) { var e = Math.floor(Math.log10(a)), mt = String(Math.trunc(v.v / Math.pow(10, e) * 100) / 100); return (mt + 'E' + e).length <= 6 ? mt + 'E' + e : String(Math.trunc(v.v / Math.pow(10, e) * 10) / 10) + 'E' + e; }
+    return matCell(v);
+  }
+  C.distKey = function (id, sh, al) {
+    var D = this.dist, plain = !sh && !al;
+    if (!D.type || D.stage === 'menu') return false;
+    if (id === 'mode' || id === 'on' || (sh && id === 'mode')) return false;
+    if (sh && id === 'd1') { this.openMenu('distmenu'); return true; }
+    if (D.stage === 'result') { if (plain && (id === 'eq' || id === 'ac')) this.distAsk(0); return true; }
+    if (D.stage === 'listres') {
+      if (!plain) return true;
+      if (id === 'eq') { this.distAsk(0); return true; }
+      if (id === 'ac') { D.stage = 'list'; D.ans = null; D.r = 0; D.c = 0; D.top = 0; return true; }
+      if (id === 'dn') { if (D.r < D.list.length - 1) D.r++; if (D.r > D.top + 2) D.top = D.r - 2; return true; }
+      if (id === 'up') { if (D.r > 0) D.r--; if (D.r < D.top) D.top = D.r; return true; }
+      if (id === 'lt') { D.c = 0; return true; }
+      if (id === 'rt') { D.c = 1; return true; }
+      return true;
+    }
+    if ((plain && id === 'mplus') || (sh && (id === 'mplus' || id === 'rcl')) || (al && id === 'integ')) return true;
+    if (!plain) return false;
+    var typed = this.root.length > 0, v;
+    if (id === 'eq' && typed) {
+      try { checkInner(this.root, true); v = this.evalRow(this.root); } catch (x) { if (!(x instanceof Err)) throw x; this.err = x.name; return true; }
+      if (v.iv) { this.err = MATH; return true; }
+      v = V(v.v, v.x);
+    }
+    if (D.stage === 'list') {
+      if (id === 'eq') {
+        if (typed) {
+          if (D.r >= D.list.length) { if (D.list.length >= 25) return true; D.list.push(v); } else D.list[D.r] = v;
+          if (D.r < 25) D.r++;
+          if (D.r > D.top + 2) D.top = D.r - 2;
+          this.root = []; this.path = []; this.i = 0;
+          return true;
+        }
+        this.distAsk(0);
+        return true;
+      }
+      if (typed && (id === 'lt' || id === 'rt' || id === 'del')) return false;
+      if (id === 'dn') { if (D.r < D.list.length) D.r++; if (D.r > D.top + 2) D.top = D.r - 2; return true; }
+      if (id === 'up') { if (D.r > 0) D.r--; if (D.r < D.top) D.top = D.r; return true; }
+      if (id === 'del') { if (D.r < D.list.length) D.list.splice(D.r, 1); return true; }
+      if (id === 'ac') { this.root = []; this.path = []; this.i = 0; return true; }
+      if (id === 'lt' || id === 'rt') return true;
+      return false;
+    }
+    /* a value prompt */
+    if (id === 'eq') {
+      var names = this.distVars();
+      if (typed) D.vals[names[D.k]] = v;
+      if (D.k < names.length - 1) { this.distAsk(D.k + 1); return true; }
+      try { this.distRun(); } catch (x2) { if (!(x2 instanceof Err)) throw x2; this.err = x2.name; this.distAsk(0); }
+      this.root = []; this.path = []; this.i = 0;
+      return true;
+    }
+    if (id === 'ac' && !typed) { if (D.useList) { D.stage = 'list'; return true; } return true; }
+    return false;
+  };
+  C.distDisplay = function (ind) {
+    var D = this.dist, t = DTYPES[D.type], math = this.set.io === 'math', entry = this.root.length ? (math ? this.rowHtml(this.root, this.path, 0) : this.lineHtml()) : null;
+    if (D.stage === 'ask') {
+      var nm = this.distVars()[D.k], head = t.name + ':' + DVNAME[nm] + '?', cr = this.result({ v: D.vals[nm], shown: 'dec' });
+      return { main: cr.main, exp: cr.exp, ind: ind, top: head, inHtml: '<span class="nk">' + esc(head) + '</span>', outHtml: entry || cr.html, prompt: true };
+    }
+    if (D.stage === 'result') {
+      var rr = this.result({ v: D.result, shown: 'dec' });
+      return { main: rr.main, exp: rr.exp, ind: ind, top: t.res, inHtml: esc(t.res), outHtml: rr.html, result: true };
+    }
+    var rows = D.list, h = '<div class="n99-dl"><div class="n99-ed n99-ed2"><span class="n99-edn"></span><span class="n99-edh">X</span><span class="n99-edh">Ans</span>';
+    for (var k = D.top; k < D.top + 3; k++) {
+      h += '<span class="n99-edn">' + (k + 1) + '</span>';
+      h += '<span class="n99-edc' + (k === D.r && D.c === 0 ? ' is-cur' : '') + '">' + (rows[k] ? esc(matCell(rows[k])) : '') + '</span>';
+      h += '<span class="n99-edc' + (k === D.r && D.c === 1 ? ' is-cur' : '') + '">' + (D.ans && k < rows.length ? esc(distCell(D.ans[k])) : '') + '</span>';
+    }
+    h += '</div><span class="n99-dtag">' + t.tag + '</span></div>';
+    var cur = D.c === 1 && D.ans ? D.ans[D.r] : rows[D.r], out;
+    if (entry) out = entry;
+    else if (D.c === 1 && D.ans && !cur) out = 'ERROR';
+    else out = cur ? this.result({ v: cur, shown: 'dec' }).html : '';
+    var cv = cur ? this.result({ v: cur, shown: 'dec' }) : { main: '', exp: '' };
+    return { main: cv.main, exp: cv.exp, ind: ind, top: t.tag, inHtml: h, outHtml: out, list: rows.map(function (x, i) { return matCell(x) + (D.ans ? ' ' + distCell(D.ans[i]) : ''); }).join(';') };
+  };
+
   /* ---------- TABLE mode ----------
      f(X)= and, with the f(x),g(x) setup, g(X)= are typed, then Start? End? Step?, then the table.
      Up to 30 rows for f(x) and 20 for f(x),g(x). AC on the table returns to f(X)=. */
@@ -2321,6 +2480,10 @@ var FerralithN99 = (function (G) {
     ineqrel2: [['1:aX²+bX+c>0', '2:aX²+bX+c<0', '3:aX²+bX+c≥0', '4:aX²+bX+c≤0']],
     ineqrel3: [['1:aX³+bX²+cX+d>0', '2:aX³+bX²+cX+d<0', '3:aX³+bX²+cX+d≥0', '4:aX³+bX²+cX+d≤0']],
     verify: [['1:=', '2:≠', '3:>', '4:<', '5:≥', '6:≤']],
+    disttype: [['1:Normal PD', '2:Normal CD', '3:Inverse Normal', '4:Binomial PD'], ['1:Binomial CD', '2:Poisson PD', '3:Poisson CD']],
+    distlv: [['1:List', '2:Var']],
+    distmenu: [['1:Type', '2:Edit']],
+    distedit: [['1:Ins', '2:Del-A']],
     eqntype: [['1:aₙX+bₙY=cₙ', '2:aₙX+bₙY+cₙZ=dₙ', '3:aX²+bX+c=0', '4:aX³+bX²+cX+d=0']],
     basemenu: [['1:and', '2:or', '3:xor', '4:xnor', '5:Not', '6:Neg'], ['1:d', '2:h', '3:b', '4:o']],
     table: [['1:f(x)', '2:f(x),g(x)']],
@@ -2332,6 +2495,7 @@ var FerralithN99 = (function (G) {
     if (this.ioForced) { this.set.io = this.ioForced; this.ioForced = null; }
     var prevMode = this.mode;
     this.mode = name;
+    this.dist = name === 'DIST' ? { type: null, stage: 'menu', list: [], r: 0, c: 0, top: 0, k: 0, ans: null, vals: { x: vint(0), s: vint(1), m: vint(0), lo: vint(0), hi: vint(0), area: vint(0), N: vint(0), p: vint(0) } } : null;
     this.tbl = name === 'TABLE' ? { f: [], g: [], stage: 'f', start: vint(1), end: vint(5), step: vint(1), cells: null, r: 0, c: 0, top: 0 } : null;
     this.stat = null; this.editor = null; this.eqn = null; this.mated = null; this.matSto = false; this.matView = null;
     if (name !== prevMode) this.mats = {};
@@ -2375,7 +2539,7 @@ var FerralithN99 = (function (G) {
       if (id === 'ac') this.menu = null;
       return;
     }
-    if (id === 'ac') { if (!((m.id === 'stattype' && !this.stat) || ((m.id === 'eqntype' || m.id === 'ineqtype' || m.id === 'ineqrel2' || m.id === 'ineqrel3') && !this.eqn))) this.menu = null; return; }
+    if (id === 'ac') { if (!((m.id === 'disttype' && this.dist && !this.dist.type) || (m.id === 'stattype' && !this.stat) || ((m.id === 'eqntype' || m.id === 'ineqtype' || m.id === 'ineqrel2' || m.id === 'ineqrel3') && !this.eqn))) this.menu = null; return; }
     if (id === 'dn' && MENUS[m.id].length > m.page + 1) { m.page++; return; }
     if (id === 'up' && m.page > 0) { m.page--; return; }
     if (!/^d[1-9]$/.test(id)) return;
@@ -2391,6 +2555,7 @@ var FerralithN99 = (function (G) {
       case 'mode':
         this.enterMode(page === 0 ? ['COMP', 'CMPLX', 'STAT', 'BASE-N', 'EQN', 'MATRIX', 'TABLE', 'VECTOR'][k - 1] : ['INEQ', 'VERIF', 'DIST'][k - 1]);
         if (this.mode === 'STAT') this.openMenu('stattype');
+        if (this.mode === 'DIST') this.openMenu('disttype');
         if (this.mode === 'EQN') this.openMenu('eqntype');
         if (this.mode === 'INEQ') this.openMenu('ineqtype');
         if (this.mode === 'MATRIX') this.openMenu('matsel', 'dim');
@@ -2398,6 +2563,23 @@ var FerralithN99 = (function (G) {
         return;
       case 'stattype': this.setStatType(k); return;
       case 'eqntype': if (k <= 4) this.setEqnType(k); return;
+      case 'disttype': {
+        var dt = page === 0 ? ['npd', 'ncd', 'inv', 'bpd'][k - 1] : ['bcd', 'ppd', 'pcd'][k - 1];
+        if (!dt) return;
+        this.distType(dt);
+        return;
+      }
+      case 'distlv': if (k <= 2) this.distStart(k === 1); return;
+      case 'distmenu':
+        if (k === 1) { this.openMenu('disttype'); return; }
+        if (k === 2 && this.dist.stage === 'list') this.openMenu('distedit');
+        return;
+      case 'distedit': {
+        var D = this.dist;
+        if (k === 1) { if (D.r < D.list.length && D.list.length < 25) D.list.splice(D.r, 0, vint(0)); }
+        else if (k === 2) { D.list = []; D.r = 0; D.top = 0; }
+        return;
+      }
       case 'ineqtype': if (k <= 2) this.openMenu(k === 1 ? 'ineqrel2' : 'ineqrel3'); return;
       case 'ineqrel2': case 'ineqrel3': if (k <= 4) this.setEqnType(id === 'ineqrel2' ? 5 : 6, IREL[k - 1]); return;
       case 'verify': if (k <= 6) this.type({ k: 'ch', a: 'rel', r: VREL[k - 1], t: VREL[k - 1] }); return;
@@ -2505,6 +2687,7 @@ var FerralithN99 = (function (G) {
     if (this.eqn && this.eqnKey(id, sh, al)) return;
     if (this.mated && this.matedKey(id, sh, al)) return;
     if (this.tbl && this.tblKey(id, sh, al)) return;
+    if (this.dist && this.distKey(id, sh, al)) return;
     if (this.mode === 'MATRIX' && sh && id === 'd4') { this.openMenu('matmenu'); return; }
     if (this.mode === 'VERIF' && sh && id === 'd6') { this.openMenu('verify'); return; }
     if (this.mode === 'VECTOR' && sh && id === 'd5') { this.openMenu('vctmenu'); return; }
@@ -2823,6 +3006,7 @@ var FerralithN99 = (function (G) {
     if (this.editor && !this.err) return this.editorDisplay(ind);
     if (this.eqn && !this.err) return this.eqnDisplay(ind);
     if (this.tbl && !this.err) return this.tblDisplay(ind);
+    if (this.dist && this.dist.type && !this.err) return this.distDisplay(ind);
     if (this.mated && !this.err) { var me = this.mated; return this.matDisplay(ind, me.n, this.mats[me.n], me.r, me.c, this.root.length > 0); }
     if (this.done() && this.res.v.mat) return this.matDisplay(ind, 'Ans', this.res.v.mat, this.matView.r, this.matView.c, false);
     if (this.recall) {
