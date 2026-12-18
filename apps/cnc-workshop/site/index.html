@@ -4092,7 +4092,7 @@ const TOOLING = (() => {
     const ty = TYPES[t.kind] || TYPES.em_square;
     const o = { name: describe(t), kind: t.kind, shape: ty.shape, mfr: t.mfr, series: t.series, url: t.url };
     if (ty.machine === 'mill') {
-      o.dia = +t.d || 0.25; o.len = +t.len || 4; o.cr = +t.cr || 0; o.ang = +t.ang || 0; o.w = +t.w || 0;
+      o.dia = +t.d || 0.25; o.len = +t.len || 4; o.cr = +t.cr || 0; o.ang = +t.ang || 0; o.w = +t.w || 0; o.fl = +t.fl || 0;
       o.type = ty.shape === 'face' ? 'face' : ty.shape === 'drill' ? 'drill' : ty.shape === 'cone' ? 'spot' : 'endmill';
     } else {
       o.dia = 0; o.len = 0;
@@ -5295,6 +5295,20 @@ const Scene3D = (() => {
   }
   const box = (w, h, d, mat, x, y, z, parent) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(x, y, z); m.castShadow = true; m.receiveShadow = true; (parent || root).add(m); return m; };
   const cyl = (r1, r2, h, mat, seg, parent) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r1, r2, h, seg || 32), mat); m.castShadow = true; m.receiveShadow = true; (parent || root).add(m); return m; };
+  // a fluted cutter body: n flutes, each a land at full radius and a rounded gullet, swept up the axis as a right-hand helix
+  const fluted = (r, h, n, helixDeg, mat, parent) => {
+    const per = 18, N = n * per, twist = h * Math.tan(helixDeg * Math.PI / 180) / r;
+    const rings = Math.min(160, Math.max(8, Math.ceil(twist / (Math.PI / 30)) + 2)), pos = [], idx = [];
+    const rad = k => { const ph = (k % per) / per; return ph < 0.5 ? r : r * (1 - 0.34 * Math.sin(Math.PI * (ph - 0.5) / 0.5)); };
+    for (let j = 0; j <= rings; j++) { const v = j / rings, y = -h / 2 + v * h, a = -v * twist;
+      for (let k = 0; k < N; k++) { const th = 2 * Math.PI * k / N + a, rr = rad(k); pos.push(Math.cos(th) * rr, y, Math.sin(th) * rr); } }
+    for (let j = 0; j < rings; j++) for (let k = 0; k < N; k++) { const a0 = j * N + k, a1 = j * N + (k + 1) % N; idx.push(a0, a0 + N, a1, a1, a0 + N, a1 + N); }
+    [[0, -h / 2, 0], [rings, h / 2, 1]].forEach(([j, y, top]) => { const c = pos.length / 3; pos.push(0, y, 0);
+      for (let k = 0; k < N; k++) { const i = j * N + k; pos.push(pos[i * 3], y, pos[i * 3 + 2]); }
+      for (let k = 0; k < N; k++) { const p = c + 1 + k, q = c + 1 + (k + 1) % N; if (top) idx.push(c, q, p); else idx.push(c, p, q); } });
+    const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); geo.setIndex(idx); geo.computeVertexNormals();
+    const m = new THREE.Mesh(geo, mat); m.castShadow = true; m.receiveShadow = true; (parent || root).add(m); return m;
+  };
 
   /* ---------------- simple orbit controls ---------------- */
   function Orbit(cam, el) {
@@ -5760,13 +5774,16 @@ const Scene3D = (() => {
         } else {
           const half = ((t.ang || (shape === 'drill' ? 118 : 90)) / 2) * Math.PI / 180;
           const tipH = shape === 'cone' || shape === 'drill' ? Math.min(r / Math.tan(half), cutLen * 0.5) : shape === 'ball' ? r : 0;
-          const shank = cyl(r, r, cutLen - tipH, cm, 24, g); shank.position.y = -L + tipH + (cutLen - tipH) / 2;
+          // flutes: drills most of the body, spot drills a short length, end mills about three diameters; a plain shank above
+          const bodyH = cutLen - tipH, twisted = shape !== 'tap' && shape !== 'boring', isDrill = shape === 'drill' || shape === 'cone';
+          const nFl = t.fl || (isDrill ? 2 : 3);
+          const fluteH = !twisted ? 0 : Math.min(bodyH, shape === 'cone' ? r * 3 : shape === 'drill' ? bodyH * 0.85 : r * 6);
+          if (bodyH - fluteH > 1e-3) { const shank = cyl(r, r, bodyH - fluteH, cm, 24, g); shank.position.y = -L + tipH + fluteH + (bodyH - fluteH) / 2; }
+          if (fluteH > 0) { const fb = fluted(r, fluteH, nFl, isDrill ? 30 : 35, cm, g); fb.position.y = -L + tipH + fluteH / 2; }
           if (shape === 'tap') {
             for (let i = 0; i < 9; i++) { const ring = cyl(r * 1.04, r * 1.04, 0.03, MAT.trim, 24, g); ring.position.y = -L + 0.08 + i * Math.min(0.12, (cutLen * 0.5) / 9); }
           } else if (shape === 'boring') {
             box(r * 0.5, 0.12, 0.12, MAT.trim, r, -L + 0.08, 0, g);
-          } else {
-            for (let i = 0; i < 3; i++) { const fl = box(r * 0.3, (cutLen - tipH) * 0.65, r * 2.06, MAT.trim, 0, -L + tipH + (cutLen - tipH) * 0.35, 0, g); fl.rotation.y = i * Math.PI / 3; }
           }
           if (shape === 'cone' || shape === 'drill') { const tip = cyl(r, 0.001, tipH, cm, 24, g); tip.position.y = -L + tipH / 2; }
           if (shape === 'ball') { const b = new THREE.Mesh(new THREE.SphereGeometry(r, 24, 12, 0, Math.PI * 2, Math.PI / 2, Math.PI / 2), cm); b.position.y = -L + r; g.add(b); }

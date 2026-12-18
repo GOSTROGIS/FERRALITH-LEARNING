@@ -285,6 +285,37 @@ def main():
          "MAT.hit = new THREE.MeshStandardMaterial({ color: 0xc4602b, roughness: 0.5, metalness: 0.2, emissive: 0x4a1f12 });", 1),
     ])
 
+    # ---- Cutters with helical flutes: end mills, drills and spot drills read as what they are, not as reamers ----
+    edit(page, [
+        ("  const cyl = (r1, r2, h, mat, seg, parent) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r1, r2, h, seg || 32), mat); m.castShadow = true; m.receiveShadow = true; (parent || root).add(m); return m; };\n",
+         "  const cyl = (r1, r2, h, mat, seg, parent) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r1, r2, h, seg || 32), mat); m.castShadow = true; m.receiveShadow = true; (parent || root).add(m); return m; };\n"
+         "  // a fluted cutter body: n flutes, each a land at full radius and a rounded gullet, swept up the axis as a right-hand helix\n"
+         "  const fluted = (r, h, n, helixDeg, mat, parent) => {\n"
+         "    const per = 18, N = n * per, twist = h * Math.tan(helixDeg * Math.PI / 180) / r;\n"
+         "    const rings = Math.min(160, Math.max(8, Math.ceil(twist / (Math.PI / 30)) + 2)), pos = [], idx = [];\n"
+         "    const rad = k => { const ph = (k % per) / per; return ph < 0.5 ? r : r * (1 - 0.34 * Math.sin(Math.PI * (ph - 0.5) / 0.5)); };\n"
+         "    for (let j = 0; j <= rings; j++) { const v = j / rings, y = -h / 2 + v * h, a = -v * twist;\n"
+         "      for (let k = 0; k < N; k++) { const th = 2 * Math.PI * k / N + a, rr = rad(k); pos.push(Math.cos(th) * rr, y, Math.sin(th) * rr); } }\n"
+         "    for (let j = 0; j < rings; j++) for (let k = 0; k < N; k++) { const a0 = j * N + k, a1 = j * N + (k + 1) % N; idx.push(a0, a0 + N, a1, a1, a0 + N, a1 + N); }\n"
+         "    [[0, -h / 2, 0], [rings, h / 2, 1]].forEach(([j, y, top]) => { const c = pos.length / 3; pos.push(0, y, 0);\n"
+         "      for (let k = 0; k < N; k++) { const i = j * N + k; pos.push(pos[i * 3], y, pos[i * 3 + 2]); }\n"
+         "      for (let k = 0; k < N; k++) { const p = c + 1 + k, q = c + 1 + (k + 1) % N; if (top) idx.push(c, q, p); else idx.push(c, p, q); } });\n"
+         "    const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); geo.setIndex(idx); geo.computeVertexNormals();\n"
+         "    const m = new THREE.Mesh(geo, mat); m.castShadow = true; m.receiveShadow = true; (parent || root).add(m); return m;\n"
+         "  };\n", 1),
+        ("          const shank = cyl(r, r, cutLen - tipH, cm, 24, g); shank.position.y = -L + tipH + (cutLen - tipH) / 2;\n",
+         "          // flutes: drills most of the body, spot drills a short length, end mills about three diameters; a plain shank above\n"
+         "          const bodyH = cutLen - tipH, twisted = shape !== 'tap' && shape !== 'boring', isDrill = shape === 'drill' || shape === 'cone';\n"
+         "          const nFl = t.fl || (isDrill ? 2 : 3);\n"
+         "          const fluteH = !twisted ? 0 : Math.min(bodyH, shape === 'cone' ? r * 3 : shape === 'drill' ? bodyH * 0.85 : r * 6);\n"
+         "          if (bodyH - fluteH > 1e-3) { const shank = cyl(r, r, bodyH - fluteH, cm, 24, g); shank.position.y = -L + tipH + fluteH + (bodyH - fluteH) / 2; }\n"
+         "          if (fluteH > 0) { const fb = fluted(r, fluteH, nFl, isDrill ? 30 : 35, cm, g); fb.position.y = -L + tipH + fluteH / 2; }\n", 1),
+        ("          } else {\n            for (let i = 0; i < 3; i++) { const fl = box(r * 0.3, (cutLen - tipH) * 0.65, r * 2.06, MAT.trim, 0, -L + tipH + (cutLen - tipH) * 0.35, 0, g); fl.rotation.y = i * Math.PI / 3; }\n          }\n",
+         "          }\n", 1),
+        ("      o.dia = +t.d || 0.25; o.len = +t.len || 4; o.cr = +t.cr || 0; o.ang = +t.ang || 0; o.w = +t.w || 0;\n",
+         "      o.dia = +t.d || 0.25; o.len = +t.len || 4; o.cr = +t.cr || 0; o.ang = +t.ang || 0; o.w = +t.w || 0; o.fl = +t.fl || 0;\n", 1),
+    ])
+
     # ---- Ferralith machines: hematite castings, iron-black panels, gunmetal fixtures ----
     # Material colours become exact brand colours on screen: each is converted from sRGB, as the enamel already was.
     edit(page, [
