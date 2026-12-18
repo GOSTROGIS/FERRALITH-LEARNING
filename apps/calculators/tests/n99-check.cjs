@@ -1,6 +1,6 @@
 /* Ferralith N-99 checks in Node: keyed examples with known answers, then S-30 worked sequences carried over to
-   the S-32 keys and compared with the S-30's own screen.
-   Usage: node s32-check.cjs <built site/index.html>   (the page supplies the S-30 engine and the translator) */
+   the N-99 keys and compared with the S-30's own screen.
+   Usage: node n99-check.cjs <built site/index.html>   (the page supplies the S-30 engine and the translator) */
 'use strict';
 var fs = require('fs'), path = require('path'), vm = require('vm');
 var page = fs.readFileSync(process.argv[2] || path.join(__dirname, '../../shape-canvas/site/index.html'), 'utf8');
@@ -21,7 +21,7 @@ function keys(list) {
 }
 function expect(name, list, want, field) {
   runs++;
-  var d = keys(list).display(), got = field ? d[field] : d.main + (d.exp ? 'E' + d.exp : '');
+  var d = keys(list).display(), got = field ? field.split('.').reduce(function (o, k) { return o == null ? o : o[k]; }, d) : d.main + (d.exp ? 'E' + d.exp : '');
   if (got !== want) { fails++; console.log('FAIL ' + name + ': got "' + got + '" want "' + want + '"  top "' + d.top + '"'); }
 }
 /* ---------- keyed examples (user's guide) ---------- */
@@ -31,7 +31,8 @@ expect('priority', '4 mul sin 3 0 rp mul lp 3 0 add 1 0 mul 3 rp eq'.replace(/\b
 expect('implied before bracket', 'd4 sin d3 d0 rp lp d3 d0 add d1 d0 mul d3 eq', '120');
 expect('fractions', 'frac d2 dn d3 rt add frac d1 dn d2 rt eq', '7⌟6');
 expect('mixed', 'd4 sub shift frac d3 rt d1 dn d2 rt eq', '1⌟2');
-expect('fraction to decimal', 'frac d2 dn d3 rt add frac d1 dn d2 rt eq sd', '1.166666667');
+expect('fraction to recurring (Rdec on)', 'frac d2 dn d3 rt add frac d1 dn d2 rt eq sd', '1.16\u0305');
+expect('fraction to decimal', 'frac d2 dn d3 rt add frac d1 dn d2 rt eq sd sd', '1.166666667');
 expect('decimals kept exact', 'd1 dot d5 add d1 eq', '5⌟2');
 expect('percent', 'd1 d5 d0 mul d2 d0 shift lp eq', '30');
 expect('percent of', 'd6 d6 d0 div d8 d8 d0 shift lp eq', '75');
@@ -109,6 +110,76 @@ expect('del template', 'sqrt d4 rt lt lt del eq', '4');
 expect('mixed setting', 'shift mode dn d1 frac d7 dn d2 rt eq', '3⌟1⌟2');
 expect('improper switch', 'frac d7 dn d2 rt eq shift sd', '3⌟1⌟2');
 expect('reset all', 'd5 shift rcl neg shift d9 d3 eq alpha neg eq', '0');
+/* recurring decimals */
+var O = '\u0305';
+expect('recurring input sum', 'd1 dot alpha sqrt d0 d2 d1 rt add d2 dot alpha sqrt d3 d1 d2 eq', '10⌟3');
+expect('recurring input sum to recurring', 'd1 dot alpha sqrt d0 d2 d1 rt add d2 dot alpha sqrt d3 d1 d2 eq sd', '3.3' + O);
+expect('0.3 + 0.45 recurring', 'd0 dot alpha sqrt d3 rt add d0 dot alpha sqrt d4 d5 eq sd', '0.7' + O + '8' + O);
+expect('1.6 + 2.8 recurring', 'd1 dot alpha sqrt d6 rt add d2 dot alpha sqrt d8 eq sd', '4.5' + O);
+expect('1/7 recurring', 'frac d1 dn d7 rt eq sd', '0.1' + O + '4' + O + '2' + O + '8' + O + '5' + O + '7' + O);
+expect('1/7 then decimal', 'frac d1 dn d7 rt eq sd sd', '0.1428571429');
+expect('1/7 back to fraction', 'frac d1 dn d7 rt eq sd sd sd', '1⌟7');
+expect('1÷7 decimal first', 'd1 div d7 shift eq', '0.1428571429');
+expect('1÷7 decimal to fraction', 'd1 div d7 shift eq sd', '1⌟7');
+expect('1÷7 fraction to recurring', 'd1 div d7 shift eq sd sd', '0.1' + O + '4' + O + '2' + O + '8' + O + '5' + O + '7' + O);
+expect('1÷7 back to decimal', 'd1 div d7 shift eq sd sd sd', '0.1428571429');
+expect('123/999', 'frac d1 d2 d3 dn d9 d9 d9 rt eq sd', '0.1' + O + '2' + O + '3' + O);
+expect('1234/9999', 'frac d1 d2 d3 d4 dn d9 d9 d9 d9 rt eq sd', '0.1' + O + '2' + O + '3' + O + '4' + O);
+expect('line 1/7', 'shift mode d2 d1 div d7 eq sd sd', '0.1' + O + '4' + O + '2' + O + '8' + O + '5' + O + '7' + O);
+expect('Rdec off', 'shift mode dn d6 d2 frac d1 dn d7 rt eq sd', '0.1428571429');
+expect('terminating has no recurring form', 'frac d1 dn d5 rt eq sd sd', '1⌟5');
+/* multi-statements */
+expect('multi first', 'd3 add d3 alpha integ d3 mul d3 eq', '6');
+expect('multi Disp', 'd3 add d3 alpha integ d3 mul d3 eq', true, 'ind.Disp');
+expect('multi second', 'd3 add d3 alpha integ d3 mul d3 eq eq', '9');
+/* CALC */
+expect('CALC prompt', 'd3 alpha neg add alpha dms calc', 'A?', 'top');
+expect('CALC 3A+B', 'd3 alpha neg add alpha dms calc d5 eq d1 d0 eq', '25');
+expect('CALC again', 'd3 alpha neg add alpha dms calc d5 eq d1 d0 eq calc', '5');
+expect('CALC second set', 'd3 alpha neg add alpha dms calc d5 eq d1 d0 eq calc d7 eq d2 d0 eq', '41');
+expect('CALC equality', 'alpha sd alpha calc alpha rp sq add alpha rp add d3 calc d2 eq', '9');
+expect('CALC equality stores Y', 'alpha sd alpha calc alpha rp sq add alpha rp add d3 calc d2 eq ac alpha sd eq', '9');
+expect('CALC multi-statement', 'alpha rp add alpha sd alpha integ alpha rp lp alpha rp add alpha sd rp calc d2 eq d3 eq', '5');
+expect('CALC multi-statement second', 'alpha rp add alpha sd alpha integ alpha rp lp alpha rp add alpha sd rp calc d2 eq d3 eq eq', '10');
+expect('= outside CALC', 'alpha neg alpha calc d2 eq', 'Syntax ERROR', 'error');
+/* SOLVE */
+expect('SOLVE prompt', 'alpha sd alpha calc alpha neg alpha rp sq add alpha dms shift calc', 'Y?', 'top');
+expect('SOLVE ask X', 'alpha sd alpha calc alpha neg alpha rp sq add alpha dms shift calc d0 eq d1 eq neg d2 eq', 'Solve for X', 'top');
+expect('SOLVE y=ax2+b', 'alpha sd alpha calc alpha neg alpha rp sq add alpha dms shift calc d0 eq d1 eq neg d2 eq d1 eq', '1.414213562');
+expect('SOLVE L-R', 'alpha sd alpha calc alpha neg alpha rp sq add alpha dms shift calc d0 eq d1 eq neg d2 eq d1 eq', '0', 'lr');
+var YX = 'alpha sd alpha calc alpha rp sq sub alpha rp add d1 shift calc ';
+expect('SOLVE y=3', YX + 'd3 eq d1 eq', '2');
+expect('SOLVE y=7', YX + 'd3 eq d1 eq eq d7 eq eq', '3');
+expect('SOLVE y=13', YX + 'd3 eq d1 eq eq d7 eq eq eq d1 d3 eq eq', '4');
+expect('SOLVE no X', 'alpha neg add d1 shift calc', 'Variable ERROR', 'error');
+expect('SOLVE for Y', 'alpha sd alpha calc alpha rp add d5 shift rp alpha sd shift calc d2 eq d0 eq', '7');
+/* ∫, d/dx, Σ, Π */
+expect('integral ln', 'integ ln alpha rp rp rt d1 rt alpha ee eq', '1');
+expect('integral 3x2-2', 'integ d3 alpha rp sq sub d2 rt d0 rt d1 eq', '-1');
+expect('integral line', 'shift mode d2 integ ln alpha rp rp shift rp d1 shift rp alpha ee rp eq', '1');
+expect('derivative sin at pi/2', 'shift mode d4 shift integ sin alpha rp rp rt frac shift ee rt d2 eq', '0');
+expect('derivative line', 'shift mode d4 shift mode d2 shift integ sin alpha rp rp shift rp shift ee div d2 rp eq', '0');
+expect('derivative x3 at 2', 'shift integ alpha rp shift sq rt d2 eq', '12');
+expect('sum', 'shift logab alpha rp add d1 rt d1 rt d5 eq', '20');
+expect('sum line', 'shift mode d2 shift logab alpha rp add d1 shift rp d1 shift rp d5 rp eq', '20');
+expect('product', 'alpha logab alpha rp add d1 rt d1 rt d5 eq', '720');
+expect('product line', 'shift mode d2 alpha logab alpha rp add d1 shift rp d1 shift rp d5 rp eq', '720');
+expect('sum keeps fractions', 'shift logab frac d1 dn alpha rp rt rt d1 rt d3 eq', '11⌟6');
+expect('X kept after integral', 'd5 shift rcl rp integ alpha rp rt d0 rt d1 eq alpha rp eq', '5');
+expect('nested integral', 'integ integ alpha rp rt d0 rt d1 rt d0 rt d1 eq', 'Syntax ERROR', 'error');
+/* constants and conversions */
+expect('CONST prompt', 'shift d7', 'CONSTANT', 'menu.head');
+expect('C0', 'shift d7 d2 d8 eq', '299792458');
+expect('C0 from e0 and mu0', 'frac d1 dn sqrt shift d7 d3 d2 shift d7 d3 d3 eq', '299792458');
+expect('proton mass', 'shift d7 d0 d1 eq', '1.672621777E-27');
+expect('Planck', 'shift d7 d0 d6 eq', '6.62606957E-34');
+expect('standard atmosphere', 'shift d7 d4 d0 eq', '101325');
+expect('cm to in', 'shift mode d2 d5 shift d8 d0 d2 eq', '1.968503937');
+expect('g to oz', 'shift mode d2 d1 d0 d0 shift d8 d2 d2 eq', '3.527396584');
+expect('C to F', 'shift mode d2 neg d3 d1 shift d8 d3 d8 eq', '-23.8');
+expect('km/h to m/s', 'd3 d6 shift d8 d1 d9 eq', '10');
+expect('mile to km', 'd1 shift d8 d0 d7 eq', '1.609344');
+expect('conversion after result', 'd2 eq shift d8 d0 d1 eq', '5.08');
 /* ---------- S-30 sequences on the N-99 ---------- */
 /* an exact N-99 form (roots, π, fractions) worked out */
 function exact(s) {
@@ -118,6 +189,12 @@ function exact(s) {
 }
 /* a screen number: thousands separators dropped, and a fraction (a u b ⌟ c, a ⌟ b ⌟ c or b ⌟ c) worked out */
 function num(s) {
+  var rm = /^(-?)(\d+)\.(\d*?)((?:\d\u0305)+)$/.exec(String(s));
+  if (rm) {
+    var per = rm[4].replace(/\u0305/g, ''), pre = rm[3];
+    var rv = +rm[2] + ((+(pre + per)) - (+(pre || '0'))) / (Math.pow(10, pre.length) * (Math.pow(10, per.length) - 1));
+    return rm[1] ? -rv : rv;
+  }
   var ex = exact(s);
   if (ex !== null) return ex;
   s = String(s).replace(/[,\u2019']/g, '');

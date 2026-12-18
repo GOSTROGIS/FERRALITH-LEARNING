@@ -9,7 +9,7 @@
 .n99-solar { display: block; width: 42%; height: 22px; border-radius: 3px; background: linear-gradient(180deg, rgb(52, 40, 38), rgb(30, 24, 22)); box-shadow: inset 0 0 0 1px rgb(70, 60, 56); }
 .n99-lcd { background: rgb(204, 210, 212); color: rgb(18, 20, 22); border: 4px solid rgb(64, 66, 70); border-radius: 8px; padding: 3px 8px 6px; min-height: 92px; display: grid; grid-template-rows: auto 1fr auto; }
 .n99-lcd.is-off { background: rgb(186, 192, 194); }
-.n99-ind { display: flex; flex-wrap: nowrap; overflow: hidden; gap: 0 6px; min-height: 13px; font: 700 9px/1.3 var(--font-body, sans-serif); letter-spacing: 0.03em; }
+.n99-ind { display: flex; flex-wrap: nowrap; overflow: hidden; gap: 0 4px; min-height: 13px; font: 700 8.5px/1.3 var(--font-body, sans-serif); letter-spacing: 0.03em; }
 .n99-ind span { opacity: 0.1; }
 .n99-ind span.on { opacity: 1; }
 .n99-ind .n99-math { margin-left: auto; }
@@ -77,3 +77,18 @@
   .ti-k.n99-knum, .ti-k.n99-kgreen { min-height: 32px; }
   .n99-pad { height: 70px; }
 }
+/* recurring period, integral, sums and products, the SOLVE screen, two-digit number prompts */
+.n99-lcd .nrd { border-top: 1.5px solid currentColor; padding-top: 1px; display: inline-flex; align-items: center; }
+.n99-lcd .nint { display: inline-flex; align-items: center; margin-right: 1px; }
+.n99-lcd .nis { font-size: 1.5em; line-height: 1; }
+.n99-lcd .nil { display: inline-flex; flex-direction: column; justify-content: space-between; font-size: 0.6em; line-height: 1.1; margin-left: -1px; min-height: 2.3em; }
+.n99-lcd .niu, .n99-lcd .nid { display: inline-flex; align-items: center; justify-content: center; }
+.n99-lcd .nbig { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; margin: 0 1px; }
+.n99-lcd .nbig .niu, .n99-lcd .nbig .nid { font-size: 0.6em; line-height: 1.1; }
+.n99-lcd .nbs { font-size: 1.15em; line-height: 1; }
+.n99-lcd .nbar { display: inline-block; width: 1.5px; height: 1.3em; background: currentColor; vertical-align: middle; margin-left: 1px; }
+.n99-lcd.is-solve .n99-out { display: block; font-size: 17px; line-height: 1.25; }
+.n99-sl { display: flex; justify-content: space-between; gap: 10px; }
+.n99-sl span:last-child { display: inline-flex; align-items: center; justify-content: flex-end; }
+.n99-menu.n99-menu1 { grid-template-columns: 1fr; }
+.n99-menu.n99-menu1 span:last-child { text-align: right; }
