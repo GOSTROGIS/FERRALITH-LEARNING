@@ -227,6 +227,31 @@ expect('STAT FREQ off by default', 'mode d3 d1 d4 eq', 'X', 'editor.c');
 expect('STAT DEL deletes a row', 'mode d3 d1 d4 eq d5 eq up del', 1, 'editor.rows');
 expect('STAT leaving clears data', LIN + 'ac mode d1 mode d3 d2 ac shift d1 d4 d1 eq', 'Math ERROR', 'error');
 expect('COMP after STAT is Math again', LIN + 'ac mode d1', true, 'ind.Math');
+/* BASE-N */
+var BN = 'mode d4 ';
+expect('BASE-N starts at Dec 0', BN, '0');
+expect('BASE-N label', BN, 'Dec', 'base');
+expect('BASE-N switch to Bin', BN + 'log', '0000000000000000');
+expect('BASE-N binary add', BN + 'log d1 d1 add d1 eq', '0000000000000100');
+expect('BASE-N hex add', BN + 'log d1 d1 add d1 eq ac pow d1 tan add d1 eq', '00000020');
+expect('BASE-N octal add', BN + 'log d1 d1 add d1 eq ac pow d1 tan add d1 eq ac ln d7 add d1 eq', '00000000010');
+var BS = function (n) { return 'shift d3 dn d' + n + ' '; };
+expect('BASE-N per-value modes', BN + 'ac sq ' + BS(1) + 'd1 d0 add ' + BS(2) + 'd1 d0 add ' + BS(3) + 'd1 d0 add ' + BS(4) + 'd1 d0 eq', '36');
+expect('BASE-N 15x37', BN + 'ac sq d1 d5 mul d3 d7 eq', '555');
+expect('BASE-N to hex', BN + 'ac sq d1 d5 mul d3 d7 eq pow', '0000022B');
+expect('BASE-N to bin', BN + 'ac sq d1 d5 mul d3 d7 eq pow log', '0000001000101011');
+expect('BASE-N to oct', BN + 'ac sq d1 d5 mul d3 d7 eq pow log ln', '00000001053');
+var BB = BN + 'log ac ';
+expect('BASE-N and', BB + 'd1 d0 d1 d0 shift d3 d1 d1 d1 d0 d0 eq', '0000000000001000');
+expect('BASE-N or', BB + 'd1 d0 d1 d1 shift d3 d2 d1 d1 d0 d1 d0 eq', '0000000000011011');
+expect('BASE-N xor', BB + 'd1 d0 d1 d0 shift d3 d3 d1 d1 d0 d0 eq', '0000000000000110');
+expect('BASE-N xnor', BB + 'd1 d1 d1 d1 shift d3 d4 d1 d0 d1 eq', '1111111111110101');
+expect('BASE-N Not', BB + 'shift d3 d5 d1 d0 d1 d0 rp eq', '1111111111110101');
+expect('BASE-N Neg', BB + 'shift d3 d6 d1 d0 d1 d1 d0 d1 rp eq', '1111111111010011');
+expect('BASE-N Neg decimal', BN + 'shift d3 d6 d5 rp eq', '-5');
+expect('BASE-N division cuts the fraction', BN + 'd7 div d2 eq', '3');
+expect('BASE-N binary overflow', BB + 'd1 d1 d1 d1 d1 d1 d1 d1 d1 d1 d1 d1 d1 d1 d1 mul d1 d0 eq', 'Math ERROR', 'error');
+expect('BASE-N Line display', BN, false, 'ind.Math');
 /* ---------- S-30 sequences on the N-99 ---------- */
 /* an exact N-99 form (roots, π, fractions) worked out */
 function exact(s) {

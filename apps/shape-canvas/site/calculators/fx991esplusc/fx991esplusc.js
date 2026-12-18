@@ -422,7 +422,7 @@ var FerralithN99 = (function (G) {
     sinh: 'sinh(', cosh: 'cosh(', tanh: 'tanh(', asinh: 'sinh⁻¹(', acosh: 'cosh⁻¹(', atanh: 'tanh⁻¹(',
     log: 'log(', ln: 'ln(', pol: 'Pol(', rec: 'Rec(', arg: 'arg(', conjg: 'Conjg(', gcd: 'GCD(', lcm: 'LCM(', int: 'Int(', intg: 'Intg(', ranint: 'RanInt#(', rnd: 'Rnd(',
     sqrtl: '√(', cbrtl: '∛(', tenl: '10^(', expl: 'e^(', absl: 'Abs(', powl: '^(', rootl: 'ˣ√(',
-    integl: '∫(', derivl: 'd/dx(', suml: 'Σ(', prodl: 'Π(', normP: 'P(', normQ: 'Q(', normR: 'R('
+    integl: '∫(', derivl: 'd/dx(', suml: 'Σ(', prodl: 'Π(', normP: 'P(', normQ: 'Q(', normR: 'R(', bnot: 'Not(', bneg: 'Neg('
   };
   var POST = { x2: '²', x3: '³', xinv: '⁻¹', fact: '!', pct: '%', dmsm: '°', ru: 'ʳ', gu: 'ᵍ', du: '°' };
 
@@ -1050,6 +1050,7 @@ var FerralithN99 = (function (G) {
   C.done = function () { return this.res !== null && !this.editing; };
   /* a statement: an expression, or (in CALC) a variable = an expression */
   C.evalStmt = function (row) {
+    if (this.mode === 'BASE-N') return this.baseEval(row);
     var lr = splitTop(row, 'EQ');
     if (lr.length === 1) return this.evalRow(row);
     if (lr.length !== 2 || !this.ask || lr[0].length !== 1 || lr[0][0].a !== 'var') throw new Err(SYNTAX);
@@ -1097,7 +1098,7 @@ var FerralithN99 = (function (G) {
     this.res = null; this.editing = true; this.view = null;
   };
   /* a key that types something: after a result it starts a new entry (an operator first puts Ans in front) */
-  var OPFIRST = { '+': 1, '−': 1, '×': 1, '÷': 1, x2: 1, x3: 1, xinv: 1, fact: 1, pct: 1, nPr: 1, nCr: 1, '÷R': 1, powl: 1, rootl: 1, dmsm: 1, conv: 1 };
+  var OPFIRST = { band: 1, bor: 1, bxor: 1, bxnor: 1, '+': 1, '−': 1, '×': 1, '÷': 1, x2: 1, x3: 1, xinv: 1, fact: 1, pct: 1, nPr: 1, nCr: 1, '÷R': 1, powl: 1, rootl: 1, dmsm: 1, conv: 1 };
   C.type = function (item) {
     if (this.done() || this.prompt) {
       var opf = (item.k === 'ch' && OPFIRST[item.a]) || (item.k === 'tpl' && (item.a === 'pow' || item.a === 'sq'));
@@ -1398,6 +1399,101 @@ var FerralithN99 = (function (G) {
     else this.type({ k: 'ch', a: 'sv', f: f, t: label });
   };
 
+  /* ---------- BASE-N mode ----------
+     Whole numbers only: decimal, hexadecimal, binary or octal. Binary uses 16 bits, the others 32, negative
+     values as two's complement. A fractional part of a result is cut off. */
+  var BASES = { Dec: 10, Hex: 16, Bin: 2, Oct: 8 }, BPRE = { d: 'Dec', h: 'Hex', b: 'Bin', o: 'Oct' };
+  function bitsOf(base) { return base === 'Bin' ? 16 : 32; }
+  function wrapTo(x, base) {
+    if (base === 'Bin') return ((x & 0xFFFF) ^ 0x8000) - 0x8000;
+    return x | 0;
+  }
+  function inRange(x, base) {
+    var b = bitsOf(base), lo = -Math.pow(2, b - 1), hi = Math.pow(2, b - 1) - 1;
+    if (x < lo || x > hi || !isFinite(x)) throw new Err(MATH);
+    return x;
+  }
+  function baseText(n, base) {
+    if (base === 'Dec') return String(n);
+    if (base === 'Bin') return ((n & 0xFFFF) >>> 0).toString(2).padStart(16, '0');
+    if (base === 'Oct') return (n >>> 0).toString(8).padStart(11, '0');
+    return (n >>> 0).toString(16).toUpperCase().padStart(8, '0');
+  }
+  function BP(calc, row) { this.c = calc; this.t = row; this.i = 0; }
+  BP.prototype.at = function (a) { var t = this.t[this.i]; return !!t && t.k === 'ch' && t.a === a; };
+  BP.prototype.all = function () { var v = this.orx(); if (this.i < this.t.length) throw new Err(SYNTAX); return v; };
+  BP.prototype.orx = function () {
+    var v = this.andx(), base = this.c.base;
+    while (this.at('bor') || this.at('bxor') || this.at('bxnor')) {
+      var op = this.t[this.i++].a, r = this.andx();
+      v = wrapTo(op === 'bor' ? (v | r) : op === 'bxor' ? (v ^ r) : ~(v ^ r), base);
+    }
+    return v;
+  };
+  BP.prototype.andx = function () {
+    var v = this.sum();
+    while (this.at('band')) { this.i++; v = wrapTo(v & this.sum(), this.c.base); }
+    return v;
+  };
+  BP.prototype.sum = function () {
+    var v = this.prod();
+    while (this.at('+') || this.at('−')) { var op = this.t[this.i++].a, r = this.prod(); v = inRange(op === '+' ? v + r : v - r, this.c.base); }
+    return v;
+  };
+  BP.prototype.prod = function () {
+    var v = this.unary();
+    while (this.at('×') || this.at('÷')) {
+      var op = this.t[this.i++].a, r = this.unary();
+      if (op === '×') v = inRange(v * r, this.c.base);
+      else { if (r === 0) throw new Err(MATH); v = inRange(Math.trunc(v / r), this.c.base); }
+    }
+    return v;
+  };
+  BP.prototype.unary = function () {
+    if (this.at('(−)')) { this.i++; return inRange(-this.unary(), this.c.base); }
+    return this.atom();
+  };
+  BP.prototype.atom = function () {
+    var t = this.t[this.i], c = this.c, base = c.base;
+    if (!t || t.k !== 'ch') throw new Err(SYNTAX);
+    if (t.a === 'bpre') { this.i++; base = BPRE[t.n]; t = this.t[this.i]; if (!t) throw new Err(SYNTAX); }
+    if (/^[0-9]$/.test(t.a) || t.a === 'hx') {
+      var s = '';
+      while (this.t[this.i] && this.t[this.i].k === 'ch' && (/^[0-9]$/.test(this.t[this.i].a) || this.t[this.i].a === 'hx')) s += this.t[this.i++].t;
+      var B = BASES[base];
+      for (var k = 0; k < s.length; k++) if (parseInt(s[k], 16) >= B) throw new Err(SYNTAX);
+      var val = parseInt(s, B);
+      if (base === 'Dec') return inRange(val, 'Dec');
+      var bits = bitsOf(base);
+      if (val >= Math.pow(2, bits)) throw new Err(MATH);
+      if (val >= Math.pow(2, bits - 1)) val -= Math.pow(2, bits);
+      return val;
+    }
+    this.i++;
+    switch (t.a) {
+      case '(': { var v = this.orx(); if (this.at(')')) this.i++; else if (this.i < this.t.length) throw new Err(SYNTAX); return v; }
+      case 'Ans': return inRange(Math.trunc(c.ansV.v), c.base);
+      case 'var': return inRange(Math.trunc(c.mem[t.v].v), c.base);
+      case 'fn':
+        if (t.f === 'bnot' || t.f === 'bneg') {
+          var a = this.orx();
+          if (this.at(')')) this.i++; else if (this.i < this.t.length) throw new Err(SYNTAX);
+          return t.f === 'bnot' ? wrapTo(~a, c.base) : inRange(-a, c.base);
+        }
+    }
+    throw new Err(SYNTAX);
+  };
+  var BASEKEY = { sq: 'Dec', pow: 'Hex', log: 'Bin', ln: 'Oct' }, HEXKEY = { neg: 'A', dms: 'B', hyp: 'C', sin: 'D', cos: 'E', tan: 'F' };
+  C.baseKey = function (id, sh, al) {
+    if (sh && id === 'd3') { this.openMenu('basemenu'); return true; }
+    if (sh || al) return false;
+    if (BASEKEY[id]) { this.base = BASEKEY[id]; return true; }
+    if (HEXKEY[id]) { this.type({ k: 'ch', a: 'hx', t: HEXKEY[id] }); return true; }
+    if (id === 'dot' || id === 'ee' || id === 'frac' || id === 'sqrt' || id === 'inv' || id === 'logab' || id === 'eng' || id === 'sd') return true;
+    return false;
+  };
+  C.baseEval = function (row) { return vint(new BP(this, row).all()); };
+
   /* ---------- ∫, d/dx, Σ, Π ---------- */
   C.withX = function (x, fn) {
     var old = this.mem.X;
@@ -1607,6 +1703,7 @@ var FerralithN99 = (function (G) {
     reg: [STATSUB.reg.map(function (e) { return e[0]; })], regq: [STATSUB.regq.map(function (e) { return e[0]; })],
     mm1: [STATSUB.mm1.map(function (e) { return e[0]; })], mm2: [STATSUB.mm2.map(function (e) { return e[0]; })],
     distr: [STATSUB.distr.map(function (e) { return e[0]; })],
+    basemenu: [['1:and', '2:or', '3:xor', '4:xnor', '5:Not', '6:Neg'], ['1:d', '2:h', '3:b', '4:o']],
     table: [['1:f(x)', '2:f(x),g(x)']],
     disp: [['1:Dot', '2:Comma']]
   };
@@ -1618,6 +1715,12 @@ var FerralithN99 = (function (G) {
     this.stat = null; this.editor = null;
     this.hist = []; this.preV = vint(0); this.clearEntry();
     if (FORCE_LINE[name]) { this.ioForced = this.set.io; this.set.io = 'line'; }
+    if (name === 'BASE-N') {
+      this.base = 'Dec';
+      this.ansV = vint(0);
+      this.res = { v: vint(0), shown: 'dec', first: 'dec', eng: null };
+      this.editing = false;
+    }
   };
   C.menuKey = function (id) {
     var m = this.menu;
@@ -1683,6 +1786,11 @@ var FerralithN99 = (function (G) {
         if (k === 1) { this.stat.rows.splice(this.editor.r, 0, { X: vint(0), Y: vint(0), FREQ: vint(1) }); if (this.stat.rows.length > this.statMax()) this.stat.rows.length = this.statMax(); }
         else { this.stat.rows = []; this.editor.r = 0; this.editor.top = 0; }
         return;
+      case 'basemenu':
+        if (page === 1) { this.type({ k: 'ch', a: 'bpre', n: 'dhbo'.charAt(k - 1), t: 'dhbo'.charAt(k - 1) }); return; }
+        if (k <= 4) { var op = ['band', 'bor', 'bxor', 'bxnor'][k - 1]; this.type(ch(op, ' ' + op.slice(1) + ' ')); return; }
+        this.type(fnItem(k === 5 ? 'bnot' : 'bneg'));
+        return;
       case 'sum1': case 'sum2': case 'var1': case 'var2': case 'reg': case 'regq': case 'mm1': case 'mm2': case 'distr':
         this.statPick(id, k); return;
       case 'setup':
@@ -1738,6 +1846,7 @@ var FerralithN99 = (function (G) {
     if (this.ask && this.askKey(id, sh, al)) return;
     if (this.editor && this.editorKey(id, sh, al)) return;
     if (sh && id === 'd1' && this.mode === 'STAT') { this.openMenu('statmenu', null); return; }
+    if (this.mode === 'BASE-N' && this.baseKey(id, sh, al)) return;
     if (this.recall) { this.recall = null; if (id === 'ac') return; }
     if (this.storing) {
       this.storing = false;
@@ -1977,6 +2086,7 @@ var FerralithN99 = (function (G) {
         exp: '', html: esc(r.pair[0]) + parts[0].html + (comma ? '; ' : ', ') + esc(r.pair[1]) + parts[1].html, pair: [parts[0].main + (parts[0].exp ? 'E' + parts[0].exp : ''), parts[1].main] };
     }
     if (v.iv) return this.cplxResult(r);
+    if (this.mode === 'BASE-N' && !r.factors) { var bt = baseText(Math.trunc(v.v), this.base); return { main: bt, exp: '', html: esc(bt) }; }
     if (r.dms) { var d = fmtDMS(v.v); return { main: d, exp: '', html: esc(d) }; }
     if (r.shown === 'rec' && v.x) {
       var rp = recurParts(exRational(v.x));
@@ -2053,11 +2163,12 @@ var FerralithN99 = (function (G) {
     var math = this.set.io === 'math';
     var inHtml = math ? this.rowHtml(this.root, this.done() ? null : this.path, 0) : this.lineHtml();
     var top = this.lineText(this.root);
+    if (this.mode === 'BASE-N') inHtml += '<span class="n99-base">' + esc(this.base) + '</span>';
     if (this.res && this.done()) {
       var r = this.result(this.res), extra = '';
       if (this.res.sto) { inHtml += '<span class="nk">→' + esc(this.res.sto) + '</span>'; top += '→' + this.res.sto; }
       if (this.res.mplus) { extra = this.res.mplus > 0 ? 'M+' : 'M−'; inHtml += '<span class="nk"> ' + extra + '</span>'; top += ' ' + extra; }
-      return { main: r.main, exp: r.exp, ind: ind, top: top, inHtml: inHtml, outHtml: r.html, result: true, pair: r.pair || null };
+      return { main: r.main, exp: r.exp, ind: ind, top: top, inHtml: inHtml, outHtml: r.html, result: true, pair: r.pair || null, base: this.mode === 'BASE-N' ? this.base : null };
     }
     return { main: '', exp: '', ind: ind, top: top, inHtml: inHtml || (math ? '' : ''), outHtml: '', editing: true };
   };
