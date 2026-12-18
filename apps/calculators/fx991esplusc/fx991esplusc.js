@@ -422,7 +422,7 @@ var FerralithN99 = (function (G) {
     sinh: 'sinh(', cosh: 'cosh(', tanh: 'tanh(', asinh: 'sinh⁻¹(', acosh: 'cosh⁻¹(', atanh: 'tanh⁻¹(',
     log: 'log(', ln: 'ln(', pol: 'Pol(', rec: 'Rec(', arg: 'arg(', conjg: 'Conjg(', gcd: 'GCD(', lcm: 'LCM(', int: 'Int(', intg: 'Intg(', ranint: 'RanInt#(', rnd: 'Rnd(',
     sqrtl: '√(', cbrtl: '∛(', tenl: '10^(', expl: 'e^(', absl: 'Abs(', powl: '^(', rootl: 'ˣ√(',
-    integl: '∫(', derivl: 'd/dx(', suml: 'Σ(', prodl: 'Π('
+    integl: '∫(', derivl: 'd/dx(', suml: 'Σ(', prodl: 'Π(', normP: 'P(', normQ: 'Q(', normR: 'R('
   };
   var POST = { x2: '²', x3: '³', xinv: '⁻¹', fact: '!', pct: '%', dmsm: '°', ru: 'ʳ', gu: 'ᵍ', du: '°' };
 
@@ -517,7 +517,23 @@ var FerralithN99 = (function (G) {
     return snap(r);
   }
 
-  /* ---------- numerical integration (Gauss-Kronrod 7-15) ---------- */
+  /* ---------- statistics ---------- */
+  var STYPES = ['1-VAR', 'A+BX', '_+CX²', 'ln X', 'e^X', 'A•B^X', 'A•X^B', '1/X'];
+  /* the standard normal distribution: P(t) is the area left of t */
+  function phiCdf(t) {
+    var a = Math.abs(t), pdf = Math.exp(-t * t / 2) / Math.sqrt(2 * Math.PI), tail;
+    if (a <= 7) {
+      var term = a, sum = a;
+      for (var k = 1; k < 400 && Math.abs(term) > 1e-17 * Math.abs(sum); k++) { term *= a * a / (2 * k + 1); sum += term; }
+      tail = 0.5 - pdf * sum;
+    } else {
+      var cf = 0;
+      for (var j = 60; j >= 1; j--) cf = j / (a + cf);
+      tail = pdf / (a + cf);
+    }
+    return t < 0 ? tail : 1 - tail;
+  }
+
   var XGK = [0.991455371120812639206854697526329, 0.949107912342758524526189684047851, 0.864864423359769072789712788640926,
     0.741531185599394439863864773280788, 0.586087235467691130294144845693013, 0.405845151377397166906606412076961,
     0.207784955007898467600689403773245, 0];
@@ -578,7 +594,7 @@ var FerralithN99 = (function (G) {
   function startsValue(t) {
     if (!t) return false;
     if (t.k === 'tpl') return t.a !== 'pow' && t.a !== 'sq';
-    return /^[0-9.]$/.test(t.a) || t.a === '(' || t.a === 'π' || t.a === 'e' || t.a === 'i' || t.a === 'Ans' || t.a === 'PreAns' || t.a === 'Ran#' || t.a === 'var' || t.a === 'fn' || t.a === 'const';
+    return /^[0-9.]$/.test(t.a) || t.a === '(' || t.a === 'π' || t.a === 'e' || t.a === 'i' || t.a === 'Ans' || t.a === 'PreAns' || t.a === 'Ran#' || t.a === 'var' || t.a === 'fn' || t.a === 'const' || t.a === 'sv';
   }
   /* implied multiplication binds tighter than nPr, × and ÷ */
   P.prototype.impl = function () {
@@ -589,7 +605,10 @@ var FerralithN99 = (function (G) {
   /* metric conversion commands come after the value they convert */
   P.prototype.conv = function () {
     var v = this.neg();
-    while (this.at('conv')) v = convert(this.next().n, v);
+    while (this.at('conv') || this.at('est')) {
+      var t = this.next();
+      v = t.a === 'conv' ? convert(t.n, v) : this.c.estimate(t.f, realOnly(v));
+    }
     return v;
   };
   P.prototype.neg = function () {
@@ -734,6 +753,7 @@ var FerralithN99 = (function (G) {
       case 'Ran#': return VQ(q(Math.floor(c.random() * 1000), 1000));
       case 'var': return c.mem[t.v];
       case 'const': return V(CONST[t.n - 1][1]);
+      case 'sv': return c.statVar(t.f);
       case '(': { var v = this.sum(); this.close(); return v; }
       case 'fn': if (LAZY[t.f]) return c.calculus(LAZY[t.f], this.rawArgs()); return c.fn(t.f, this.args());
     }
@@ -745,8 +765,11 @@ var FerralithN99 = (function (G) {
   var C = Calc.prototype;
   C.reset = function (what) {
     if (what === 'all' || what === 'setup') {
-      this.set = { io: 'math', angle: 'Deg', fix: null, sci: null, norm: 1, frac: 'dc', rdec: true, comma: false };
+      this.set = { io: 'math', angle: 'Deg', fix: null, sci: null, norm: 1, frac: 'dc', rdec: true, comma: false, cmplx: 'a+bi', statFreq: false, table: 2 };
       this.mode = 'COMP';
+      this.ioForced = null;
+      this.stat = null;
+      this.editor = null;
     }
     if (what === 'all' || what === 'memory') {
       this.mem = {};
@@ -899,6 +922,9 @@ var FerralithN99 = (function (G) {
         var g = gcd(Math.round(a[0].v), Math.round(a[1].v));
         return f === 'gcd' ? vint(g) : vint(Math.abs(Math.round(a[0].v) * Math.round(a[1].v)) / g);
       }
+      case 'normP': one(); return snap(phiCdf(x.v));
+      case 'normQ': one(); return snap(Math.abs(phiCdf(x.v) - 0.5));
+      case 'normR': one(); return snap(1 - phiCdf(x.v));
       case 'int': one(); return VQ([Math.trunc(x.v), 1]);
       case 'intg': one(); return VQ([Math.floor(x.v + 1e-12 * Math.abs(x.v)), 1]);
       case 'ranint': {
@@ -1136,6 +1162,242 @@ var FerralithN99 = (function (G) {
     r.factors = out;
   };
 
+  /* ---------- STAT mode ----------
+     Data rows hold X, Y and FREQ. The FREQ column shows when the STAT setup item is ON. */
+  C.statCols = function () {
+    var c = ['X'];
+    if (this.stat.type !== '1-VAR') c.push('Y');
+    if (this.set.statFreq) c.push('FREQ');
+    return c;
+  };
+  C.statMax = function () {
+    var c = this.statCols().length;
+    return c === 1 ? 40 : c === 3 ? 26 : this.set.statFreq ? 20 : 40;
+  };
+  C.setStatType = function (k) {
+    var type = STYPES[k - 1], old = this.stat;
+    if (!old || (old.type === '1-VAR') !== (type === '1-VAR')) this.stat = { type: type, rows: [] };
+    else old.type = type;
+    this.editor = { r: 0, c: 0, top: 0 };
+    this.root = []; this.path = []; this.i = 0; this.res = null; this.editing = true;
+  };
+  /* the data as numbers: [x, y, freq] */
+  C.statData = function () {
+    var self = this;
+    if (!this.stat || !this.stat.rows.length) throw new Err(MATH);
+    return this.stat.rows.map(function (r) { return [r.X.v, r.Y ? r.Y.v : 0, self.set.statFreq ? r.FREQ.v : 1]; });
+  };
+  C.sums = function (tx, ty) {
+    var S = { n: 0, x: 0, y: 0, xx: 0, yy: 0, xy: 0, x3: 0, x2y: 0, x4: 0 };
+    this.statData().forEach(function (d) {
+      var x = tx ? tx(d[0]) : d[0], y = ty ? ty(d[1]) : d[1], f = d[2];
+      if (f < 0) throw new Err(MATH);
+      S.n += f; S.x += f * x; S.y += f * y; S.xx += f * x * x; S.yy += f * y * y; S.xy += f * x * y;
+      S.x3 += f * x * x * x; S.x2y += f * x * x * y; S.x4 += f * x * x * x * x;
+    });
+    return S;
+  };
+  function lnPos(v) { if (v <= 0) throw new Err(MATH); return Math.log(v); }
+  /* regression coefficients for the current type: {A, B, C, r} */
+  C.regression = function () {
+    var t = this.stat.type, tx = null, ty = null;
+    if (t === '1-VAR') throw new Err(MATH);
+    if (t === '_+CX²') {
+      var Q = this.sums(), M = [[Q.n, Q.x, Q.xx, Q.y], [Q.x, Q.xx, Q.x3, Q.xy], [Q.xx, Q.x3, Q.x4, Q.x2y]], i, j, k;
+      for (i = 0; i < 3; i++) {
+        var piv = i;
+        for (j = i + 1; j < 3; j++) if (Math.abs(M[j][i]) > Math.abs(M[piv][i])) piv = j;
+        var tmp = M[i]; M[i] = M[piv]; M[piv] = tmp;
+        if (Math.abs(M[i][i]) < 1e-300) throw new Err(MATH);
+        for (j = 0; j < 3; j++) if (j !== i) { var fct = M[j][i] / M[i][i]; for (k = i; k < 4; k++) M[j][k] -= fct * M[i][k]; }
+      }
+      return { A: M[0][3] / M[0][0], B: M[1][3] / M[1][1], C: M[2][3] / M[2][2] };
+    }
+    if (t === 'ln X' || t === 'A•X^B') tx = lnPos;
+    if (t === '1/X') tx = function (x) { if (x === 0) throw new Err(MATH); return 1 / x; };
+    if (t === 'e^X' || t === 'A•B^X' || t === 'A•X^B') ty = lnPos;
+    var S = this.sums(tx, ty), dx = S.n * S.xx - S.x * S.x, dy = S.n * S.yy - S.y * S.y;
+    if (dx === 0) throw new Err(MATH);
+    var b = (S.n * S.xy - S.x * S.y) / dx, a = (S.y - b * S.x) / S.n, r = dy === 0 ? NaN : (S.n * S.xy - S.x * S.y) / Math.sqrt(dx * dy);
+    if (t === 'e^X' || t === 'A•X^B') return { A: Math.exp(a), B: b, r: r };
+    if (t === 'A•B^X') return { A: Math.exp(a), B: Math.exp(b), r: r };
+    return { A: a, B: b, r: r };
+  };
+  function median(vals) { var n = vals.length; if (!n) throw new Err(MATH); return n % 2 ? vals[(n - 1) / 2] : (vals[n / 2 - 1] + vals[n / 2]) / 2; }
+  C.statVar = function (f) {
+    if (this.mode !== 'STAT') throw new Err(SYNTAX);
+    var paired = this.stat.type !== '1-VAR', S;
+    function sd(n, s, ss, d) { var v = (ss - s * s / n) / (n - d); if (n - d <= 0) throw new Err(MATH); return Math.sqrt(Math.max(0, v)); }
+    switch (f) {
+      case 'Sxx': case 'Sx': case 'Syy': case 'Sy': case 'Sxy': case 'Sx3': case 'Sx2y': case 'Sx4': case 'n': S = this.sums();
+    }
+    switch (f) {
+      case 'Sxx': return snap(S.xx);
+      case 'Sx': return snap(S.x);
+      case 'Syy': return snap(S.yy);
+      case 'Sy': return snap(S.y);
+      case 'Sxy': return snap(S.xy);
+      case 'Sx3': return snap(S.x3);
+      case 'Sx2y': return snap(S.x2y);
+      case 'Sx4': return snap(S.x4);
+      case 'n': return snap(S.n);
+    }
+    S = this.sums();
+    if (S.n === 0) throw new Err(MATH);
+    switch (f) {
+      case 'mx': return snap(S.x / S.n);
+      case 'my': return snap(S.y / S.n);
+      case 'ox': return snap(sd(S.n, S.x, S.xx, 0));
+      case 'sx': return snap(sd(S.n, S.x, S.xx, 1));
+      case 'oy': return snap(sd(S.n, S.y, S.yy, 0));
+      case 'sy': return snap(sd(S.n, S.y, S.yy, 1));
+    }
+    var d = this.statData();
+    var xs = d.map(function (e) { return e[0]; }), ys = d.map(function (e) { return e[1]; });
+    switch (f) {
+      case 'minX': return snap(Math.min.apply(null, xs));
+      case 'maxX': return snap(Math.max.apply(null, xs));
+      case 'minY': return snap(Math.min.apply(null, ys));
+      case 'maxY': return snap(Math.max.apply(null, ys));
+    }
+    if (f === 'Q1' || f === 'med' || f === 'Q3') {
+      /* every value counted by its frequency, then the median of the whole list and of its lower and upper halves */
+      var list = [];
+      d.forEach(function (e) { if (e[2] !== Math.round(e[2]) || e[2] < 0 || e[2] > 1e4) throw new Err(MATH); for (var k = 0; k < e[2]; k++) list.push(e[0]); });
+      list.sort(function (a, b) { return a - b; });
+      var n = list.length, h = Math.floor(n / 2);
+      if (f === 'med') return snap(median(list));
+      if (n === 1) return snap(list[0]);
+      return snap(median(f === 'Q1' ? list.slice(0, h) : list.slice(n - h)));
+    }
+    var R = this.regression();
+    if (f === 'A') return snap(R.A);
+    if (f === 'B') return snap(R.B);
+    if (f === 'C') { if (R.C === undefined) throw new Err(SYNTAX); return snap(R.C); }
+    if (f === 'r') { if (!isFinite(R.r)) throw new Err(MATH); return snap(R.r); }
+    throw new Err(SYNTAX);
+  };
+  /* x̂, x̂1, x̂2 and ŷ after a value, and ▶t (the normalized variate) */
+  C.estimate = function (f, v) {
+    if (this.mode !== 'STAT') throw new Err(SYNTAX);
+    var x = v.v;
+    if (f === 'tnorm') {
+      var S = this.sums();
+      var sdv = Math.sqrt(Math.max(0, (S.xx - S.x * S.x / S.n) / S.n));
+      if (!sdv) throw new Err(MATH);
+      return snap((x - S.x / S.n) / sdv);
+    }
+    var R = this.regression(), t = this.stat.type, A = R.A, B = R.B, y;
+    if (f === 'yhat') {
+      switch (t) {
+        case 'A+BX': y = A + B * x; break;
+        case '_+CX²': y = A + B * x + R.C * x * x; break;
+        case 'ln X': y = A + B * lnPos(x); break;
+        case 'e^X': y = A * Math.exp(B * x); break;
+        case 'A•B^X': y = A * Math.pow(B, x); break;
+        case 'A•X^B': y = A * Math.pow(x, B); break;
+        case '1/X': if (x === 0) throw new Err(MATH); y = A + B / x; break;
+      }
+      return snap(y);
+    }
+    if (t === '_+CX²') {
+      if (f === 'xhat') throw new Err(SYNTAX);
+      var C2 = R.C, disc = B * B - 4 * C2 * (A - x);
+      if (C2 === 0 || disc < 0) throw new Err(MATH);
+      return snap((-B + (f === 'xhat1' ? 1 : -1) * Math.sqrt(disc)) / (2 * C2));
+    }
+    if (f !== 'xhat') throw new Err(SYNTAX);
+    if (B === 0) throw new Err(MATH);
+    switch (t) {
+      case 'A+BX': y = (x - A) / B; break;
+      case 'ln X': y = Math.exp((x - A) / B); break;
+      case 'e^X': y = lnPos(x / A) / B; break;
+      case 'A•B^X': y = lnPos(x / A) / lnPos(B); break;
+      case 'A•X^B': if (x / A < 0) throw new Err(MATH); y = Math.pow(x / A, 1 / B); break;
+      case '1/X': if (x === A) throw new Err(MATH); y = B / (x - A); break;
+    }
+    return snap(y);
+  };
+  /* the Stat Editor: = puts the value in the cell and moves down, ▲ ▼ ◄ ► move, DEL deletes a row, AC leaves */
+  C.editorKey = function (id, sh, al) {
+    var e = this.editor, plain = !sh && !al, rows = this.stat.rows, cols = this.statCols();
+    if (sh && id === 'd1') { this.openMenu('statmenu', 'editor'); return true; }
+    if (!plain) {
+      if ((sh && (id === 'mplus' || id === 'rcl')) || (al && id === 'integ')) return true;
+      return false;
+    }
+    if (id === 'mplus') return true;
+    if (id === 'ac') { this.editor = null; this.startNew(false); this.res = null; return true; }
+    if (id === 'eq') {
+      if (!this.root.length) return true;
+      var v;
+      try { v = this.evalRow(this.root); } catch (x) { if (!(x instanceof Err)) throw x; this.err = x.name; return true; }
+      if (v.iv) { this.err = MATH; return true; }
+      if (e.r >= rows.length) {
+        if (rows.length >= this.statMax()) return true;
+        rows.push({ X: vint(0), Y: vint(0), FREQ: vint(1) });
+        e.r = rows.length - 1;
+      }
+      rows[e.r][cols[e.c]] = V(v.v, v.x);
+      this.root = []; this.path = []; this.i = 0;
+      e.r++;
+      if (e.r >= this.statMax()) e.r = this.statMax() - 1;
+      this.editorScroll();
+      return true;
+    }
+    if (this.root.length && (id === 'lt' || id === 'rt' || id === 'del')) return false;
+    if (id === 'dn') { e.r = e.r < rows.length ? e.r + 1 : 0; if (e.r >= this.statMax()) e.r = 0; this.editorScroll(); return true; }
+    if (id === 'up') { if (e.r > 0) e.r--; this.editorScroll(); return true; }
+    if (id === 'lt') { if (e.c > 0) e.c--; return true; }
+    if (id === 'rt') { if (e.c < cols.length - 1) e.c++; return true; }
+    if (id === 'del') { if (e.r < rows.length) rows.splice(e.r, 1); this.editorScroll(); return true; }
+    if (id === 'mode') return false;
+    return false;
+  };
+  C.editorScroll = function () {
+    var e = this.editor;
+    if (e.r < e.top) e.top = e.r;
+    if (e.r > e.top + 2) e.top = e.r - 2;
+  };
+  function cellText(v) { var t = trim(Number(v.v.toPrecision(6)).toString()); return t.length > 6 ? v.v.toExponential(1).replace('e+', 'e') : t; }
+  C.editorDisplay = function (ind) {
+    var e = this.editor, rows = this.stat.rows, cols = this.statCols(), h = '<div class="n99-ed n99-ed' + cols.length + '"><span class="n99-edn"></span>';
+    cols.forEach(function (c) { h += '<span class="n99-edh">' + c + '</span>'; });
+    for (var k = e.top; k < e.top + 3; k++) {
+      h += '<span class="n99-edn">' + (k + 1) + '</span>';
+      cols.forEach(function (c, ci) {
+        var on = k === e.r && ci === e.c, val = rows[k] ? cellText(rows[k][c]) : '';
+        h += '<span class="n99-edc' + (on ? ' is-cur' : '') + '">' + esc(val) + '</span>';
+      });
+    }
+    h += '</div>';
+    var cur = rows[e.r] ? rows[e.r][cols[e.c]] : null, out;
+    if (this.root.length) out = this.lineHtml();
+    else out = cur ? this.result({ v: cur, shown: 'dec' }).html : '';
+    var cr = cur ? this.result({ v: cur, shown: 'dec' }) : { main: '', exp: '' };
+    return { main: cr.main, exp: cr.exp, ind: ind, top: 'editor', inHtml: h, outHtml: out, editor: { r: e.r, c: cols[e.c], rows: rows.length } };
+  };
+  var STATSUB = {
+    sum1: [['1:Σx²', 'Sxx'], ['2:Σx', 'Sx']],
+    sum2: [['1:Σx²', 'Sxx'], ['2:Σx', 'Sx'], ['3:Σy²', 'Syy'], ['4:Σy', 'Sy'], ['5:Σxy', 'Sxy'], ['6:Σx³', 'Sx3'], ['7:Σx²y', 'Sx2y'], ['8:Σx⁴', 'Sx4']],
+    var1: [['1:n', 'n'], ['2:x̄', 'mx'], ['3:σx', 'ox'], ['4:sx', 'sx']],
+    var2: [['1:n', 'n'], ['2:x̄', 'mx'], ['3:σx', 'ox'], ['4:sx', 'sx'], ['5:ȳ', 'my'], ['6:σy', 'oy'], ['7:sy', 'sy']],
+    reg: [['1:A', 'A'], ['2:B', 'B'], ['3:r', 'r'], ['4:x̂', 'xhat'], ['5:ŷ', 'yhat']],
+    regq: [['1:A', 'A'], ['2:B', 'B'], ['3:C', 'C'], ['4:x̂1', 'xhat1'], ['5:x̂2', 'xhat2'], ['6:ŷ', 'yhat']],
+    mm1: [['1:minX', 'minX'], ['2:maxX', 'maxX'], ['3:Q1', 'Q1'], ['4:med', 'med'], ['5:Q3', 'Q3']],
+    mm2: [['1:minX', 'minX'], ['2:maxX', 'maxX'], ['3:minY', 'minY'], ['4:maxY', 'maxY']],
+    distr: [['1:P(', 'normP'], ['2:Q(', 'normQ'], ['3:R(', 'normR'], ['4:▶t', 'tnorm']]
+  };
+  var ESTS = { xhat: 1, xhat1: 1, xhat2: 1, yhat: 1, tnorm: 1 };
+  C.statPick = function (list, k) {
+    var it = STATSUB[list][k - 1];
+    if (!it) return;
+    var label = it[0].slice(2), f = it[1];
+    if (ESTS[f]) this.type({ k: 'ch', a: 'est', f: f, t: label });
+    else if (/^norm/.test(f)) this.type(fnItem(f));
+    else this.type({ k: 'ch', a: 'sv', f: f, t: label });
+  };
+
   /* ---------- ∫, d/dx, Σ, Π ---------- */
   C.withX = function (x, fn) {
     var old = this.mem.X;
@@ -1337,10 +1599,26 @@ var FerralithN99 = (function (G) {
     onoff: [['1:ON', '2:OFF']],
     cmplx: [['1:a+bi', '2:r∠θ']],
     cplxfn: [['1:arg', '2:Conjg', '3:▶r∠θ', '4:▶a+bi']],
+    stattype: [['1:1-VAR', '2:A+BX', '3:_+CX²', '4:ln X', '5:e^X', '6:A•B^X', '7:A•X^B', '8:1/X']],
+    statedit: [['1:Ins', '2:Del-A']],
+    statmenu: [['1:Type', '2:Data', '3:Sum', '4:Var', '5:Reg', '6:MinMax']],
+    sum1: [STATSUB.sum1.map(function (e) { return e[0]; })], sum2: [STATSUB.sum2.map(function (e) { return e[0]; })],
+    var1: [STATSUB.var1.map(function (e) { return e[0]; })], var2: [STATSUB.var2.map(function (e) { return e[0]; })],
+    reg: [STATSUB.reg.map(function (e) { return e[0]; })], regq: [STATSUB.regq.map(function (e) { return e[0]; })],
+    mm1: [STATSUB.mm1.map(function (e) { return e[0]; })], mm2: [STATSUB.mm2.map(function (e) { return e[0]; })],
+    distr: [STATSUB.distr.map(function (e) { return e[0]; })],
     table: [['1:f(x)', '2:f(x),g(x)']],
     disp: [['1:Dot', '2:Comma']]
   };
   C.openMenu = function (id, extra) { this.menu = { id: id, page: 0, extra: extra || null }; };
+  var FORCE_LINE = { STAT: 1, 'BASE-N': 1, MATRIX: 1, VECTOR: 1 };
+  C.enterMode = function (name) {
+    if (this.ioForced) { this.set.io = this.ioForced; this.ioForced = null; }
+    this.mode = name;
+    this.stat = null; this.editor = null;
+    this.hist = []; this.preV = vint(0); this.clearEntry();
+    if (FORCE_LINE[name]) { this.ioForced = this.set.io; this.set.io = 'line'; }
+  };
   C.menuKey = function (id) {
     var m = this.menu;
     if (m.id === 'const' || m.id === 'conv') {
@@ -1372,11 +1650,12 @@ var FerralithN99 = (function (G) {
       if (id === 'ac') this.menu = null;
       return;
     }
-    if (id === 'ac') { this.menu = null; return; }
+    if (id === 'ac') { if (!(m.id === 'stattype' && !this.stat)) this.menu = null; return; }
     if (id === 'dn' && MENUS[m.id].length > m.page + 1) { m.page++; return; }
     if (id === 'up' && m.page > 0) { m.page--; return; }
     if (!/^d[1-9]$/.test(id)) return;
     var k = +id.slice(1);
+    if (m.id === 'statmenu') { if (k > (m.extra === 'editor' ? 3 : 6)) return; this.menu = null; this.choose(m.id, 0, k, m.extra); return; }
     if (k > MENUS[m.id][m.page].length) return;
     this.menu = null;
     this.choose(m.id, m.page, k, m.extra);
@@ -1385,10 +1664,27 @@ var FerralithN99 = (function (G) {
     var st = this.set;
     switch (id) {
       case 'mode':
-        if (page === 0) this.mode = ['COMP', 'CMPLX', 'STAT', 'BASE-N', 'EQN', 'MATRIX', 'TABLE', 'VECTOR'][k - 1];
-        else this.mode = ['INEQ', 'VERIF', 'DIST'][k - 1];
-        this.hist = []; this.preV = vint(0); this.clearEntry();
+        this.enterMode(page === 0 ? ['COMP', 'CMPLX', 'STAT', 'BASE-N', 'EQN', 'MATRIX', 'TABLE', 'VECTOR'][k - 1] : ['INEQ', 'VERIF', 'DIST'][k - 1]);
+        if (this.mode === 'STAT') this.openMenu('stattype');
         return;
+      case 'stattype': this.setStatType(k); return;
+      case 'statmenu': {
+        var two = this.stat.type !== '1-VAR', q2 = this.stat.type === '_+CX²';
+        if (k === 1) { this.openMenu('stattype'); return; }
+        if (k === 2) { this.editor = this.editor || { r: 0, c: 0, top: 0 }; this.root = []; this.res = null; this.editing = true; return; }
+        if (extra === 'editor') { if (k === 3) this.openMenu('statedit'); return; }
+        if (k === 3) this.openMenu(two ? 'sum2' : 'sum1');
+        else if (k === 4) this.openMenu(two ? 'var2' : 'var1');
+        else if (k === 5) this.openMenu(two ? (q2 ? 'regq' : 'reg') : 'distr');
+        else if (k === 6) this.openMenu(two ? 'mm2' : 'mm1');
+        return;
+      }
+      case 'statedit':
+        if (k === 1) { this.stat.rows.splice(this.editor.r, 0, { X: vint(0), Y: vint(0), FREQ: vint(1) }); if (this.stat.rows.length > this.statMax()) this.stat.rows.length = this.statMax(); }
+        else { this.stat.rows = []; this.editor.r = 0; this.editor.top = 0; }
+        return;
+      case 'sum1': case 'sum2': case 'var1': case 'var2': case 'reg': case 'regq': case 'mm1': case 'mm2': case 'distr':
+        this.statPick(id, k); return;
       case 'setup':
         if (page === 0) {
           if (k === 1) { this.openMenu('mthio'); return; }
@@ -1409,7 +1705,10 @@ var FerralithN99 = (function (G) {
       case 'hyp': this.type({ k: 'ch', a: 'fn', f: ['sinh', 'cosh', 'tanh', 'asinh', 'acosh', 'atanh'][k - 1], t: FNT[['sinh', 'cosh', 'tanh', 'asinh', 'acosh', 'atanh'][k - 1]] }); return;
       case 'drg': this.type(ch(['du', 'ru', 'gu'][k - 1], ['°', 'ʳ', 'ᵍ'][k - 1])); return;
       case 'clr': this.openMenu('reset', ['setup', 'memory', 'all'][k - 1]); return;
-      case 'onoff': if (extra === 'rdec') st.rdec = k === 1; else st.statFreq = k === 1; return;
+      case 'onoff':
+        if (extra === 'rdec') st.rdec = k === 1;
+        else { if (st.statFreq !== (k === 1) && this.stat) { this.stat.rows = []; if (this.editor) { this.editor.r = 0; this.editor.c = 0; this.editor.top = 0; } } st.statFreq = k === 1; }
+        return;
       case 'cmplx': st.cmplx = k === 1 ? 'a+bi' : 'r∠θ'; return;
       case 'cplxfn':
         if (k === 1) this.type(fnItem('arg'));
@@ -1437,6 +1736,8 @@ var FerralithN99 = (function (G) {
     }
     if (this.menu) { this.menuKey(id); return; }
     if (this.ask && this.askKey(id, sh, al)) return;
+    if (this.editor && this.editorKey(id, sh, al)) return;
+    if (sh && id === 'd1' && this.mode === 'STAT') { this.openMenu('statmenu', null); return; }
     if (this.recall) { this.recall = null; if (id === 'ac') return; }
     if (this.storing) {
       this.storing = false;
@@ -1732,6 +2033,7 @@ var FerralithN99 = (function (G) {
     if (m.id === 'norm') return { head: 'Norm 1~2?', items: [] };
     if (m.id === 'reset') return { head: ({ setup: 'Reset Setup?', memory: 'Clear Memory?', all: 'Reset All?' })[m.extra], items: ['[=] :Yes', '[AC] :Cancel'] };
     if (m.id === 'const' || m.id === 'conv') return { head: m.id === 'const' ? 'CONSTANT' : 'CONVERSION', items: ['Number 01~40?', '[' + ((m.extra || '') + '__').slice(0, 2) + ']'], wide: true };
+    if (m.id === 'statmenu') return { head: '', items: m.extra === 'editor' ? ['1:Type', '2:Data', '3:Edit'] : ['1:Type', '2:Data', '3:Sum', '4:Var', this.stat.type === '1-VAR' ? '5:Distr' : '5:Reg', '6:MinMax'] };
     return { head: '', items: MENUS[m.id][m.page], more: MENUS[m.id].length > m.page + 1, less: m.page > 0 };
   };
   C.display = function () {
@@ -1743,6 +2045,7 @@ var FerralithN99 = (function (G) {
       return { main: '', exp: '', ind: ind, menu: mt, top: mt.head + mt.items.join(' '), inHtml: '', outHtml: '' };
     }
     if (this.ask) { var ad = this.askDisplay(ind); if (ad) return ad; }
+    if (this.editor && !this.err) return this.editorDisplay(ind);
     if (this.recall) {
       var rv = this.result({ v: this.mem[this.recall], shown: this.mem[this.recall].x ? 'exact' : 'dec' });
       return { main: rv.main, exp: rv.exp, ind: ind, top: this.recall + '=', inHtml: esc(this.recall) + '=', outHtml: rv.html };
@@ -1916,6 +2219,7 @@ var FerralithN99 = (function (G) {
     }
     lcd.classList.remove('is-menu');
     lcd.classList.toggle('is-solve', !!d.solve);
+    lcd.classList.toggle('is-editor', !!d.editor);
     inEl.innerHTML = d.inHtml || '';
     outEl.innerHTML = d.outHtml || '';
     var main = root.querySelector('.n99-lcd .ti-main');

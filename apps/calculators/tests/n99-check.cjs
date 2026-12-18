@@ -200,6 +200,33 @@ expect('CMPLX CALC again', CM + 'alpha neg add alpha dms eng shift d2 d3 calc sq
 expect('CMPLX Ans keeps i', CM + 'd2 eng eq ans mul ans eq', '-4');
 expect('CMPLX sin of complex', CM + 'sin eng rp eq', 'Math ERROR', 'error');
 expect('ENG in COMP', 'd1 d2 d3 d4 eq eng', '1.234E3');
+/* STAT */
+var LIN = 'mode d3 d2 d1 d7 d0 eq d1 d7 d3 eq d1 d7 d9 eq dn rt d6 d6 eq d6 d8 eq d7 d5 eq ';
+expect('STAT type menu', 'mode d3', '1:1-VAR', 'menu.items.0');
+expect('STAT editor after X', 'mode d3 d2 d1 d7 d0 eq d1 d7 d3 eq d1 d7 d9 eq dn rt', 'Y', 'editor.c');
+expect('STAT editor wraps to row 1', 'mode d3 d2 d1 d7 d0 eq d1 d7 d3 eq d1 d7 d9 eq dn rt', 0, 'editor.r');
+expect('STAT editor rows', LIN, 3, 'editor.rows');
+expect('STAT linear n', LIN + 'ac shift d1 d4 d1 eq', '3');
+expect('STAT linear y mean', LIN + 'ac shift d1 d4 d5 eq', '69.66666667');
+expect('STAT linear Line display', LIN + 'ac', false, 'ind.Math');
+var FQ = 'shift mode dn d4 d1 mode d3 d1 d1 eq d2 eq d3 eq d4 eq d5 eq dn rt d1 eq d2 eq d3 eq d2 eq ';
+expect('STAT FREQ mean', FQ + 'ac shift d1 d4 d2 eq', '3');
+expect('STAT FREQ sigma', FQ + 'ac shift d1 d4 d3 eq', '1.154700538');
+expect('STAT FREQ median', FQ + 'ac shift d1 d6 d4 eq', '3');
+var RG = 'shift mode d6 d3 mode d3 d2 d2 d0 eq d1 d1 d0 eq d2 d0 d0 eq d2 d9 d0 eq dn rt d3 d1 d5 d0 eq d7 d3 d1 d0 eq d8 d8 d0 d0 eq d9 d3 d1 d0 eq ';
+expect('STAT linear r', RG + 'ac shift d1 d5 d3 eq', '0.923');
+var LN = RG + 'ac shift d1 d1 d4 ';
+expect('STAT ln X r', LN + 'ac shift d1 d5 d3 eq', '0.998');
+expect('STAT ln X A', LN + 'ac shift d1 d5 d1 eq', '-3857.984');
+expect('STAT ln X B', LN + 'ac shift d1 d5 d2 eq', '2357.532');
+expect('STAT ln X estimate', LN + 'ac d1 d6 d0 shift d1 d5 d5 eq', '8106.898');
+var ND = 'shift mode dn d4 d1 shift mode d6 d3 mode d3 d1 d0 eq d1 eq d2 eq d3 eq d4 eq d5 eq d6 eq d7 eq d9 eq d1 d0 eq dn rt d1 eq d2 eq d1 eq d2 eq d2 eq d2 eq d3 eq d4 eq d2 eq d1 eq ';
+expect('STAT normalized variate', ND + 'ac d3 shift d1 d5 d4 eq', '-0.762');
+expect('STAT P(t)', ND + 'ac d3 shift d1 d5 d4 eq shift d1 d5 d1 ans eq', '0.223');
+expect('STAT FREQ off by default', 'mode d3 d1 d4 eq', 'X', 'editor.c');
+expect('STAT DEL deletes a row', 'mode d3 d1 d4 eq d5 eq up del', 1, 'editor.rows');
+expect('STAT leaving clears data', LIN + 'ac mode d1 mode d3 d2 ac shift d1 d4 d1 eq', 'Math ERROR', 'error');
+expect('COMP after STAT is Math again', LIN + 'ac mode d1', true, 'ind.Math');
 /* ---------- S-30 sequences on the N-99 ---------- */
 /* an exact N-99 form (roots, π, fractions) worked out */
 function exact(s) {
