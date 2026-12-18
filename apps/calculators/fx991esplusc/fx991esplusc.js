@@ -351,7 +351,7 @@ var FerralithN99 = (function (G) {
       return { kind: 'pi', c: x.p };
     }
     /* terms are written with the larger root first, as the user's guide prints them: √6+2√3, (√6−√2)/4 */
-    var ks = Object.keys(x.s).map(Number).sort(function (a, b) { return b - a; });
+    var ks = Object.keys(x.s).map(Number).sort(function (a, b) { return a === 1 ? -1 : b === 1 ? 1 : b - a; });
     if (!ks.length) return { kind: 'q', n: 0, d: 1 };
     if (ks.length === 1 && ks[0] === 1) {
       var r = x.s[1];
@@ -770,6 +770,7 @@ var FerralithN99 = (function (G) {
       this.ioForced = null;
       this.stat = null;
       this.editor = null;
+      this.eqn = null;
     }
     if (what === 'all' || what === 'memory') {
       this.mem = {};
@@ -1494,6 +1495,199 @@ var FerralithN99 = (function (G) {
   };
   C.baseEval = function (row) { return vint(new BP(this, row).all()); };
 
+  /* ---------- EQN mode ----------
+     The Coefficient Editor takes a value with = and moves to the next cell. = with nothing typed solves.
+     Each = shows the next solution, ▲ ▼ scroll them, and AC or = after the last one returns to the editor. */
+  var EQNTYPES = {
+    1: { rows: 2, cols: ['a', 'b', 'c'], sim: true },
+    2: { rows: 3, cols: ['a', 'b', 'c', 'd'], sim: true },
+    3: { rows: 1, cols: ['a', 'b', 'c'], deg: 2 },
+    4: { rows: 1, cols: ['a', 'b', 'c', 'd'], deg: 3 }
+  };
+  C.setEqnType = function (k) {
+    var t = EQNTYPES[k], g = [];
+    for (var r = 0; r < t.rows; r++) { g.push([]); for (var c = 0; c < t.cols.length; c++) g[r].push(vint(0)); }
+    this.eqn = { type: k, g: g, r: 0, c: 0, sol: null, si: 0 };
+    this.startNew(false); this.res = null;
+  };
+  function vzero(a) {
+    if (a.iv) return false;
+    var r = a.x && exRational(a.x);
+    if (r) return r[0] === 0;
+    return Math.abs(a.v) < 1e-13;
+  }
+  function det2(a, b, c, d) { return rAdd(rMul(a, d), rNeg(rMul(b, c))); }
+  function det3(m) {
+    return rAdd(rAdd(rMul(m[0][0], det2(m[1][1], m[1][2], m[2][1], m[2][2])),
+      rNeg(rMul(m[0][1], det2(m[1][0], m[1][2], m[2][0], m[2][2])))),
+      rMul(m[0][2], det2(m[1][0], m[1][1], m[2][0], m[2][1])));
+  }
+  /* rank of a matrix of plain numbers, with a tolerance relative to its largest entry */
+  function rankOf(m) {
+    m = m.map(function (r) { return r.slice(); });
+    var big = 0;
+    m.forEach(function (r) { r.forEach(function (x) { big = Math.max(big, Math.abs(x)); }); });
+    var tol = 1e-10 * Math.max(1, big), rank = 0, cols = m[0].length;
+    for (var c = 0; c < cols && rank < m.length; c++) {
+      var piv = rank;
+      for (var i = rank + 1; i < m.length; i++) if (Math.abs(m[i][c]) > Math.abs(m[piv][c])) piv = i;
+      if (Math.abs(m[piv][c]) <= tol) continue;
+      var t = m[piv]; m[piv] = m[rank]; m[rank] = t;
+      for (var j = rank + 1; j < m.length; j++) {
+        var f = m[j][c] / m[rank][c];
+        for (var k = c; k < cols; k++) m[j][k] -= f * m[rank][k];
+      }
+      rank++;
+    }
+    return rank;
+  }
+  C.solveSim = function (g) {
+    var n = g.length, A = g.map(function (r) { return r.slice(0, n); }), D = n === 2 ? det2(A[0][0], A[0][1], A[1][0], A[1][1]) : det3(A);
+    var scale = 1;
+    g.forEach(function (r) { r.forEach(function (x) { scale = Math.max(scale, Math.abs(x.v)); }); });
+    if (vzero(D) || Math.abs(D.v) < 1e-12 * Math.pow(scale, n)) {
+      var fa = g.map(function (r) { return r.slice(0, n).map(function (x) { return x.v; }); }), fb = g.map(function (r) { return r.map(function (x) { return x.v; }); });
+      return { msg: rankOf(fa) === rankOf(fb) ? 'Infinite Solution' : 'No Solution' };
+    }
+    var names = ['X=', 'Y=', 'Z='], out = [];
+    for (var k = 0; k < n; k++) {
+      var M = g.map(function (r) { var c = r.slice(0, n); c[k] = r[n]; return c; });
+      var Dk = n === 2 ? det2(M[0][0], M[0][1], M[1][0], M[1][1]) : det3(M), v = rDiv(Dk, D);
+      /* simultaneous solutions are never shown with a root sign */
+      var rx = v.x && exRational(v.x);
+      out.push({ label: names[k], v: rx ? v : V(v.v) });
+    }
+    return { list: out };
+  };
+  /* the roots of a x² + b x + c, X1 = (−b+√D)/2a first, one root when D is 0 */
+  function quadRoots(a, b, c) {
+    var D = rAdd(rMul(b, b), rNeg(rMul(rMul(vint(4), a), c))), a2 = rMul(vint(2), a), mb = rNeg(b);
+    var scale = Math.max(Math.abs(b.v * b.v), Math.abs(4 * a.v * c.v), 1e-300);
+    if (vzero(D) || (!D.x && Math.abs(D.v) < 1e-12 * scale)) return [rDiv(mb, a2)];
+    if (D.v > 0) {
+      var sq = sqrtv(D);
+      return [rDiv(rAdd(mb, sq), a2), rDiv(rAdd(mb, rNeg(sq)), a2)];
+    }
+    var re = rDiv(mb, a2), im = rDiv(sqrtv(rNeg(D)), a2);
+    return [cx(re, im), cx(re, rNeg(im))];
+  }
+  function polyAt(cs, x) { var r = vint(0); cs.forEach(function (k) { r = rAdd(rMul(r, x), k); }); return r; }
+  /* a rational root p/d of exact rational coefficients near the number r, or null */
+  function rationalRoot(cs, r) {
+    if (!cs.every(function (k) { return k.x && exRational(k.x); })) return null;
+    for (var d = 1; d <= 1000; d++) {
+      var n = Math.round(r * d);
+      if (Math.abs(n / d - r) > 1e-6 * Math.max(1, Math.abs(r))) continue;
+      var x = VQ(q(n, d)), f = polyAt(cs, x);
+      if (vzero(f)) return x;
+    }
+    return null;
+  }
+  function cubicRoots(a, b, c, d) {
+    /* one real root first (the smallest when there are three), then the quadratic left after dividing it out */
+    var A = b.v / a.v, B = c.v / a.v, Cc = d.v / a.v, p = B - A * A / 3, qq = 2 * A * A * A / 27 - A * B / 3 + Cc;
+    var disc = qq * qq / 4 + p * p * p / 27, t;
+    if (disc > 0) {
+      var u = Math.cbrt(-qq / 2 + Math.sqrt(disc)), w = Math.cbrt(-qq / 2 - Math.sqrt(disc));
+      t = u + w;
+    } else if (p === 0) t = Math.cbrt(-qq);
+    else {
+      var m = 2 * Math.sqrt(-p / 3), th = Math.acos(Math.max(-1, Math.min(1, 3 * qq / (p * m)))) / 3, ts = [];
+      for (var k = 0; k < 3; k++) ts.push(m * Math.cos(th - 2 * Math.PI * k / 3));
+      t = Math.min.apply(null, ts);
+    }
+    var x = t - A / 3, cs = [a, b, c, d];
+    for (var it = 0; it < 50; it++) {
+      var f = ((a.v * x + b.v) * x + c.v) * x + d.v, fp = (3 * a.v * x + 2 * b.v) * x + c.v;
+      if (!fp) break;
+      var nx = x - f / fp;
+      if (Math.abs(nx - x) <= 1e-16 * Math.max(1, Math.abs(x))) { x = nx; break; }
+      x = nx;
+    }
+    var r1 = rationalRoot(cs, x) || V(x);
+    /* synthetic division by (X − r1) */
+    var q1 = a, q2 = rAdd(b, rMul(q1, r1)), q3 = rAdd(c, rMul(q2, r1));
+    return [r1].concat(quadRoots(q1, q2, q3));
+  }
+  function sameRoot(u, w) {
+    var s = Math.max(1, Math.abs(u.v), Math.abs(w.v));
+    return Math.abs(u.v - w.v) < 1e-9 * s && Math.abs((u.iv || 0) - (w.iv || 0)) < 1e-9 * s;
+  }
+  C.solvePoly = function (k) {
+    var cs = this.eqn.g[0];
+    if (vzero(cs[0])) throw new Err(MATH);
+    var roots = k === 2 ? quadRoots(cs[0], cs[1], cs[2]) : cubicRoots(cs[0], cs[1], cs[2], cs[3]), uniq = [];
+    roots.forEach(function (r) { if (!uniq.some(function (u) { return sameRoot(u, r); })) uniq.push(r); });
+    var out = uniq.map(function (r, i) { return { label: uniq.length === 1 ? 'X=' : 'X' + (i + 1) + '=', v: r, exact: true }; });
+    if (k === 2) {
+      var a = cs[0], b = cs[1], c = cs[2], xv = rDiv(rNeg(b), rMul(vint(2), a)), yv = rAdd(c, rNeg(rDiv(rMul(b, b), rMul(vint(4), a)))), w = a.v > 0 ? 'Minimum' : 'Maximum';
+      out.push({ label: 'X-Value ' + w + '=', v: xv, exact: true }, { label: 'Y-Value ' + w + '=', v: yv, exact: true });
+    }
+    return { list: out };
+  };
+  C.eqnSolve = function () {
+    var e = this.eqn, t = EQNTYPES[e.type];
+    try { e.sol = t.sim ? this.solveSim(e.g) : this.solvePoly(t.deg); }
+    catch (x) { if (!(x instanceof Err)) throw x; this.err = x.name; return; }
+    e.si = 0;
+  };
+  C.eqnKey = function (id, sh, al) {
+    var e = this.eqn, t = EQNTYPES[e.type], plain = !sh && !al;
+    if (id === 'mode' || id === 'on' || (sh && id === 'mode')) return false;
+    if (e.sol) {
+      if (!plain) return true;
+      var last = e.sol.msg ? 0 : e.sol.list.length - 1;
+      if (id === 'ac' || (id === 'eq' && e.si >= last)) { e.sol = null; return true; }
+      if (id === 'eq' || id === 'dn') { if (e.si < last) e.si++; return true; }
+      if (id === 'up') { if (e.si > 0) e.si--; return true; }
+      return true;
+    }
+    /* M+, M−, STO and multi-statements are not taken by the Coefficient Editor */
+    if ((plain && id === 'mplus') || (sh && (id === 'mplus' || id === 'rcl')) || (al && id === 'integ')) return true;
+    if (!plain) return false;
+    if (id === 'ac') {
+      if (this.root.length) { this.startNew(false); this.res = null; return true; }
+      e.g.forEach(function (r) { for (var c = 0; c < r.length; c++) r[c] = vint(0); });
+      return true;
+    }
+    if (id === 'eq') {
+      if (!this.root.length) { this.eqnSolve(); return true; }
+      var v;
+      try { checkInner(this.root, true); v = this.evalRow(this.root); } catch (x) { if (!(x instanceof Err)) throw x; this.err = x.name; return true; }
+      if (v.iv) { this.err = MATH; return true; }
+      e.g[e.r][e.c] = V(v.v, v.x);
+      this.startNew(false); this.res = null;
+      if (e.c < t.cols.length - 1) e.c++;
+      else if (e.r < t.rows - 1) { e.r++; e.c = 0; }
+      return true;
+    }
+    if (this.root.length && (id === 'lt' || id === 'rt' || id === 'del')) return false;
+    if (id === 'dn') { if (e.r < t.rows - 1) e.r++; return true; }
+    if (id === 'up') { if (e.r > 0) e.r--; return true; }
+    if (id === 'lt') { if (e.c > 0) e.c--; return true; }
+    if (id === 'rt') { if (e.c < t.cols.length - 1) e.c++; return true; }
+    if (id === 'del') return true;
+    return false;
+  };
+  C.eqnDisplay = function (ind) {
+    var e = this.eqn, t = EQNTYPES[e.type];
+    if (e.sol) {
+      if (e.sol.msg) return { main: e.sol.msg, exp: '', ind: ind, top: e.sol.msg, inHtml: '<span class="n99-msg">' + esc(e.sol.msg) + '</span>', outHtml: '', eqn: { msg: e.sol.msg } };
+      var s = e.sol.list[e.si], math = this.set.io === 'math';
+      var r = this.result({ v: s.v, shown: s.exact && s.v.x && math ? 'exact' : s.v.x && exRational(s.v.x) ? 'exact' : 'dec', eng: null });
+      return { main: r.main, exp: r.exp, ind: ind, top: s.label, inHtml: esc(s.label), outHtml: r.html, result: true, eqn: { label: s.label, i: e.si, n: e.sol.list.length } };
+    }
+    var h = '<div class="n99-ed n99-ed' + t.cols.length + '"><span class="n99-edn"></span>';
+    t.cols.forEach(function (c) { h += '<span class="n99-edh">' + c + '</span>'; });
+    for (var k = 0; k < t.rows; k++) {
+      h += '<span class="n99-edn">' + (t.sim ? k + 1 : '') + '</span>';
+      for (var ci = 0; ci < t.cols.length; ci++) h += '<span class="n99-edc' + (k === e.r && ci === e.c ? ' is-cur' : '') + '">' + esc(cellText(e.g[k][ci])) + '</span>';
+    }
+    h += '</div>';
+    var cur = e.g[e.r][e.c], cr = this.result({ v: cur, shown: 'dec' });
+    return { main: cr.main, exp: cr.exp, ind: ind, top: 'editor', inHtml: h, outHtml: this.root.length ? this.lineHtml() : cr.html, eqn: { r: e.r, c: t.cols[e.c] } };
+  };
+
   /* ---------- ∫, d/dx, Σ, Π ---------- */
   C.withX = function (x, fn) {
     var old = this.mem.X;
@@ -1703,6 +1897,7 @@ var FerralithN99 = (function (G) {
     reg: [STATSUB.reg.map(function (e) { return e[0]; })], regq: [STATSUB.regq.map(function (e) { return e[0]; })],
     mm1: [STATSUB.mm1.map(function (e) { return e[0]; })], mm2: [STATSUB.mm2.map(function (e) { return e[0]; })],
     distr: [STATSUB.distr.map(function (e) { return e[0]; })],
+    eqntype: [['1:aₙX+bₙY=cₙ', '2:aₙX+bₙY+cₙZ=dₙ', '3:aX²+bX+c=0', '4:aX³+bX²+cX+d=0']],
     basemenu: [['1:and', '2:or', '3:xor', '4:xnor', '5:Not', '6:Neg'], ['1:d', '2:h', '3:b', '4:o']],
     table: [['1:f(x)', '2:f(x),g(x)']],
     disp: [['1:Dot', '2:Comma']]
@@ -1712,7 +1907,7 @@ var FerralithN99 = (function (G) {
   C.enterMode = function (name) {
     if (this.ioForced) { this.set.io = this.ioForced; this.ioForced = null; }
     this.mode = name;
-    this.stat = null; this.editor = null;
+    this.stat = null; this.editor = null; this.eqn = null;
     this.hist = []; this.preV = vint(0); this.clearEntry();
     if (FORCE_LINE[name]) { this.ioForced = this.set.io; this.set.io = 'line'; }
     if (name === 'BASE-N') {
@@ -1753,7 +1948,7 @@ var FerralithN99 = (function (G) {
       if (id === 'ac') this.menu = null;
       return;
     }
-    if (id === 'ac') { if (!(m.id === 'stattype' && !this.stat)) this.menu = null; return; }
+    if (id === 'ac') { if (!((m.id === 'stattype' && !this.stat) || (m.id === 'eqntype' && !this.eqn))) this.menu = null; return; }
     if (id === 'dn' && MENUS[m.id].length > m.page + 1) { m.page++; return; }
     if (id === 'up' && m.page > 0) { m.page--; return; }
     if (!/^d[1-9]$/.test(id)) return;
@@ -1769,8 +1964,10 @@ var FerralithN99 = (function (G) {
       case 'mode':
         this.enterMode(page === 0 ? ['COMP', 'CMPLX', 'STAT', 'BASE-N', 'EQN', 'MATRIX', 'TABLE', 'VECTOR'][k - 1] : ['INEQ', 'VERIF', 'DIST'][k - 1]);
         if (this.mode === 'STAT') this.openMenu('stattype');
+        if (this.mode === 'EQN') this.openMenu('eqntype');
         return;
       case 'stattype': this.setStatType(k); return;
+      case 'eqntype': if (k <= 4) this.setEqnType(k); return;
       case 'statmenu': {
         var two = this.stat.type !== '1-VAR', q2 = this.stat.type === '_+CX²';
         if (k === 1) { this.openMenu('stattype'); return; }
@@ -1845,6 +2042,7 @@ var FerralithN99 = (function (G) {
     if (this.menu) { this.menuKey(id); return; }
     if (this.ask && this.askKey(id, sh, al)) return;
     if (this.editor && this.editorKey(id, sh, al)) return;
+    if (this.eqn && this.eqnKey(id, sh, al)) return;
     if (sh && id === 'd1' && this.mode === 'STAT') { this.openMenu('statmenu', null); return; }
     if (this.mode === 'BASE-N' && this.baseKey(id, sh, al)) return;
     if (this.recall) { this.recall = null; if (id === 'ac') return; }
@@ -2156,6 +2354,7 @@ var FerralithN99 = (function (G) {
     }
     if (this.ask) { var ad = this.askDisplay(ind); if (ad) return ad; }
     if (this.editor && !this.err) return this.editorDisplay(ind);
+    if (this.eqn && !this.err) return this.eqnDisplay(ind);
     if (this.recall) {
       var rv = this.result({ v: this.mem[this.recall], shown: this.mem[this.recall].x ? 'exact' : 'dec' });
       return { main: rv.main, exp: rv.exp, ind: ind, top: this.recall + '=', inHtml: esc(this.recall) + '=', outHtml: rv.html };

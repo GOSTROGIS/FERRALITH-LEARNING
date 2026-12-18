@@ -106,3 +106,5 @@
 .n99-ed.n99-ed2 { grid-template-columns: 14px repeat(2, minmax(0, 1fr)); }
 .n99-ed.n99-ed3 { grid-template-columns: 14px repeat(3, minmax(0, 1fr)); }
 .n99-base { margin-left: auto; padding-left: 8px; font-weight: 700; }
+.n99-ed.n99-ed4 { grid-template-columns: 14px repeat(4, minmax(0, 1fr)); }
+.n99-msg { font-weight: 700; }

@@ -252,6 +252,40 @@ expect('BASE-N Neg decimal', BN + 'shift d3 d6 d5 rp eq', '-5');
 expect('BASE-N division cuts the fraction', BN + 'd7 div d2 eq', '3');
 expect('BASE-N binary overflow', BB + 'd1 d1 d1 d1 d1 d1 d1 d1 d1 d1 d1 d1 d1 d1 d1 mul d1 d0 eq', 'Math ERROR', 'error');
 expect('BASE-N Line display', BN, false, 'ind.Math');
+/* EQN, examples from the user's guide pages E-35 and E-36 */
+var EQ1 = 'mode d5 d1 d1 eq d2 eq d3 eq d2 eq d3 eq d4 eq ';
+expect('EQN 2 unknowns X', EQ1 + 'eq', '-1');
+expect('EQN 2 unknowns X label', EQ1 + 'eq', 'X=', 'top');
+expect('EQN 2 unknowns Y', EQ1 + 'eq dn', '2');
+expect('EQN editor keeps the last cell', EQ1, 'c', 'eqn.c');
+expect('EQN editor shows the cell value', EQ1, '4');
+var EQ2 = 'mode d5 d2 d1 eq neg d1 eq d1 eq d2 eq d1 eq d1 eq neg d1 eq d0 eq neg d1 eq d1 eq d1 eq d4 eq ';
+expect('EQN 3 unknowns X', EQ2 + 'eq', '1');
+expect('EQN 3 unknowns Y', EQ2 + 'eq dn', '2');
+expect('EQN 3 unknowns Z', EQ2 + 'eq dn dn', '3');
+expect('EQN 3 unknowns Z label', EQ2 + 'eq dn dn', 'Z=', 'top');
+var EQ3 = 'mode d5 d3 d2 eq neg d3 eq neg d6 eq eq ';
+expect('EQN quadratic X1', EQ3, '(3+√57)⌟4');
+expect('EQN quadratic X1 label', EQ3, 'X1=', 'top');
+expect('EQN quadratic X2', EQ3 + 'dn', '(3-√57)⌟4');
+expect('EQN quadratic minimum X', EQ3 + 'dn dn', '3⌟4');
+expect('EQN quadratic minimum X label', EQ3 + 'dn dn', 'X-Value Minimum=', 'top');
+expect('EQN quadratic minimum Y', EQ3 + 'dn dn dn', '-57⌟8');
+expect('EQN quadratic minimum Y label', EQ3 + 'dn dn dn', 'Y-Value Minimum=', 'top');
+expect('EQN quadratic = after the last returns to the editor', EQ3 + 'eq eq eq eq', 'editor', 'top');
+expect('EQN double root', 'mode d5 d3 d1 eq neg d2 sqrt d2 rt eq d2 eq eq', '√2');
+expect('EQN double root label', 'mode d5 d3 d1 eq neg d2 sqrt d2 rt eq d2 eq eq', 'X=', 'top');
+var EQ4 = 'mode d5 d4 d1 eq neg d2 eq neg d1 eq d2 eq eq ';
+expect('EQN cubic X1', EQ4, '-1');
+expect('EQN cubic X2', EQ4 + 'dn', '2');
+expect('EQN cubic X3', EQ4 + 'dn dn', '1');
+expect('EQN cubic X3 label', EQ4 + 'dn dn', 'X3=', 'top');
+expect('EQN quadratic complex roots', 'mode d5 d3 d1 eq d2 eq d2 eq eq', '-1+i');
+expect('EQN quadratic complex roots X2', 'mode d5 d3 d1 eq d2 eq d2 eq eq dn', '-1-i');
+expect('EQN no solution', 'mode d5 d1 d1 eq d1 eq d1 eq d1 eq d1 eq d2 eq eq', 'No Solution');
+expect('EQN infinite solution', 'mode d5 d1 d1 eq d1 eq d1 eq d2 eq d2 eq d2 eq eq', 'Infinite Solution');
+expect('EQN AC clears the coefficients', EQ1 + 'ac', '0');
+expect('EQN changing the type clears the coefficients', EQ1 + 'mode d5 d1', '0');
 /* ---------- S-30 sequences on the N-99 ---------- */
 /* an exact N-99 form (roots, π, fractions) worked out */
 function exact(s) {
