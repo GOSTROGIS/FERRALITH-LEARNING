@@ -59,7 +59,9 @@ Seen on a desktop at 222% zoom with a trapezoid and a scalene triangle on one pa
 3. **No size control.** The Page panel has no label size setting.
 4. **Hard to work through.** With ten or more labels on one shape there is no way to show only the main sizes.
 
-**Building now (High, M):**
+**Done, 18 December 2026:** all four items below are in (`src/labels.js`). Measured on desktop and phone: label text stays about 15 to 18 px high from 87% to 259% zoom (it was about 30 px at 222%), and no labels cover each other after placement.
+
+**What was added (High, M):**
 
 - Labels keep a steady size on screen as you zoom, a little smaller than today.
 - A Label size setting (Small, Medium, Large) on the Page tab.
@@ -71,7 +73,7 @@ Seen on a desktop at 222% zoom with a trapezoid and a scalene triangle on one pa
 | Gap | Value | Effort | |
 | --- | --- | --- | --- |
 | "Run on calculator" had no key sequence for any angle worked out with sin⁻¹, cos⁻¹ or tan⁻¹, because the key builder could not read inverse trig | High | S | **Done**: the key builder now reads them (2nd SIN, 2nd COS, 2nd TAN on all three calculators). 73 of the 87 angle rows across the 52 shapes now run on the calculator |
-| Two shapes placed with Enter land on top of each other | High | S | **Building now**: the next one goes beside the last |
+| Two shapes placed with Enter land on top of each other | High | S | **Done** (`src/placement.js`): the new one goes to the right of whatever it would cover, and the view follows it |
 | No list of keyboard shortcuts in the app | Medium | S | **Building now**: a Help panel with short explanations of each function and the shortcuts |
 
 ## 6. Calculators

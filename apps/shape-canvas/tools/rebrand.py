@@ -171,12 +171,27 @@ def main():
         if s.count(old) != 1:
             sys.exit("calculator key builder changed: check the inverse trig patch by hand")
         s = s.replace(old, old + add)
+    # labels (src/labels.js) and placement (src/placement.js): small hooks into the canvas
+    HOOKS = [
+        ("    return S.labelScale * Math.round(U.clamp(0.8 / S.z, 1, 2.4) * 5) / 5;\n",
+         "    if (SC.Lbl) return SC.Lbl.ls(S);\n", "before"),
+        ("labelScale: lsShown, inch: inchFn(), exact: inchFn() ? exactFn(o) : null });",
+         "labelScale: lsShown, inch: inchFn(), exact: inchFn() ? exactFn(o) : null, derived: SC.Lbl ? SC.Lbl.derived(o) : undefined });", "replace"),
+        ("    if (SC.Sn) h += SC.Sn.pageSec()\n",
+         "    if (SC.Lbl) h += SC.Lbl.pageSec()\n", "after"),
+        ("    /* a piece dropped on a drawing sheet is drawn at the sheet's scale */\n    var onSheet = SC.Sh ? SC.Sh.settle([o]).length : 0\n",
+         "    if (fromKey && SC.Place && o && o.type === 'shape') SC.Place.beside(o);\n", "before"),
+    ]
+    for old, add, how in HOOKS:
+        if s.count(old) != 1:
+            sys.exit("canvas hook point changed: check by hand: " + old[:60])
+        s = s.replace(old, add + old if how == "before" else old + add if how == "after" else add)
     # the mobile layer, after the page's own styles and scripts so it takes precedence
     tail = "<!-- /solid3d -->\n</body></html>"
     if not s.rstrip().endswith(tail):
         sys.exit("page end changed: check it by hand")
     s = s.rstrip()[:-len(tail)] + ('<!-- /solid3d -->\n<link rel="stylesheet" href="mobile.css"><link rel="stylesheet" href="ferralith-theme.css">'
-                                   '<script src="mobile.js"></script><script src="laws.js"></script>\n</body></html>\n')
+                                   '<script src="mobile.js"></script><script src="laws.js"></script><script src="labels.js"></script><script src="placement.js"></script>\n</body></html>\n')
     js = open(os.path.join(src, "solid3d.js"), encoding="utf8").read()
     for old, new in RECOLOUR.items():
         js = re.sub(re.escape(old), new, js, flags=re.I)
@@ -186,7 +201,7 @@ def main():
     os.makedirs(os.path.join(OUT, "vendor", "three", "addons", "environments"))
     open(os.path.join(OUT, "index.html"), "w", encoding="utf8").write(s)
     open(os.path.join(OUT, "solid3d.js"), "w", encoding="utf8").write(js)
-    for f in ("mobile.css", "mobile.js", "laws.js", "ferralith-theme.css"):
+    for f in ("mobile.css", "mobile.js", "laws.js", "labels.js", "placement.js", "ferralith-theme.css"):
         shutil.copy(os.path.join(APP, "src", f), os.path.join(OUT, f))
     print("wrote", OUT)
 

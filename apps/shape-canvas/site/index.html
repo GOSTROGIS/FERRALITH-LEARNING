@@ -15909,6 +15909,7 @@ window.SC_BRAND = {"name": "Ferralith Learning"}
   function effLS() {
     /* a drawing sheet's export keeps the labels at their own size, whatever the zoom */
     if (S.fixLS) return S.fixLS
+    if (SC.Lbl) return SC.Lbl.ls(S);
     return S.labelScale * Math.round(U.clamp(0.8 / S.z, 1, 2.4) * 5) / 5;
   }
   function hlFor(o) {
@@ -15945,7 +15946,7 @@ window.SC_BRAND = {"name": "Ferralith Learning"}
     if (o.type === 'shape' || o.type === 'net' || o.type === 'piece') {
       var dr = M.drawable(o);
       if (!dr) return '';
-      var h = G.art(dr, o.ppu, { units: M.unit(), labels: labelsOf(o), hl: hlFor(o), labelScale: lsShown, inch: inchFn(), exact: inchFn() ? exactFn(o) : null });
+      var h = G.art(dr, o.ppu, { units: M.unit(), labels: labelsOf(o), hl: hlFor(o), labelScale: lsShown, inch: inchFn(), exact: inchFn() ? exactFn(o) : null, derived: SC.Lbl ? SC.Lbl.derived(o) : undefined });
       /* a cut-out of a composite is drawn in red, as in the exercises: the red tint inside and a red edge */
       if (o.type === 'shape' && o.comp && o.comp.op === 'sub' && SC.Co && SC.Co.compOf(o)) h = SC.Co.cutArt(h)
       /* hidden values: gone, or blanks to fill in while practising */
@@ -17842,6 +17843,7 @@ window.SC_BRAND = {"name": "Ferralith Learning"}
       M.doc.activeLayer = free.id;
     }
     var o = id === 'tool:sheet' && SC.Sh ? SC.Sh.add(w[0], w[1]) : id === 'tool:sort' && SC.Sort ? SC.Sort.add(w[0], w[1]) : /^tool:/.test(id) && SC.T ? SC.T.add(id.slice(5), w[0], w[1]) : M.addShape(id, w[0], w[1]);
+    if (fromKey && SC.Place && o && o.type === 'shape') SC.Place.beside(o);
     /* a piece dropped on a drawing sheet is drawn at the sheet's scale */
     var onSheet = SC.Sh ? SC.Sh.settle([o]).length : 0
     SC.I.commit();
@@ -18713,6 +18715,7 @@ window.SC_BRAND = {"name": "Ferralith Learning"}
     h += '<div class="sec" data-inchsec><h3>Inch sizes</h3><div class="row"><div class="seg" role="group" aria-label="Inch sizes">' + U.INCH_MODES.map(function (m) { return '<button type="button" data-inch="' + m[0] + '" aria-pressed="' + (imode === m[0]) + '">' + esc(m[1]) + '</button>' }).join('') + '</div></div>' +
       '<p class="muted">' + (imp ? 'Lengths on the labels, the Sizes tab, the Find boxes and the practice answers show this way. An answer is right when it comes to the same mark.' : 'Used when the drawing is in inches or feet (Units at the top). Metric sizes stay in decimals.') + '</p></div>'
     if (SC.Sn) h += SC.Sn.pageSec()
+    if (SC.Lbl) h += SC.Lbl.pageSec()
     if (SC.Pr) {
       h += '<div class="sec"><h3>Dimensions and practice</h3>' +
         '<label class="chk"><input type="checkbox" data-pg="dimsOff" data-inv="1"' + (page.dimsOff ? '' : ' checked') + '> Show the dimension labels on this page</label>' +
@@ -19484,5 +19487,5 @@ window.SC_BRAND = {"name": "Ferralith Learning"}
 })();
 </script>
 <!-- /solid3d -->
-<link rel="stylesheet" href="mobile.css"><link rel="stylesheet" href="ferralith-theme.css"><script src="mobile.js"></script><script src="laws.js"></script>
+<link rel="stylesheet" href="mobile.css"><link rel="stylesheet" href="ferralith-theme.css"><script src="mobile.js"></script><script src="laws.js"></script><script src="labels.js"></script><script src="placement.js"></script>
 </body></html>
