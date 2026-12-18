@@ -5275,20 +5275,21 @@ const Scene3D = (() => {
   const MAT = {};
 
   function initMaterials() {
+    const lin = h => new THREE.Color(h).convertSRGBToLinear();
     MAT.enamel = new THREE.MeshStandardMaterial({ color: new THREE.Color(0x9e3b22).convertSRGBToLinear(), roughness: 0.55, metalness: 0.1 });
-    MAT.enamelDark = new THREE.MeshStandardMaterial({ color: 0x2a221c, roughness: 0.6, metalness: 0.15 });
-    MAT.trim = new THREE.MeshStandardMaterial({ color: 0x2a241f, roughness: 0.5, metalness: 0.3 });
+    MAT.enamelDark = new THREE.MeshStandardMaterial({ color: lin(0x2a221c), roughness: 0.6, metalness: 0.15 });
+    MAT.trim = new THREE.MeshStandardMaterial({ color: lin(0x2a241f), roughness: 0.5, metalness: 0.3 });
     MAT.steel = new THREE.MeshStandardMaterial({ color: 0x8e979f, roughness: 0.35, metalness: 0.75 });
-    MAT.steelDark = new THREE.MeshStandardMaterial({ color: 0x575f67, roughness: 0.4, metalness: 0.7 });
-    MAT.cast = new THREE.MeshStandardMaterial({ color: 0x4f4a45, roughness: 0.7, metalness: 0.2 });
-    MAT.vise = new THREE.MeshStandardMaterial({ color: 0x4b4f52, roughness: 0.45, metalness: 0.4 });
+    MAT.steelDark = new THREE.MeshStandardMaterial({ color: lin(0x5b5f61), roughness: 0.4, metalness: 0.7 });
+    MAT.cast = new THREE.MeshStandardMaterial({ color: lin(0x7a3420), roughness: 0.7, metalness: 0.2 });
+    MAT.vise = new THREE.MeshStandardMaterial({ color: lin(0x4b4f52), roughness: 0.45, metalness: 0.4 });
     MAT.glass = new THREE.MeshStandardMaterial({ color: 0xd8d2c4, roughness: 0.05, metalness: 0.0, transparent: true, opacity: 0.1, depthWrite: false });
     MAT.accent = new THREE.MeshStandardMaterial({ color: new THREE.Color(0xddb15a).convertSRGBToLinear(), roughness: 0.5, metalness: 0.1 });
-    MAT.floor = new THREE.MeshStandardMaterial({ color: 0x241d18, roughness: 0.95, metalness: 0 });
+    MAT.floor = new THREE.MeshStandardMaterial({ color: lin(0x241d18), roughness: 0.95, metalness: 0 });
     MAT.coolant = new THREE.MeshStandardMaterial({ color: 0xd9d4b8, transparent: true, opacity: 0.45, roughness: 0.1, depthWrite: false });
     MAT.soft = new THREE.MeshStandardMaterial({ color: 0xc9ced3, roughness: 0.3, metalness: 0.6 });
-    MAT.clamp = new THREE.MeshStandardMaterial({ color: 0x2e2924, roughness: 0.45, metalness: 0.6 });
-    MAT.plate = new THREE.MeshStandardMaterial({ color: 0x6f6a62, roughness: 0.5, metalness: 0.55 });
+    MAT.clamp = new THREE.MeshStandardMaterial({ color: lin(0x2e2924), roughness: 0.45, metalness: 0.6 });
+    MAT.plate = new THREE.MeshStandardMaterial({ color: lin(0x6f6a62), roughness: 0.5, metalness: 0.55 });
     MAT.table = MAT.steelDark;
     MAT.hit = new THREE.MeshStandardMaterial({ color: 0xc4602b, roughness: 0.5, metalness: 0.2, emissive: 0x4a1f12 });
   }
@@ -5866,6 +5867,14 @@ const Scene3D = (() => {
       }
       name='part';
     }
+    if (name === 'demo') {
+      const vf = THREE.MathUtils.degToRad(camera.fov), hf = 2 * Math.atan(Math.tan(vf / 2) * camera.aspect);
+      const fit = Math.sin(Math.min(vf, hf) / 2), s = M.setup.stock, C = controls;
+      follow = true;
+      if (M.type === 'mill') { C.r = 0.62 * Math.hypot(s.x, s.y, s.z) / fit; C.th = 0.62; C.ph = 0.88; M.head.visible = true; }
+      else { follow = false; C.target.set(M.ox + s.stickout * 0.5, 0, 0); C.r = 0.55 * Math.hypot(s.stickout * 1.3 + 1, s.dia * 3 + 1) / fit; C.th = 0.08; C.ph = 1.2; }
+      C.userMoved = false; updateFollow(); C.apply(); return;
+    }
     follow = name !== 'iso';
     const T = controls;
     if (M.type === 'mill') {
@@ -5880,6 +5889,7 @@ const Scene3D = (() => {
       else if (name === 'front') { T.target.set(M.ox + 2, 0.5, 0); T.r = 15; T.th = 0; T.ph = Math.PI / 2 - 0.02; }
       else if (name === 'top') { T.target.set(M.ox + 2, 0, 0); T.r = 15; T.th = 0; T.ph = 0.09; }
     }
+    if (name !== 'iso') { const a = camera.aspect || 1; if (a < 1.3) T.r *= Math.min(2.2, 1.3 / a); }
     if (M.type === 'mill') M.head.visible = name !== 'top';
     T.userMoved = false;
     updateFollow();
@@ -6980,7 +6990,7 @@ const Scene3D = (() => {
       return this.trainingSnapshot();
     },
     trainingView(name) {
-      if(!['part','top','front','iso','finished'].includes(name)) throw Error('Invalid camera view');
+      if(!['part','top','front','iso','finished','demo'].includes(name)) throw Error('Invalid camera view');
       Scene3D.view(name);Scene3D.setDoors(false);Scene3D.render();
     },
     trainingSnapshot() {

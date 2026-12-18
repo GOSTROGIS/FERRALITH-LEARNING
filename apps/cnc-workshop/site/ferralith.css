@@ -162,16 +162,13 @@ body.teaching-view #studio{color:var(--ink);font-family:var(--f-body)}
  .plib-act{justify-content:flex-end}
 }
 
-/* embed mode: the machine view alone, with a caption */
-body.embed{overflow:hidden;background:var(--basalt)}
-body.embed .topbar,body.embed .main>:not(#viewport),body.embed #viewport>:not(canvas):not(.embed-keep),body.embed .studio-toggle,body.embed #training-projects{display:none!important}
+/* demonstration: the machine view alone, watch-only, with a caption bar beneath it */
+body.embed{overflow:hidden;background:var(--basalt);--cap-h:64px}
+body.embed .topbar,body.embed .main>:not(#viewport),body.embed #viewport>:not(canvas),body.embed .studio-toggle,body.embed #training-projects,body.embed .cnc-skip,body.embed .cnc-home,body.embed .cnc-badge,body.embed #btn-projects{display:none!important}
 body.embed .main{display:block;height:100vh;height:100dvh}
-body.embed #viewport{position:fixed!important;inset:0;width:100%;height:100%;border:0;border-radius:0}
-.embed-cap{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:28px 16px 12px;background:linear-gradient(180deg,rgba(21,17,14,0),rgba(21,17,14,.92) 46%);pointer-events:none}
-.embed-cap p{margin:0}
-.embed-machine{font:600 11px/1.4 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--goethite)}
-.embed-title{font:600 16px/1.3 var(--display,"Space Grotesk"),system-ui,sans-serif;color:var(--ink)}
-.embed-op{font-size:13px;color:var(--muted);min-height:1.3em}
-.embed-open{position:absolute;right:14px;bottom:12px;pointer-events:auto;font-size:12px;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:var(--r-pill);padding:5px 12px;background:rgba(21,17,14,.6)}
-.embed-open:hover,.embed-open:focus-visible{border-color:var(--rust)}
-@media(max-width:480px){.embed-open{display:none}.embed-cap{padding:20px 12px 8px}.embed-title{font-size:14px}.embed-op{font-size:12px}}
+body.embed #viewport{position:fixed!important;left:0;right:0;top:0;bottom:var(--cap-h);width:auto;height:auto!important;min-height:0!important;max-height:none!important;border:0;border-radius:0;pointer-events:none;touch-action:none}
+.embed-cap{position:fixed;left:0;right:0;bottom:0;height:var(--cap-h);z-index:20;padding:9px 14px;box-sizing:border-box;background:var(--basalt-2,#1c1713);border-top:1px solid var(--line);pointer-events:none;overflow:hidden}
+.embed-cap p{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.embed-machine{font:600 10.5px/1.5 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--goethite)}
+.embed-title{font:600 15px/1.35 var(--display,"Space Grotesk"),system-ui,sans-serif;color:var(--ink)}
+.embed-op{font-size:12px;line-height:1.4;color:var(--muted)}

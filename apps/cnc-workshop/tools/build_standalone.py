@@ -285,6 +285,39 @@ def main():
          "MAT.hit = new THREE.MeshStandardMaterial({ color: 0xc4602b, roughness: 0.5, metalness: 0.2, emissive: 0x4a1f12 });", 1),
     ])
 
+    # ---- Ferralith machines: hematite castings, iron-black panels, gunmetal fixtures ----
+    # Material colours become exact brand colours on screen: each is converted from sRGB, as the enamel already was.
+    edit(page, [
+        ("    MAT.enamel = new THREE.MeshStandardMaterial({ color: new THREE.Color(0x9e3b22)",
+         "    const lin = h => new THREE.Color(h).convertSRGBToLinear();\n"
+         "    MAT.enamel = new THREE.MeshStandardMaterial({ color: new THREE.Color(0x9e3b22)", 1),
+        ("MAT.enamelDark = new THREE.MeshStandardMaterial({ color: 0x2a221c,", "MAT.enamelDark = new THREE.MeshStandardMaterial({ color: lin(0x2a221c),", 1),
+        ("MAT.trim = new THREE.MeshStandardMaterial({ color: 0x2a241f,", "MAT.trim = new THREE.MeshStandardMaterial({ color: lin(0x2a241f),", 1),
+        ("MAT.steelDark = new THREE.MeshStandardMaterial({ color: 0x575f67,", "MAT.steelDark = new THREE.MeshStandardMaterial({ color: lin(0x5b5f61),", 1),
+        ("MAT.cast = new THREE.MeshStandardMaterial({ color: 0x4f4a45,", "MAT.cast = new THREE.MeshStandardMaterial({ color: lin(0x7a3420),", 1),
+        ("MAT.vise = new THREE.MeshStandardMaterial({ color: 0x4b4f52,", "MAT.vise = new THREE.MeshStandardMaterial({ color: lin(0x4b4f52),", 1),
+        ("MAT.floor = new THREE.MeshStandardMaterial({ color: 0x241d18,", "MAT.floor = new THREE.MeshStandardMaterial({ color: lin(0x241d18),", 1),
+        ("MAT.clamp = new THREE.MeshStandardMaterial({ color: 0x2e2924,", "MAT.clamp = new THREE.MeshStandardMaterial({ color: lin(0x2e2924),", 1),
+        ("MAT.plate = new THREE.MeshStandardMaterial({ color: 0x6f6a62,", "MAT.plate = new THREE.MeshStandardMaterial({ color: lin(0x6f6a62),", 1),
+        # demonstration camera: framed on the stock and its workholding at any frame shape
+        ("    follow = name !== 'iso';\n    const T = controls;\n",
+         "    if (name === 'demo') {\n"
+         "      const vf = THREE.MathUtils.degToRad(camera.fov), hf = 2 * Math.atan(Math.tan(vf / 2) * camera.aspect);\n"
+         "      const fit = Math.sin(Math.min(vf, hf) / 2), s = M.setup.stock, C = controls;\n"
+         "      follow = true;\n"
+         "      if (M.type === 'mill') { C.r = 0.62 * Math.hypot(s.x, s.y, s.z) / fit; C.th = 0.62; C.ph = 0.88; M.head.visible = true; }\n"
+         "      else { follow = false; C.target.set(M.ox + s.stickout * 0.5, 0, 0); C.r = 0.55 * Math.hypot(s.stickout * 1.3 + 1, s.dia * 3 + 1) / fit; C.th = 0.08; C.ph = 1.2; }\n"
+         "      C.userMoved = false; updateFollow(); C.apply(); return;\n"
+         "    }\n"
+         "    follow = name !== 'iso';\n    const T = controls;\n", 1),
+        ("if(!['part','top','front','iso','finished'].includes(name)) throw Error('Invalid camera view');",
+         "if(!['part','top','front','iso','finished','demo'].includes(name)) throw Error('Invalid camera view');", 1),
+        # a narrow or portrait view backs the camera off so the whole part stays in frame
+        ("    if (M.type === 'mill') M.head.visible = name !== 'top';\n    T.userMoved = false;",
+         "    if (name !== 'iso') { const a = camera.aspect || 1; if (a < 1.3) T.r *= Math.min(2.2, 1.3 / a); }\n"
+         "    if (M.type === 'mill') M.head.visible = name !== 'top';\n    T.userMoved = false;", 1),
+    ])
+
     # ---- the DWG reader code goes: nothing in the app loads from another site ----
     s = open(page, encoding="utf8").read()
     a0, b0 = s.find("  // ---------- DWG: @mlightcad/libredwg-web"), s.find("  // ---------- STEP: occt-import-js")
