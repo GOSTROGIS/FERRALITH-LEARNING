@@ -15,10 +15,10 @@ var CalcInfix = (function (G) {
   var POST = { sq: 1, cube: 1, inv: 1, fact: 1 };
   var PRE = { sin: 1, cos: 1, tan: 1, asin: 1, acos: 1, atan: 1, sinh: 1, cosh: 1, tanh: 1, asinh: 1, acosh: 1, atanh: 1,
     sqrt: 1, cbrt: 1, log: 1, ln: 1, tenx: 1, ex: 1 };
-  function prio(n) {
+  function prio(n, tplMode) {
     switch (n.t) {
       case 'num': return n.neg ? 6 : 11;
-      case 'frac': return n.neg ? 6 : 9.5;
+      case 'frac': return n.neg ? 6 : tplMode ? 11 : 9.5;
       case 'pi': case 'mem': case 'coordref': case 'coord': return 11;
       case 'dmslit': return 9;
       case 'un':
@@ -40,14 +40,18 @@ var CalcInfix = (function (G) {
       if (!t) unsupported(name + (arg !== undefined ? ' ' + arg : ''));
       t.forEach(function (x) { out.push(x.num != null ? { num: String(x.num) } : { key: x.key, shift: x.shift || null }); });
     }
+    var T = !!spec.tpl;
+    /* templates (spec.tpl): a key opens a fraction, root or power with slots, and ► leaves each slot */
+    var TPLFN = { sqrt: 1, cbrt: 1, tenx: 1, ex: 1 };
+    function opt(name, arg) { var t = spec.keys(name, arg); if (t) t.forEach(function (x) { out.push(x.num != null ? { num: String(x.num) } : { key: x.key, shift: x.shift || null }); }); }
     function digits(s) { put('num', s); }
     function number(n) {
       if (n.neg) put('neg');
       digits(n.s);
-      if (n.ee !== null && n.ee !== undefined) { put('ee'); if (n.eeNeg) put('neg'); digits(n.ee || '0'); }
+      if (n.ee !== null && n.ee !== undefined) { put('ee'); if (n.eeNeg) put('neg'); digits(n.ee || '0'); if (T) put('eeEnd'); }
     }
     function wrap(fn) { put('lp'); fn(); put('rp'); }
-    function sub(n, need) { if (prio(n) < need) wrap(function () { node(n); }); else node(n); }
+    function sub(n, need) { if (prio(n, T) < need) wrap(function () { node(n); }); else node(n); }
     function node(n) {
       switch (n.t) {
         case 'num': number(n); return;
@@ -56,6 +60,12 @@ var CalcInfix = (function (G) {
         case 'coordref': unsupported('coordinate part inside an expression');
         case 'frac':
           if (n.neg) put('neg');
+          if (T) {
+            if (n.w !== null) { put('mixedOpen'); digits(n.w); put('slotNext'); }
+            else put('fracOpen');
+            digits(n.n); put('fracDown'); digits(n.d); put('slotEnd');
+            return;
+          }
           if (n.w !== null) { digits(n.w); put('fracsep', 'unit'); }
           digits(n.n); put('fracsep', 'num'); digits(n.d);
           return;
@@ -71,15 +81,17 @@ var CalcInfix = (function (G) {
           if (!PRE[n.fn]) unsupported('function ' + n.fn);
           put('fn', n.fn);
           node(n.a);
-          put('close');
+          put(T && TPLFN[n.fn] ? 'slotEnd' : 'close', n.fn);
           return;
         }
         case 'bin': {
           var pr = prio(n);
           if (n.op === 'root') {
             /* the S-30's y ˣ√ x is the x-th root of y: written index first, ˣ√, then the radicand */
+            if (T) { put('root'); node(n.r); put('slotNext'); node(n.l); put('slotEnd'); return; }
             sub(n.r, pr + 0.5); put('root'); sub(n.l, pr + 0.5); return;
           }
+          if (T && n.op === 'pow') { sub(n.l, pr + 0.5); put('pow'); node(n.r); put('slotEnd'); return; }
           sub(n.l, pr + (n.op === 'pow' ? 0.5 : 0));
           put(n.op);
           sub(n.r, pr + 0.5);
@@ -131,6 +143,7 @@ var CalcInfix = (function (G) {
       sub(x.a, 9.5); put('unit', x.from);
     } else node(x);
     put('eq');
+    if (x.t === 'coord') opt('coordPick', x.part);
     if (prog.showDms) { put('todms'); put('eq'); }
     (prog.disp || []).forEach(function (d) { put(d === 'fd' ? 'fd' : 'dc'); put('eq'); });
     return out;

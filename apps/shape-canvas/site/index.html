@@ -7978,6 +7978,8 @@ var CalcKit = (function (G) {
     if (!p || !p.id || BY[p.id]) return;
     var m = { id: p.id, name: p.name, logic: p.logic || 'algebraic', maker: 'Ferralith' };
     MODELS.push(m); BY[p.id] = m; PLUG[p.id] = p;
+    /* a model's own shift keys (SHIFT on the N-99): chip label and colour class */
+    if (p.shiftLabels) Object.keys(p.shiftLabels).forEach(function (s) { SHIFT_LABEL[s] = p.shiftLabels[s]; if (SHIFT_CLASS[s] === undefined) { SHIFT_CLASS[s] = ' tk-sh-' + s; SEC_CLASS[s] = ' tk-sec-' + s; } });
     START[p.id] = p.start || [{ key: 'onc', shift: null }, { key: 'onc', shift: null }];
     SUB[p.id] = p.sub || { pre: 'Start with ', post: ' and DEG on the screen.' };
     listeners.slice().forEach(function (fn) { try { if (fn.onRegister) fn.onRegister(p); } catch (e) { /* listener's own code */ } });
@@ -19683,5 +19685,5 @@ window.SC_BRAND = {"name": "Ferralith Learning"}
 </script>
 <!-- /solid3d -->
 <link rel="stylesheet" href="mobile.css"><link rel="stylesheet" href="ferralith-theme.css"><script src="mobile.js"></script><script src="laws.js"></script><script src="labels.js"></script><script src="placement.js"></script><script src="help.js"></script>
-<script src="calculators/shared/infix-emit.js"></script><link rel="stylesheet" href="calculators/ti30xiis/ti30xiis.css"><script src="calculators/ti30xiis/ti30xiis.js"></script>
+<script src="calculators/shared/infix-emit.js"></script><link rel="stylesheet" href="calculators/ti30xiis/ti30xiis.css"><script src="calculators/ti30xiis/ti30xiis.js"></script><link rel="stylesheet" href="calculators/fx991esplusc/fx991esplusc.css"><script src="calculators/fx991esplusc/fx991esplusc.js"></script>
 </body></html>

@@ -284,6 +284,8 @@ def main():
          "    if (!p || !p.id || BY[p.id]) return;\n"
          "    var m = { id: p.id, name: p.name, logic: p.logic || 'algebraic', maker: 'Ferralith' };\n"
          "    MODELS.push(m); BY[p.id] = m; PLUG[p.id] = p;\n"
+         "    /* a model's own shift keys (SHIFT on the N-99): chip label and colour class */\n"
+         "    if (p.shiftLabels) Object.keys(p.shiftLabels).forEach(function (s) { SHIFT_LABEL[s] = p.shiftLabels[s]; if (SHIFT_CLASS[s] === undefined) { SHIFT_CLASS[s] = ' tk-sh-' + s; SEC_CLASS[s] = ' tk-sec-' + s; } });\n"
          "    START[p.id] = p.start || [{ key: 'onc', shift: null }, { key: 'onc', shift: null }];\n"
          "    SUB[p.id] = p.sub || { pre: 'Start with ', post: ' and DEG on the screen.' };\n"
          "    listeners.slice().forEach(function (fn) { try { if (fn.onRegister) fn.onRegister(p); } catch (e) { /* listener's own code */ } });\n"

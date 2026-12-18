@@ -117,7 +117,6 @@ var FerralithS32 = (function (G) {
   var SEP_U = 'u', SEP_F = '⌟';
   function digitsOf(s) { return s.replace(/[^0-9]/g, '').length; }
   function stripZeros(s) { return s.indexOf('.') >= 0 ? s.replace(/0+$/, '') : s; }
-  function noLead(s) { return s.replace(/^(-?)0\./, '$1.'); }
   function pad2(e) { var a = Math.abs(e); return (e < 0 ? '-' : '') + (a < 10 ? '0' : '') + a; }
   function fmtSciAt(v, e, fix) {
     var m = v / Math.pow(10, e), intDigits = Math.max(1, Math.floor(Math.log10(Math.abs(m) || 1)) + 1);
@@ -137,14 +136,14 @@ var FerralithS32 = (function (G) {
   function fmtFlo(v, fix) {
     var a = Math.abs(v);
     if (a !== 0 && (a >= 9999999999.5 || a < 1e-9)) return fmtSci(v, fix, false);
-    var k = a >= 1 ? Math.floor(Math.log10(a)) + 1 : 0, dec = Math.max(0, 10 - k);
+    var k = a >= 1 ? Math.floor(Math.log10(a)) + 1 : 1, dec = Math.max(0, 10 - k);
     if (fix !== null) dec = Math.min(dec, fix);
     var s = v.toFixed(dec);
-    if (digitsOf(noLead(s)) > 10) s = v.toFixed(Math.max(0, dec - 1));
+    if (digitsOf(s) > 10) s = v.toFixed(Math.max(0, dec - 1));
     if (fix === null) s = stripZeros(s);
     if (s.indexOf('.') < 0) s += '.';
     if (/^-?0*\.0*$/.test(s)) s = fix === null ? '0.' : s.replace(/^-/, '');
-    return { main: s === '0.' ? s : noLead(s), exp: '' };
+    return { main: s, exp: '' };
   }
   /* exact results that fit the screen: a whole number up to 3 digits in a mixed number, a numerator up to
      6 digits in a simple fraction, a denominator up to 1000 */
@@ -182,7 +181,7 @@ var FerralithS32 = (function (G) {
     rpr: 'R►Pr(', rpt: 'R►Pθ(', prx: 'P►Rx(', pry: 'P►Ry(', randi: 'RANDI(', xp: 'x\'(', yp: 'y\'('
   };
   var POSTT = { sq: '²', inv: '⁻¹', fact: '!', pct: '%', deg: '°', min: '\'', sec: '"', rad: 'r', grd: 'g' };
-  var BIN = { add: '+', sub: '−', mul: '×', div: '÷', pow: '^', root: 'ˣ√', npr: ' nPr ', ncr: ' nCr ' };
+  var BIN = { add: '+', sub: '-', mul: '*', div: '/', pow: '^', root: 'ˣ√', npr: ' nPr ', ncr: ' nCr ' };
   var CONV = { fd: '►F◄►D', dc: '►Ab/c◄►d/e', dms: '►DMS' };
   var STATV = { n: 'n', mx: 'x̄', sx: 'Sx', px: 'σx', sumx: 'Σx', sumx2: 'Σx²', my: 'ȳ', sy: 'Sy', py: 'σy', sumy: 'Σy', sumy2: 'Σy²', sumxy: 'Σxy', a: 'a', b: 'b', r: 'r' };
   function tok(k, a) {
@@ -911,10 +910,10 @@ var FerralithS32 = (function (G) {
       row.forEach(function (id) { h += cell(id); });
       if (r === 0) {
         h += '<div class="s32-pad" role="group" aria-label="Cursor keys">' +
-          '<button type="button" class="s32-ar s32-up" data-k="up" aria-label="Up">▲</button>' +
-          '<button type="button" class="s32-ar s32-lt" data-k="lt" aria-label="Left">◄</button>' +
-          '<button type="button" class="s32-ar s32-rt" data-k="rt" aria-label="Right">►</button>' +
-          '<button type="button" class="s32-ar s32-dn" data-k="dn" aria-label="Down">▼</button></div>';
+          '<button type="button" class="sh-ar s32-ar s32-up" data-k="up" aria-label="Up">▲</button>' +
+          '<button type="button" class="sh-ar s32-ar s32-lt" data-k="lt" aria-label="Left">◄</button>' +
+          '<button type="button" class="sh-ar s32-ar s32-rt" data-k="rt" aria-label="Right">►</button>' +
+          '<button type="button" class="sh-ar s32-ar s32-dn" data-k="dn" aria-label="Down">▼</button></div>';
       }
     });
     return h + '</div></div>';
