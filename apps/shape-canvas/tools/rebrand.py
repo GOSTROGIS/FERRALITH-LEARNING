@@ -233,6 +233,13 @@ def main():
         if s.count(old) != 1:
             sys.exit("canvas hook point changed: check by hand: " + old[:60])
         s = s.replace(old, add + old if how == "before" else old + add if how == "after" else add)
+    # the calculator kit's own S-30 tokens: the page layer replaces TI30.tokens so page scripts get the selected
+    # model's keys, and the kit read its S-30 keys through that wrapper too. After a switch to the S-50 or R-15 RPN
+    # and back, the S-30 got the other model's key order and showed wrong answers. Use the original tokenizer.
+    old = "  function tiTokens(seq) {\n    return T.tokens(seq).map(function (t) {\n"
+    if s.count(old) != 1:
+        sys.exit("calculator kit tokenizer changed: check the S-30 tokens patch by hand")
+    s = s.replace(old, "  function tiTokens(seq) {\n    return (T.__calcKitOrig || T.tokens).call(T, seq).map(function (t) {\n")
     # the mobile layer, after the page's own styles and scripts so it takes precedence
     tail = "<!-- /solid3d -->\n</body></html>"
     if not s.rstrip().endswith(tail):

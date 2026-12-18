@@ -7995,7 +7995,7 @@ var CalcKit = (function (G) {
     return r;
   }
   function tiTokens(seq) {
-    return T.tokens(seq).map(function (t) {
+    return (T.__calcKitOrig || T.tokens).call(T, seq).map(function (t) {
       if (t.num != null) return { num: t.num, neg: !!t.neg, ti: true };
       if (t.key === '2nd') return { key: '2nd', shift: null, ti: true };
       return { key: t.key, shift: t.second ? '2nd' : null, ti: true };

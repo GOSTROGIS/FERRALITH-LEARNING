@@ -77,6 +77,18 @@ The app ID is `com.ferralith.shapecanvas` on both stores. It cannot be changed a
 3. Android: open `native/android` in Android Studio, or run `./gradlew bundleRelease`. Signing needs an upload key that you create and keep: Build > Generate Signed App Bundle in Android Studio, then enrol in Play App Signing when you upload.
 4. iOS: on a Mac with Xcode 26 or later, open `native/ios/App/App.xcodeproj`, choose the Ferralith Group Inc. team under Signing and Capabilities, then Product > Archive and upload to App Store Connect.
 
+## Progress, 18 December 2026
+
+| # | Gap | Now |
+| --- | --- | --- |
+| 2 | Calculator brand names | **Reduced, waiting for the owner's OK on the names.** The three calculators are now the Ferralith S-30, Ferralith S-50 and Ferralith R-15 RPN, with Ferralith as the maker, in the app, the help panel, the website demonstration, the screenshots and both videos. The key layouts still follow the original models, so the IP review in gap 2 still applies before store release |
+| 3 | Store listing assets | **Updated.** All nine screenshots in `store/screenshots/` were taken again from this build. The calculator shots show the Ferralith S-30. `store/shape-canvas-demo.mp4` was recorded again (92 seconds, 1920x1080) and names the Ferralith S-30. A new `store/shape-canvas-demo-loop.mp4` (1920x1080) is the watch-only demonstration from ferralith.com/learning, recorded frame by frame on a stepped clock, with short fades so it loops. It shows the real calculator faceplate pressing each key |
+| 7, 14 | Native wrapper and Android project | **Rebuilt from this build.** `npm run sync` (Node 24) copied the web build into `www/`, `android/` and `ios/`. The debug APK and the unsigned release bundle (.aab) both rebuilt with no errors |
+| | Calculator answers | **Fixed and tested.** After a switch to the S-50 or R-15 RPN and back, the S-30 used the other model's key order, so its key sequences and answers were wrong for the rest of the visit (for example 10 ÷ √3 showed 3.33). The fault was in the original app. A build patch in `tools/rebrand.py` now gives the S-30 its own keys. `tests/calc-check.py` keys every formula row of all 58 shapes on all three calculators, switching model row by row: 7,242 checks, no failures |
+| | Brand check | **Clean.** No IS4S, ACCESS Trades, Skills4Success or Skills for Success wording in `src/`, `site/`, `native/www`, the Android and iOS app folders, the files inside the debug APK, or the website demonstration |
+
+New since 17 December: the law of sines and cosines on 25 shapes, six new shapes (circle segment, regular polygon, pipe offset, rolling offset, ASA and SSA triangles), inverse trig keyed on all three calculators, labels that keep a steady size at any zoom and move apart when they overlap, a Help panel with every keyboard shortcut, and shapes placed with Enter that no longer land on top of other shapes. The details are in `GAP-ANALYSIS.md`.
+
 ## Decisions for the owner
 
 1. **Wrapper:** Capacitor for both stores (one project, files bundled, native save and share) or a Trusted Web Activity for Android plus Capacitor for iOS. Recommendation: Capacitor for both.
