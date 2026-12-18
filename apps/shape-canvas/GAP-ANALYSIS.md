@@ -76,7 +76,7 @@ Seen on a desktop at 222% zoom with a trapezoid and a scalene triangle on one pa
 | --- | --- | --- | --- |
 | "Run on calculator" had no key sequence for any angle worked out with sin⁻¹, cos⁻¹ or tan⁻¹, because the key builder could not read inverse trig | High | S | **Done**: the key builder now reads them (2nd SIN, 2nd COS, 2nd TAN on all three calculators). 73 of the 87 angle rows across the 52 shapes now run on the calculator |
 | Two shapes placed with Enter land on top of each other | High | S | **Done** (`src/placement.js`): the new one goes to the right of whatever it would cover, and the view follows it |
-| No list of keyboard shortcuts in the app | Medium | S | **Building now**: a Help panel with short explanations of each function and the shortcuts |
+| No list of keyboard shortcuts in the app | Medium | S | **Done** (`src/help.js`): a Help panel from the Menu or the ? key, with short explanations of each part of the app and the shortcuts. Every shortcut listed was found in the app's own key handling and checked working in a browser |
 
 ## 6. Calculators
 

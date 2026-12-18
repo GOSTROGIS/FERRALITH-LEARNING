@@ -213,6 +213,11 @@ def main():
                      ("Sharp or HP keys", "S-50 or R-15 keys"), ("TI: y ˣ√y x is the x-th root of y. Sharp:", "S-30: y ˣ√y x is the x-th root of y. S-50:"),
                      ("/* Sharp priority", "/* S-50 priority"), ("the HP 15c Collector's Edition Owner's Handbook", "the collector's edition handbook"), ("the HP's own rounding", "the R-15's own rounding"), ("(hp15c-ce-oh-en.pdf, edition 3", "(edition 3"), ("Sharp S-50", "S-50"), ("Sharp\n", "S-50\n"), ("the Sharp", "the S-50")):
         s = s.replace(old, new)
+    # Help (src/help.js): its item at the top of the Menu
+    help_at = "      '<p class=\"mh\">Drawing file</p>' +\n"
+    if s.count(help_at) != 1:
+        sys.exit("menu changed: check the Help item by hand")
+    s = s.replace(help_at, "      '<button type=\"button\" class=\"mi\" role=\"menuitem\" data-help>Help and keyboard shortcuts (?)</button>' +\n" + help_at)
     # labels (src/labels.js) and placement (src/placement.js): small hooks into the canvas
     HOOKS = [
         ("    return S.labelScale * Math.round(U.clamp(0.8 / S.z, 1, 2.4) * 5) / 5;\n",
@@ -233,7 +238,7 @@ def main():
     if not s.rstrip().endswith(tail):
         sys.exit("page end changed: check it by hand")
     s = s.rstrip()[:-len(tail)] + ('<!-- /solid3d -->\n<link rel="stylesheet" href="mobile.css"><link rel="stylesheet" href="ferralith-theme.css">'
-                                   '<script src="mobile.js"></script><script src="laws.js"></script><script src="labels.js"></script><script src="placement.js"></script>\n</body></html>\n')
+                                   '<script src="mobile.js"></script><script src="laws.js"></script><script src="labels.js"></script><script src="placement.js"></script><script src="help.js"></script>\n</body></html>\n')
     js = open(os.path.join(src, "solid3d.js"), encoding="utf8").read()
     for old, new in RECOLOUR.items():
         js = re.sub(re.escape(old), new, js, flags=re.I)
@@ -243,7 +248,7 @@ def main():
     os.makedirs(os.path.join(OUT, "vendor", "three", "addons", "environments"))
     open(os.path.join(OUT, "index.html"), "w", encoding="utf8").write(s)
     open(os.path.join(OUT, "solid3d.js"), "w", encoding="utf8").write(js)
-    for f in ("mobile.css", "mobile.js", "laws.js", "labels.js", "placement.js", "ferralith-theme.css"):
+    for f in ("mobile.css", "mobile.js", "laws.js", "labels.js", "placement.js", "help.js", "ferralith-theme.css"):
         shutil.copy(os.path.join(APP, "src", f), os.path.join(OUT, f))
     print("wrote", OUT)
 
