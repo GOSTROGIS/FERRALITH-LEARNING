@@ -75,17 +75,17 @@ def main():
     for px in (180, 192, 512):
         shutil.copy(os.path.join(ICONS, "ferralith-app-icon-%d.png" % px), os.path.join(site, "icons", "icon-%d.png" % px))
     shutil.copy(os.path.join(ICONS, "..", "favicon.svg"), os.path.join(site, "icons", "favicon.svg"))
-    head = ('<meta name="theme-color" content="#07081a"><meta name="description" content="%s">'
+    head = ('<meta name="theme-color" content="#15110e"><meta name="description" content="%s">'
             '<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/favicon.svg" type="image/svg+xml">'
             '<link rel="apple-touch-icon" href="icons/icon-180.png">'
-            "<script>if('serviceWorker' in navigator&&/^https?:/.test(location.protocol))"
+            "<script>if('serviceWorker' in navigator&&/^https?:/.test(location.protocol)&&!/[?&]embed=1/.test(location.search))"
             "addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})</script>") % desc
     s, k = re.subn(r'(<meta name=viewport[^>]*>|<meta name="viewport"[^>]*>)', lambda mm: mm.group(1) + head, s, count=1)
     if k != 1:
         sys.exit("no viewport meta to anchor the head tags")
     open(page, "w", encoding="utf8").write(s)
     manifest = {"name": name, "short_name": short, "description": desc, "start_url": "./", "scope": "./",
-                "display": "standalone", "background_color": "#ffffff", "theme_color": "#07081a",
+                "display": "standalone", "background_color": "#15110e", "theme_color": "#15110e",
                 "icons": [{"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
                           {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
                           {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}

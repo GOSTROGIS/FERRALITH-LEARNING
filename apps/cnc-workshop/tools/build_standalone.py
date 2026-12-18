@@ -119,6 +119,10 @@ def projects(out):
          '<script src="training-projects.js"></script>\n<script src="training-projects-library.js"></script>', 1),
         ('<script src="training-project-navigation.js"></script>',
          '<script src="training-project-navigation.js"></script>\n<script src="project-library.js"></script>', 1)])
+    shutil.copy(os.path.join(APP, "src", "embed.js"), os.path.join(out, "embed.js"))
+    edit(os.path.join(out, "index.html"), [
+        ('<script src="manual-builder.js"></script>\n</body>',
+         '<script src="manual-builder.js"></script>\n<script src="embed.js"></script>\n</body>', 1)])
     # the picker counts the projects it holds and groups them by machine
     edit(os.path.join(out, "training-studio.js"), [
         ("select.innerHTML='<option value=\"\">40 project demonstrations</option>'+CNC_PROJECTS.map(p=>`<option value=\"${esc(p.id)}\">${esc(p.id+' · '+p.title)}</option>`).join('');",
