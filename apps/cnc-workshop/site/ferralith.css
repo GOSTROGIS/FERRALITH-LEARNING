@@ -174,4 +174,4 @@ body.embed #viewport{position:fixed!important;inset:0;width:100%;height:100%;bor
 .embed-op{font-size:13px;color:var(--muted);min-height:1.3em}
 .embed-open{position:absolute;right:14px;bottom:12px;pointer-events:auto;font-size:12px;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:var(--r-pill);padding:5px 12px;background:rgba(21,17,14,.6)}
 .embed-open:hover,.embed-open:focus-visible{border-color:var(--rust)}
-@media(max-width:420px){.embed-open{position:static;display:inline-block;margin-top:6px}}
+@media(max-width:480px){.embed-open{display:none}.embed-cap{padding:20px 12px 8px}.embed-title{font-size:14px}.embed-op{font-size:12px}}
