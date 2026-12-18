@@ -90,6 +90,7 @@ The app ID is `com.ferralith.shapecanvas` on both stores. It cannot be changed a
 | 2 | Calculator brand names | **Two more calculators, renamed.** The Ferralith S-32 and Ferralith N-99 joined the S-30, S-50 and R-15 RPN, with Ferralith as the maker. As with the first three, the key layouts follow the original models, so the IP review in gap 2 covers them too |
 | 3 | Store listing assets | **Two screenshots added.** `android-phone-4-calculator-s32.png` and `android-phone-5-calculator-n99.png` (1080x1920) show the S-32 and N-99 with a worked key sequence. The earlier nine are unchanged |
 | 7, 14 | Native wrapper and Android project | **Rebuilt with the new calculators.** `npm run sync` copied them into `www/` and the Android app, and the debug APK rebuilt with no errors |
+| 3 | Demonstration video | **Recorded again.** `store/shape-canvas-demo-loop.mp4` (84 seconds, 1920x1080) now plays five shapes, one on each calculator, ending on the S-32 and N-99 working out their sums key by key. `store/shape-canvas-demo.mp4` is unchanged and still shows only the S-30 |
 
 New since 17 December: the law of sines and cosines on 25 shapes, six new shapes (circle segment, regular polygon, pipe offset, rolling offset, ASA and SSA triangles), inverse trig keyed on all three calculators, labels that keep a steady size at any zoom and move apart when they overlap, a Help panel with every keyboard shortcut, and shapes placed with Enter that no longer land on top of other shapes. The details are in `GAP-ANALYSIS.md`.
 
