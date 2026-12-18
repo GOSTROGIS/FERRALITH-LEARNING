@@ -14,8 +14,13 @@ var G2CAS = (function (G) {
   var FUNCS = {
     factor: 1, expand: 1, solve: 1, csolve: 1, zeros: 1, limit: 1, lim: 1, d: 1, derivative: 1, integral: 1, '∫': 1,
     approx: 1, exact: 1, propfrac: 1, comdenom: 1, sqrt: 1, '√': 1, sin: 1, cos: 1, tan: 1, asin: 1, acos: 1, atan: 1,
-    'sin⁻¹': 1, 'cos⁻¹': 1, 'tan⁻¹': 1, ln: 1, log: 1, abs: 1, gcd: 1, lcm: 1, isprime: 1, left: 1, right: 1, nsolve: 1
+    'sin⁻¹': 1, 'cos⁻¹': 1, 'tan⁻¹': 1, ln: 1, log: 1, abs: 1, gcd: 1, lcm: 1, isprime: 1, left: 1, right: 1, nsolve: 1,
+    arcsin: 1, arccos: 1, arctan: 1, sinh: 1, cosh: 1, tanh: 1, arcsinh: 1, arccosh: 1, arctanh: 1, exp: 1
   };
+  var TRIG = { sin: 1, cos: 1, tan: 1 }, ATRIG = { asin: 1, acos: 1, atan: 1 };
+  var ANGLE = 'rad';
+  var ELEMENTWISE = { sin: 1, cos: 1, tan: 1, asin: 1, acos: 1, atan: 1, sinh: 1, cosh: 1, tanh: 1, asinh: 1, acosh: 1, atanh: 1,
+    sqrt: 1, ln: 1, log: 1, abs: 1, exp: 1 };
   var SYM = ['≤', '≥', '≠', '<=', '>=', '/=', '<', '>', '=', '+', '-', '−', '*', '×', '·', '/', '÷', '^', '(', ')',
     '{', '}', ',', '|', '!', '√', '∫'];
   var ALIAS = { '−': '-', '×': '*', '·': '*', '÷': '/', '<=': '≤', '>=': '≥', '/=': '≠' };
@@ -128,13 +133,19 @@ var G2CAS = (function (G) {
       case 'pow': return '(' + str(n.a[0]) + ')^(' + str(n.a[1]) + ')';
       case 'neg': return '-(' + str(n.a[0]) + ')';
       case 'call':
-        var f = { 'sin⁻¹': 'asin', 'cos⁻¹': 'acos', 'tan⁻¹': 'atan', '√': 'sqrt' }[n.f] || n.f;
+        var f = canon(n.f);
         if (f === 'ln') return 'log(' + str(n.a[0]) + ')';
+        if (ANGLE === 'deg' && TRIG[f]) return f + '((' + str(n.a[0]) + ')*pi/180)';
+        if (ANGLE === 'deg' && ATRIG[f]) return '(180/pi)*' + f + '(' + str(n.a[0]) + ')';
         if (f === 'log') return n.a.length > 1 ? 'log(' + str(n.a[0]) + ')/log(' + str(n.a[1]) + ')' : 'log10(' + str(n.a[0]) + ')';
         return f + '(' + n.a.map(str).join(',') + ')';
       case 'expr': return n.s;
     }
     throw Err('Data type');
+  }
+  function canon(f) {
+    return { 'sin⁻¹': 'asin', 'cos⁻¹': 'acos', 'tan⁻¹': 'atan', '√': 'sqrt', arcsin: 'asin', arccos: 'acos', arctan: 'atan',
+      arcsinh: 'asinh', arccosh: 'acosh', arctanh: 'atanh' }[f] || f;
   }
   function simp(s) { return N()(s).toString(); }
   function num(s) { try { return Number(N()(s).evaluate().text('decimals')); } catch (e) { return NaN; } }
@@ -193,24 +204,28 @@ var G2CAS = (function (G) {
       case 'div': return value(t.a[0], env) / value(t.a[1], env);
       case 'neg': return -value(t.a[0], env);
       case 'pow': return realPow(value(t.a[0], env), value(t.a[1], env));
-      case 'call': if (FN[t.f]) return FN[t.f](value(t.a[0], env)); return NaN;
+      case 'call': if (FN[canon(t.f)]) return FN[canon(t.f)](value(t.a[0], env)); return NaN;
     }
     return NaN;
   }
   function realValue(s, env) { try { return value(parse(s), env || {}); } catch (e) { return NaN; } }
 
   /* ---------- values ---------- */
-  function E(s) { return { t: 'expr', s: s }; }
+  function E(s, ap) { return { t: 'expr', s: s, ap: !!ap }; }
+  function anyAp(list) { return list.some(function (v) { return v && v.ap; }); }
   function evalNode(n, env) {
     switch (n.k) {
-      case 'num': case 'sym': return E(simp(n.k === 'sym' && env && env[n.v] ? env[n.v] : str(n)));
+      case 'num': return E(simp(n.v), /[.E]/.test(n.v));
+      case 'sym':
+        if (env && env[n.v] !== undefined) { var bound = env[n.v]; return typeof bound === 'object' ? bound : E(simp(bound)); }
+        return E(simp(str(n)));
       case 'bool': return { t: 'bool', b: n.v };
       case 'list': return { t: 'list', v: n.a.map(function (x) { return evalNode(x, env); }) };
       case 'add': case 'sub': case 'mul': case 'div': case 'pow': case 'neg':
         var parts = n.a.map(function (x) { return evalNode(x, env); });
         if (parts.some(function (v) { return v.t === 'list'; })) return listMap(n, parts);
         parts.forEach(function (v) { if (v.t !== 'expr') throw Err('Data type'); });
-        return E(simp(str({ k: n.k, a: parts.map(function (v) { return { k: 'expr', s: v.s }; }) })));
+        return E(simp(str({ k: n.k, a: parts.map(function (v) { return { k: 'expr', s: v.s }; }) })), anyAp(parts));
       case 'rel': return relValue(n.op, evalNode(n.a[0], env), evalNode(n.a[1], env));
       case 'and': case 'or': case 'not': return logic(n, env);
       case 'with': return withConstraint(n, env);
@@ -223,7 +238,10 @@ var G2CAS = (function (G) {
     parts.forEach(function (v) { if (v.t === 'list') { if (len !== null && len !== v.v.length) throw Err('Dimension error'); len = v.v.length; } });
     var out = [];
     for (var i = 0; i < len; i++) {
-      out.push(evalNode({ k: n.k, a: parts.map(function (v) { return { k: 'expr', s: (v.t === 'list' ? v.v[i] : v).s }; }) }));
+      var row = parts.map(function (v) { return v.t === 'list' ? v.v[i] : v; });
+      var r = evalNode({ k: n.k, a: row.map(function (v) { return { k: 'expr', s: v.s }; }) });
+      r.ap = anyAp(row);
+      out.push(r);
     }
     return { t: 'list', v: out };
   }
@@ -297,7 +315,28 @@ var G2CAS = (function (G) {
         return E(f === 'left' ? r.l : r.r);
       }
     }
-    return E(simp(str({ k: 'call', f: f, a: a.map(function (x) { return { k: 'expr', s: argExpr(x, env) }; }) })));
+    var vals = a.map(function (x) { return evalNode(x, env); });
+    if (ELEMENTWISE[canon(f)] && vals.length === 1 && vals[0].t === 'list') {
+      return { t: 'list', v: vals[0].v.map(function (item) { return E(exactCall(f, [item.s]), item.ap); }) };
+    }
+    vals.forEach(function (v) { if (v.t !== 'expr') throw Err('Data type'); });
+    return E(exactCall(f, vals.map(function (v) { return v.s; })), anyAp(vals));
+  }
+  /* exact values the engine leaves unevaluated: whole-number answers of a function at a number, and inverse trig
+     answers that are a simple fraction of π (or a whole number of degrees) */
+  function exactCall(f, args) {
+    var out = simp(str({ k: 'call', f: f, a: args.map(function (x) { return { k: 'expr', s: x }; }) }));
+    if (args.length !== 1 || vars(args[0]).length || !/[a-z]\(/.test(out)) return out;
+    var x = num(out);
+    if (!isFinite(x)) return out;
+    if (Math.abs(x - Math.round(x)) < 1e-12) return String(Math.round(x));
+    if (ATRIG[canon(f)] && ANGLE === 'rad') {
+      for (var d = 1; d <= 12; d++) {
+        var k = x / Math.PI * d;
+        if (Math.abs(k - Math.round(k)) < 1e-10) return simp('(' + Math.round(k) + ')*pi/' + d);
+      }
+    }
+    return out;
   }
   function isPrime(k) { if (k < 2) return false; for (var i = 2; i * i <= k; i++) if (k % i === 0) return false; return true; }
   function degree(s, v) { try { return Number(simp('deg(' + s + ',' + v + ')')); } catch (e) { return NaN; } }
@@ -644,6 +683,7 @@ var G2CAS = (function (G) {
         walk(e.k === 'num' && e.v === '1' ? n.a[0] : { k: 'pow', a: [n.a[0], e] }, !inv);
         return;
       }
+      if (n.k === 'pow' && n.a[1].k === 'num' && n.a[1].v === '1') { walk(n.a[0], inv); return; }
       if (n.k === 'num' && Number(n.v) < 0) { sign = -sign; (inv ? bottom : top).push({ k: 'num', v: String(-Number(n.v)) }); return; }
       if (n.k === 'num' && n.v === '1') return;
       (inv ? bottom : top).push(n);
@@ -663,6 +703,21 @@ var G2CAS = (function (G) {
     }
     function constTerm(n) { var vs = vars(str(n)), o = {}; vs.forEach(function (v) { o[v] = '0'; }); try { return Number(N()(str(n)).evaluate(o).text('decimals')) || 0; } catch (e) { return 0; } }
     function join(list) { return list.length ? order(list).map(function (n) { return out(n, PREC.mul + 1); }).join('·') : '1'; }
+    /* a square root of a number under the line moves to the top: 1/√2 is written √2/2 */
+    bottom.slice().forEach(function (n) {
+      var r = n.k === 'call' && n.f === 'sqrt' ? n.a[0] : n.k === 'pow' && isHalf(n.a[1]) ? n.a[0] : null;
+      if (!r || r.k !== 'num') return;
+      bottom.splice(bottom.indexOf(n), 1);
+      top.push({ k: 'call', f: 'sqrt', a: [r] });
+      bottom.push({ k: 'num', v: r.v });
+    });
+    var tn = 1, bn = 1;
+    if (bottom.length) top = top.filter(function (n) { if (n.k === 'num' && /^\d+$/.test(n.v)) { tn *= Number(n.v); return false; } return true; });
+    if (bottom.length) bottom = bottom.filter(function (n) { if (n.k === 'num' && /^\d+$/.test(n.v)) { bn *= Number(n.v); return false; } return true; });
+    var g = (function gcd(a, b) { return b ? gcd(b, a % b) : a; })(tn, bn) || 1;
+    tn /= g; bn /= g;
+    if (tn !== 1) top.unshift({ k: 'num', v: String(tn) });
+    if (bn !== 1) bottom.unshift({ k: 'num', v: String(bn) });
     var s = join(top);
     if (bottom.length) {
       var den = join(bottom);
@@ -673,7 +728,10 @@ var G2CAS = (function (G) {
   function relSym(op) { return op; }
   function show(v) {
     switch (v.t) {
-      case 'expr': return v.s === 'undef' ? 'undef' : fmt(v.s);
+      case 'expr':
+        if (v.s === 'undef') return 'undef';
+        if (v.ap && !vars(v.s).length) { var x = num(v.s); if (isFinite(x)) return fmtFloat(x); }
+        return fmt(v.s);
       case 'approx': return v.s;
       case 'bool': return v.b ? 'true' : 'false';
       case 'list': return '{' + v.v.map(show).join(',') + '}';
@@ -685,9 +743,19 @@ var G2CAS = (function (G) {
     return '';
   }
 
-  function run(src, env) {
-    var v = evalNode(parse(src), env || {});
-    return { value: v, text: show(v) };
+  function run(src, env, opts) {
+    var keep = ANGLE;
+    ANGLE = opts && opts.angle === 'deg' ? 'deg' : 'rad';
+    try {
+      var v = evalNode(parse(src), env || {});
+      if (opts && opts.approx) v = approxAll(v);
+      return { value: v, text: show(v) };
+    } finally { ANGLE = keep; }
+  }
+  function approxAll(v) {
+    if (v.t === 'expr') return E(v.s, true);
+    if (v.t === 'list') return { t: 'list', v: v.v.map(approxAll) };
+    return v;
   }
   return { run: run, parse: parse, show: show, fmt: fmt, isZero: isZero, fmtFloat: fmtFloat, Err: Err };
 })(typeof window !== 'undefined' ? window : globalThis);

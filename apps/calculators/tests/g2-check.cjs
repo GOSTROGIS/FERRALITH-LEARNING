@@ -11,10 +11,10 @@ vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(dir, 'vendor/nerdamer-prime/all.min.js'), 'utf8'), ctx);
 vm.runInContext(fs.readFileSync(path.join(dir, 'g2-cas.js'), 'utf8'), ctx);
 var C = ctx.G2CAS, runs = 0, fails = 0;
-function got(entry) { try { return C.run(entry).text; } catch (e) { return 'ERROR ' + e.message; } }
-function shown(page, entry, want) {
+function got(entry, opts) { try { return C.run(entry, {}, opts).text; } catch (e) { return 'ERROR ' + e.message; } }
+function shown(page, entry, want, opts) {
   runs++;
-  var g = got(entry);
+  var g = got(entry, opts);
   if (g !== want) { fails++; console.log('FAIL p' + page + ' ' + entry + '\n   got  ' + g + '\n   want ' + want); }
 }
 function same(page, entry, want) {
@@ -72,5 +72,15 @@ shown(221, 'd({x^2,x^3,x^4},x)', '{2·x,3·x^2,4·x^3}');
 same(221, '∫(x^2,x,a,b)', 'b^3/3-a^3/3');
 same(222, '∫(x^2,x)', 'x^3/3');
 same(222, '∫(a*x^2,x,c)', 'a*x^3/3+c');
+/* sin(), sin⁻¹() and sinh(), page 167 and 168 */
+var DEG = { angle: 'deg' }, RAD = { angle: 'rad' };
+shown(167, 'sin(π/4)', '√2/2', RAD);
+shown(167, 'sin(45)', '√2/2', DEG);
+shown(167, 'sin({0,60,90})', '{0,√3/2,1}', DEG);
+shown(168, 'sin⁻¹(1)', '90', DEG);
+shown(168, 'arcsin(1)', '90', DEG);
+shown(168, 'sin⁻¹({0,0.2,0.5})', '{0,0.201358,0.523599}', RAD);
+shown(168, 'sinh(1.2)', '1.50946', RAD);
+shown(168, 'sinh({0,1.2,3.})', '{0,1.50946,10.0179}', RAD);
 console.log((fails ? 'FAIL ' : 'PASS ') + (runs - fails) + ' of ' + runs);
 process.exitCode = fails ? 1 : 0;
