@@ -89,6 +89,11 @@ def main():
                 "icons": [{"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
                           {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
                           {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}
+    # an app with its own store icons (Shape Canvas) adds the 1024 px icon and a maskable icon with the mark in the safe zone
+    if os.path.isfile(os.path.join(site, "icons", "icon-maskable-512.png")):
+        manifest["icons"][2]["src"] = "icons/icon-maskable-512.png"
+    if os.path.isfile(os.path.join(site, "icons", "icon-1024.png")):
+        manifest["icons"].insert(2, {"src": "icons/icon-1024.png", "sizes": "1024x1024", "type": "image/png"})
     json.dump(manifest, open(os.path.join(site, "manifest.webmanifest"), "w"), indent=1)
     files, h = ["./"], hashlib.sha256()
     for root, _, fs in os.walk(site):

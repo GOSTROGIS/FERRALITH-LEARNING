@@ -40,3 +40,13 @@
   #bar .tools.at-end { -webkit-mask-image: none; mask-image: none }
   .stage-hint { display: none }
 }
+
+/* narrow phones (360 px Android): page tabs and the count each stay on one line, the tabs scroll sideways */
+@media (max-width: 480px) {
+  .pages { flex-wrap: nowrap; min-width: 0 }
+  .pages > [role="tablist"] { flex: 1 1 auto; min-width: 0; overflow-x: auto; scrollbar-width: none }
+  .pages > [role="tablist"]::-webkit-scrollbar { display: none }
+  .page-tab, #pg-add { white-space: nowrap; flex: none }
+  #pg-count { white-space: nowrap; flex: none; font-size: 13px }
+  .pages .spacer { min-width: 4px }
+}

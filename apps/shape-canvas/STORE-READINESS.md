@@ -52,6 +52,31 @@ done before submitting), **Decide** (a choice the owner makes).
 | 16 | **Data safety form** | Every app must complete it, even one that collects nothing | Declare no data collected or shared, and link the privacy policy |
 | 17 | **Play Console account** | US$25 one-time fee. Organization accounts need a D-U-N-S Number. Personal accounts created after 13 November 2023 must run a closed test with at least 12 testers opted in for 14 days in a row before production access | Register as an organization (Ferralith Group Inc.) to avoid the 12-tester rule, or line up 12 testers early |
 
+## Progress, 17 December 2026 (evening)
+
+| # | Gap | Now |
+| --- | --- | --- |
+| 3 | Store listing assets | **Screenshots ready** in `store/screenshots/`: iPhone 6.9 inch (1320x2868), iPad 13 inch (2064x2752) and Android phone (1080x1920), three each. A 94-second demonstration video is in `store/shape-canvas-demo.mp4` (1920x1080). Apple's App Preview must run 15 to 30 seconds, so cut a short preview from it before using it there. Description, keywords and support URL are still to write |
+| 4 | Icon set | **Ready.** 1024 px icon with no transparency, Android adaptive icon (mark inside the safe zone on basalt), maskable web icon, splash screens for both stores, all generated from the ferralith.com brand files |
+| 7 | Native wrapper | **Ready.** Capacitor 9 project in `native/` with `android/` and `ios/` (Swift Package Manager, iOS 16 and later, iPhone and iPad). The app files are bundled inside the app |
+| 8 | Guideline 4.2 risk | **Reduced.** Files are bundled, saving goes through the system share sheet, presenter mode hides the status bar. Haptics and a first-class iPad layout review remain |
+| 9 | Saving and exporting in a native shell | **Ready, tested in a browser with stand-in plugins.** `src/native-bridge.js` turns every save and export (drawing, PNG picture, SVG, PDF, selection) into a file in the app cache and opens the share sheet. Test each export on a real iPhone and Android phone before submitting |
+| 10 | Presenter mode | **Ready.** The status bar hides while presenting. Escape now also leaves presenter mode when the Present button has focus |
+| 11 | Drawings in web storage | **Ready.** Every change is mirrored to `storage-backup.json` in the app's data folder and restored if web storage comes back empty (tested) |
+| 12 | Privacy manifest | **Ready.** `ios/App/App/PrivacyInfo.xcprivacy`: no tracking, no data collected, file timestamps read only inside the app container (C617.1). `ITSAppUsesNonExemptEncryption` is set to false in Info.plist |
+| 14 | Android project | **Ready and built.** Targets API 37 (above Play's API 36 minimum), minimum Android 8 (API 26). A debug APK and an unsigned release bundle (.aab) both build. Only permission: internet |
+
+Still open: gaps 1 (privacy policy page), 2 (calculator trademarks), 5 (final web address), 6 (age rating), 13 and 17 (store accounts), 15 (not needed with Capacitor) and 16 (data safety form, to fill in Play Console).
+
+The app ID is `com.ferralith.shapecanvas` on both stores. It cannot be changed after the first upload, so confirm it before then.
+
+### Building the store apps
+
+1. Build the web app: `sh apps/shape-canvas/build.sh <legacy shape-canvas folder> <three.js r170 package>`. This also writes the icons and the store image sources in `native/assets/`.
+2. In `apps/shape-canvas/native/` (Node 24 or later): `npm install`, then `npm run sync` (copies the web build into `www/` without the service worker, adds the native bridge, then runs `cap sync`). Run `npm run assets` after the brand icons change.
+3. Android: open `native/android` in Android Studio, or run `./gradlew bundleRelease`. Signing needs an upload key that you create and keep: Build > Generate Signed App Bundle in Android Studio, then enrol in Play App Signing when you upload.
+4. iOS: on a Mac with Xcode 26 or later, open `native/ios/App/App.xcodeproj`, choose the Ferralith Group Inc. team under Signing and Capabilities, then Product > Archive and upload to App Store Connect.
+
 ## Decisions for the owner
 
 1. **Wrapper:** Capacitor for both stores (one project, files bundled, native save and share) or a Trusted Web Activity for Android plus Capacitor for iOS. Recommendation: Capacitor for both.

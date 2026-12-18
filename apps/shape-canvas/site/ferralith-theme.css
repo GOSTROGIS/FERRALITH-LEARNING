@@ -1,0 +1,73 @@
+/* Shape Canvas in the Ferralith earth and ferrous palette, loaded after the page's own styles so its tokens win.
+   Dark: basalt panels, rust and hematite for active controls, goethite for labels, as on ferralith.com.
+   Light: warm paper with the same ferrous accents. The drawing sheet stays white paper in both. */
+:root {
+  --bg: #f1eadf;
+  --surface: #fbf8f3;
+  --surface-2: #f4eee5;
+  --ink: #15110e;
+  --ink-fixed: #15110e;
+  --slate: #4b4f52;
+  --muted: #65584b;
+  --line: #e0d6c8;
+  --line-strong: #c7b8a4;
+  --red: #c4602b;
+  --red-deep: #9e3b22;
+  --red-text: #9e3b22;
+  --on-red: #fbf6ef;
+  --gold: #ddb15a;
+  --gold-soft: #f1ddb0;
+  --gold-tint: #faf3e4;
+  --deep-800: #6e2a1a;
+  --focus: #9e3b22;
+  --desk: #e6ddd0;
+  --sel: #9e3b22;
+  --handle: #ddb15a;
+  --handle-edge: #6e2a1a;
+  --err-bg: #f8ede6;
+  --err-ink: #9e3b22;
+  --glow-a: #c98d3a;
+  --glow-b: #ddb15a;
+  --glow-c: #9e3b22;
+  --fl-forge: linear-gradient(115deg, #9e3b22 0%, #c4602b 100%);
+  --fl-rule: linear-gradient(90deg, #9e3b22 0%, #c4602b 50%, #c98d3a 100%);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15110e; --surface: #1c1713; --surface-2: #241d18; --ink: #f2ebe0; --slate: #d3c7b6; --muted: #bcab97;
+    --line: #4a3b2f; --line-strong: #5e4b3b; --red-text: #ddb15a; --gold-tint: #2f261f; --focus: #ddb15a;
+    --desk: #0f0c0a; --err-bg: #3a1f16; --err-ink: #f1c9b0;
+    --shadow: 0 8px 26px rgba(0, 0, 0, 0.55);
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #15110e; --surface: #1c1713; --surface-2: #241d18; --ink: #f2ebe0; --slate: #d3c7b6; --muted: #bcab97;
+  --line: #4a3b2f; --line-strong: #5e4b3b; --red-text: #ddb15a; --gold-tint: #2f261f; --focus: #ddb15a;
+  --desk: #0f0c0a; --err-bg: #3a1f16; --err-ink: #f1c9b0;
+  --shadow: 0 8px 26px rgba(0, 0, 0, 0.55);
+}
+
+/* the header: the Ferralith mark on its own, over a forge-coloured rule */
+.bar { border-bottom: 4px solid transparent; border-image: var(--fl-rule) 1; }
+.lockup { height: 44px; aspect-ratio: 53 / 56; }
+.lockup-light { display: none; }
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) .lockup-dark { display: none; }
+  :root:not([data-theme="dark"]) .lockup-light { display: block; }
+}
+:root[data-theme="light"] .lockup-dark { display: none; }
+:root[data-theme="light"] .lockup-light { display: block; }
+
+/* active controls: hematite to rust, as the active link on ferralith.com */
+.tb[aria-pressed="true"], .icon-btn[aria-pressed="true"], .seg button[aria-pressed="true"], .page-tab[aria-selected="true"] {
+  background: var(--fl-forge); border-color: var(--red-deep); color: var(--on-red);
+}
+.term:hover { background: var(--fl-forge); color: var(--on-red); }
+.tile:hover, .btn:hover { border-color: var(--red); }
+.ti-fab { background: var(--fl-forge) !important; color: var(--on-red) !important; border-color: var(--red-deep) !important; }
+.ti-fab svg { stroke: currentColor; }
+/* the calculator's own controls (speed, playback) take the brand's active colour, the faceplate keys keep the real calculator's */
+.ti-sp[aria-checked="true"] { background: var(--fl-forge); color: var(--on-red); border-color: var(--red-deep); }
+.tikeys { border-left-color: var(--red); }
+.tikeys-run:hover { border-color: var(--red); }
+.ti-sw input { accent-color: var(--red); }

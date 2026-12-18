@@ -15,14 +15,15 @@ APP = os.path.normpath(os.path.join(HERE, ".."))
 REPO = os.path.normpath(os.path.join(APP, "..", ".."))
 OUT = os.path.join(APP, "site")
 BADGE = os.path.join(REPO, "books", "trades-numeracy", "source", "brand", "fl-badge.svg")
+SITE_BRAND = os.path.join(REPO, "..", "ferralith", "assets", "brand")   # the ferralith.com repo beside this one
 
 ORG, BADGE_ID, S4S = "AC" + "CESS", "is" + "4s", "Skills" + "4Success"
 OLD_FULL = ORG + " Indigenous " + S4S
 OWNER_DIR = "gab" + "riels-study"
 A = ORG.lower()   # the legacy preset and key word
 
-RECOLOUR = {"#D2181F": "#C25A2C", "#C60016": "#B4552D", "#940010": "#7F3A1E", "#DD6673": "#D9946E",
-            "#A30012": "#9A4524", "#FAE8E9": "#F8EDE6", "#F2BABC": "#EDC6B0", "#B5141B": "#9A4524",
+RECOLOUR = {"#D2181F": "#C4602B", "#C60016": "#9E3B22", "#940010": "#6E2A1A", "#DD6673": "#D9946E",
+            "#A30012": "#9E3B22", "#FAE8E9": "#F8EDE6", "#F2BABC": "#EDC6B0", "#B5141B": "#9E3B22",
             # Ferralith earth and ferrous palette, the same map as the Numeracy Hub build
             "#FFBC00": "#DDB15A", "#FFD766": "#E8C27A", "#FFEBB2": "#F1DDB0", "#FFF8E6": "#FAF3E4",
             "#BF8D00": "#A8742A", "#FFE08A": "#ECCB86", "#FFE7A3": "#EFD59E", "#4A3C14": "#4A3519",
@@ -84,6 +85,21 @@ def badge_symbol():
             'rx="140" fill="#FFFFFF"/>' + inner + '</g></symbol>')
 
 
+def header_marks():
+    """The Ferralith mark from ferralith.com, a dark and a light version, for the app header (exports keep the badge)."""
+    out = []
+    for tone in ("dark", "light"):
+        svg = open(os.path.join(SITE_BRAND, "ferralith-mark-%s.svg" % tone), encoding="utf8").read().strip()
+        svg = re.sub(r"<title>.*?</title>", "", svg)
+        svg = svg.replace('id="fm', 'id="hm%s' % tone[0]).replace("url(#fm", "url(#hm%s" % tone[0])
+        svg = re.sub(r'^<svg xmlns="http://www.w3.org/2000/svg" (viewBox="[^"]+") width="[^"]+" height="[^"]+" role="img" aria-label="Ferralith">',
+                     r'<svg class="lockup lockup-%s" \1 role="img" aria-label="Ferralith Learning">' % tone, svg)
+        if not svg.startswith('<svg class="lockup') or 'id="fm' in svg:
+            sys.exit("site mark changed: check it by hand")
+        out.append(svg)
+    return "".join(out)
+
+
 def loader(s):
     a = s.index("<!-- solid3d -->")
     b = s.index("<!-- /solid3d -->")
@@ -119,16 +135,26 @@ def main():
     for old, new in RECOLOUR.items():
         s = re.sub(re.escape(old), new, s, flags=re.I)
     s = recolour_rgb(s)
+    lock = '<svg class="lockup" viewBox="0 0 1800 1650" role="img" aria-label="Ferralith Learning"><use href="#fl-mark"/></svg>'
+    if s.count(lock) != 1:
+        sys.exit("header lockup changed: check it by hand")
+    s = s.replace(lock, header_marks())
     # touch screens: no keyboard popping up over the library when it opens
     focus = "setTimeout(function () { $('lib-search').focus(); }, 60);"
     if s.count(focus) != 1:
         sys.exit("library focus call changed: check it by hand")
     s = s.replace(focus, "if (!W.matchMedia('(pointer: coarse)').matches) " + focus)
+    # Escape leaves presenter mode even when focus sits on a button (the Present button itself): without element
+    # fullscreen, as in the iPad app, nothing else would catch it. Typing in a field still keeps Escape.
+    esc = "    if (controlTarget(e.target)) return;\n    if (e.key === 'Escape') {\n      if (S.presenter) { SC.A.presenter(false); return; }"
+    if s.count(esc) != 1:
+        sys.exit("presenter Escape handling changed: check it by hand")
+    s = s.replace(esc, "    if (e.key === 'Escape' && S.presenter && !typing(e.target)) { SC.A.presenter(false); return; }\n" + esc)
     # the mobile layer, after the page's own styles and scripts so it takes precedence
     tail = "<!-- /solid3d -->\n</body></html>"
     if not s.rstrip().endswith(tail):
         sys.exit("page end changed: check it by hand")
-    s = s.rstrip()[:-len(tail)] + ('<!-- /solid3d -->\n<link rel="stylesheet" href="mobile.css">'
+    s = s.rstrip()[:-len(tail)] + ('<!-- /solid3d -->\n<link rel="stylesheet" href="mobile.css"><link rel="stylesheet" href="ferralith-theme.css">'
                                    '<script src="mobile.js"></script>\n</body></html>\n')
     js = open(os.path.join(src, "solid3d.js"), encoding="utf8").read()
     for old, new in RECOLOUR.items():
@@ -139,7 +165,7 @@ def main():
     os.makedirs(os.path.join(OUT, "vendor", "three", "addons", "environments"))
     open(os.path.join(OUT, "index.html"), "w", encoding="utf8").write(s)
     open(os.path.join(OUT, "solid3d.js"), "w", encoding="utf8").write(js)
-    for f in ("mobile.css", "mobile.js"):
+    for f in ("mobile.css", "mobile.js", "ferralith-theme.css"):
         shutil.copy(os.path.join(APP, "src", f), os.path.join(OUT, f))
     print("wrote", OUT)
 

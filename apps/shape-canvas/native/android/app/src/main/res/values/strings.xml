@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Shape Canvas</string>
+    <string name="title_activity_main">Shape Canvas</string>
+    <string name="package_name">com.ferralith.shapecanvas</string>
+    <string name="custom_url_scheme">com.ferralith.shapecanvas</string>
+</resources>

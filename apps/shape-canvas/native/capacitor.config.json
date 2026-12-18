@@ -1,0 +1,11 @@
+{
+  "appId": "com.ferralith.shapecanvas",
+  "appName": "Shape Canvas",
+  "webDir": "www",
+  "backgroundColor": "#15110e",
+  "android": { "backgroundColor": "#15110e" },
+  "ios": { "backgroundColor": "#15110e", "contentInset": "never" },
+  "plugins": {
+    "StatusBar": { "style": "DARK", "backgroundColor": "#15110e", "overlaysWebView": false }
+  }
+}
