@@ -180,6 +180,26 @@ expect('C to F', 'shift mode d2 neg d3 d1 shift d8 d3 d8 eq', '-23.8');
 expect('km/h to m/s', 'd3 d6 shift d8 d1 d9 eq', '10');
 expect('mile to km', 'd1 shift d8 d0 d7 eq', '1.609344');
 expect('conversion after result', 'd2 eq shift d8 d0 d1 eq', '5.08');
+/* CMPLX */
+var CM = 'mode d2 ';
+expect('CMPLX divide', CM + 'lp d2 add d6 eng rp div lp d2 eng rp eq', '3-i');
+expect('CMPLX indicator', CM, true, 'ind.CMPLX');
+expect('CMPLX polar input', CM + 'd2 shift neg d4 d5 eq', '√2+√2i');
+expect('CMPLX r∠θ setup', CM + 'shift mode dn d3 d2 sqrt d2 rt add sqrt d2 rt eng eq', '2∠45');
+expect('CMPLX reciprocal', CM + 'lp d1 sub eng rp inv eq', '1⌟2+1⌟2i');
+expect('CMPLX squares', CM + 'lp d1 add eng rp sq add lp d1 sub eng rp sq eq', '0');
+expect('CMPLX conjugate', CM + 'shift d2 d2 d2 add d3 eng rp eq', '2-3i');
+expect('CMPLX abs', CM + 'shift hyp d1 add eng eq', '√2');
+expect('CMPLX arg', CM + 'shift d2 d1 d1 add eng rp eq', '45');
+expect('CMPLX to r∠θ command', CM + 'sqrt d2 rt add sqrt d2 rt eng shift d2 d3 eq', '2∠45');
+expect('CMPLX to a+bi command', CM + 'd2 shift neg d4 d5 shift d2 d4 eq', '√2+√2i');
+expect('CMPLX decimal', CM + 'd1 dot d5 add d2 eng eq', '3⌟2+2i');
+expect('CMPLX decimal S⇔D', CM + 'd1 dot d5 add d2 eng eq sd', '1.5+2i');
+expect('CMPLX CALC A+Bi', CM + 'alpha neg add alpha dms eng shift d2 d3 calc sqrt d3 rp eq d1 eq', '2∠30');
+expect('CMPLX CALC again', CM + 'alpha neg add alpha dms eng shift d2 d3 calc sqrt d3 rp eq d1 eq calc d1 eq sqrt d3 rp eq', '2∠60');
+expect('CMPLX Ans keeps i', CM + 'd2 eng eq ans mul ans eq', '-4');
+expect('CMPLX sin of complex', CM + 'sin eng rp eq', 'Math ERROR', 'error');
+expect('ENG in COMP', 'd1 d2 d3 d4 eq eng', '1.234E3');
 /* ---------- S-30 sequences on the N-99 ---------- */
 /* an exact N-99 form (roots, π, fractions) worked out */
 function exact(s) {

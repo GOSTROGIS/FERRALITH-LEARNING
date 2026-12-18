@@ -172,23 +172,56 @@ var FerralithN99 = (function (G) {
     var r = Math.round(v);
     return Math.abs(v - r) < 1e-12 * Math.max(1, Math.abs(v)) && Math.abs(r) < BIG ? VQ([r, 1]) : V(v);
   }
-  function add(a, b) { return V(a.v + b.v, exAdd(a.x, b.x), a.dms || b.dms); }
-  function neg(a) { return V(-a.v, exScale(a.x, [-1, 1]), a.dms); }
-  function sub(a, b) { return add(a, neg(b)); }
-  function mul(a, b) { return V(a.v * b.v, exMul(a.x, b.x), (a.dms && !b.dms) || (b.dms && !a.dms)); }
-  function div(a, b) {
+  function rAdd(a, b) { return V(a.v + b.v, exAdd(a.x, b.x), a.dms || b.dms); }
+  function rNeg(a) { return V(-a.v, exScale(a.x, [-1, 1]), a.dms); }
+  function rMul(a, b) { return V(a.v * b.v, exMul(a.x, b.x), (a.dms && !b.dms) || (b.dms && !a.dms)); }
+  function rDiv(a, b) {
     if (b.v === 0) throw new Err(MATH);
     return V(a.v / b.v, exDiv(a.x, b.x), a.dms && !b.dms);
   }
+  /* complex numbers (CMPLX mode): the real part is v and x as usual, the imaginary part is iv and ix */
+  function reP(a) { return { v: a.v, x: a.x, dms: false }; }
+  function imP(a) { return a.iv ? { v: a.iv, x: a.ix || null, dms: false } : vint(0); }
+  function cx(re, im) {
+    var r = V(re.v, re.x);
+    if (im.v === 0) return r;
+    var m = V(im.v, im.x);
+    if (m.v === 0) return r;
+    r.iv = m.v; r.ix = m.x;
+    return r;
+  }
+  function keep(v) { var r = V(v.v, v.x, v.dms); if (v.iv) { r.iv = v.iv; r.ix = v.ix; } return r; }
+  function add(a, b) { return a.iv || b.iv ? cx(rAdd(reP(a), reP(b)), rAdd(imP(a), imP(b))) : rAdd(a, b); }
+  function neg(a) { return a.iv ? cx(rNeg(reP(a)), rNeg(imP(a))) : rNeg(a); }
+  function sub(a, b) { return add(a, neg(b)); }
+  function mul(a, b) {
+    if (!a.iv && !b.iv) return rMul(a, b);
+    var ar = reP(a), ai = imP(a), br = reP(b), bi = imP(b);
+    return cx(rAdd(rMul(ar, br), rNeg(rMul(ai, bi))), rAdd(rMul(ar, bi), rMul(ai, br)));
+  }
+  function div(a, b) {
+    if (!a.iv && !b.iv) return rDiv(a, b);
+    var ar = reP(a), ai = imP(a), br = reP(b), bi = imP(b), den = rAdd(rMul(br, br), rMul(bi, bi));
+    if (den.v === 0) throw new Err(MATH);
+    return cx(rDiv(rAdd(rMul(ar, br), rMul(ai, bi)), den), rDiv(rAdd(rMul(ai, br), rNeg(rMul(ar, bi))), den));
+  }
+  function realOnly(a) { if (a.iv) throw new Err(MATH); return a; }
   function isIntV(a) { return Math.abs(a.v - Math.round(a.v)) < 1e-9 && Math.abs(a.v) < 1e15; }
   function powi(a, n) {
-    if (n === 0) { if (a.v === 0) throw new Err(MATH); return vint(1); }
+    if (n === 0) { if (a.v === 0 && !a.iv) throw new Err(MATH); return vint(1); }
     var r = vint(1), b = a, k = Math.abs(n);
     if (k > 64) return null;
     for (var i = 0; i < k; i++) r = mul(r, b);
     return n < 0 ? div(vint(1), r) : r;
   }
   function pow(a, b) {
+    if (a.iv || b.iv) {
+      /* a complex number takes whole-number powers only */
+      if (b.iv || !isIntV(b) || Math.abs(b.v) > 64) throw new Err(MATH);
+      var rc = powi(a, Math.round(b.v));
+      if (!rc) throw new Err(MATH);
+      return rc;
+    }
     if (a.v === 0 && b.v <= 0) throw new Err(MATH);
     if (isIntV(b) && Math.abs(b.v) <= 64) {
       var r = powi(a, Math.round(b.v));
@@ -206,7 +239,7 @@ var FerralithN99 = (function (G) {
     }
     return snap(Math.pow(a.v, b.v));
   }
-  function sqrtv(a) { if (a.v < 0) throw new Err(MATH); return V(Math.sqrt(a.v), exSqrt(a.x)); }
+  function sqrtv(a) { realOnly(a); if (a.v < 0) throw new Err(MATH); return V(Math.sqrt(a.v), exSqrt(a.x)); }
   function cbrtv(a) {
     var r = exRational(a.x), x = null;
     if (r) { var n = icbrt(Math.abs(r[0])), d = icbrt(r[1]); if (n !== null && d !== null) x = exQ(q(r[0] < 0 ? -n : n, d)); }
@@ -387,7 +420,7 @@ var FerralithN99 = (function (G) {
   var FNT = {
     sin: 'sin(', cos: 'cos(', tan: 'tan(', asin: 'sin⁻¹(', acos: 'cos⁻¹(', atan: 'tan⁻¹(',
     sinh: 'sinh(', cosh: 'cosh(', tanh: 'tanh(', asinh: 'sinh⁻¹(', acosh: 'cosh⁻¹(', atanh: 'tanh⁻¹(',
-    log: 'log(', ln: 'ln(', pol: 'Pol(', rec: 'Rec(', gcd: 'GCD(', lcm: 'LCM(', int: 'Int(', intg: 'Intg(', ranint: 'RanInt#(', rnd: 'Rnd(',
+    log: 'log(', ln: 'ln(', pol: 'Pol(', rec: 'Rec(', arg: 'arg(', conjg: 'Conjg(', gcd: 'GCD(', lcm: 'LCM(', int: 'Int(', intg: 'Intg(', ranint: 'RanInt#(', rnd: 'Rnd(',
     sqrtl: '√(', cbrtl: '∛(', tenl: '10^(', expl: 'e^(', absl: 'Abs(', powl: '^(', rootl: 'ˣ√(',
     integl: '∫(', derivl: 'd/dx(', suml: 'Σ(', prodl: 'Π('
   };
@@ -535,16 +568,17 @@ var FerralithN99 = (function (G) {
   };
   P.prototype.perm = function () {
     var v = this.impl();
-    while (this.at('nPr') || this.at('nCr')) {
+    while (this.at('nPr') || this.at('nCr') || this.at('∠')) {
       var op = this.next().a;
-      v = comb(v, this.impl(), op === 'nPr');
+      if (op === '∠') v = this.c.polar(v, this.impl());
+      else v = comb(realOnly(v), realOnly(this.impl()), op === 'nPr');
     }
     return v;
   };
   function startsValue(t) {
     if (!t) return false;
     if (t.k === 'tpl') return t.a !== 'pow' && t.a !== 'sq';
-    return /^[0-9.]$/.test(t.a) || t.a === '(' || t.a === 'π' || t.a === 'e' || t.a === 'Ans' || t.a === 'PreAns' || t.a === 'Ran#' || t.a === 'var' || t.a === 'fn' || t.a === 'const';
+    return /^[0-9.]$/.test(t.a) || t.a === '(' || t.a === 'π' || t.a === 'e' || t.a === 'i' || t.a === 'Ans' || t.a === 'PreAns' || t.a === 'Ran#' || t.a === 'var' || t.a === 'fn' || t.a === 'const';
   }
   /* implied multiplication binds tighter than nPr, × and ÷ */
   P.prototype.impl = function () {
@@ -566,6 +600,7 @@ var FerralithN99 = (function (G) {
   P.prototype.lfrac = function () {
     var a = this.post();
     if (!this.at('⌟')) return a;
+    realOnly(a);
     this.next();
     var b = this.post();
     if (this.at('⌟')) { this.next(); var c = this.post(); return add(a, div(b, c)); }
@@ -585,8 +620,8 @@ var FerralithN99 = (function (G) {
         case 'x2': v = pow(v, vint(2)); break;
         case 'x3': v = pow(v, vint(3)); break;
         case 'xinv': v = div(vint(1), v); break;
-        case 'fact': v = fact(v); break;
-        case 'pct': v = div(v, vint(100)); break;
+        case 'fact': v = fact(realOnly(v)); break;
+        case 'pct': v = div(realOnly(v), vint(100)); break;
         case 'du': v = c.fromUnit(v, 'Deg'); break;
         case 'ru': v = c.fromUnit(v, 'Rad'); break;
         case 'gu': v = c.fromUnit(v, 'Gra'); break;
@@ -692,6 +727,7 @@ var FerralithN99 = (function (G) {
     this.next();
     switch (t.a) {
       case 'π': return V(Math.PI, { p: [1, 1] });
+      case 'i': return cx(vint(0), vint(1));
       case 'e': return V(Math.E);
       case 'Ans': return c.ansV;
       case 'PreAns': return c.preV;
@@ -753,7 +789,25 @@ var FerralithN99 = (function (G) {
     if (Math.abs(a.v) > lim) throw new Err(MATH);
     return a.v / PER[this.set.angle] * Math.PI;
   };
+  /* the angle of the point (x, y), exact where it can be, in −180° < θ ≤ 180° */
+  C.angleOf = function (x, y) {
+    var unit = this.set.angle, th;
+    if (x.v === 0 && y.v === 0) return vint(0);
+    if (x.v === 0) return fromDeg(y.v > 0 ? 90 : -90, unit);
+    th = this.fn('atan', [div(y, x)]);
+    if (x.v < 0) th = y.v >= 0 ? add(th, fromDeg(180, unit)) : sub(th, fromDeg(180, unit));
+    return th;
+  };
+  C.polar = function (r, th) {
+    realOnly(r); realOnly(th);
+    return cx(mul(r, this.fn('cos', [th])), mul(r, this.fn('sin', [th])));
+  };
+  C.modulus = function (z) { return sqrtv(add(mul(reP(z), reP(z)), mul(imP(z), imP(z)))); };
   C.fn = function (f, a) {
+    if (f === 'abs' || f === 'absl') { if (a.length !== 1) throw new Err(SYNTAX); if (a[0].iv) return this.modulus(a[0]); }
+    if (f === 'arg') { if (a.length !== 1) throw new Err(SYNTAX); return this.angleOf(reP(a[0]), imP(a[0])); }
+    if (f === 'conjg') { if (a.length !== 1) throw new Err(SYNTAX); return cx(reP(a[0]), rNeg(imP(a[0]))); }
+    a.forEach(realOnly);
     var x = a[0], unit = this.set.angle, self = this;
     function one() { if (a.length !== 1) throw new Err(SYNTAX); }
     function two() { if (a.length !== 2) throw new Err(SYNTAX); }
@@ -835,9 +889,9 @@ var FerralithN99 = (function (G) {
       }
       case 'rec': {
         two();
-        var cx = mul(a[0], this.fn('cos', [a[1]])), sy = mul(a[0], this.fn('sin', [a[1]]));
-        this.mem.X = cx; this.mem.Y = sy;
-        return { v: cx.v, x: cx.x, pair: ['X=', 'Y=', cx, sy] };
+        var rx = mul(a[0], this.fn('cos', [a[1]])), sy = mul(a[0], this.fn('sin', [a[1]]));
+        this.mem.X = rx; this.mem.Y = sy;
+        return { v: rx.v, x: rx.x, pair: ['X=', 'Y=', rx, sy] };
       }
       case 'gcd': case 'lcm': {
         two();
@@ -864,6 +918,7 @@ var FerralithN99 = (function (G) {
     throw new Err(SYNTAX);
   };
   C.divR = function (a, b) {
+    realOnly(a); realOnly(b);
     if (isIntV(a) && isIntV(b) && a.v >= 0 && b.v > 0 && a.v < 1e10 && b.v < 1e10) {
       var Q = Math.floor(a.v / b.v), R = a.v - Q * b.v;
       return { v: Q, x: exQ([Q, 1]), dms: false, pair: ['Q=', 'R=', vint(Q), vint(R)] };
@@ -973,7 +1028,7 @@ var FerralithN99 = (function (G) {
     if (lr.length === 1) return this.evalRow(row);
     if (lr.length !== 2 || !this.ask || lr[0].length !== 1 || lr[0][0].a !== 'var') throw new Err(SYNTAX);
     var v = this.evalRow(lr[1]);
-    this.mem[lr[0][0].v] = V(v.v, v.x, v.dms);
+    this.mem[lr[0][0].v] = keep(v);
     return v;
   };
   C.execute = function (approx, pos) {
@@ -982,12 +1037,14 @@ var FerralithN99 = (function (G) {
     var sto = this.pendingSto, stmts = splitTop(row, ':');
     pos = pos || 0;
     this.pendingSto = null;
+    var stmt = stmts[pos], last = stmt[stmt.length - 1], cform = null;
+    if (last && last.k === 'ch' && (last.a === 'torq' || last.a === 'toab')) { cform = last.a === 'torq' ? 'r∠θ' : 'a+bi'; stmt = stmt.slice(0, -1); }
     try {
-      var v = this.evalStmt(stmts[pos]);
-      if (sto) this.mem[sto] = V(v.v, v.x, v.dms);
+      var v = this.evalStmt(stmt);
+      if (sto) this.mem[sto] = keep(v);
       this.preV = this.ansV;
-      this.ansV = V(v.v, v.x, v.dms);
-      this.res = { v: v, approx: !!approx, shown: approx || !v.x ? 'dec' : 'exact', dms: v.dms, eng: null, sto: sto, pair: v.pair || null, factors: null, more: pos + 1 < stmts.length ? pos + 1 : 0 };
+      this.ansV = keep(v);
+      this.res = { v: v, approx: !!approx, shown: approx || !v.x ? 'dec' : 'exact', dms: v.dms, eng: null, sto: sto, pair: v.pair || null, factors: null, more: pos + 1 < stmts.length ? pos + 1 : 0, cform: cform };
       if (this.set.io === 'line') {
         /* linear display: a fraction answer only when the entry has a fraction and no decimal point */
         var hasFrac = false, hasDot = false;
@@ -1043,6 +1100,7 @@ var FerralithN99 = (function (G) {
     var r = this.res;
     if (!r || r.pair || r.factors || r.solve) return;
     if (r.dms) { r.dms = false; r.shown = 'dec'; return; }
+    if (r.v.iv) { r.shown = r.shown === 'exact' ? 'dec' : 'exact'; return; }
     if (!r.v.x) {
       /* a decimal with a short fraction form */
       for (var d = 2; d <= 10000; d++) {
@@ -1197,7 +1255,7 @@ var FerralithN99 = (function (G) {
     }
     this.root = []; this.path = []; this.i = 0;
     if (s.stage === 'prompt') {
-      if (v) this.mem[s.vars[s.k]] = V(v.v, v.x, v.dms);
+      if (v) this.mem[s.vars[s.k]] = keep(v);
       s.k++;
       if (s.k < s.vars.length) return;
       if (s.kind === 'solve') { s.stage = 'init'; return; }
@@ -1278,6 +1336,7 @@ var FerralithN99 = (function (G) {
     clr: [['1:Setup', '2:Memory', '3:All']],
     onoff: [['1:ON', '2:OFF']],
     cmplx: [['1:a+bi', '2:r∠θ']],
+    cplxfn: [['1:arg', '2:Conjg', '3:▶r∠θ', '4:▶a+bi']],
     table: [['1:f(x)', '2:f(x),g(x)']],
     disp: [['1:Dot', '2:Comma']]
   };
@@ -1352,6 +1411,11 @@ var FerralithN99 = (function (G) {
       case 'clr': this.openMenu('reset', ['setup', 'memory', 'all'][k - 1]); return;
       case 'onoff': if (extra === 'rdec') st.rdec = k === 1; else st.statFreq = k === 1; return;
       case 'cmplx': st.cmplx = k === 1 ? 'a+bi' : 'r∠θ'; return;
+      case 'cplxfn':
+        if (k === 1) this.type(fnItem('arg'));
+        else if (k === 2) this.type(fnItem('conjg'));
+        else this.type(k === 3 ? ch('torq', '▶r∠θ') : ch('toab', '▶a+bi'));
+        return;
       case 'table': st.table = k; return;
       case 'disp': st.comma = k === 2; return;
     }
@@ -1390,8 +1454,10 @@ var FerralithN99 = (function (G) {
     if (al) { this.alphaed(id); return; }
     this.plain(id);
   };
+  /* templates are typed with Natural Display, except while CALC or SOLVE asks for a value (linear input there) */
+  C.mathIn = function () { return this.set.io === 'math' && !(this.ask && (this.ask.stage === 'prompt' || this.ask.stage === 'init')); };
   C.mathTpl = function (a, line) {
-    if (this.set.io === 'math') this.type(tpl(a));
+    if (this.mathIn()) this.type(tpl(a));
     else this.type(line);
   };
   C.plain = function (id) {
@@ -1416,16 +1482,16 @@ var FerralithN99 = (function (G) {
       case 'frac': this.mathTpl('frac', ch('⌟')); return;
       case 'sqrt': this.mathTpl('sqrt', fnItem('sqrtl')); return;
       case 'pow':
-        if (this.set.io === 'math') this.type(tpl('pow')); else this.type(ch('powl', '^('));
+        if (this.mathIn()) this.type(tpl('pow')); else this.type(ch('powl', '^('));
         return;
       case 'logab':
-        if (this.set.io === 'math') this.type(tpl('logab')); else this.type(fnItem('log'));
+        if (this.mathIn()) this.type(tpl('logab')); else this.type(fnItem('log'));
         return;
       case 'ee':
-        if (this.set.io === 'math') this.type(tpl('ee')); else this.type(ch('E'));
+        if (this.mathIn()) this.type(tpl('ee')); else this.type(ch('E'));
         return;
       case 'rcl': this.rclWait = true; return;
-      case 'eng': this.eng(-3); return;
+      case 'eng': if (this.mode === 'CMPLX') this.type(ch('i')); else this.eng(-3); return;
       case 'sd': if (this.done()) this.toggleSD(); return;
       case 'mplus': this.memAdd(1); return;
       case 'mode': this.openMenu('mode'); return;
@@ -1446,7 +1512,7 @@ var FerralithN99 = (function (G) {
         this.scroll(id === 'up' ? -1 : 1);
         return;
       case 'calc': this.startCalc(false); return;
-      case 'integ': if (this.set.io === 'math') this.type(tpl('integ')); else this.type(fnItem('integl')); return;
+      case 'integ': if (this.mode !== 'COMP') return; if (this.mathIn()) this.type(tpl('integ')); else this.type(fnItem('integl')); return;
     }
   };
   C.shifted = function (id) {
@@ -1454,15 +1520,17 @@ var FerralithN99 = (function (G) {
       case 'mode': this.openMenu('setup'); return;
       case 'ac': this.off = true; return;
       case 'calc': this.startCalc(true); return;
-      case 'integ': if (this.set.io === 'math') this.type(tpl('deriv')); else this.type(fnItem('derivl')); return;
-      case 'logab': if (this.set.io === 'math') this.type(tpl('sum')); else this.type(fnItem('suml')); return;
+      case 'neg': if (this.mode === 'CMPLX') this.type(ch('∠')); return;
+      case 'd2': if (this.mode === 'CMPLX') this.openMenu('cplxfn'); return;
+      case 'integ': if (this.mode !== 'COMP') return; if (this.mathIn()) this.type(tpl('deriv')); else this.type(fnItem('derivl')); return;
+      case 'logab': if (this.mathIn()) this.type(tpl('sum')); else this.type(fnItem('suml')); return;
       case 'd7': this.openMenu('const'); return;
       case 'd8': this.openMenu('conv'); return;
       case 'inv': this.type(ch('fact', '!')); return;
-      case 'frac': if (this.set.io === 'math') this.type(tpl('mixed')); else this.type(ch('⌟')); return;
+      case 'frac': if (this.mathIn()) this.type(tpl('mixed')); else this.type(ch('⌟')); return;
       case 'sqrt': this.mathTpl('cbrt', fnItem('cbrtl')); return;
       case 'sq': this.type(ch('x3', '³')); return;
-      case 'pow': if (this.set.io === 'math') this.type(tpl('root')); else this.type(ch('rootl', 'ˣ√(')); return;
+      case 'pow': if (this.mathIn()) this.type(tpl('root')); else this.type(ch('rootl', 'ˣ√(')); return;
       case 'log': this.mathTpl('tenpow', fnItem('tenl')); return;
       case 'ln': this.mathTpl('epow', fnItem('expl')); return;
       case 'dms': this.factor(); return;
@@ -1495,8 +1563,8 @@ var FerralithN99 = (function (G) {
       case 'frac': this.type(ch('÷R', '÷R')); return;
       case 'calc': this.type(ch('EQ', '=')); return;
       case 'integ': this.type(ch(':')); return;
-      case 'logab': if (this.set.io === 'math') this.type(tpl('prod')); else this.type(fnItem('prodl')); return;
-      case 'sqrt': if (this.set.io === 'math') this.type(tpl('rec')); return;
+      case 'logab': if (this.mathIn()) this.type(tpl('prod')); else this.type(fnItem('prodl')); return;
+      case 'sqrt': if (this.mathIn()) this.type(tpl('rec')); return;
       case 'mul': this.type(fnItem('gcd')); return;
       case 'div': this.type(fnItem('lcm')); return;
       case 'add': this.type(fnItem('int')); return;
@@ -1607,6 +1675,7 @@ var FerralithN99 = (function (G) {
       return { main: r.pair[0] + parts[0].main + (parts[0].exp ? 'E' + parts[0].exp : '') + (comma ? ';' : ',') + r.pair[1] + parts[1].main + (parts[1].exp ? 'E' + parts[1].exp : ''),
         exp: '', html: esc(r.pair[0]) + parts[0].html + (comma ? '; ' : ', ') + esc(r.pair[1]) + parts[1].html, pair: [parts[0].main + (parts[0].exp ? 'E' + parts[0].exp : ''), parts[1].main] };
     }
+    if (v.iv) return this.cplxResult(r);
     if (r.dms) { var d = fmtDMS(v.v); return { main: d, exp: '', html: esc(d) }; }
     if (r.shown === 'rec' && v.x) {
       var rp = recurParts(exRational(v.x));
@@ -1624,6 +1693,28 @@ var FerralithN99 = (function (G) {
     }
     var f = dec(v);
     return { main: f.main, exp: f.exp, html: decHtml(f) };
+  };
+  C.cplxResult = function (r) {
+    var self = this, st = this.set, v = r.v, form = r.cform || st.cmplx || 'a+bi';
+    function part(x) {
+      var o = self.result({ v: x, shown: r.shown === 'exact' && x.x ? 'exact' : 'dec' });
+      return { t: o.main + (o.exp ? 'E' + o.exp : ''), h: o.html };
+    }
+    var re = reP(v), im = imP(v), a, b, many;
+    if (form === 'r∠θ') {
+      a = part(this.modulus(v)); b = part(this.angleOf(re, im));
+      if (st.io !== 'math') return { main: a.t + '∠' + b.t, exp: '', html: '<div class="n99-cl">' + a.h + '</div><div class="n99-cl">∠' + b.h + '</div>' };
+      return { main: a.t + '∠' + b.t, exp: '', html: a.h + '∠' + b.h };
+    }
+    var negI = im.v < 0, mag = negI ? rNeg(im) : im;
+    b = part(mag);
+    many = /[+−\-]/.test(b.t.replace(/^-/, '').replace(/E-?\d+$/, ''));
+    var one = b.t === '1', it = (one ? '' : many ? '(' + b.t + ')' : b.t) + 'i', ih = (one ? '' : many ? '(' + b.h + ')' : b.h) + 'i';
+    var reZero = re.v === 0;
+    a = reZero ? { t: '', h: '' } : part(re);
+    var sg = negI ? '-' : reZero ? '' : '+', sh = negI ? '−' : reZero ? '' : '+';
+    if (st.io !== 'math' && !reZero) return { main: a.t + sg + it, exp: '', html: '<div class="n99-cl">' + a.h + '</div><div class="n99-cl">' + sh + ih + '</div>' };
+    return { main: a.t + sg + it, exp: '', html: a.h + sh + ih };
   };
   C.ind = function () {
     var st = this.set;
