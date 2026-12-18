@@ -7945,6 +7945,7 @@ var CalcKit = (function (G) {
   ];
   var BY = {};
   MODELS.forEach(function (m) { BY[m.id] = m; });
+  var PLUG = {};
   /* how each model starts a worked solution: the two key presses the calculator plays before the keys of the
      solution (the same count on every model, so "Key 3 of 11" and the chip glow line up) */
   var START = {
@@ -7972,6 +7973,17 @@ var CalcKit = (function (G) {
     listeners.slice().forEach(function (fn) { try { fn(id); } catch (e) { /* one listener failing must not stop the rest */ } });
     return model;
   }
+  /* a model from apps/calculators: {id, name, short, logic, start, sub, label, kind, translate, newCalc, ...} */
+  function register(p) {
+    if (!p || !p.id || BY[p.id]) return;
+    var m = { id: p.id, name: p.name, logic: p.logic || 'algebraic', maker: 'Ferralith' };
+    MODELS.push(m); BY[p.id] = m; PLUG[p.id] = p;
+    START[p.id] = p.start || [{ key: 'onc', shift: null }, { key: 'onc', shift: null }];
+    SUB[p.id] = p.sub || { pre: 'Start with ', post: ' and DEG on the screen.' };
+    listeners.slice().forEach(function (fn) { try { if (fn.onRegister) fn.onRegister(p); } catch (e) { /* listener's own code */ } });
+    if (G.CalcKitRegistered) G.CalcKitRegistered(p);
+    try { if (G.localStorage.getItem(STORE) === p.id && model !== p.id) setModel(p.id); } catch (e) { /* storage blocked */ }
+  }
   function onChange(fn) { listeners.push(fn); return function () { var i = listeners.indexOf(fn); if (i >= 0) listeners.splice(i, 1); }; }
 
   /* ---------- tokens ---------- */
@@ -7985,7 +7997,7 @@ var CalcKit = (function (G) {
     var r;
     if (id === 'ti30xa') r = { toks: tiTokens(seq), ok: true };
     else {
-      try { r = { toks: X.translate(seq, id), ok: true }; }
+      try { r = { toks: PLUG[id] ? PLUG[id].translate(seq) : X.translate(seq, id), ok: true }; }
       catch (e) {
         if (!(e instanceof X.Unsupported)) throw e;
         r = { toks: [{ note: 'Not on this model: ' + e.message + '. The Ferralith S-30 keys are shown.' }].concat(tiTokens(seq)), ok: false, why: e.message };
@@ -8020,6 +8032,7 @@ var CalcKit = (function (G) {
   function label(t, id, prev) {
     var m = shiftOf(t, id);
     if (t.num != null) return String(t.num);
+    if (PLUG[m] && PLUG[m].label) return PLUG[m].label(t, prev);
     if (m === 'ti30xa') return T.KEYS[t.key] ? T.KEYS[t.key][t.shift ? 1 : 0] : t.key;
     if (m === 'el531xt') {
       var k = S.KEYS[t.key];
@@ -8035,6 +8048,7 @@ var CalcKit = (function (G) {
   function kindOf(t, id, prev) {
     if (t.num != null) return 'num';
     var m = shiftOf(t, id);
+    if (PLUG[m] && PLUG[m].kind) { var pk = PLUG[m].kind(t, prev); if (pk) return pk; }
     if (t.key === '2nd') return '2nd';
     if (t.shift) return 'fn';
     if (m === 'el531xt' && prev && !prev.shift && (prev.key === 'sto' || prev.key === 'rcl') && S.LETTER[t.key]) return 'alpha';
@@ -8099,6 +8113,7 @@ var CalcKit = (function (G) {
   /* ---------- emulators and screens ---------- */
   function newCalc(id) {
     id = id || model;
+    if (PLUG[id]) return PLUG[id].newCalc();
     if (id === 'el531xt') return new S.Calc();
     if (id === 'hp15c') return new H.Calc();
     return new T.Calc();
@@ -8155,6 +8170,7 @@ var CalcKit = (function (G) {
   /* the calculator line of an exam's instructions */
   function examIntro(id) {
     id = id || model;
+    if (PLUG[id] && PLUG[id].examIntro) return PLUG[id].examIntro;
     return 'Use the ' + BY[id].name + (id === 'hp15c' ? ' in Degrees mode.' : ' in DEG mode.');
   }
   function screenHtml(d) { return '<span class="tk-lcd">' + esc(d.main) + (d.exp ? '<sup>' + esc(String(d.exp).trim()) + '</sup>' : '') + '</span>'; }
@@ -8191,7 +8207,7 @@ var CalcKit = (function (G) {
     keysFor: keysFor, notesFor: notesFor, tokensFor: tokensFor, pageTokens: pageTokens,
     chipsHtml: chipsHtml, exportChips: exportChips, examIntro: examIntro, renderChips: renderChips, blockHtml: blockHtml, heading: heading,
     screen: screen, screenText: screenText, screenHtml: screenHtml, steps: steps, newCalc: newCalc,
-    STORE: STORE, START: START
+    STORE: STORE, START: START, register: register, plugin: function (id) { return PLUG[id || model] || null; }
   };
 })(typeof window !== 'undefined' ? window : global);
 if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
@@ -8226,6 +8242,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   var NAME = { ti30xa: 'Ferralith S-30', el531xt: 'Ferralith S-50', hp15c: 'Ferralith R-15 RPN' };
   var SHORT = { ti30xa: 'S-30', el531xt: 'S-50', hp15c: 'R-15' };
+  function P() { return K.plugin ? K.plugin(model) : null; }
 
   /* ---------- S-30 faceplate ---------- */
   var CAT = { '2nd': 'k-2nd', onc: 'k-on', off: 'k-on' };
@@ -8316,7 +8333,8 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
     if (!standalone) h += '<button type="button" class="ti-ic" data-act="popout" title="Open in its own window" aria-label="Open the calculator in its own window"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M11 3h6v6M17 3l-8 8M8 5H4v11h11v-4"/></svg></button>' +
       '<button type="button" class="ti-ic" data-act="close" title="Close" aria-label="Close the calculator"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button>';
     h += '</div><div class="ti-body">';
-    if (model === 'ti30xa') h += '<div class="ti-lcd"><div class="ti-ind" aria-hidden="true"></div><div class="ti-num" aria-hidden="true"><span class="ti-main">0.</span><span class="ti-exp"></span></div></div>';
+    if (P()) h += P().screenHtml();
+    else if (model === 'ti30xa') h += '<div class="ti-lcd"><div class="ti-ind" aria-hidden="true"></div><div class="ti-num" aria-hidden="true"><span class="ti-main">0.</span><span class="ti-exp"></span></div></div>';
     else if (model === 'el531xt') h += '<div class="sh-head"><span class="sh-solar" aria-hidden="true"></span><div class="ti-lcd sh-lcd"><div class="ti-ind" aria-hidden="true"></div><div class="sh-eq" aria-hidden="true"></div><div class="ti-num" aria-hidden="true"><span class="ti-main">0.</span><span class="ti-exp"></span></div></div><p class="sh-name"><span>D.A.L.</span><span>Ferralith S-50</span></p></div>';
     else h += '<div class="hp-head"><div class="ti-lcd hp-lcd"><div class="ti-num" aria-hidden="true"><span class="ti-main">0.0000</span><span class="ti-exp"></span></div><div class="ti-ind" aria-hidden="true"></div></div><p class="hp-name">Ferralith R-15 RPN</p></div>';
     h += '<p class="sr-only ti-live" aria-live="polite"></p>';
@@ -8330,7 +8348,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
     h += '<div class="ti-tape" aria-label="Keys pressed"></div>';
     h += '<p class="ti-notes" hidden></p>';
     h += '<p class="ti-last" hidden><span>Key pressed</span><kbd class="tk tk-fn"></kbd></p>';
-    h += model === 'ti30xa' ? faceTI() : model === 'el531xt' ? faceSharp() : faceHP();
+    h += P() ? P().faceHtml() : model === 'ti30xa' ? faceTI() : model === 'el531xt' ? faceSharp() : faceHP();
     h += '<p class="ti-help">' + esc(HELP[model]) + '</p>';
     h += '</div>';
     var keep = root ? { hidden: root.hidden, style: root.getAttribute('style') } : null;
@@ -8408,6 +8426,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
   }
   /* the face label of a key, as printed on the key itself */
   function faceLabel(id) {
+    if (P() && P().faceLabel) return P().faceLabel(id);
     if (model === 'el531xt') return S.KEYS[id] ? S.KEYS[id].face : id;
     if (model === 'hp15c') return H.KEYS[id] ? H.KEYS[id].face : id;
     return T.label(id, false);
@@ -8431,6 +8450,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
   };
   function paint() {
     var d = calc.display();
+    if (P() && P().paint) { P().paint(root, d, calc); live.textContent = d.off ? 'Calculator off' : 'Display ' + d.main; return; }
     lcdMain.textContent = d.off ? '' : d.main;
     lcdExp.textContent = d.exp ? String(d.exp).trim() : '';
     if (lcdTop) lcdTop.textContent = d.off ? '' : (d.top || '');
@@ -8563,6 +8583,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
   /* Back: a calculator has no undo, so replay the run from the start, without sound or messages, to one key before.
      The S-30 starts again from ON/C. The S-50 and the R-15 start again from the state the run started in. */
   function snap(c) {
+    if (c && typeof c.clone === 'function') return c.clone();
     var o = Object.create(Object.getPrototypeOf(c)), j = JSON.parse(JSON.stringify(c));
     Object.keys(j).forEach(function (k) { o[k] = j[k]; });
     return o;
@@ -8661,7 +8682,8 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
       if (e.key === 'ArrowRight' || (e.key === ' ' && !onBtn)) { e.preventDefault(); jogStep(); return; }
       if (e.key === 'ArrowLeft') { e.preventDefault(); jogBack(); return; }
     }
-    var id = /^[0-9]$/.test(e.key) ? 'd' + e.key : KB[model][e.key];
+    if (P() && P().keydown) { var pid = P().keydown(e, calc); if (pid === true) { e.preventDefault(); paint(); return; } if (pid) { e.preventDefault(); press(pid); return; } }
+    var id = /^[0-9]$/.test(e.key) ? 'd' + e.key : (KB[model] || {})[e.key];
     if (!id) return;
     e.preventDefault();
     press(id);
@@ -8681,6 +8703,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
     }
   }
   K.onChange(switchModel);
+  switchModel.onRegister = function (p) { api.addModel(p); };
 
   var api = {
     open: function () {
@@ -8696,6 +8719,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
     toggle: function () { if (!root || root.hidden) { api.open(); root.querySelector('.ti-k').focus(); } else api.close(); },
     play: play,
     press: press,
+    addModel: function (p) { NAME[p.id] = p.name; SHORT[p.id] = p.short || p.name; HELP[p.id] = p.help || ''; IND[p.id] = p.ind || []; KB[p.id] = p.keyboard || {}; },
     popout: function () {
       var url = G.location.href.split('#')[0] + '#calc';
       var w = null;

@@ -8,7 +8,7 @@ palette, and three.js loaded from site/vendor/three/ so the app has no outside p
 Every rule must match at least once, so a changed source stops the build instead of
 leaving old names behind. Legacy names are assembled from parts so this file has none.
 """
-import os, re, shutil, sys
+import json, os, re, shutil, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 APP = os.path.normpath(os.path.join(HERE, ".."))
@@ -117,6 +117,32 @@ def loader(s):
     if OWNER_DIR in new or "ROOT" in new:
         sys.exit("solid3d loader not rewritten")
     return s[:a] + new + s[b:]
+
+
+CALCS = os.path.join(os.path.dirname(APP), "calculators")
+
+
+def calc_modules():
+    """The calculator models in apps/calculators, in the order of their module.json "order" field."""
+    mods = []
+    if os.path.isdir(CALCS):
+        for d in sorted(os.listdir(CALCS)):
+            mf = os.path.join(CALCS, d, "module.json")
+            if os.path.isfile(mf):
+                m = json.load(open(mf, encoding="utf8"))
+                if m.get("id") != d:
+                    sys.exit("calculator module %s: module.json id must match its folder" % d)
+                mods.append(m)
+    return sorted(mods, key=lambda m: (m.get("order", 99), m["id"]))
+
+
+def calc_tags():
+    h = ""
+    for m in calc_modules():
+        for f in m["files"]:
+            path = "calculators/%s/%s" % (m["id"], f)
+            h += '<link rel="stylesheet" href="%s">' % path if f.endswith(".css") else '<script src="%s"></script>' % path
+    return h + ("\n" if h else "")
 
 
 def main():
@@ -233,6 +259,63 @@ def main():
         if s.count(old) != 1:
             sys.exit("canvas hook point changed: check by hand: " + old[:60])
         s = s.replace(old, add + old if how == "before" else old + add if how == "after" else add)
+    # calculator models that plug into the kit: CalcKit.register(plugin) adds a model with its own labels, key
+    # translation, emulator, faceplate, screen and keyboard. Each hook falls through to the kit's own code for the
+    # three built-in models. Plugins live in apps/calculators/<id>/ and are served from calculators/<id>/.
+    REGISTRY = [
+        # kit core: the plugin table and register()
+        ("  MODELS.forEach(function (m) { BY[m.id] = m; });\n",
+         "  MODELS.forEach(function (m) { BY[m.id] = m; });\n  var PLUG = {};\n", "replace"),
+        ("    var m = shiftOf(t, id);\n    if (t.num != null) return String(t.num);\n",
+         "    var m = shiftOf(t, id);\n    if (t.num != null) return String(t.num);\n    if (PLUG[m] && PLUG[m].label) return PLUG[m].label(t, prev);\n", "replace"),
+        ("    var m = shiftOf(t, id);\n    if (t.key === '2nd') return '2nd';\n",
+         "    var m = shiftOf(t, id);\n    if (PLUG[m] && PLUG[m].kind) { var pk = PLUG[m].kind(t, prev); if (pk) return pk; }\n    if (t.key === '2nd') return '2nd';\n", "replace"),
+        ("      try { r = { toks: X.translate(seq, id), ok: true }; }\n",
+         "      try { r = { toks: PLUG[id] ? PLUG[id].translate(seq) : X.translate(seq, id), ok: true }; }\n", "replace"),
+        ("    if (id === 'el531xt') return new S.Calc();\n",
+         "    if (PLUG[id]) return PLUG[id].newCalc();\n    if (id === 'el531xt') return new S.Calc();\n", "replace"),
+        ("  function examIntro(id) {\n    id = id || model;\n",
+         "  function examIntro(id) {\n    id = id || model;\n    if (PLUG[id] && PLUG[id].examIntro) return PLUG[id].examIntro;\n", "replace"),
+        ("    STORE: STORE, START: START\n",
+         "    STORE: STORE, START: START, register: register, plugin: function (id) { return PLUG[id || model] || null; }\n", "replace"),
+        ("  function onChange(fn) {",
+         "  /* a model from apps/calculators: {id, name, short, logic, start, sub, label, kind, translate, newCalc, ...} */\n"
+         "  function register(p) {\n"
+         "    if (!p || !p.id || BY[p.id]) return;\n"
+         "    var m = { id: p.id, name: p.name, logic: p.logic || 'algebraic', maker: 'Ferralith' };\n"
+         "    MODELS.push(m); BY[p.id] = m; PLUG[p.id] = p;\n"
+         "    START[p.id] = p.start || [{ key: 'onc', shift: null }, { key: 'onc', shift: null }];\n"
+         "    SUB[p.id] = p.sub || { pre: 'Start with ', post: ' and DEG on the screen.' };\n"
+         "    listeners.slice().forEach(function (fn) { try { if (fn.onRegister) fn.onRegister(p); } catch (e) { /* listener's own code */ } });\n"
+         "    if (G.CalcKitRegistered) G.CalcKitRegistered(p);\n"
+         "    try { if (G.localStorage.getItem(STORE) === p.id && model !== p.id) setModel(p.id); } catch (e) { /* storage blocked */ }\n"
+         "  }\n"
+         "  function onChange(fn) {", "replace"),
+        # the calculator panel: names, screen, faceplate, painting, key labels, keyboard and Back
+        ("  var SHORT = { ti30xa: 'S-30', el531xt: 'S-50', hp15c: 'R-15' };\n",
+         "  var SHORT = { ti30xa: 'S-30', el531xt: 'S-50', hp15c: 'R-15' };\n  function P() { return K.plugin ? K.plugin(model) : null; }\n", "replace"),
+        ("    if (model === 'ti30xa') h += '<div class=\"ti-lcd\">",
+         "    if (P()) h += P().screenHtml();\n    else if (model === 'ti30xa') h += '<div class=\"ti-lcd\">", "replace"),
+        ("    h += model === 'ti30xa' ? faceTI() : model === 'el531xt' ? faceSharp() : faceHP();\n",
+         "    h += P() ? P().faceHtml() : model === 'ti30xa' ? faceTI() : model === 'el531xt' ? faceSharp() : faceHP();\n", "replace"),
+        ("    var d = calc.display();\n",
+         "    var d = calc.display();\n    if (P() && P().paint) { P().paint(root, d, calc); live.textContent = d.off ? 'Calculator off' : 'Display ' + d.main; return; }\n", "replace"),
+        ("  function faceLabel(id) {\n",
+         "  function faceLabel(id) {\n    if (P() && P().faceLabel) return P().faceLabel(id);\n", "replace"),
+        ("    var id = /^[0-9]$/.test(e.key) ? 'd' + e.key : KB[model][e.key];\n",
+         "    if (P() && P().keydown) { var pid = P().keydown(e, calc); if (pid === true) { e.preventDefault(); paint(); return; } if (pid) { e.preventDefault(); press(pid); return; } }\n"
+         "    var id = /^[0-9]$/.test(e.key) ? 'd' + e.key : (KB[model] || {})[e.key];\n", "replace"),
+        ("  function snap(c) {\n",
+         "  function snap(c) {\n    if (c && typeof c.clone === 'function') return c.clone();\n", "replace"),
+        ("  K.onChange(switchModel);\n",
+         "  K.onChange(switchModel);\n  switchModel.onRegister = function (p) { api.addModel(p); };\n", "replace"),
+        ("    play: play,\n    press: press,\n",
+         "    play: play,\n    press: press,\n    addModel: function (p) { NAME[p.id] = p.name; SHORT[p.id] = p.short || p.name; HELP[p.id] = p.help || ''; IND[p.id] = p.ind || []; KB[p.id] = p.keyboard || {}; },\n", "replace"),
+    ]
+    for old, new, how in REGISTRY:
+        if s.count(old) != 1:
+            sys.exit("calculator kit changed: check the model registry hook by hand: " + old.strip()[:70])
+        s = s.replace(old, new)
     # the calculator kit's own S-30 tokens: the page layer replaces TI30.tokens so page scripts get the selected
     # model's keys, and the kit read its S-30 keys through that wrapper too. After a switch to the S-50 or R-15 RPN
     # and back, the S-30 got the other model's key order and showed wrong answers. Use the original tokenizer.
@@ -245,7 +328,8 @@ def main():
     if not s.rstrip().endswith(tail):
         sys.exit("page end changed: check it by hand")
     s = s.rstrip()[:-len(tail)] + ('<!-- /solid3d -->\n<link rel="stylesheet" href="mobile.css"><link rel="stylesheet" href="ferralith-theme.css">'
-                                   '<script src="mobile.js"></script><script src="laws.js"></script><script src="labels.js"></script><script src="placement.js"></script><script src="help.js"></script>\n</body></html>\n')
+                                   '<script src="mobile.js"></script><script src="laws.js"></script><script src="labels.js"></script><script src="placement.js"></script><script src="help.js"></script>\n'
+                                   + calc_tags() + '</body></html>\n')
     js = open(os.path.join(src, "solid3d.js"), encoding="utf8").read()
     for old, new in RECOLOUR.items():
         js = re.sub(re.escape(old), new, js, flags=re.I)
@@ -257,6 +341,11 @@ def main():
     open(os.path.join(OUT, "solid3d.js"), "w", encoding="utf8").write(js)
     for f in ("mobile.css", "mobile.js", "laws.js", "labels.js", "placement.js", "help.js", "ferralith-theme.css"):
         shutil.copy(os.path.join(APP, "src", f), os.path.join(OUT, f))
+    for m in calc_modules():
+        dst = os.path.join(OUT, "calculators", m["id"])
+        os.makedirs(dst, exist_ok=True)
+        for f in m["files"]:
+            shutil.copy(os.path.join(CALCS, m["id"], f), os.path.join(dst, f))
     print("wrote", OUT)
 
 
