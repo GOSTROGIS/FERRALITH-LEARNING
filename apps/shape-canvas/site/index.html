@@ -5304,7 +5304,7 @@ body.presenter .page-tab { height: 36px; font-size: 15px; }
       hl: function (id, view, ao) { return onlyIf(id === 'right-triangle' || id === 'isosceles-triangle', (angOn(id, ao) ? ['ang:A'] : []).concat(['dim:h'])); } },
     adjacent: { label: 'Adjacent side', m: 'adjacent', def: 'In a right triangle, the side beside the angle you are working with that is not the hypotenuse.',
       hl: function (id, view, ao) { return onlyIf(id === 'right-triangle' || id === 'isosceles-triangle', (angOn(id, ao) ? ['ang:A'] : []).concat(['dim:b'])); } },
-    'inverse trig': { label: 'Inverse trig (sin⁻¹, cos⁻¹, tan⁻¹)', m: 'inverse trig|(?:sin|cos|tan)⁻¹', def: 'sin⁻¹, cos⁻¹ and tan⁻¹ work backwards: they turn a ratio of two sides into an angle. On the TI-30Xa press 2nd, then SIN, COS or TAN.',
+    'inverse trig': { label: 'Inverse trig (sin⁻¹, cos⁻¹, tan⁻¹)', m: 'inverse trig|(?:sin|cos|tan)⁻¹', def: 'sin⁻¹, cos⁻¹ and tan⁻¹ work backwards: they turn a ratio of two sides into an angle. On the Ferralith S-30 press 2nd, then SIN, COS or TAN.',
       hl: function (id, view, ao) { return onlyIf(angOn(id, ao), ANG3); } },
     'law of cosines': { label: 'Law of cosines', m: 'law of cosines', def: 'For any triangle, a² = b² + c² − 2 × b × c × cos A. Use it when you know two sides and the angle between them, or all three sides.',
       hl: function (id, view, ao) {
@@ -5741,8 +5741,8 @@ body.presenter .page-tab { height: 36px; font-size: 15px; }
 </script>
 <script id="js-calc-kit">
 /* CalcKit standalone build (calc2/calc-kit.js). Dependency-free: no other file or library is needed.
-   Three calculators: the TI-30Xa (default), the Sharp EL-531XT (D.A.L.) and the HP-15C (RPN).
-   Worked solutions are written as canonical TI-30Xa key sequences, for example "2 x 3.5 x² =" written with the
+   Three calculators: the S-30 (default), the S-50 (D.A.L.) and the R-15 (RPN).
+   Worked solutions are written as canonical S-30 key sequences, for example "2 x 3.5 x² =" written with the
    calculator's own key labels: 2 × 3.5 x² =. CalcKit translates them for the selected model.
      CalcKit.models()               [{id, name, logic}]
      CalcKit.getModel(), setModel(id)   saved per viewer in localStorage 'ferralith-calc-model'
@@ -5759,7 +5759,7 @@ body.presenter .page-tab { height: 36px; font-size: 15px; }
 (function () {
   'use strict';
   if (typeof window === 'undefined') return;
-  var CSS = ".sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }\n/* ---------- TI-30Xa key chips and sequence blocks ---------- */\n.tk { display: inline-flex; align-items: center; justify-content: center; min-width: 30px; height: 28px; padding: 0 7px; margin: 2px 3px 2px 0;\n  font: 600 13px/1 var(--font-body, system-ui, sans-serif); border-radius: 6px; border: 1px solid rgb(30, 32, 34);\n  box-shadow: 0 2px 0 rgb(20, 22, 24); vertical-align: middle; white-space: nowrap; }\n.tk-num { background: rgb(28, 30, 33); color: rgb(255, 255, 255); font-family: var(--font-mono, ui-monospace, monospace); }\n.tk-fn { background: rgb(226, 228, 230); color: rgb(20, 22, 24); }\n.tk-op { background: rgb(84, 89, 95); color: rgb(255, 255, 255); }\n.tk-2nd { background: rgb(118, 186, 40); color: rgb(20, 22, 24); border-color: rgb(70, 120, 20); }\n.tk-sec { box-shadow: 0 2px 0 rgb(70, 120, 20); border-color: rgb(70, 120, 20); }\n.tk.is-now { outline: 3px solid var(--gold, rgb(221, 177, 90)); outline-offset: 1px; }\n.tk-lcd { display: inline-block; padding: 3px 10px; border-radius: 5px; background: rgb(196, 206, 186); color: rgb(24, 28, 22);\n  font: 600 16px/1.3 var(--font-mono, ui-monospace, monospace); letter-spacing: 0.02em; }\n.tk-lcd sup { font-size: 11px; margin-left: 4px; }\n.tikeys { margin-top: 16px; padding: 14px 16px; border: 1px solid var(--line, rgb(217, 210, 202)); border-left: 4px solid rgb(118, 186, 40);\n  border-radius: var(--radius, 6px); background: var(--surface, rgb(255, 255, 255)); }\n.tikeys-h { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; margin: 0 0 8px; }\n.tikeys-title { font-family: var(--font-display, sans-serif); font-weight: 700; font-size: 15px; color: var(--ink, rgb(26, 21, 18)); }\n.tikeys-sub { font-size: 13px; color: var(--muted, rgb(90, 90, 90)); }\n.tikeys-sub .tk { height: 22px; min-width: 0; font-size: 11px; padding: 0 5px; }\n.tikeys-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }\n.tikeys-row { display: grid; gap: 6px; padding-top: 10px; border-top: 1px dashed var(--line, rgb(217, 210, 202)); }\n.tikeys-row:first-child { border-top: 0; padding-top: 0; }\n.tikeys-lab { font-size: 13px; font-weight: 600; color: var(--slate, rgb(60, 64, 70)); }\n.tikeys-seq { line-height: 1.9; }\n.tikeys-out { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }\n.tikeys-scr { font-size: 12px; color: var(--muted, rgb(90, 90, 90)); text-transform: uppercase; letter-spacing: 0.06em; }\n.tikeys-run { font: 600 14px/1 var(--font-body, sans-serif); min-height: 36px; padding: 8px 12px; border-radius: var(--radius, 6px);\n  border: 1.5px solid var(--line-strong, rgb(150, 140, 130)); background: var(--surface-2, rgb(248, 246, 243)); color: var(--ink, rgb(26, 21, 18)); cursor: pointer; }\n.tikeys-run:hover { border-color: rgb(118, 186, 40); }\n.tikeys-run:focus-visible { outline: 3px solid var(--focus, rgb(63, 85, 99)); outline-offset: 2px; }\n.twist { color: var(--red, rgb(196, 96, 43)); }\n.fig-hidden-note { margin: 0; padding: 12px 14px; font-size: 14px; color: var(--muted, rgb(90, 90, 90)); border: 1px dashed var(--line-strong, rgb(150, 140, 130)); border-radius: var(--radius, 6px); }\n\n\n/* ---------- calculator ---------- */\n.ti-pop { position: fixed; right: 20px; bottom: 84px; z-index: 60; width: 330px; max-height: calc(100vh - 100px); max-height: calc(100dvh - 100px); overflow: auto;\n  background: rgb(62, 66, 70); color: rgb(240, 240, 240); border-radius: 18px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45); border: 1px solid rgb(30, 32, 34); }\n.ti-pop[hidden] { display: none; }\n.ti-bar { display: flex; align-items: center; gap: 8px; padding: 8px 8px 8px 14px; cursor: grab; background: rgb(40, 43, 46); border-radius: 18px 18px 0 0; touch-action: none; user-select: none; }\n.ti-grip { width: 18px; height: 10px; background: repeating-linear-gradient(0deg, rgb(130, 130, 130) 0 2px, transparent 2px 4px); }\n.ti-title { flex: 1; font: 600 14px/1 var(--font-body, sans-serif); }\n.ti-ic { width: 36px; height: 36px; display: grid; place-items: center; border: 0; border-radius: 8px; background: transparent; color: rgb(240, 240, 240); cursor: pointer; }\n.ti-ic svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }\n.ti-ic:hover { background: rgb(70, 74, 78); }\n.ti-ic:focus-visible, .ti-k:focus-visible, .ti-stop:focus-visible { outline: 3px solid rgb(221, 177, 90); outline-offset: 2px; }\n.ti-body { padding: 12px 14px 14px; }\n.ti-lcd { background: rgb(190, 201, 180); color: rgb(22, 26, 20); border-radius: 8px; padding: 6px 10px 8px; border: 3px solid rgb(28, 30, 32); }\n.ti-ind { display: flex; flex-wrap: wrap; gap: 2px 7px; min-height: 14px; font: 600 9.5px/1.3 var(--font-body, sans-serif); letter-spacing: 0.04em; }\n.ti-ind span { opacity: 0.12; }\n.ti-ind span.on { opacity: 1; }\n.ti-num { display: flex; justify-content: flex-end; align-items: flex-start; gap: 6px; min-height: 42px; font: 600 34px/1.15 var(--font-mono, ui-monospace, monospace); font-variant-numeric: tabular-nums; }\n.ti-exp { font-size: 17px; line-height: 1.2; min-width: 1.6em; text-align: right; }\n.ti-play { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; font-size: 13px; color: rgb(255, 214, 102); }\n.ti-play[hidden] { display: none; }\n.ti-stop { font: 600 13px/1 var(--font-body, sans-serif); padding: 6px 10px; border-radius: 6px; border: 1px solid rgb(150, 150, 150); background: rgb(40, 43, 46); color: rgb(240, 240, 240); cursor: pointer; }\n.ti-tape { min-height: 30px; margin-top: 6px; line-height: 1.7; }\n.ti-tape .tk { height: 22px; min-width: 22px; font-size: 11px; padding: 0 5px; }\n.ti-brand { display: flex; align-items: flex-end; justify-content: space-between; margin: 8px 0 2px; }\n.ti-model { font: 700 13px/1 var(--font-display, sans-serif); color: rgb(200, 226, 150); letter-spacing: 0.04em; padding-bottom: 8px; }\n.ti-top, .ti-left { display: grid; gap: 4px 6px; }\n.ti-top { grid-template-columns: repeat(5, 1fr); margin-bottom: 4px; }\n.ti-lower { display: grid; grid-template-columns: 4fr 1fr; gap: 6px; }\n.ti-left { grid-template-columns: repeat(4, 1fr); }\n.ti-right { display: flex; flex-direction: column; justify-content: space-between; padding-top: 14px; }\n.ti-cell { display: grid; gap: 1px; justify-items: stretch; }\n.ti-oncell { width: 62px; }\n.k2 { min-height: 13px; font: 600 9.5px/1.3 var(--font-body, sans-serif); color: rgb(200, 226, 150); text-align: center; white-space: nowrap; overflow: hidden; }\n.ti-k { min-height: 34px; padding: 0 2px; border-radius: 8px; cursor: pointer; font: 600 14px/1 var(--font-body, sans-serif);\n  border: 1px solid rgb(20, 22, 24); box-shadow: 0 3px 0 rgb(20, 22, 24); transition: transform 0.05s, box-shadow 0.05s; touch-action: manipulation; }\n.ti-k:active, .ti-k.is-hit { transform: translateY(2px); box-shadow: 0 1px 0 rgb(20, 22, 24); }\n.ti-k.is-hit { outline: 3px solid rgb(221, 177, 90); }\n.ti-k.k-num { background: rgb(26, 28, 30); color: rgb(255, 255, 255); font-size: 17px; }\n.ti-k.k-fn { background: rgb(222, 224, 226); color: rgb(20, 22, 24); }\n.ti-right .ti-k.k-fn { background: rgb(84, 89, 95); color: rgb(255, 255, 255); font-size: 18px; min-height: 42px; }\n.ti-eqcell .ti-k { min-height: 48px; }\n.ti-k.k-2nd { background: rgb(118, 186, 40); color: rgb(20, 22, 24); }\n.ti-k.k-on { background: rgb(222, 224, 226); color: rgb(20, 22, 24); border-radius: 14px; font-size: 12px; }\n.ti-help { margin: 10px 0 0; font-size: 12px; color: rgb(190, 190, 190); }\n/* phones: while keys play, show only the screen and key tape so the glowing drawing behind stays visible */\n@media (max-width: 640px) { .ti-pop.is-playing .ti-brand, .ti-pop.is-playing .ti-top, .ti-pop.is-playing .ti-lower, .ti-pop.is-playing .ti-help { display: none; } }\n.ti-fab { position: fixed; right: 20px; bottom: 20px; z-index: 59; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 10px 16px;\n  border-radius: 999px; border: 2px solid rgb(28, 30, 32); background: rgb(118, 186, 40); color: rgb(20, 22, 24); font: 700 15px/1 var(--font-body, sans-serif);\n  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3); cursor: pointer; }\n.ti-fab svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }\n.ti-fab:focus-visible { outline: 3px solid var(--focus, rgb(63, 85, 99)); outline-offset: 3px; }\n.calc-only body > *:not(.ti-pop) { display: none !important; }\n.calc-only body { background: rgb(36, 38, 40); }\n.ti-pop.ti-standalone { position: static; margin: 16px auto; max-height: none; }\n@media (max-width: 640px) {\n  .ti-pop:not(.ti-standalone) { left: 0 !important; right: 0 !important; top: auto !important; bottom: 0 !important; width: auto; border-radius: 18px 18px 0 0; max-height: 88vh; max-height: 88dvh; }\n  .ti-fab span { display: none; }\n  .ti-fab { padding: 12px; }\n}\n@media print { .ti-pop, .ti-fab, .tikeys-run { display: none !important; } }\n/* ---------- calculator: playback speed, jog (one key at a time) and hide operations ---------- */\n.ti-ctl { display: grid; gap: 2px; margin-top: 8px; }\n.ti-speed { display: flex; align-items: center; gap: 4px; }\n.ti-ctl-l { font: 600 12px/1 var(--font-body, sans-serif); color: rgb(214, 214, 214); margin-right: 4px; }\n.ti-sp { font: 600 13px/1 var(--font-body, sans-serif); min-height: 30px; padding: 5px 9px; border-radius: 8px; cursor: pointer;\n  border: 1px solid rgb(126, 130, 134); background: rgb(40, 43, 46); color: rgb(240, 240, 240); }\n.ti-sp[aria-checked=\"true\"] { background: rgb(118, 186, 40); color: rgb(20, 22, 24); border-color: rgb(70, 120, 20); }\n.ti-mult { margin-left: auto; min-width: 3em; text-align: right; font: 600 13px/1 var(--font-mono, ui-monospace, monospace); color: rgb(240, 240, 240); }\n.ti-sw { display: flex; flex-wrap: wrap; gap: 2px 14px; }\n.ti-sw label { display: inline-flex; align-items: center; gap: 7px; min-height: 28px; font: 600 13px/1.2 var(--font-body, sans-serif); color: rgb(240, 240, 240); cursor: pointer; }\n.ti-sw input { width: 18px; height: 18px; margin: 0; accent-color: rgb(118, 186, 40); cursor: pointer; }\n.ti-play { flex-wrap: wrap; }\n.ti-prog { font: 600 13px/1 var(--font-mono, ui-monospace, monospace); color: rgb(240, 240, 240); white-space: nowrap; }\n.ti-jog { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }\n.ti-jog[hidden] { display: none; }\n.ti-jb { flex: 1 1 auto; font: 600 14px/1 var(--font-body, sans-serif); min-height: 40px; padding: 8px 10px; border-radius: 8px; cursor: pointer;\n  border: 1px solid rgb(150, 150, 150); background: rgb(40, 43, 46); color: rgb(240, 240, 240); }\n.ti-jb-main { background: rgb(221, 177, 90); border-color: rgb(221, 177, 90); color: rgb(20, 22, 24); }\n.ti-jb:disabled { opacity: 0.45; cursor: default; }\n.ti-ops-show { margin-top: 8px; font: 600 13px/1 var(--font-body, sans-serif); min-height: 34px; padding: 6px 10px; border-radius: 8px; cursor: pointer;\n  border: 1.5px dashed rgb(170, 170, 170); background: transparent; color: rgb(240, 240, 240); }\n.ti-ops-show[aria-expanded=\"true\"] { border-style: solid; }\n.ti-ops-show[hidden] { display: none; }\n.ti-pop.ops-hidden .ti-tape { display: none; }\n.ti-last { display: flex; align-items: center; gap: 8px; margin: 8px 0 0; font-size: 13px; color: rgb(240, 240, 240); }\n.ti-last[hidden] { display: none; }\n.ti-last .tk { height: 26px; min-width: 26px; font-size: 13px; padding: 0 6px; margin: 0; }\n.ti-sp:focus-visible, .ti-jb:focus-visible, .ti-ops-show:focus-visible, .ti-sw input:focus-visible { outline: 3px solid rgb(221, 177, 90); outline-offset: 2px; }\n\n/* short laptop screens: slightly shorter keys so the playback controls do not push the = key out of view */\n@media (min-width: 641px) and (max-height: 820px) {\n  .ti-body { padding-top: 10px; }\n  .ti-k { min-height: 29px; }\n  .ti-right .ti-k.k-fn { min-height: 36px; }\n  .ti-eqcell .ti-k { min-height: 42px; }\n  .ti-top, .ti-left { gap: 2px 6px; }\n  .ti-num { min-height: 38px; }\n  .ti-brand { margin: 4px 0 0; }\n  .ti-model { padding-bottom: 6px; }\n}\n\n/* ---------- calculator run glow: hub kit v1 (orange and red on purpose, outside the brand palette) ----------\n   While the hub's TI-30Xa plays a key sequence for this page: the block being solved pulses, the key chip being\n   pressed glows, and the drawing in the block glows. Classes only, added and removed by the glow script, and\n   screen only, so the glow is never part of a print, a download or an export. */\n@keyframes glowBlock { from { box-shadow: 0 0 0 3px #FF8A00, 0 0 14px 3px rgba(255, 138, 0, 0.55); } to { box-shadow: 0 0 0 3px #E10600, 0 0 26px 8px rgba(225, 6, 0, 0.5); } }\n@keyframes glowFig { from { box-shadow: 0 0 0 3px #FF6A00, 0 0 12px 2px rgba(255, 106, 0, 0.6); } to { box-shadow: 0 0 0 3px #E10600, 0 0 22px 6px rgba(225, 6, 0, 0.55); } }\n@keyframes glowKey { from { background: #FF8A00; color: #1A1512; box-shadow: 0 0 8px 2px rgba(255, 138, 0, 0.9); } to { background: #E10600; color: #FFFFFF; box-shadow: 0 0 16px 5px rgba(225, 6, 0, 0.75); } }\n@keyframes glowPart { from { filter: drop-shadow(0 0 2px #FF8A00) drop-shadow(0 0 4px rgba(255, 106, 0, 0.7)); } to { filter: drop-shadow(0 0 3px #FF6A00) drop-shadow(0 0 9px rgba(225, 6, 0, 0.75)); } }\n@media screen {\n  .glow-run { border-radius: 10px; box-shadow: 0 0 0 3px #FF8A00, 0 0 18px 4px rgba(255, 138, 0, 0.55); animation: glowBlock 1.1s ease-in-out infinite alternate; }\n  .glow-fig { box-shadow: 0 0 0 3px #FF6A00, 0 0 16px 4px rgba(255, 106, 0, 0.6); animation: glowFig 1.1s ease-in-out infinite alternate; }\n  kbd.tk.glow-key { background: #FF8A00; color: #1A1512; border-color: #E10600; outline: 3px solid #E10600; outline-offset: 1px; box-shadow: 0 0 10px 3px rgba(255, 138, 0, 0.9); animation: glowKey 0.55s ease-in-out infinite alternate; }\n  svg .glow-part { fill: #E10600; font-weight: 700; filter: drop-shadow(0 0 2px #FF8A00) drop-shadow(0 0 6px rgba(255, 106, 0, 0.8)); animation: glowPart 1.1s ease-in-out infinite alternate; }\n}\n@media screen and (prefers-reduced-motion: reduce) {\n  .glow-run { animation: none; box-shadow: 0 0 0 3px #E10600, 0 0 18px 4px rgba(255, 138, 0, 0.6); }\n  .glow-fig { animation: none; box-shadow: 0 0 0 3px #E10600, 0 0 16px 4px rgba(255, 106, 0, 0.6); }\n  kbd.tk.glow-key { animation: none; }\n  svg .glow-part { animation: none; filter: drop-shadow(0 0 3px #FF6A00) drop-shadow(0 0 7px rgba(225, 6, 0, 0.75)); }\n}\n/* ---------- calculator models: model menu, Sharp EL-531XT and HP-15C faceplates (CalcKit) ----------\n   Original drawings in each calculator's own layout and colours. Model names are plain text, no logos. Key-cap\n   colours are fixed, like the TI-30Xa keys, so they read the same in light and dark mode. */\n.ti-msel-w { display: inline-flex; }\n.ti-msel { font: 600 13px/1 var(--font-body, sans-serif); min-height: 32px; max-width: 130px; padding: 4px 6px; border-radius: 8px; cursor: pointer;\n  border: 1px solid rgb(126, 130, 134); background: rgb(40, 43, 46); color: rgb(240, 240, 240); }\n.ti-msel:focus-visible { outline: 3px solid rgb(221, 177, 90); outline-offset: 2px; }\n.ti-notes { margin: 6px 0 0; font-size: 12.5px; line-height: 1.4; color: rgb(255, 214, 102); }\n.ti-notes[hidden] { display: none; }\n.ti-tape .tk-sh-2ndf, .ti-last .tk-sh-2ndf { background: rgb(240, 150, 40); color: rgb(20, 22, 24); border-color: rgb(150, 80, 10); }\n.ti-tape .tk-sh-f, .ti-last .tk-sh-f { background: rgb(232, 176, 104); color: rgb(20, 22, 24); border-color: rgb(140, 96, 40); }\n.ti-tape .tk-sh-g, .ti-last .tk-sh-g { background: rgb(112, 172, 224); color: rgb(20, 22, 24); border-color: rgb(40, 90, 140); }\n.ti-tape .tk-sec-2ndf { box-shadow: 0 2px 0 rgb(150, 80, 10); border-color: rgb(150, 80, 10); }\n.ti-tape .tk-sec-f { box-shadow: 0 2px 0 rgb(140, 96, 40); border-color: rgb(140, 96, 40); }\n.ti-tape .tk-sec-g { box-shadow: 0 2px 0 rgb(40, 90, 140); border-color: rgb(40, 90, 140); }\n.ti-tape .tk-alpha { box-shadow: 0 2px 0 rgb(30, 110, 60); border-color: rgb(30, 110, 60); }\n\n/* Sharp EL-531XT: white upper face with the solar strip and display, charcoal keypad */\n.ti-pop.calc-el531xt { width: 380px; background: rgb(36, 37, 40); }\n.calc-el531xt .ti-bar { background: rgb(24, 25, 27); }\n.sh-head { background: rgb(242, 242, 240); border-radius: 12px; padding: 10px 12px 8px; }\n.sh-solar { display: block; width: 48%; height: 14px; margin: 0 0 8px auto; border-radius: 3px; background: rgb(64, 44, 40); }\n.sh-lcd { background: rgb(200, 207, 198); color: rgb(24, 28, 24); border: 2px solid rgb(120, 124, 120); border-radius: 6px; padding: 4px 8px 6px; }\n.sh-lcd .ti-ind { gap: 2px 8px; }\n.sh-eq { min-height: 17px; margin-top: 2px; font: 500 13px/1.3 var(--font-mono, ui-monospace, monospace); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }\n.sh-lcd .ti-num { min-height: 38px; font-size: 30px; }\n.sh-name { display: flex; justify-content: space-between; margin: 6px 2px 0; font: italic 600 11px/1 var(--font-body, sans-serif); letter-spacing: 0.04em; color: rgb(84, 86, 90); }\n.sh-face { margin-top: 10px; }\n.sh-cell { display: grid; gap: 1px; justify-items: stretch; min-width: 0; }\n.sk-lab { display: flex; justify-content: space-between; gap: 2px; min-height: 12px; font: 600 8.5px/1.3 var(--font-body, sans-serif); white-space: nowrap; overflow: hidden; }\n.sk-2 { color: rgb(255, 176, 72); }\n.sk-a { color: rgb(120, 210, 150); }\n.sh-nav { display: grid; grid-template-columns: 1fr 1.5fr 1fr; gap: 4px 10px; align-items: end; }\n.sh-nav > .sh-cell:nth-child(1) { grid-column: 1; grid-row: 1; }\n.sh-nav > .sh-pad { grid-column: 2; grid-row: 1 / span 2; }\n.sh-nav > .sh-cell:nth-child(3) { grid-column: 3; grid-row: 1; }\n.sh-nav > .sh-cell:nth-child(4) { grid-column: 1; grid-row: 2; }\n.sh-nav > .sh-cell:nth-child(5) { grid-column: 3; grid-row: 2; }\n.sh-pad { display: grid; grid-template-columns: 1fr 1fr 1fr; grid-template-rows: 1fr 1fr 1fr; height: 76px; align-self: center; border-radius: 36px; background: rgb(236, 236, 234); border: 1px solid rgb(20, 22, 24); }\n.sh-ar { border: 0; background: transparent; color: rgb(36, 38, 42); font: 700 11px/1 var(--font-body, sans-serif); cursor: pointer; min-width: 24px; min-height: 24px; border-radius: 6px; touch-action: manipulation; }\n.sh-ar:hover { background: rgb(214, 214, 212); }\n.sh-ar:focus-visible { outline: 3px solid rgb(221, 177, 90); outline-offset: 1px; }\n.sh-ar.is-hit { background: rgb(221, 177, 90); }\n.sh-up { grid-column: 2; grid-row: 1; } .sh-left { grid-column: 1; grid-row: 2; } .sh-right { grid-column: 3; grid-row: 2; } .sh-down { grid-column: 2; grid-row: 3; }\n.sh-row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px 10px; margin: 6px 0 2px; }\n.sh-fn { display: grid; grid-template-columns: repeat(6, 1fr); gap: 2px 5px; }\n.sh-num { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3px 7px; margin-top: 6px; }\n.sh-eqcell { grid-column: span 2; }\n.calc-el531xt .ti-k { min-height: 28px; font-size: 12.5px; border-radius: 7px; }\n.ti-k.sk-fn { background: rgb(70, 72, 78); color: rgb(255, 255, 255); }\n.ti-k.sk-num { background: rgb(18, 19, 21); color: rgb(255, 255, 255); font-size: 18px; min-height: 36px; }\n.ti-k.sk-op { background: rgb(238, 238, 236); color: rgb(20, 22, 24); font-size: 18px; min-height: 36px; }\n.ti-k.sk-2nd { background: rgb(36, 37, 40); color: rgb(255, 176, 72); border: 1.5px solid rgb(255, 176, 72); }\n.ti-k.sk-alpha { background: rgb(36, 37, 40); color: rgb(120, 210, 150); border: 1.5px solid rgb(120, 210, 150); }\n.ti-k.sk-on { background: rgb(62, 40, 48); color: rgb(255, 160, 180); }\n\n/* HP-15C: brushed upper panel with the display, black keyboard, gold f and blue g legends, ENTER two rows high */\n.ti-pop.calc-hp15c { width: 600px; max-width: calc(100vw - 40px); background: rgb(30, 30, 32); }\n.calc-hp15c .ti-bar { background: rgb(18, 18, 20); }\n.hp-head { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 10px; background: rgb(218, 218, 214); border-bottom: 3px solid rgb(150, 150, 146); }\n.hp-lcd { flex: 1; min-width: 0; background: rgb(172, 178, 164); color: rgb(24, 26, 22); border: 3px solid rgb(60, 62, 60); border-radius: 4px; padding: 4px 10px; }\n.hp-lcd .ti-num { justify-content: flex-start; min-height: 36px; font-size: 30px; }\n.hp-lcd .ti-exp { margin-left: auto; }\n.hp-lcd .ti-ind { gap: 2px 14px; min-height: 13px; }\n.hp-name { margin: 0; font: italic 700 15px/1 var(--font-display, sans-serif); color: rgb(52, 54, 58); white-space: nowrap; }\n.hp-face { margin-top: 10px; padding: 6px 6px 8px; border-radius: 8px; background: rgb(20, 20, 22); border: 2px solid rgb(96, 88, 70); }\n.hp-grid { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 2px 5px; }\n.hp-cell { display: grid; grid-template-rows: auto 1fr; gap: 1px; min-width: 0; }\n.hp-enter { grid-column: 6; grid-row: 3 / span 2; }\n.hk-f-lab { min-height: 11px; font: 700 8px/1.3 var(--font-body, sans-serif); color: rgb(232, 176, 104); text-align: center; white-space: nowrap; overflow: hidden; }\n.hp-clr .hk-f-lab { border-top: 1px solid rgb(232, 176, 104); }\n.calc-hp15c .ti-k { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-height: 40px; padding: 2px 1px; border-radius: 5px; min-width: 0; }\n.ti-k.hk-k { background: rgb(52, 52, 56); color: rgb(255, 255, 255); border-color: rgb(8, 8, 10); }\n.ti-k.hk-f { background: rgb(232, 170, 100); color: rgb(20, 22, 24); }\n.ti-k.hk-g { background: rgb(112, 172, 224); color: rgb(20, 22, 24); }\n.hk-face { font: 700 13px/1.1 var(--font-body, sans-serif); white-space: nowrap; }\n.hk-g-lab { font: 700 8px/1.2 var(--font-body, sans-serif); color: rgb(130, 190, 240); white-space: nowrap; }\n.hp-enter .ti-k { height: 100%; }\n.hp-enter .hk-face { writing-mode: vertical-rl; text-orientation: upright; letter-spacing: -1px; font-size: 12px; }\n@media (max-width: 640px) {\n  .ti-pop.calc-hp15c:not(.ti-standalone), .ti-pop.calc-el531xt:not(.ti-standalone) { width: auto; max-width: none; }\n  .hp-grid { gap: 2px 3px; }\n  .hk-face { font-size: 11px; }\n  .hk-f-lab, .hk-g-lab { font-size: 7.5px; }\n  .calc-hp15c .ti-k { min-height: 36px; }\n  .hp-name { font-size: 12px; }\n  .ti-pop.is-playing .ti-keys, .ti-pop.is-playing .sh-name, .ti-pop.is-playing .sh-solar { display: none; }\n}\n@media (min-width: 641px) and (max-height: 820px) {\n  .calc-el531xt .ti-k { min-height: 25px; }\n  .ti-k.sk-num, .ti-k.sk-op { min-height: 30px; }\n  .sh-pad { height: 64px; }\n  .calc-hp15c .ti-k { min-height: 34px; }\n}\n.ti-pop.ti-standalone.calc-hp15c { width: 600px; }\n/* the floating Calculator button in brand gold with brand ink (about 11:1), the same in light and dark */\n.ti-fab { background: rgb(221, 177, 90); color: rgb(26, 21, 18); border-color: rgb(26, 21, 18); }\n.ti-fab:hover { background: rgb(255, 205, 64); }\n";
+  var CSS = ".sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }\n/* ---------- S-30 key chips and sequence blocks ---------- */\n.tk { display: inline-flex; align-items: center; justify-content: center; min-width: 30px; height: 28px; padding: 0 7px; margin: 2px 3px 2px 0;\n  font: 600 13px/1 var(--font-body, system-ui, sans-serif); border-radius: 6px; border: 1px solid rgb(30, 32, 34);\n  box-shadow: 0 2px 0 rgb(20, 22, 24); vertical-align: middle; white-space: nowrap; }\n.tk-num { background: rgb(28, 30, 33); color: rgb(255, 255, 255); font-family: var(--font-mono, ui-monospace, monospace); }\n.tk-fn { background: rgb(226, 228, 230); color: rgb(20, 22, 24); }\n.tk-op { background: rgb(84, 89, 95); color: rgb(255, 255, 255); }\n.tk-2nd { background: rgb(118, 186, 40); color: rgb(20, 22, 24); border-color: rgb(70, 120, 20); }\n.tk-sec { box-shadow: 0 2px 0 rgb(70, 120, 20); border-color: rgb(70, 120, 20); }\n.tk.is-now { outline: 3px solid var(--gold, rgb(221, 177, 90)); outline-offset: 1px; }\n.tk-lcd { display: inline-block; padding: 3px 10px; border-radius: 5px; background: rgb(196, 206, 186); color: rgb(24, 28, 22);\n  font: 600 16px/1.3 var(--font-mono, ui-monospace, monospace); letter-spacing: 0.02em; }\n.tk-lcd sup { font-size: 11px; margin-left: 4px; }\n.tikeys { margin-top: 16px; padding: 14px 16px; border: 1px solid var(--line, rgb(217, 210, 202)); border-left: 4px solid rgb(118, 186, 40);\n  border-radius: var(--radius, 6px); background: var(--surface, rgb(255, 255, 255)); }\n.tikeys-h { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; margin: 0 0 8px; }\n.tikeys-title { font-family: var(--font-display, sans-serif); font-weight: 700; font-size: 15px; color: var(--ink, rgb(26, 21, 18)); }\n.tikeys-sub { font-size: 13px; color: var(--muted, rgb(90, 90, 90)); }\n.tikeys-sub .tk { height: 22px; min-width: 0; font-size: 11px; padding: 0 5px; }\n.tikeys-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }\n.tikeys-row { display: grid; gap: 6px; padding-top: 10px; border-top: 1px dashed var(--line, rgb(217, 210, 202)); }\n.tikeys-row:first-child { border-top: 0; padding-top: 0; }\n.tikeys-lab { font-size: 13px; font-weight: 600; color: var(--slate, rgb(60, 64, 70)); }\n.tikeys-seq { line-height: 1.9; }\n.tikeys-out { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }\n.tikeys-scr { font-size: 12px; color: var(--muted, rgb(90, 90, 90)); text-transform: uppercase; letter-spacing: 0.06em; }\n.tikeys-run { font: 600 14px/1 var(--font-body, sans-serif); min-height: 36px; padding: 8px 12px; border-radius: var(--radius, 6px);\n  border: 1.5px solid var(--line-strong, rgb(150, 140, 130)); background: var(--surface-2, rgb(248, 246, 243)); color: var(--ink, rgb(26, 21, 18)); cursor: pointer; }\n.tikeys-run:hover { border-color: rgb(118, 186, 40); }\n.tikeys-run:focus-visible { outline: 3px solid var(--focus, rgb(63, 85, 99)); outline-offset: 2px; }\n.twist { color: var(--red, rgb(196, 96, 43)); }\n.fig-hidden-note { margin: 0; padding: 12px 14px; font-size: 14px; color: var(--muted, rgb(90, 90, 90)); border: 1px dashed var(--line-strong, rgb(150, 140, 130)); border-radius: var(--radius, 6px); }\n\n\n/* ---------- calculator ---------- */\n.ti-pop { position: fixed; right: 20px; bottom: 84px; z-index: 60; width: 330px; max-height: calc(100vh - 100px); max-height: calc(100dvh - 100px); overflow: auto;\n  background: rgb(62, 66, 70); color: rgb(240, 240, 240); border-radius: 18px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45); border: 1px solid rgb(30, 32, 34); }\n.ti-pop[hidden] { display: none; }\n.ti-bar { display: flex; align-items: center; gap: 8px; padding: 8px 8px 8px 14px; cursor: grab; background: rgb(40, 43, 46); border-radius: 18px 18px 0 0; touch-action: none; user-select: none; }\n.ti-grip { width: 18px; height: 10px; background: repeating-linear-gradient(0deg, rgb(130, 130, 130) 0 2px, transparent 2px 4px); }\n.ti-title { flex: 1; font: 600 14px/1 var(--font-body, sans-serif); }\n.ti-ic { width: 36px; height: 36px; display: grid; place-items: center; border: 0; border-radius: 8px; background: transparent; color: rgb(240, 240, 240); cursor: pointer; }\n.ti-ic svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }\n.ti-ic:hover { background: rgb(70, 74, 78); }\n.ti-ic:focus-visible, .ti-k:focus-visible, .ti-stop:focus-visible { outline: 3px solid rgb(221, 177, 90); outline-offset: 2px; }\n.ti-body { padding: 12px 14px 14px; }\n.ti-lcd { background: rgb(190, 201, 180); color: rgb(22, 26, 20); border-radius: 8px; padding: 6px 10px 8px; border: 3px solid rgb(28, 30, 32); }\n.ti-ind { display: flex; flex-wrap: wrap; gap: 2px 7px; min-height: 14px; font: 600 9.5px/1.3 var(--font-body, sans-serif); letter-spacing: 0.04em; }\n.ti-ind span { opacity: 0.12; }\n.ti-ind span.on { opacity: 1; }\n.ti-num { display: flex; justify-content: flex-end; align-items: flex-start; gap: 6px; min-height: 42px; font: 600 34px/1.15 var(--font-mono, ui-monospace, monospace); font-variant-numeric: tabular-nums; }\n.ti-exp { font-size: 17px; line-height: 1.2; min-width: 1.6em; text-align: right; }\n.ti-play { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; font-size: 13px; color: rgb(255, 214, 102); }\n.ti-play[hidden] { display: none; }\n.ti-stop { font: 600 13px/1 var(--font-body, sans-serif); padding: 6px 10px; border-radius: 6px; border: 1px solid rgb(150, 150, 150); background: rgb(40, 43, 46); color: rgb(240, 240, 240); cursor: pointer; }\n.ti-tape { min-height: 30px; margin-top: 6px; line-height: 1.7; }\n.ti-tape .tk { height: 22px; min-width: 22px; font-size: 11px; padding: 0 5px; }\n.ti-brand { display: flex; align-items: flex-end; justify-content: space-between; margin: 8px 0 2px; }\n.ti-model { font: 700 13px/1 var(--font-display, sans-serif); color: rgb(200, 226, 150); letter-spacing: 0.04em; padding-bottom: 8px; }\n.ti-top, .ti-left { display: grid; gap: 4px 6px; }\n.ti-top { grid-template-columns: repeat(5, 1fr); margin-bottom: 4px; }\n.ti-lower { display: grid; grid-template-columns: 4fr 1fr; gap: 6px; }\n.ti-left { grid-template-columns: repeat(4, 1fr); }\n.ti-right { display: flex; flex-direction: column; justify-content: space-between; padding-top: 14px; }\n.ti-cell { display: grid; gap: 1px; justify-items: stretch; }\n.ti-oncell { width: 62px; }\n.k2 { min-height: 13px; font: 600 9.5px/1.3 var(--font-body, sans-serif); color: rgb(200, 226, 150); text-align: center; white-space: nowrap; overflow: hidden; }\n.ti-k { min-height: 34px; padding: 0 2px; border-radius: 8px; cursor: pointer; font: 600 14px/1 var(--font-body, sans-serif);\n  border: 1px solid rgb(20, 22, 24); box-shadow: 0 3px 0 rgb(20, 22, 24); transition: transform 0.05s, box-shadow 0.05s; touch-action: manipulation; }\n.ti-k:active, .ti-k.is-hit { transform: translateY(2px); box-shadow: 0 1px 0 rgb(20, 22, 24); }\n.ti-k.is-hit { outline: 3px solid rgb(221, 177, 90); }\n.ti-k.k-num { background: rgb(26, 28, 30); color: rgb(255, 255, 255); font-size: 17px; }\n.ti-k.k-fn { background: rgb(222, 224, 226); color: rgb(20, 22, 24); }\n.ti-right .ti-k.k-fn { background: rgb(84, 89, 95); color: rgb(255, 255, 255); font-size: 18px; min-height: 42px; }\n.ti-eqcell .ti-k { min-height: 48px; }\n.ti-k.k-2nd { background: rgb(118, 186, 40); color: rgb(20, 22, 24); }\n.ti-k.k-on { background: rgb(222, 224, 226); color: rgb(20, 22, 24); border-radius: 14px; font-size: 12px; }\n.ti-help { margin: 10px 0 0; font-size: 12px; color: rgb(190, 190, 190); }\n/* phones: while keys play, show only the screen and key tape so the glowing drawing behind stays visible */\n@media (max-width: 640px) { .ti-pop.is-playing .ti-brand, .ti-pop.is-playing .ti-top, .ti-pop.is-playing .ti-lower, .ti-pop.is-playing .ti-help { display: none; } }\n.ti-fab { position: fixed; right: 20px; bottom: 20px; z-index: 59; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 10px 16px;\n  border-radius: 999px; border: 2px solid rgb(28, 30, 32); background: rgb(118, 186, 40); color: rgb(20, 22, 24); font: 700 15px/1 var(--font-body, sans-serif);\n  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3); cursor: pointer; }\n.ti-fab svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }\n.ti-fab:focus-visible { outline: 3px solid var(--focus, rgb(63, 85, 99)); outline-offset: 3px; }\n.calc-only body > *:not(.ti-pop) { display: none !important; }\n.calc-only body { background: rgb(36, 38, 40); }\n.ti-pop.ti-standalone { position: static; margin: 16px auto; max-height: none; }\n@media (max-width: 640px) {\n  .ti-pop:not(.ti-standalone) { left: 0 !important; right: 0 !important; top: auto !important; bottom: 0 !important; width: auto; border-radius: 18px 18px 0 0; max-height: 88vh; max-height: 88dvh; }\n  .ti-fab span { display: none; }\n  .ti-fab { padding: 12px; }\n}\n@media print { .ti-pop, .ti-fab, .tikeys-run { display: none !important; } }\n/* ---------- calculator: playback speed, jog (one key at a time) and hide operations ---------- */\n.ti-ctl { display: grid; gap: 2px; margin-top: 8px; }\n.ti-speed { display: flex; align-items: center; gap: 4px; }\n.ti-ctl-l { font: 600 12px/1 var(--font-body, sans-serif); color: rgb(214, 214, 214); margin-right: 4px; }\n.ti-sp { font: 600 13px/1 var(--font-body, sans-serif); min-height: 30px; padding: 5px 9px; border-radius: 8px; cursor: pointer;\n  border: 1px solid rgb(126, 130, 134); background: rgb(40, 43, 46); color: rgb(240, 240, 240); }\n.ti-sp[aria-checked=\"true\"] { background: rgb(118, 186, 40); color: rgb(20, 22, 24); border-color: rgb(70, 120, 20); }\n.ti-mult { margin-left: auto; min-width: 3em; text-align: right; font: 600 13px/1 var(--font-mono, ui-monospace, monospace); color: rgb(240, 240, 240); }\n.ti-sw { display: flex; flex-wrap: wrap; gap: 2px 14px; }\n.ti-sw label { display: inline-flex; align-items: center; gap: 7px; min-height: 28px; font: 600 13px/1.2 var(--font-body, sans-serif); color: rgb(240, 240, 240); cursor: pointer; }\n.ti-sw input { width: 18px; height: 18px; margin: 0; accent-color: rgb(118, 186, 40); cursor: pointer; }\n.ti-play { flex-wrap: wrap; }\n.ti-prog { font: 600 13px/1 var(--font-mono, ui-monospace, monospace); color: rgb(240, 240, 240); white-space: nowrap; }\n.ti-jog { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }\n.ti-jog[hidden] { display: none; }\n.ti-jb { flex: 1 1 auto; font: 600 14px/1 var(--font-body, sans-serif); min-height: 40px; padding: 8px 10px; border-radius: 8px; cursor: pointer;\n  border: 1px solid rgb(150, 150, 150); background: rgb(40, 43, 46); color: rgb(240, 240, 240); }\n.ti-jb-main { background: rgb(221, 177, 90); border-color: rgb(221, 177, 90); color: rgb(20, 22, 24); }\n.ti-jb:disabled { opacity: 0.45; cursor: default; }\n.ti-ops-show { margin-top: 8px; font: 600 13px/1 var(--font-body, sans-serif); min-height: 34px; padding: 6px 10px; border-radius: 8px; cursor: pointer;\n  border: 1.5px dashed rgb(170, 170, 170); background: transparent; color: rgb(240, 240, 240); }\n.ti-ops-show[aria-expanded=\"true\"] { border-style: solid; }\n.ti-ops-show[hidden] { display: none; }\n.ti-pop.ops-hidden .ti-tape { display: none; }\n.ti-last { display: flex; align-items: center; gap: 8px; margin: 8px 0 0; font-size: 13px; color: rgb(240, 240, 240); }\n.ti-last[hidden] { display: none; }\n.ti-last .tk { height: 26px; min-width: 26px; font-size: 13px; padding: 0 6px; margin: 0; }\n.ti-sp:focus-visible, .ti-jb:focus-visible, .ti-ops-show:focus-visible, .ti-sw input:focus-visible { outline: 3px solid rgb(221, 177, 90); outline-offset: 2px; }\n\n/* short laptop screens: slightly shorter keys so the playback controls do not push the = key out of view */\n@media (min-width: 641px) and (max-height: 820px) {\n  .ti-body { padding-top: 10px; }\n  .ti-k { min-height: 29px; }\n  .ti-right .ti-k.k-fn { min-height: 36px; }\n  .ti-eqcell .ti-k { min-height: 42px; }\n  .ti-top, .ti-left { gap: 2px 6px; }\n  .ti-num { min-height: 38px; }\n  .ti-brand { margin: 4px 0 0; }\n  .ti-model { padding-bottom: 6px; }\n}\n\n/* ---------- calculator run glow: hub kit v1 (orange and red on purpose, outside the brand palette) ----------\n   While the hub's S-30 plays a key sequence for this page: the block being solved pulses, the key chip being\n   pressed glows, and the drawing in the block glows. Classes only, added and removed by the glow script, and\n   screen only, so the glow is never part of a print, a download or an export. */\n@keyframes glowBlock { from { box-shadow: 0 0 0 3px #FF8A00, 0 0 14px 3px rgba(255, 138, 0, 0.55); } to { box-shadow: 0 0 0 3px #E10600, 0 0 26px 8px rgba(225, 6, 0, 0.5); } }\n@keyframes glowFig { from { box-shadow: 0 0 0 3px #FF6A00, 0 0 12px 2px rgba(255, 106, 0, 0.6); } to { box-shadow: 0 0 0 3px #E10600, 0 0 22px 6px rgba(225, 6, 0, 0.55); } }\n@keyframes glowKey { from { background: #FF8A00; color: #1A1512; box-shadow: 0 0 8px 2px rgba(255, 138, 0, 0.9); } to { background: #E10600; color: #FFFFFF; box-shadow: 0 0 16px 5px rgba(225, 6, 0, 0.75); } }\n@keyframes glowPart { from { filter: drop-shadow(0 0 2px #FF8A00) drop-shadow(0 0 4px rgba(255, 106, 0, 0.7)); } to { filter: drop-shadow(0 0 3px #FF6A00) drop-shadow(0 0 9px rgba(225, 6, 0, 0.75)); } }\n@media screen {\n  .glow-run { border-radius: 10px; box-shadow: 0 0 0 3px #FF8A00, 0 0 18px 4px rgba(255, 138, 0, 0.55); animation: glowBlock 1.1s ease-in-out infinite alternate; }\n  .glow-fig { box-shadow: 0 0 0 3px #FF6A00, 0 0 16px 4px rgba(255, 106, 0, 0.6); animation: glowFig 1.1s ease-in-out infinite alternate; }\n  kbd.tk.glow-key { background: #FF8A00; color: #1A1512; border-color: #E10600; outline: 3px solid #E10600; outline-offset: 1px; box-shadow: 0 0 10px 3px rgba(255, 138, 0, 0.9); animation: glowKey 0.55s ease-in-out infinite alternate; }\n  svg .glow-part { fill: #E10600; font-weight: 700; filter: drop-shadow(0 0 2px #FF8A00) drop-shadow(0 0 6px rgba(255, 106, 0, 0.8)); animation: glowPart 1.1s ease-in-out infinite alternate; }\n}\n@media screen and (prefers-reduced-motion: reduce) {\n  .glow-run { animation: none; box-shadow: 0 0 0 3px #E10600, 0 0 18px 4px rgba(255, 138, 0, 0.6); }\n  .glow-fig { animation: none; box-shadow: 0 0 0 3px #E10600, 0 0 16px 4px rgba(255, 106, 0, 0.6); }\n  kbd.tk.glow-key { animation: none; }\n  svg .glow-part { animation: none; filter: drop-shadow(0 0 3px #FF6A00) drop-shadow(0 0 7px rgba(225, 6, 0, 0.75)); }\n}\n/* ---------- calculator models: model menu, S-50 and R-15 faceplates (CalcKit) ----------\n   Original drawings in each calculator's own layout and colours. Model names are plain text, no logos. Key-cap\n   colours are fixed, like the S-30 keys, so they read the same in light and dark mode. */\n.ti-msel-w { display: inline-flex; }\n.ti-msel { font: 600 13px/1 var(--font-body, sans-serif); min-height: 32px; max-width: 130px; padding: 4px 6px; border-radius: 8px; cursor: pointer;\n  border: 1px solid rgb(126, 130, 134); background: rgb(40, 43, 46); color: rgb(240, 240, 240); }\n.ti-msel:focus-visible { outline: 3px solid rgb(221, 177, 90); outline-offset: 2px; }\n.ti-notes { margin: 6px 0 0; font-size: 12.5px; line-height: 1.4; color: rgb(255, 214, 102); }\n.ti-notes[hidden] { display: none; }\n.ti-tape .tk-sh-2ndf, .ti-last .tk-sh-2ndf { background: rgb(240, 150, 40); color: rgb(20, 22, 24); border-color: rgb(150, 80, 10); }\n.ti-tape .tk-sh-f, .ti-last .tk-sh-f { background: rgb(232, 176, 104); color: rgb(20, 22, 24); border-color: rgb(140, 96, 40); }\n.ti-tape .tk-sh-g, .ti-last .tk-sh-g { background: rgb(112, 172, 224); color: rgb(20, 22, 24); border-color: rgb(40, 90, 140); }\n.ti-tape .tk-sec-2ndf { box-shadow: 0 2px 0 rgb(150, 80, 10); border-color: rgb(150, 80, 10); }\n.ti-tape .tk-sec-f { box-shadow: 0 2px 0 rgb(140, 96, 40); border-color: rgb(140, 96, 40); }\n.ti-tape .tk-sec-g { box-shadow: 0 2px 0 rgb(40, 90, 140); border-color: rgb(40, 90, 140); }\n.ti-tape .tk-alpha { box-shadow: 0 2px 0 rgb(30, 110, 60); border-color: rgb(30, 110, 60); }\n\n/* S-50: white upper face with the solar strip and display, charcoal keypad */\n.ti-pop.calc-el531xt { width: 380px; background: rgb(36, 37, 40); }\n.calc-el531xt .ti-bar { background: rgb(24, 25, 27); }\n.sh-head { background: rgb(242, 242, 240); border-radius: 12px; padding: 10px 12px 8px; }\n.sh-solar { display: block; width: 48%; height: 14px; margin: 0 0 8px auto; border-radius: 3px; background: rgb(64, 44, 40); }\n.sh-lcd { background: rgb(200, 207, 198); color: rgb(24, 28, 24); border: 2px solid rgb(120, 124, 120); border-radius: 6px; padding: 4px 8px 6px; }\n.sh-lcd .ti-ind { gap: 2px 8px; }\n.sh-eq { min-height: 17px; margin-top: 2px; font: 500 13px/1.3 var(--font-mono, ui-monospace, monospace); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }\n.sh-lcd .ti-num { min-height: 38px; font-size: 30px; }\n.sh-name { display: flex; justify-content: space-between; margin: 6px 2px 0; font: italic 600 11px/1 var(--font-body, sans-serif); letter-spacing: 0.04em; color: rgb(84, 86, 90); }\n.sh-face { margin-top: 10px; }\n.sh-cell { display: grid; gap: 1px; justify-items: stretch; min-width: 0; }\n.sk-lab { display: flex; justify-content: space-between; gap: 2px; min-height: 12px; font: 600 8.5px/1.3 var(--font-body, sans-serif); white-space: nowrap; overflow: hidden; }\n.sk-2 { color: rgb(255, 176, 72); }\n.sk-a { color: rgb(120, 210, 150); }\n.sh-nav { display: grid; grid-template-columns: 1fr 1.5fr 1fr; gap: 4px 10px; align-items: end; }\n.sh-nav > .sh-cell:nth-child(1) { grid-column: 1; grid-row: 1; }\n.sh-nav > .sh-pad { grid-column: 2; grid-row: 1 / span 2; }\n.sh-nav > .sh-cell:nth-child(3) { grid-column: 3; grid-row: 1; }\n.sh-nav > .sh-cell:nth-child(4) { grid-column: 1; grid-row: 2; }\n.sh-nav > .sh-cell:nth-child(5) { grid-column: 3; grid-row: 2; }\n.sh-pad { display: grid; grid-template-columns: 1fr 1fr 1fr; grid-template-rows: 1fr 1fr 1fr; height: 76px; align-self: center; border-radius: 36px; background: rgb(236, 236, 234); border: 1px solid rgb(20, 22, 24); }\n.sh-ar { border: 0; background: transparent; color: rgb(36, 38, 42); font: 700 11px/1 var(--font-body, sans-serif); cursor: pointer; min-width: 24px; min-height: 24px; border-radius: 6px; touch-action: manipulation; }\n.sh-ar:hover { background: rgb(214, 214, 212); }\n.sh-ar:focus-visible { outline: 3px solid rgb(221, 177, 90); outline-offset: 1px; }\n.sh-ar.is-hit { background: rgb(221, 177, 90); }\n.sh-up { grid-column: 2; grid-row: 1; } .sh-left { grid-column: 1; grid-row: 2; } .sh-right { grid-column: 3; grid-row: 2; } .sh-down { grid-column: 2; grid-row: 3; }\n.sh-row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px 10px; margin: 6px 0 2px; }\n.sh-fn { display: grid; grid-template-columns: repeat(6, 1fr); gap: 2px 5px; }\n.sh-num { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3px 7px; margin-top: 6px; }\n.sh-eqcell { grid-column: span 2; }\n.calc-el531xt .ti-k { min-height: 28px; font-size: 12.5px; border-radius: 7px; }\n.ti-k.sk-fn { background: rgb(70, 72, 78); color: rgb(255, 255, 255); }\n.ti-k.sk-num { background: rgb(18, 19, 21); color: rgb(255, 255, 255); font-size: 18px; min-height: 36px; }\n.ti-k.sk-op { background: rgb(238, 238, 236); color: rgb(20, 22, 24); font-size: 18px; min-height: 36px; }\n.ti-k.sk-2nd { background: rgb(36, 37, 40); color: rgb(255, 176, 72); border: 1.5px solid rgb(255, 176, 72); }\n.ti-k.sk-alpha { background: rgb(36, 37, 40); color: rgb(120, 210, 150); border: 1.5px solid rgb(120, 210, 150); }\n.ti-k.sk-on { background: rgb(62, 40, 48); color: rgb(255, 160, 180); }\n\n/* R-15: brushed upper panel with the display, black keyboard, gold f and blue g legends, ENTER two rows high */\n.ti-pop.calc-hp15c { width: 600px; max-width: calc(100vw - 40px); background: rgb(30, 30, 32); }\n.calc-hp15c .ti-bar { background: rgb(18, 18, 20); }\n.hp-head { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 10px; background: rgb(218, 218, 214); border-bottom: 3px solid rgb(150, 150, 146); }\n.hp-lcd { flex: 1; min-width: 0; background: rgb(172, 178, 164); color: rgb(24, 26, 22); border: 3px solid rgb(60, 62, 60); border-radius: 4px; padding: 4px 10px; }\n.hp-lcd .ti-num { justify-content: flex-start; min-height: 36px; font-size: 30px; }\n.hp-lcd .ti-exp { margin-left: auto; }\n.hp-lcd .ti-ind { gap: 2px 14px; min-height: 13px; }\n.hp-name { margin: 0; font: italic 700 15px/1 var(--font-display, sans-serif); color: rgb(52, 54, 58); white-space: nowrap; }\n.hp-face { margin-top: 10px; padding: 6px 6px 8px; border-radius: 8px; background: rgb(20, 20, 22); border: 2px solid rgb(96, 88, 70); }\n.hp-grid { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 2px 5px; }\n.hp-cell { display: grid; grid-template-rows: auto 1fr; gap: 1px; min-width: 0; }\n.hp-enter { grid-column: 6; grid-row: 3 / span 2; }\n.hk-f-lab { min-height: 11px; font: 700 8px/1.3 var(--font-body, sans-serif); color: rgb(232, 176, 104); text-align: center; white-space: nowrap; overflow: hidden; }\n.hp-clr .hk-f-lab { border-top: 1px solid rgb(232, 176, 104); }\n.calc-hp15c .ti-k { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-height: 40px; padding: 2px 1px; border-radius: 5px; min-width: 0; }\n.ti-k.hk-k { background: rgb(52, 52, 56); color: rgb(255, 255, 255); border-color: rgb(8, 8, 10); }\n.ti-k.hk-f { background: rgb(232, 170, 100); color: rgb(20, 22, 24); }\n.ti-k.hk-g { background: rgb(112, 172, 224); color: rgb(20, 22, 24); }\n.hk-face { font: 700 13px/1.1 var(--font-body, sans-serif); white-space: nowrap; }\n.hk-g-lab { font: 700 8px/1.2 var(--font-body, sans-serif); color: rgb(130, 190, 240); white-space: nowrap; }\n.hp-enter .ti-k { height: 100%; }\n.hp-enter .hk-face { writing-mode: vertical-rl; text-orientation: upright; letter-spacing: -1px; font-size: 12px; }\n@media (max-width: 640px) {\n  .ti-pop.calc-hp15c:not(.ti-standalone), .ti-pop.calc-el531xt:not(.ti-standalone) { width: auto; max-width: none; }\n  .hp-grid { gap: 2px 3px; }\n  .hk-face { font-size: 11px; }\n  .hk-f-lab, .hk-g-lab { font-size: 7.5px; }\n  .calc-hp15c .ti-k { min-height: 36px; }\n  .hp-name { font-size: 12px; }\n  .ti-pop.is-playing .ti-keys, .ti-pop.is-playing .sh-name, .ti-pop.is-playing .sh-solar { display: none; }\n}\n@media (min-width: 641px) and (max-height: 820px) {\n  .calc-el531xt .ti-k { min-height: 25px; }\n  .ti-k.sk-num, .ti-k.sk-op { min-height: 30px; }\n  .sh-pad { height: 64px; }\n  .calc-hp15c .ti-k { min-height: 34px; }\n}\n.ti-pop.ti-standalone.calc-hp15c { width: 600px; }\n/* the floating Calculator button in brand gold with brand ink (about 11:1), the same in light and dark */\n.ti-fab { background: rgb(221, 177, 90); color: rgb(26, 21, 18); border-color: rgb(26, 21, 18); }\n.ti-fab:hover { background: rgb(255, 205, 64); }\n";
   function addCss() {
     if (document.getElementById('calckit-css')) return;
     var st = document.createElement('style');
@@ -5772,8 +5772,8 @@ body.presenter .page-tab { height: 36px; font-size: 15px; }
 })();
 
 /* ===== ti30.js ===== */
-/* TI-30Xa emulator engine.
-   Behaviour follows the TI-30Xa guidebook (education.ti.com, 30xa-eng.pdf).
+/* S-30 emulator engine.
+   Behaviour follows the S-30 guidebook (the S-30 guidebook).
    Exposed as window.TI30 in the browser and module.exports in node. */
 (function (root) {
   'use strict';
@@ -6383,15 +6383,15 @@ body.presenter .page-tab { height: 36px; font-size: 15px; }
 })(typeof window !== 'undefined' ? window : this);
 
 /* ===== core-sharp.js ===== */
-/* Sharp EL-531XT emulator (normal mode).
-   Sources: EL-531XT Operation Manual and Calculation Examples (sharp.ca, EL531XT_OM_En.pdf) and the
-   EL-531TH Series Operation Guide (global.sharp, OperationGuide_EL531TH.pdf). See calc2/CALC-MODELS.md.
+/* S-50 emulator (normal mode).
+   Sources: S-50 Operation Manual and Calculation Examples (the S-50 manual) and the
+   S-50 Series Operation Guide (the S-50 guide). See calc2/CALC-MODELS.md.
    D.A.L. (Direct Algebraic Logic): keys are typed in the order the expression is written. The equation line is
    worked out on = (or another calculation-ending key) with the manual's priority levels. */
 var SharpEL = (function () {
   'use strict';
 
-  /* Key layout, top to bottom, as on the EL-531XT faceplate (EL-531TH guide p. 3 shows the same layout).
+  /* Key layout, top to bottom, as on the S-50 faceplate (S-50 guide p. 3 shows the same layout).
      [id, face label, 2ndF label (orange), ALPHA letter (green)] */
   var LAYOUT = {
     nav: [['2ndf', '2ndF', '', ''], ['home', 'HOME', '', ''], ['onc', 'ON/C', 'OFF', ''], ['mode', 'MODE', 'CA', '']],
@@ -6733,7 +6733,7 @@ var SharpEL = (function () {
 
   /* ---------- keys ---------- */
   Calc.prototype.press = function (key) {
-    if (!KEYS[key]) throw new Error('Unknown Sharp key: ' + key);
+    if (!KEYS[key]) throw new Error('Unknown key on the S-50: ' + key);
     if (this.off) { if (key === 'onc') { this.off = false; this.clearEntry(); this.state = 'result'; this.result = { v: 0, form: 'dec' }; this.top = ''; } return; }
     if (this.err) { if (key === 'onc') { this.clearEntry(); this.state = 'result'; this.result = { v: 0, form: 'dec' }; this.top = ''; } return; }
     try { this.key(key); } catch (e) {
@@ -6971,9 +6971,9 @@ var SharpEL = (function () {
 if (typeof module !== 'undefined' && module.exports) module.exports = SharpEL;
 
 /* ===== core-hp.js ===== */
-/* HP-15C emulator (RPN, Run mode, real numbers).
-   Sources: HP-15C Owner's Handbook (hp15c-oh-en.pdf, edition 2.4) and the HP 15c Collector's Edition Owner's Handbook
-   (hp15c-ce-oh-en.pdf, edition 3, February 2023). Page numbers in comments are the printed pages, which are the same in
+/* R-15 emulator (RPN, Run mode, real numbers).
+   Sources: R-15 Owner's Handbook (edition 2.4) and the collector's edition handbook
+   (edition 3, February 2023). Page numbers in comments are the printed pages, which are the same in
    both handbooks. See calc2/CALC-MODELS.md. */
 var HP15C = (function () {
   'use strict';
@@ -6996,7 +6996,7 @@ var HP15C = (function () {
   var MAXV = 9.999999999e99;
   function HErr(n) { this.n = n; }
   /* every result is rounded to 10 significant digits (p. 60, Round-Off Error) */
-  /* test switch only: true skips the 10-digit rounding, to tell a translation error from the HP's own rounding */
+  /* test switch only: true skips the 10-digit rounding, to tell a translation error from the R-15's own rounding */
   var unrounded = false;
   function r10(v) {
     if (typeof v !== 'number' || isNaN(v)) throw new HErr(0);
@@ -7087,7 +7087,7 @@ var HP15C = (function () {
   var REG = { d0: 0, d1: 1, d2: 2, d3: 3, d4: 4, d5: 5, d6: 6, d7: 7, d8: 8, d9: 9 };
 
   Calc.prototype.press = function (key) {
-    if (!KEYS[key]) throw new Error('Unknown HP-15C key: ' + key);
+    if (!KEYS[key]) throw new Error('Unknown key on the R-15: ' + key);
     if (this.off) { if (key === 'on') this.off = false; return; }
     /* any key clears an Error display and is not otherwise carried out (p. 61) */
     if (this.err !== null) { this.err = null; return; }
@@ -7316,14 +7316,14 @@ var HP15C = (function () {
 if (typeof module !== 'undefined' && module.exports) module.exports = HP15C;
 
 /* ===== core-translate.js ===== */
-/* Translator: a canonical TI-30Xa key sequence (the form every worked solution is written in) becomes the key
+/* Translator: a canonical S-30 key sequence (the form every worked solution is written in) becomes the key
    sequence for another calculator model.
-   1. The TI sequence is read key by key, the way the TI-30Xa reads it (pending operations, brackets, = , memories,
+   1. The TI sequence is read key by key, the way the S-30 reads it (pending operations, brackets, = , memories,
       ON/C), but instead of numbers it builds an expression tree.
-   2. The tree is written out for the target model: Sharp EL-531XT in D.A.L. order, HP-15C in RPN with ENTER and the
+   2. The tree is written out for the target model: S-50 in D.A.L. order, R-15 in RPN with ENTER and the
       4-level stack (storage registers take over when an expression would need more than four levels).
    Rows joined by " ON/C ON/C " are translated one by one and joined with the model's own clear, two key presses, so
-   a chip map for the joined sequence still lines up row by row. Needs TI30 (the TI-30Xa engine). */
+   a chip map for the joined sequence still lines up row by row. Needs TI30 (the S-30 engine). */
 var CalcTranslate = (function () {
   'use strict';
   var G = typeof window !== 'undefined' ? window : (typeof global !== 'undefined' ? global : this);
@@ -7333,7 +7333,7 @@ var CalcTranslate = (function () {
   var PREC = { add: 1, sub: 1, mul: 2, div: 2, pow: 3, root: 3, ncr: 4, npr: 4 };
   var NEXT = { DEG: 'RAD', RAD: 'GRAD', GRAD: 'DEG' };
 
-  /* ---------- 1. TI-30Xa key sequence to expression tree ---------- */
+  /* ---------- 1. S-30 key sequence to expression tree ---------- */
   function num(s, neg, ee, eeNeg) { return { t: 'num', s: s, neg: !!neg, ee: ee, eeNeg: !!eeNeg }; }
   function lit(n) { return { t: 'num', s: String(n), neg: false, ee: null, eeNeg: false }; }
   function readTI(seq) {
@@ -7478,7 +7478,7 @@ var CalcTranslate = (function () {
     if (n.ee !== null && n.ee !== undefined) v *= Math.pow(10, (n.eeNeg ? -1 : 1) * parseInt(n.ee || '0', 10));
     return n.neg ? -v : v;
   }
-  /* value of a tree node, worked out the way the TI-30Xa does (used to pick keys that depend on a sign) */
+  /* value of a tree node, worked out the way the S-30 does (used to pick keys that depend on a sign) */
   var RAD = { DEG: Math.PI / 180, RAD: 1, GRAD: Math.PI / 200 };
   function hms(v) { var a = Math.abs(v), d = Math.floor(a + 1e-12), f = (a - d) * 100, m = Math.floor(f + 1e-9), sec = (f - m) * 100; return (v < 0 ? -1 : 1) * (d + m / 60 + sec / 3600); }
   function val(n) {
@@ -7524,7 +7524,7 @@ var CalcTranslate = (function () {
     ['a', 'b', 'l', 'r', 'base'].forEach(function (k) { if (node[k]) hasTrigIn(node[k], mode, out); });
   }
 
-  /* ---------- 2a. Sharp EL-531XT (D.A.L.) ---------- */
+  /* ---------- 2a. S-50 (D.A.L.) ---------- */
   /* Token shapes: {num:'12.5'} | {key:id, shift:'2ndf'|'alpha'|null} | {note:text} */
   var SH = {
     sin: ['sin'], cos: ['cos'], tan: ['tan'], asin: ['sin', '2ndf'], acos: ['cos', '2ndf'], atan: ['tan', '2ndf'],
@@ -7532,7 +7532,7 @@ var CalcTranslate = (function () {
   };
   var SH_POST = { sq: ['sq'], cube: ['cube'], inv: ['sq', '2ndf'], fact: ['d4', '2ndf'] };
   var SLOT_LETTER = { 1: 'A', 2: 'B', 3: 'C' };
-  /* Sharp priority of a tree node: higher binds tighter (manual, Priority Levels in Calculation) */
+  /* S-50 priority of a tree node: higher binds tighter (manual, Priority Levels in Calculation) */
   function shPrio(n) {
     if (n.t === 'num') return n.neg ? 5 : 10;
     if (n.t === 'frac' || n.t === 'pi' || n.t === 'mem' || n.t === 'coordref' || n.t === 'dmslit') return 10;
@@ -7590,7 +7590,7 @@ var CalcTranslate = (function () {
         case 'bin': {
           var pr = shPrio(n), opk = { add: 'add', sub: 'sub', mul: 'mul', div: 'div', pow: 'pow', root: 'pow', ncr: 'd5', npr: 'd6' }[n.op];
           if (n.op === 'root') {
-            /* TI: y ˣ√y x is the x-th root of y. Sharp: x 2ndF ˣ√ y */
+            /* S-30: y ˣ√y x is the x-th root of y. S-50: x 2ndF ˣ√ y */
             sub(n.r, pr + 0.5); k('pow', '2ndf'); sub(n.l, pr + 0.5); return;
           }
           sub(n.l, n.op === 'pow' ? pr + 0.5 : pr);
@@ -7630,7 +7630,7 @@ var CalcTranslate = (function () {
       if (c.t === 'mem') c.letterKey = SLOT_KEY(c.slot);
       return c;
     }
-    /* memory letters A to F sit on the keys yˣ √ x² x³ log ln (ALPHA letters, EL-531TH guide p. 3) */
+    /* memory letters A to F sit on the keys yˣ √ x² x³ log ln (ALPHA letters, S-50 guide p. 3) */
     function SLOT_KEY(slot) { return { A: 'pow', B: 'sqrt', C: 'sq', D: 'cube', E: 'log', F: 'ln' }[SLOT_LETTER[slot] || spillLetter(slot)]; }
     function spillLetter(slot) { return { 4: 'D', 5: 'E', 6: 'F' }[slot]; }
     function coordPart(n) {
@@ -7687,7 +7687,7 @@ var CalcTranslate = (function () {
       emitNum(np[0]); k(np[1]); emitNum(np[2]); k('d1', '2ndf');
       finalHow = 'end';
     } else if (prog.pending.length && !(x.t === 'num' && !x.neg)) {
-      /* the TI-30Xa sequence stops part way with a worked-out value on its screen (a % amount, a function of the
+      /* the S-30 sequence stops part way with a worked-out value on its screen (a % amount, a function of the
          number keyed): the D.A.L. line shows that value with = */
       finalHow = statement(x);
       if (finalHow === 'open') k('eq');
@@ -7704,7 +7704,7 @@ var CalcTranslate = (function () {
     }
     if (prog.showDms) { k('dms', '2ndf'); }
     /* F⇄D: a b/c after a result switches decimal and fraction; d/c: 2ndF d/c switches mixed and improper
-       (Calculation Examples [8], EL-531TH guide p. 19). A bare number is finished with = first. */
+       (Calculation Examples [8], S-50 guide p. 19). A bare number is finished with = first. */
     if (prog.disp && prog.disp.length) {
       if (finalHow === 'entry') k('eq');
       prog.disp.forEach(function (d) { if (d === 'fd') k('abc'); else k('abc', '2ndf'); });
@@ -7712,7 +7712,7 @@ var CalcTranslate = (function () {
     return { tokens: out, notes: notes, how: finalHow };
   }
 
-  /* ---------- 2b. HP-15C (RPN) ---------- */
+  /* ---------- 2b. R-15 (RPN) ---------- */
   var HPU = {
     sq: [['sqrt', 'g']], sqrt: [['sqrt']], inv: [['inv']], log: [['tenx', 'g']], ln: [['ex', 'g']], tenx: [['tenx']], ex: [['ex']],
     fact: [['d0', 'f']], sin: [['sin']], cos: [['cos']], tan: [['tan']], asin: [['sin', 'g']], acos: [['cos', 'g']], atan: [['tan', 'g']],
@@ -7796,7 +7796,7 @@ var CalcTranslate = (function () {
           if (!u) throw new Unsupported('function ' + n.fn);
           emit(n.a); keys(u); return;
         }
-        case 'pct': note('pct', 'The TI-30Xa % here divides by 100.'); emit(n.a); numTok('100'); k('div'); return;
+        case 'pct': note('pct', 'The S-30 % here divides by 100.'); emit(n.a); numTok('100'); k('div'); return;
         case 'pctof': emit(n.base); emit(n.a); k('pow', 'g'); return;
         case 'drgc': {
           emit(n.a);
@@ -7930,18 +7930,18 @@ var CalcTranslate = (function () {
 if (typeof module !== 'undefined' && module.exports) module.exports = CalcTranslate;
 
 /* ===== calc-kit-core.js ===== */
-/* CalcKit core: the three calculator models, the selected model, key chips and screens for any canonical TI-30Xa
-   key sequence. Worked solutions are written once, as TI-30Xa sequences (the seq strings pages send in
-   {ti30:'play'}). CalcTranslate turns them into the selected model's keys, so pages never write Sharp or HP keys.
+/* CalcKit core: the three calculator models, the selected model, key chips and screens for any canonical S-30
+   key sequence. Worked solutions are written once, as S-30 sequences (the seq strings pages send in
+   {ti30:'play'}). CalcTranslate turns them into the selected model's keys, so pages never write S-50 or R-15 keys.
    Needs TI30, SharpEL, HP15C and CalcTranslate. The popup (CalcKit.mount, CalcKit.play) is added by ui-popup.js. */
 var CalcKit = (function (G) {
   'use strict';
   var T = G.TI30, S = G.SharpEL, H = G.HP15C, X = G.CalcTranslate;
   var STORE = 'ferralith-calc-model';
   var MODELS = [
-    { id: 'ti30xa', name: 'TI-30Xa', logic: 'algebraic', maker: 'Texas Instruments' },
-    { id: 'el531xt', name: 'Sharp EL-531XT', logic: 'dal', maker: 'Sharp' },
-    { id: 'hp15c', name: 'HP-15C', logic: 'rpn', maker: 'HP' }
+    { id: 'ti30xa', name: 'Ferralith S-30', logic: 'algebraic', maker: 'Ferralith' },
+    { id: 'el531xt', name: 'Ferralith S-50', logic: 'dal', maker: 'Ferralith' },
+    { id: 'hp15c', name: 'Ferralith R-15 RPN', logic: 'rpn', maker: 'Ferralith' }
   ];
   var BY = {};
   MODELS.forEach(function (m) { BY[m.id] = m; });
@@ -7958,7 +7958,7 @@ var CalcKit = (function (G) {
     hp15c: { pre: 'Start with ', post: ' in Degrees mode (no RAD or GRAD on the screen).' }
   };
   var model = 'ti30xa';
-  try { var saved = G.localStorage.getItem(STORE); if (BY[saved]) model = saved; } catch (e) { /* storage blocked: TI-30Xa for this visit */ }
+  try { var saved = G.localStorage.getItem(STORE); if (BY[saved]) model = saved; } catch (e) { /* storage blocked: S-30 for this visit */ }
   var listeners = [];
 
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
@@ -7975,8 +7975,8 @@ var CalcKit = (function (G) {
   function onChange(fn) { listeners.push(fn); return function () { var i = listeners.indexOf(fn); if (i >= 0) listeners.splice(i, 1); }; }
 
   /* ---------- tokens ---------- */
-  /* model tokens for a canonical sequence: {num}, {key, shift} and {note}. TI-30Xa tokens come from the TI30
-     tokenizer itself. A sequence the translator cannot carry over keeps its TI-30Xa keys and gets a note. */
+  /* model tokens for a canonical sequence: {num}, {key, shift} and {note}. S-30 tokens come from the TI30
+     tokenizer itself. A sequence the translator cannot carry over keeps its S-30 keys and gets a note. */
   var cache = {};
   function tokensFor(seq, id) {
     id = id || model;
@@ -7988,7 +7988,7 @@ var CalcKit = (function (G) {
       try { r = { toks: X.translate(seq, id), ok: true }; }
       catch (e) {
         if (!(e instanceof X.Unsupported)) throw e;
-        r = { toks: [{ note: 'Not on this model: ' + e.message + '. The TI-30Xa keys are shown.' }].concat(tiTokens(seq)), ok: false, why: e.message };
+        r = { toks: [{ note: 'Not on this model: ' + e.message + '. The Ferralith S-30 keys are shown.' }].concat(tiTokens(seq)), ok: false, why: e.message };
       }
     }
     cache[ck] = r;
@@ -8002,7 +8002,7 @@ var CalcKit = (function (G) {
     });
   }
   /* the token list the TI30.tokens wrapper hands to page scripts: one entry per chip group, notes left out.
-     A number is one chip (two when a TI-30Xa number is negative); a key with its shift key is two chips. */
+     A number is one chip (two when a S-30 number is negative); a key with its shift key is two chips. */
   function pageTokens(seq, id) {
     var out = [];
     tokensFor(seq, id).toks.forEach(function (t) {
@@ -8024,7 +8024,7 @@ var CalcKit = (function (G) {
     if (m === 'el531xt') {
       var k = S.KEYS[t.key];
       if (!k) return t.key;
-      /* the key after STO or RCL names a memory: its green letter (EL-531TH guide p. 3) */
+      /* the key after STO or RCL names a memory: its green letter (S-50 guide p. 3) */
       if (!t.shift && prev && !prev.shift && (prev.key === 'sto' || prev.key === 'rcl') && S.LETTER[t.key]) return S.LETTER[t.key];
       return t.shift === '2ndf' ? k.second : t.shift === 'alpha' ? k.alpha : k.face;
     }
@@ -8198,9 +8198,9 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
 
 /* ===== ui-popup.js ===== */
 /* Calculator faceplate: popup panel inside the page, own-window mode at #calc, keyboard input and key playback.
-   Built on the TI-30Xa popup (TICalc). The model menu at the top right switches between the TI-30Xa, the Sharp
-   EL-531XT and the HP-15C: the whole panel is drawn again as that calculator, and every run plays the selected
-   model's keys (CalcKit translates the canonical TI-30Xa sequence). Speed, jog, hide operations, the run glow
+   Built on the S-30 popup (TICalc). The model menu at the top right switches between the S-30, the S-50
+   S-50 and the R-15: the whole panel is drawn again as that calculator, and every run plays the selected
+   model's keys (CalcKit translates the canonical S-30 sequence). Speed, jog, hide operations, the run glow
    messages and the compact phone view work the same for all three. API: window.TICalc (unchanged) and
    CalcKit.mount / CalcKit.play. */
 (function (G) {
@@ -8224,10 +8224,10 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
   var standalone = /(^|#)calc$/.test(G.location.hash);
 
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
-  var NAME = { ti30xa: 'TI-30Xa', el531xt: 'Sharp EL-531XT', hp15c: 'HP-15C' };
-  var SHORT = { ti30xa: 'TI-30Xa', el531xt: 'EL-531XT', hp15c: 'HP-15C' };
+  var NAME = { ti30xa: 'Ferralith S-30', el531xt: 'Ferralith S-50', hp15c: 'Ferralith R-15 RPN' };
+  var SHORT = { ti30xa: 'S-30', el531xt: 'S-50', hp15c: 'R-15' };
 
-  /* ---------- TI-30Xa faceplate ---------- */
+  /* ---------- S-30 faceplate ---------- */
   var CAT = { '2nd': 'k-2nd', onc: 'k-on', off: 'k-on' };
   function cat(id) {
     if (CAT[id]) return CAT[id];
@@ -8242,7 +8242,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
   }
   function faceTI() {
     var L = T.LAYOUT, h = '';
-    h += '<div class="ti-brand"><span class="ti-model">TI-30Xa layout</span>' + keyCell(L.onc, 'ti-oncell') + '</div>';
+    h += '<div class="ti-brand"><span class="ti-model">Ferralith S-30</span>' + keyCell(L.onc, 'ti-oncell') + '</div>';
     h += '<div class="ti-top">';
     L.top.forEach(function (row) { row.forEach(function (k) { h += keyCell(k); }); });
     h += '</div><div class="ti-lower"><div class="ti-left">';
@@ -8253,7 +8253,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
     return h;
   }
 
-  /* ---------- Sharp EL-531XT faceplate (EL-531TH guide p. 3 key layout; colours from the EL-531XT) ---------- */
+  /* ---------- S-50 faceplate (S-50 guide p. 3 key layout; colours from the S-50) ---------- */
   var SH_WHITE = { lp: 1, rp: 1, mul: 1, div: 1, add: 1, sub: 1, eq: 1 };
   function shCell(k, extra) {
     var id = k[0], face = k[1], sec = k[2], al = k[3];
@@ -8280,7 +8280,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
     return h;
   }
 
-  /* ---------- HP-15C faceplate (four rows of ten, ENTER two rows high; handbook pp. 18-19) ---------- */
+  /* ---------- R-15 faceplate (four rows of ten, ENTER two rows high; handbook pp. 18-19) ---------- */
   function hpCell(k, extra) {
     var id = k[0], face = k[1], f = k[2], g = k[3];
     var cls = id === 'f' ? 'hk-f' : id === 'g' ? 'hk-g' : 'hk-k';
@@ -8317,8 +8317,8 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
       '<button type="button" class="ti-ic" data-act="close" title="Close" aria-label="Close the calculator"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button>';
     h += '</div><div class="ti-body">';
     if (model === 'ti30xa') h += '<div class="ti-lcd"><div class="ti-ind" aria-hidden="true"></div><div class="ti-num" aria-hidden="true"><span class="ti-main">0.</span><span class="ti-exp"></span></div></div>';
-    else if (model === 'el531xt') h += '<div class="sh-head"><span class="sh-solar" aria-hidden="true"></span><div class="ti-lcd sh-lcd"><div class="ti-ind" aria-hidden="true"></div><div class="sh-eq" aria-hidden="true"></div><div class="ti-num" aria-hidden="true"><span class="ti-main">0.</span><span class="ti-exp"></span></div></div><p class="sh-name"><span>D.A.L.</span><span>EL-531XT</span></p></div>';
-    else h += '<div class="hp-head"><div class="ti-lcd hp-lcd"><div class="ti-num" aria-hidden="true"><span class="ti-main">0.0000</span><span class="ti-exp"></span></div><div class="ti-ind" aria-hidden="true"></div></div><p class="hp-name">HP-15C</p></div>';
+    else if (model === 'el531xt') h += '<div class="sh-head"><span class="sh-solar" aria-hidden="true"></span><div class="ti-lcd sh-lcd"><div class="ti-ind" aria-hidden="true"></div><div class="sh-eq" aria-hidden="true"></div><div class="ti-num" aria-hidden="true"><span class="ti-main">0.</span><span class="ti-exp"></span></div></div><p class="sh-name"><span>D.A.L.</span><span>Ferralith S-50</span></p></div>';
+    else h += '<div class="hp-head"><div class="ti-lcd hp-lcd"><div class="ti-num" aria-hidden="true"><span class="ti-main">0.0000</span><span class="ti-exp"></span></div><div class="ti-ind" aria-hidden="true"></div></div><p class="hp-name">Ferralith R-15 RPN</p></div>';
     h += '<p class="sr-only ti-live" aria-live="polite"></p>';
     h += '<div class="ti-ctl"><div class="ti-speed" role="radiogroup" aria-label="Playback speed"><span class="ti-ctl-l" aria-hidden="true">Speed</span>';
     SPEEDS.forEach(function (s) { h += '<button type="button" class="ti-sp" role="radio" aria-checked="false" data-act="speed" data-speed="' + s.m + '" aria-label="' + s.name + ', ' + s.m + ' times">' + s.name + '</button>'; });
@@ -8561,7 +8561,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
     paintJog();
   }
   /* Back: a calculator has no undo, so replay the run from the start, without sound or messages, to one key before.
-     The TI-30Xa starts again from ON/C. The Sharp and the HP start again from the state the run started in. */
+     The S-30 starts again from ON/C. The S-50 and the R-15 start again from the state the run started in. */
   function snap(c) {
     var o = Object.create(Object.getPrototypeOf(c)), j = JSON.parse(JSON.stringify(c));
     Object.keys(j).forEach(function (k) { o[k] = j[k]; });
@@ -8594,7 +8594,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
     clearTimeout(p.timer);
     next();
   }
-  /* seq: a canonical TI-30Xa key sequence. source and id: the page that asked (from the message event) gets step, done
+  /* seq: a canonical S-30 key sequence. source and id: the page that asked (from the message event) gets step, done
      and stop messages back. cb: {onStep(i, chip), onDone, onStop} for CalcKit.play */
   function play(seq, source, id, cb) {
     api.open();
@@ -8758,8 +8758,8 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
    - Key-chip blocks already on the page (.tikeys, including pre-rendered ones) are rebuilt from their data-seq:
      title, start line, chips and screen. A MutationObserver keeps blocks added later in step.
    - The frame's <html> gets data-calc-model, and a {calcModel} message switches the layer too.
-   With the TI-30Xa selected and nothing switched yet, nothing on the page is touched.
-   CalcKit.installLayer(W) returns W.CalcKitLayer. Chip colours are fixed key-cap colours, like the TI-30Xa chips. */
+   With the S-30 selected and nothing switched yet, nothing on the page is touched.
+   CalcKit.installLayer(W) returns W.CalcKitLayer. Chip colours are fixed key-cap colours, like the S-30 chips. */
 (function (G) {
   'use strict';
   var K = G.CalcKit;
@@ -8865,7 +8865,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
 })();
 </script>
 <script id="js-tikeys">
-/* Key-cap chips for TI-30Xa button sequences, plus a converter from written expressions to key presses.
+/* Key-cap chips for S-30 button sequences, plus a converter from written expressions to key presses.
    Needs TI30 (ti_engine.js). Works inside the hub pages and in the shell page. */
 (function (G) {
   'use strict';
@@ -8907,7 +8907,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
   function html(list, opts) {
     opts = opts || {};
     if (!list || !list.length) return '';
-    var h = '<div class="tikeys"><p class="tikeys-h"><span class="tikeys-title">On the TI-30Xa</span><span class="tikeys-sub">Start with <kbd class="tk tk-op">ON/C</kbd><kbd class="tk tk-op">ON/C</kbd> and DEG on the screen.</span></p><ol class="tikeys-list">';
+    var h = '<div class="tikeys"><p class="tikeys-h"><span class="tikeys-title">On the Ferralith S-30</span><span class="tikeys-sub">Start with <kbd class="tk tk-op">ON/C</kbd><kbd class="tk tk-op">ON/C</kbd> and DEG on the screen.</span></p><ol class="tikeys-list">';
     list.forEach(function (k) {
       var d = screen(k.seq);
       h += '<li class="tikeys-row"><span class="tikeys-lab">' + esc(k.label) + '</span><span class="tikeys-seq">' + chips(k.seq) + '</span>' +
@@ -9076,10 +9076,10 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
 window.SC_BRAND = {"name": "Ferralith Learning"}
 </script>
 <script id="js-calc-fallback">
-/* Shape Canvas: TI-30Xa stand-in for CalcKit.
+/* Shape Canvas: S-30 stand-in for CalcKit.
    Used only when calc2/calc-kit.js is not built into the page. It gives the same CalcKit calls the app uses
    (models, getModel, setModel, onChange, keysFor, chipsHtml, renderChips, screen, screenHtml, mount, play) with the
-   hub's own TI-30Xa emulator (TI30) and key chips (TIKeys). Only the TI-30Xa is offered. */
+   hub's own S-30 emulator (TI30) and key chips (TIKeys). Only the S-30 is offered. */
 (function (G) {
   'use strict';
   if (G.CalcKit) return;
@@ -9116,8 +9116,8 @@ window.SC_BRAND = {"name": "Ferralith Learning"}
     root.className = 'fb-pop';
     root.id = 'ti-pop';
     root.hidden = true;
-    root.setAttribute('aria-label', 'TI-30Xa calculator');
-    root.innerHTML = '<div class="fb-head"><strong>TI-30Xa</strong><button type="button" class="fb-x" aria-label="Close the calculator">×</button></div>' +
+    root.setAttribute('aria-label', 'Ferralith S-30 calculator');
+    root.innerHTML = '<div class="fb-head"><strong>Ferralith S-30</strong><button type="button" class="fb-x" aria-label="Close the calculator">×</button></div>' +
       '<div class="fb-lcd ti-main" aria-live="polite">0</div><div class="fb-tape"></div><button type="button" class="fb-stop">Stop</button>';
     D.body.appendChild(root);
     lcd = root.querySelector('.fb-lcd'); tape = root.querySelector('.fb-tape');
@@ -9158,7 +9158,7 @@ window.SC_BRAND = {"name": "Ferralith Learning"}
   }
   G.CalcKit = {
     fallback: true,
-    models: function () { return [{ id: 'ti30xa', name: 'TI-30Xa', logic: 'algebraic' }]; },
+    models: function () { return [{ id: 'ti30xa', name: 'Ferralith S-30', logic: 'algebraic' }]; },
     getModel: function () { return 'ti30xa'; },
     setModel: function () { return 'ti30xa'; },
     onChange: function (fn) { listeners.push(fn); return function () { var i = listeners.indexOf(fn); if (i >= 0) listeners.splice(i, 1); }; },
@@ -9168,7 +9168,7 @@ window.SC_BRAND = {"name": "Ferralith Learning"}
     renderChips: function (el, seq) { if (!el) return; el.setAttribute('data-calc-seq', seq); el.setAttribute('data-calc-model', 'ti30xa'); el.innerHTML = TK.chips(seq); if (rendered.indexOf(el) < 0) rendered.push(el); },
     screen: screen,
     screenHtml: screenHtml,
-    heading: function () { return { title: 'On the TI-30Xa', subHtml: 'Start with <kbd class="tk tk-op">ON/C</kbd><kbd class="tk tk-op">ON/C</kbd> and DEG on the screen.' }; },
+    heading: function () { return { title: 'On the Ferralith S-30', subHtml: 'Start with <kbd class="tk tk-op">ON/C</kbd><kbd class="tk tk-op">ON/C</kbd> and DEG on the screen.' }; },
     mount: function (opts) { build(); if (opts && opts.open) { root.hidden = false; fab.setAttribute('aria-expanded', 'true'); } return {}; },
     play: play,
     stop: stop
@@ -9178,8 +9178,8 @@ window.SC_BRAND = {"name": "Ferralith Learning"}
 <script id="js-calc-bridge">
 /* Shape Canvas: the calculator adapter. The app speaks only the CalcKit contract (calc2/calc-kit.js): models,
    getModel/setModel, onChange, keysFor, renderChips, mount, play. When the kit is built into the page it drives the
-   TI-30Xa, Sharp EL-531XT and HP-15C. Without it, calc-fallback.js stands in with the hub's TI-30Xa.
-   Worked solutions stay canonical TI-30Xa sequences made by TIKeys.forLines from the engine's own lines. SC.Calc */
+   S-30, S-50 and R-15. Without it, calc-fallback.js stands in with the hub's S-30.
+   Worked solutions stay canonical S-30 sequences made by TIKeys.forLines from the engine's own lines. SC.Calc */
 (function (W) {
   'use strict';
   var SC = W.SC = W.SC || {};
@@ -9190,7 +9190,7 @@ window.SC_BRAND = {"name": "Ferralith Learning"}
     mounted = true;
     try { K().mount({}); } catch (e) { mounted = false; }
   }
-  /* kbd elements per chip group: a number is one chip (two when negative on the TI-30Xa), a key with its shift key two */
+  /* kbd elements per chip group: a number is one chip (two when negative on the S-30), a key with its shift key two */
   function chipGroups(el, seq) {
     var kb = el ? el.querySelectorAll('kbd') : [], keys = K().keysFor(seq), out = [], c = 0;
     keys.forEach(function (k, i) {
@@ -9210,7 +9210,7 @@ window.SC_BRAND = {"name": "Ferralith Learning"}
     models: function () { return K() ? K().models() : []; },
     getModel: function () { return K() ? K().getModel() : 'ti30xa'; },
     setModel: function (id) { if (K()) K().setModel(id); },
-    name: function (id) { var m = (K() ? K().models() : []).filter(function (x) { return x.id === (id || SC.Calc.getModel()); })[0]; return m ? m.name : 'TI-30Xa'; },
+    name: function (id) { var m = (K() ? K().models() : []).filter(function (x) { return x.id === (id || SC.Calc.getModel()); })[0]; return m ? m.name : 'Ferralith S-30'; },
     onChange: function (fn) { return K() ? K().onChange(fn) : function () {}; },
     renderChips: function (el, seq) { if (K()) K().renderChips(el, seq); },
     chipGroups: chipGroups,

@@ -177,6 +177,42 @@ def main():
     if s.count(api_at) != 1:
         sys.exit("shape engine API changed: check the added shapes by hand")
     s = s.replace(api_at, open(os.path.join(APP, "src", "engine-shapes.js"), encoding="utf8").read() + api_at)
+    # the three calculators keep their layouts and colours under Ferralith names. Internal ids (ti30xa, el531xt,
+    # hp15c) stay, so saved choices and drawing files still open the same calculator.
+    CALC = [
+        ("{ id: 'ti30xa', name: 'TI-30Xa', logic: 'algebraic', maker: 'Texas Instruments' }", "{ id: 'ti30xa', name: 'Ferralith S-30', logic: 'algebraic', maker: 'Ferralith' }", 1),
+        ("{ id: 'el531xt', name: 'Sharp EL-531XT', logic: 'dal', maker: 'Sharp' }", "{ id: 'el531xt', name: 'Ferralith S-50', logic: 'dal', maker: 'Ferralith' }", 1),
+        ("{ id: 'hp15c', name: 'HP-15C', logic: 'rpn', maker: 'HP' }", "{ id: 'hp15c', name: 'Ferralith R-15 RPN', logic: 'rpn', maker: 'Ferralith' }", 1),
+        ("var NAME = { ti30xa: 'TI-30Xa', el531xt: 'Sharp EL-531XT', hp15c: 'HP-15C' };", "var NAME = { ti30xa: 'Ferralith S-30', el531xt: 'Ferralith S-50', hp15c: 'Ferralith R-15 RPN' };", 1),
+        ("var SHORT = { ti30xa: 'TI-30Xa', el531xt: 'EL-531XT', hp15c: 'HP-15C' };", "var SHORT = { ti30xa: 'S-30', el531xt: 'S-50', hp15c: 'R-15' };", 1),
+        ('<span class="ti-model">TI-30Xa layout</span>', '<span class="ti-model">Ferralith S-30</span>', 1),
+        ('<span>EL-531XT</span></p>', '<span>Ferralith S-50</span></p>', 1),
+        ('<p class="hp-name">HP-15C</p>', '<p class="hp-name">Ferralith R-15 RPN</p>', 1),
+        ("On the TI-30Xa press 2nd, then SIN, COS or TAN.", "On the Ferralith S-30 press 2nd, then SIN, COS or TAN.", 1),
+        ("'The TI-30Xa % here divides by 100.'", "'The S-30 % here divides by 100.'", 1),
+        ("'. The TI-30Xa keys are shown.'", "'. The Ferralith S-30 keys are shown.'", 1),
+        ("throw new Error('Unknown Sharp key: ' + key);", "throw new Error('Unknown key on the S-50: ' + key);", 1),
+        ("throw new Error('Unknown HP-15C key: ' + key);", "throw new Error('Unknown key on the R-15: ' + key);", 1),
+        ("root.setAttribute('aria-label', 'TI-30Xa calculator');", "root.setAttribute('aria-label', 'Ferralith S-30 calculator');", 1),
+        ('<div class="fb-head"><strong>TI-30Xa</strong>', '<div class="fb-head"><strong>Ferralith S-30</strong>', 1),
+        ("models: function () { return [{ id: 'ti30xa', name: 'TI-30Xa', logic: 'algebraic' }]; },", "models: function () { return [{ id: 'ti30xa', name: 'Ferralith S-30', logic: 'algebraic' }]; },", 1),
+        ("return m ? m.name : 'TI-30Xa'; },", "return m ? m.name : 'Ferralith S-30'; },", 1),
+        ('<span class="tikeys-title">On the TI-30Xa</span>', '<span class="tikeys-title">On the Ferralith S-30</span>', 1),
+        ("heading: function () { return { title: 'On the TI-30Xa',", "heading: function () { return { title: 'On the Ferralith S-30',", 1),
+    ]
+    for old, new, n in CALC:
+        if s.count(old) != n:
+            sys.exit("calculator text changed: check the rename by hand: " + old[:70])
+        s = s.replace(old, new)
+    # the same names in the code comments, so the page source carries no other maker's names either
+    for old, new in (("Texas Instruments", "the maker"), ("Sharp EL-531XT", "S-50"), ("EL-531XT", "S-50"), ("EL531XT", "S-50"),
+                     ("EL-531TH", "S-50"), ("EL531TH", "S-50"), ("TI-30Xa", "S-30"), ("HP-15C", "R-15"), ("HP15C_OH", "R-15"),
+                     ("education.ti.com, 30xa-eng.pdf", "the S-30 guidebook"), ("sharp.ca, S-50_OM_En.pdf", "the S-50 manual"),
+                     ("global.sharp, OperationGuide_S-50.pdf", "the S-50 guide"), ("hp15c-oh-en.pdf, ", ""),
+                     ("the Sharp and the HP", "the S-50 and the R-15"), ("The Sharp and the HP", "The S-50 and the R-15"),
+                     ("Sharp or HP keys", "S-50 or R-15 keys"), ("TI: y ˣ√y x is the x-th root of y. Sharp:", "S-30: y ˣ√y x is the x-th root of y. S-50:"),
+                     ("/* Sharp priority", "/* S-50 priority"), ("the HP 15c Collector's Edition Owner's Handbook", "the collector's edition handbook"), ("the HP's own rounding", "the R-15's own rounding"), ("(hp15c-ce-oh-en.pdf, edition 3", "(edition 3"), ("Sharp S-50", "S-50"), ("Sharp\n", "S-50\n"), ("the Sharp", "the S-50")):
+        s = s.replace(old, new)
     # labels (src/labels.js) and placement (src/placement.js): small hooks into the canvas
     HOOKS = [
         ("    return S.labelScale * Math.round(U.clamp(0.8 / S.z, 1, 2.4) * 5) / 5;\n",

@@ -82,7 +82,7 @@ Seen on a desktop at 222% zoom with a trapezoid and a scalene triangle on one pa
 
 The three emulators carry other companies' names and model numbers.
 
-**Building now:** the same layouts and colours, renamed:
+**Done, 18 December 2026** (names proposed, waiting for the owner's OK): the same layouts and colours, renamed. The internal ids stay the same, so a calculator chosen earlier and drawing files saved earlier still open the same one. No maker name or model number shows anywhere on the page, in the calculator menu, faceplates, screen-reader labels or notes, with any of the three calculators open, on desktop or phone. The only matches left are internal script names (SharpEL, HP15C) that never show on screen, and "Sharp (mitre)", the corner style for drawn lines.
 
 | Was | Now |
 | --- | --- |
