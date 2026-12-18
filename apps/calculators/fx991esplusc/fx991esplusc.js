@@ -3218,7 +3218,7 @@ var FerralithN99 = (function (G) {
     examIntro: 'Use the Ferralith N-99 in COMP mode with Deg set.',
     screenHtml: screenHtml, faceHtml: faceHtml, paint: paint,
     faceLabel: function (id) { return KEYS[id] ? KEYS[id][0] : id; },
-    help: 'Keyboard: digits, + − × ÷ ^ ( ), Enter for =, Backspace for DEL, Esc for AC, arrow keys for the cursor. Fractions, roots, powers, ∫, d/dx, Σ and Π are drawn as written. S⇔D steps through the fraction, the recurring decimal and the decimal. CALC asks for each variable, SHIFT CALC solves for X.',
+    help: 'Keyboard: digits, + − × ÷ ^ ( ), Enter for =, Backspace for DEL, Esc for AC, arrow keys for the cursor. Fractions, roots, powers, ∫, d/dx, Σ and Π are drawn as written. S⇔D steps through the fraction, the recurring decimal and the decimal. CALC asks for each variable, SHIFT CALC solves for X. MODE chooses COMP, CMPLX, STAT, BASE-N, EQN, MATRIX, TABLE, VECTOR, INEQ, VERIF or DIST.',
     ind: IND, keyboard: KB, shiftLabels: SHL
   };
   function hook() {

@@ -7,7 +7,7 @@
   var SC = window.SC, E = window.Shapes;
   if (!SC || !E || !SC.M || !SC.V) return;
   var M = SC.M, V = SC.V, RM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var MODELS = ['ti30xa', 'el531xt', 'hp15c'];
+  var MODELS = ['ti30xa', 'el531xt', 'hp15c', 'ti30xiis', 'fx991esplusc'];
   document.body.classList.add('sc-demo');
   document.body.setAttribute('inert', '');
   /* labels a little larger, as when presenting, so they read in a small frame */
@@ -233,7 +233,7 @@
     if (SC.S) SC.S.labelScale = LS;
     card.classList.remove('dm-show');
     if (document.body.classList.contains('dm-formula')) { document.body.classList.remove('dm-formula'); window.dispatchEvent(new Event('resize')); }
-    try { SC.Calc.setModel(MODELS[n % 3]); } catch (e) { /* the calculator stays */ }
+    try { SC.Calc.setModel(MODELS[n % MODELS.length]); } catch (e) { /* the calculator stays */ }
     var w = centre(), o = M.addShape(info.id, w[0], w[1]);
     V.render(); fit();
     var solid = info.kind !== 'flat';

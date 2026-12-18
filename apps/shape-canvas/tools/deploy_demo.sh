@@ -28,7 +28,8 @@ guard = ('<script>window.SC_DEMO_ONLY = true;(function(){var m={};var f={getItem
          'setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null},'
          'get length(){return Object.keys(m).length}};try{Object.defineProperty(window,"localStorage",{value:f,configurable:true})}catch(e){}})();</script>')
 once('<meta charset=utf8>', '<meta charset=utf8>' + guard + '<meta name="robots" content="noindex">')
-once('<script src="help.js"></script>\n</body></html>', '<script src="help.js"></script><link rel="stylesheet" href="demo.css"><script src="demo.js"></script>\n</body></html>')
+# the demo goes in last, after the calculator modules, so they are registered before it starts
+once('\n</body></html>', '<link rel="stylesheet" href="demo.css"><script src="demo.js"></script>\n</body></html>')
 open(p, "w", encoding="utf8").write(s)
 PY
 echo "copied $(find "$DEST" -type f | wc -l) files to $DEST"

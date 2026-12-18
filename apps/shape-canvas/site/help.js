@@ -38,7 +38,7 @@
         'Present shows the sheet full screen with larger labels. The arrow keys change pages. Escape ends it.']) +
       sec('Saving and export', ['Your drawing is kept in this browser between visits. Save the drawing as a file from the Menu to keep it or share it, and open it again the same way.',
         'Export the page as a picture (.png) or a drawing (.svg) from the Menu.']) +
-      sec('Calculators', ['Choose the calculator at the top: Ferralith S-30, Ferralith S-50, or Ferralith R-15 RPN. The key sequences change to match it.',
+      sec('Calculators', ['Choose the calculator at the top: Ferralith S-30, Ferralith S-50, Ferralith R-15 RPN, Ferralith S-32 or Ferralith N-99. The key sequences change to match it.',
         'Open the calculator with its button at the bottom right. Speed, Jog and Hide operations change how a sequence plays.']) +
       '<section><h3>Keyboard shortcuts</h3>' + keys([
         ['?', 'Open this help'],
