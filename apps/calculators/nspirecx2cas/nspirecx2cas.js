@@ -1,4 +1,4 @@
-/* Ferralith G-2 CAS: a colour-screen handheld with exact algebra. This module is its Calculator app.
+/* Ferralith G-2 CAS: a colour-screen handheld with exact algebra. This module holds its Calculator app and its Graphs app.
    Entries are typed on one line and worked out with ENTER. The history above shows each entry and its answer in
    textbook form: stacked fractions, roots and powers. Answers are exact unless the entry holds a decimal, or
    ctrl ENTER asks for a decimal. Calculations use the Degree angle setting.
@@ -40,8 +40,24 @@ var FerralithG2 = (function (G) {
       ['Number ▸ Least common multiple', 'lcm(']] },
     cat: { title: 'Catalog', items: [['approx(', 'approx('], ['d(', 'd('], ['expand(', 'expand('], ['factor(', 'factor('], ['gcd(', 'gcd('],
       ['integral(', '∫('], ['isPrime(', 'isPrime('], ['lcm(', 'lcm('], ['limit(', 'limit('], ['propFrac(', 'propFrac('], ['solve(', 'solve('],
-      ['zeros(', 'zeros(']] }
+      ['zeros(', 'zeros(']] },
+    home: { title: 'Home', items: [['Calculator', '#app:calc'], ['Graphs', '#app:graphs']] },
+    gmenu: { title: 'Graphs', items: [['Window / Zoom ▸ Zoom - In', '#zin'], ['Window / Zoom ▸ Zoom - Out', '#zout'],
+      ['Window / Zoom ▸ Zoom - Standard', '#zstd'], ['Trace ▸ Graph Trace', '#trace']] }
   };
+
+  /* ---------- the Graphs app: functions f1(x), f2(x) ... graphed in radians on equal x and y scales ---------- */
+  var STD = { xmin: -10, xmax: 10, yc: 0 };
+  var COMPILED = {};
+  function compile(src) {
+    if (COMPILED[src]) return COMPILED[src];
+    var r = G.G2CAS.run(src.replace(/ᴇ/g, 'E'), {}, { angle: 'rad' });
+    if (r.value.t !== 'expr') throw { g2: true, message: 'Syntax error' };
+    var f = G.nerdamer(r.value.s).buildFunction(['x']);
+    COMPILED[src] = f;
+    return f;
+  }
+  function yAt(src, x) { try { var y = compile(src)(x); return typeof y === 'number' && isFinite(y) ? y : NaN; } catch (e) { return NaN; } }
 
   /* ---------- the Calculator app ---------- */
   function Calc() { this.reset(); }
@@ -49,6 +65,64 @@ var FerralithG2 = (function (G) {
   P.reset = function () {
     this.line = ''; this.cur = 0; this.hist = []; this.sel = null; this.ctrl = false; this.shift = false; this.caps = false;
     this.menu = null; this.err = null; this.ans = null; this.off = false;
+    this.app = 'calc'; this.lines = {}; this.fns = []; this.next = 1; this.trace = null;
+    this.win = { xmin: STD.xmin, xmax: STD.xmax, yc: STD.yc };
+  };
+  P.switchApp = function (app) {
+    if (app === this.app) return;
+    this.lines[this.app] = { line: this.line, cur: this.cur };
+    var l = this.lines[app] || { line: '', cur: 0 };
+    this.app = app; this.line = l.line; this.cur = l.cur; this.sel = null; this.trace = null;
+  };
+  P.action = function (a) {
+    var w = this.win, span = w.xmax - w.xmin, cx = this.trace ? this.trace.x : (w.xmin + w.xmax) / 2;
+    var cy = this.trace ? (isFinite(this.trace.y) ? this.trace.y : w.yc) : w.yc;
+    if (a === '#app:calc') this.switchApp('calc');
+    else if (a === '#app:graphs') this.switchApp('graphs');
+    else if (a === '#zin' || a === '#zout') {
+      var f = a === '#zin' ? 0.5 : 2;
+      this.win = { xmin: cx - span * f / 2, xmax: cx + span * f / 2, yc: cy };
+    } else if (a === '#zstd') this.win = { xmin: STD.xmin, xmax: STD.xmax, yc: STD.yc };
+    else if (a === '#trace') {
+      if (!this.fns.length) return;
+      var x0 = w.xmin < 0 && w.xmax > 0 ? 0 : (w.xmin + w.xmax) / 2;
+      this.trace = { i: this.fns.length - 1, x: x0, y: yAt(this.fns[this.fns.length - 1].src, x0) };
+    }
+  };
+  /* keys on the Graphs page: Enter graphs the entry line, menu holds Window / Zoom and Trace, and while tracing
+     the arrows step along a graph or move to the next one. Returns true when the key is handled here. */
+  P.pressGraphs = function (id) {
+    var t = this.trace;
+    if (t) {
+      var w = this.win, step = (w.xmax - w.xmin) / 50, n = this.fns.length;
+      if (id === 'lt' || id === 'rt') {
+        t.x = Math.round((t.x + (id === 'rt' ? step : -step)) / step) * step;
+        if (Math.abs(t.x) < step / 1e6) t.x = 0;
+        if (t.x > w.xmax) { this.win = { xmin: w.xmin + step, xmax: w.xmax + step, yc: w.yc }; }
+        if (t.x < w.xmin) { this.win = { xmin: w.xmin - step, xmax: w.xmax - step, yc: w.yc }; }
+      } else if (id === 'up' || id === 'dn') t.i = (t.i + (id === 'dn' ? 1 : n - 1)) % n;
+      else if (id === 'esc') { this.trace = null; return true; }
+      else if (id === 'menu') { this.openMenu('gmenu'); return true; }
+      else if (id === 'on') return false;
+      else return true;
+      t.y = yAt(this.fns[t.i].src, t.x);
+      return true;
+    }
+    switch (id) {
+      case 'enter': {
+        var src = this.line.trim();
+        if (!src) return true;
+        try { compile(src); } catch (e) { this.err = e && e.g2 ? e.message : 'Syntax error'; return true; }
+        this.fns.push({ name: 'f' + this.next, src: src });
+        this.next++;
+        this.line = ''; this.cur = 0;
+        return true;
+      }
+      case 'menu': this.openMenu('gmenu'); return true;
+      case 'up': case 'dn': case 'click': case 'tab': case 'esc': return true;
+      case 'trig': case 'cat': return false;
+    }
+    return false;
   };
   P.insert = function (s) {
     if (this.sel !== null) this.sel = null;
@@ -91,7 +165,7 @@ var FerralithG2 = (function (G) {
     if (pick === null) return;
     var text = m.items[pick][1];
     this.menu = null;
-    this.insert(text);
+    if (text.charAt(0) === '#') this.action(text); else this.insert(text);
   };
   P.press = function (id) {
     if (this.off) { if (id === 'on') this.off = false; return; }
@@ -101,6 +175,7 @@ var FerralithG2 = (function (G) {
     if (this.err) { this.err = null; if (id === 'esc' || id === 'enter' || id === 'click') return; }
     if (this.menu) { this.menuKey(id); return; }
     if (id === 'shift') { if (ctrl) this.caps = !this.caps; else this.shift = !this.shift; return; }
+    if (this.app === 'graphs' && this.pressGraphs(id)) { this.lastKey = id; return; }
     var letter = /^k([A-Z])$/.exec(id);
     if (letter) {
       var upper = this.caps !== this.shift;
@@ -128,7 +203,7 @@ var FerralithG2 = (function (G) {
       case 'menu': this.openMenu('menu'); break;
       case 'cat': this.openMenu('cat'); break;
       case 'eq': if (ctrl) this.openMenu('rel'); else this.insert('='); break;
-      case 'on': if (ctrl) this.off = true; break;
+      case 'on': if (ctrl) this.off = true; else this.openMenu('home'); break;
       case 'rp':
         if (ctrl) { this.insert('{}'); this.cur -= 1; } else this.insert(')');
         break;
@@ -149,7 +224,10 @@ var FerralithG2 = (function (G) {
       main: last.replace(/−/g, '-'), exp: '', top: this.line, cursor: this.cur, off: this.off,
       hist: this.hist.slice(-6), sel: this.sel === null ? null : this.sel - Math.max(0, this.hist.length - 6),
       menu: this.menu ? { title: MENUS[this.menu.id].title, items: MENUS[this.menu.id].items.map(function (x) { return x[0]; }), sel: this.menu.sel } : null,
-      error: this.err, ind: { ctrl: this.ctrl, shift: this.shift, caps: this.caps }
+      error: this.err, ind: { ctrl: this.ctrl, shift: this.shift, caps: this.caps },
+      app: this.app, prompt: this.app === 'graphs' ? 'f' + this.next + '(x)=' : '',
+      fns: this.fns.slice(), win: this.win,
+      trace: this.trace ? { name: this.fns[this.trace.i].name, x: this.trace.x, y: this.trace.y, i: this.trace.i } : null
     };
   };
   P.value = function () { var v = this.ans; return v && v.t === 'expr' ? Number(G.nerdamer(v.s).evaluate().text('decimals')) : NaN; };
@@ -255,27 +333,94 @@ var FerralithG2 = (function (G) {
   function screenHtml() {
     return '<div class="g2-head"><p class="g2-name">Ferralith <b>G-2</b> <span>CAS</span></p>' +
       '<div class="ti-lcd g2-lcd"><div class="ti-ind g2-tabs" aria-hidden="true"></div>' +
-      '<div class="g2-work" aria-hidden="true"></div><div class="g2-entry" aria-hidden="true"></div>' +
+      '<div class="g2-work" aria-hidden="true"></div><canvas class="g2-plot" aria-hidden="true"></canvas>' +
+      '<div class="g2-entry" aria-hidden="true"></div>' +
       '<div class="g2-pop" aria-hidden="true"></div><span class="ti-main g2-sr"></span><span class="ti-exp g2-sr"></span></div></div>';
   }
   function entryHtml(d) {
     var s = d.top || '', c = Math.min(d.cursor === undefined ? s.length : d.cursor, s.length);
     return esc(s.slice(0, c)) + '<span class="g2-cur"></span>' + esc(s.slice(c));
   }
+  var COLOURS = ['rgb(0, 90, 200)', 'rgb(200, 30, 40)', 'rgb(20, 140, 60)', 'rgb(150, 60, 190)', 'rgb(220, 120, 0)', 'rgb(0, 140, 150)'];
+  function niceStep(span) {
+    var raw = span / 8, p = Math.pow(10, Math.floor(Math.log10(raw))), m = raw / p;
+    return (m < 1.5 ? 1 : m < 3.5 ? 2 : m < 7.5 ? 5 : 10) * p;
+  }
+  function coord(v) { return isFinite(v) ? G.G2CAS.fmtFloat(v) : 'undef'; }
+  /* the Graphs work area: axes with tick marks, each function in its own colour with its label, the trace cursor */
+  function drawPlot(cv, d) {
+    var w = cv.clientWidth, h = cv.clientHeight, r = G.devicePixelRatio || 1;
+    if (!w || !h) return;
+    if (cv.width !== Math.round(w * r) || cv.height !== Math.round(h * r)) { cv.width = Math.round(w * r); cv.height = Math.round(h * r); }
+    var c = cv.getContext('2d');
+    c.setTransform(r, 0, 0, r, 0, 0);
+    c.clearRect(0, 0, w, h);
+    var W = d.win, sx = w / (W.xmax - W.xmin), yspan = (W.xmax - W.xmin) * h / w, ymin = W.yc - yspan / 2, ymax = W.yc + yspan / 2;
+    function px(x) { return (x - W.xmin) * sx; }
+    function py(y) { return h - (y - ymin) * sx; }
+    var step = niceStep(W.xmax - W.xmin), ox = px(0), oy = py(0);
+    c.strokeStyle = 'rgb(60, 64, 70)'; c.lineWidth = 1; c.beginPath();
+    if (oy >= 0 && oy <= h) { c.moveTo(0, oy); c.lineTo(w, oy); }
+    if (ox >= 0 && ox <= w) { c.moveTo(ox, 0); c.lineTo(ox, h); }
+    var k;
+    for (k = Math.ceil(W.xmin / step) * step; k <= W.xmax; k += step) { if (Math.abs(k) > step / 2 && oy >= 0 && oy <= h) { c.moveTo(px(k), oy - 3); c.lineTo(px(k), oy + 3); } }
+    for (k = Math.ceil(ymin / step) * step; k <= ymax; k += step) { if (Math.abs(k) > step / 2 && ox >= 0 && ox <= w) { c.moveTo(ox - 3, py(k)); c.lineTo(ox + 3, py(k)); } }
+    c.stroke();
+    c.fillStyle = 'rgb(60, 64, 70)'; c.font = '10px ' + 'system-ui, sans-serif';
+    c.textAlign = 'right'; c.fillText(coord(W.xmax).replace(/\.$/, ''), w - 2, Math.min(h - 3, Math.max(11, oy + 14)));
+    var placed = [];
+    (d.fns || []).forEach(function (f, i) {
+      var col = COLOURS[i % COLOURS.length], pen = false, lastY = null, lab = null;
+      c.strokeStyle = col; c.lineWidth = 1.6; c.beginPath();
+      for (var X = 0; X <= w; X += 1) {
+        var y = yAt(f.src, W.xmin + X / sx), Y = py(y);
+        if (!isFinite(y) || Y < -h || Y > 2 * h || (lastY !== null && Math.abs(Y - lastY) > h)) { pen = false; lastY = null; continue; }
+        if (pen) c.lineTo(X, Y); else c.moveTo(X, Y);
+        pen = true; lastY = Y;
+        if (Y >= 12 && Y <= h - 4 && X < w - 10) lab = [X, Y];
+      }
+      c.stroke();
+      if (lab) {
+        var txt = f.name + '(x)=' + f.src.replace(/\*/g, '·');
+        c.font = 'italic 11px ' + 'system-ui, sans-serif'; c.textAlign = 'left';
+        var tw = c.measureText(txt).width, lx = Math.max(2, Math.min(w - tw - 2, lab[0] - tw - 6)), ly = Math.max(12, Math.min(h - 22, lab[1] - 6));
+        /* labels never sit on top of each other: move down a line until the place is free */
+        for (var tries = 0; tries < 12 && placed.some(function (b) { return lx < b[0] + b[2] && lx + tw > b[0] && Math.abs(ly - b[1]) < 13; }); tries++) ly = ly + 13 > h - 22 ? 12 + tries * 13 : ly + 13;
+        placed.push([lx, ly, tw]);
+        c.fillStyle = 'rgba(255, 255, 255, 0.85)'; c.fillRect(lx - 1, ly - 10, tw + 2, 13);
+        c.fillStyle = col; c.fillText(txt, lx, ly);
+      }
+    });
+    var t = d.trace;
+    if (t) {
+      c.strokeStyle = COLOURS[t.i % COLOURS.length]; c.lineWidth = 1.5;
+      if (isFinite(t.y)) { c.beginPath(); c.arc(px(t.x), py(t.y), 4, 0, 2 * Math.PI); c.stroke(); }
+      var txt = '(' + coord(t.x) + ', ' + coord(t.y) + ')';
+      c.font = '11px ' + 'system-ui, sans-serif'; c.textAlign = 'right';
+      c.fillStyle = 'rgba(255, 255, 255, 0.9)'; c.fillRect(w - c.measureText(txt).width - 8, h - 16, c.measureText(txt).width + 8, 16);
+      c.fillStyle = 'rgb(17, 19, 22)'; c.fillText(txt, w - 4, h - 4);
+    }
+  }
   function paint(root, d) {
     var lcd = root.querySelector('.g2-lcd');
     if (!lcd) return;
     lcd.classList.toggle('is-off', !!d.off);
+    var graphs = d.app === 'graphs';
+    lcd.classList.toggle('is-graphs', graphs);
+    lcd.classList.toggle('is-trace', graphs && !!d.trace);
     var ind = d.ind || {};
-    root.querySelector('.g2-tabs').innerHTML = '<span class="g2-tab on">1.1</span><span class="g2-doc">Calculator</span>' +
+    root.querySelector('.g2-tabs').innerHTML = '<span class="g2-tab' + (graphs ? '' : ' on') + '">1.1</span>' +
+      '<span class="g2-tab' + (graphs ? ' on' : '') + '">1.2</span><span class="g2-doc">' + (graphs ? (d.trace ? 'Graph Trace' : 'Graphs') : 'Calculator') + '</span>' +
       '<span class="g2-flags">' + (ind.ctrl ? '<span class="g2-flag">ctrl</span>' : '') + (ind.shift ? '<span class="g2-flag">⇧</span>' : '') +
-      (ind.caps ? '<span class="g2-flag">CAPS</span>' : '') + '<span>DEG</span></span>';
+      (ind.caps ? '<span class="g2-flag">CAPS</span>' : '') + '<span>' + (graphs ? 'RAD' : 'DEG') + '</span></span>';
+    var cv = root.querySelector('.g2-plot');
+    if (cv && graphs && !d.off) drawPlot(cv, d);
     root.querySelector('.g2-work').innerHTML = d.off ? '' : (d.hist || []).map(function (h, i) {
       return '<div class="g2-pair-row' + (d.sel === i ? ' g2-sel' : '') + '"><div class="g2-in">' + pretty(h.input) + '</div><div class="g2-out">' + pretty(h.out) + '</div></div>';
     }).join('');
     var work = root.querySelector('.g2-work');
     work.scrollTop = work.scrollHeight;
-    root.querySelector('.g2-entry').innerHTML = d.off ? '' : entryHtml(d);
+    root.querySelector('.g2-entry').innerHTML = d.off || d.trace ? '' : (graphs ? '<span class="g2-prompt">' + esc(d.prompt) + '</span>' : '') + entryHtml(d);
     var pop = root.querySelector('.g2-pop');
     if (d.error) pop.innerHTML = '<div class="g2-dlg"><p class="g2-dlg-t">Error</p><p>' + esc(d.error) + '</p><p class="g2-dlg-ok">OK</p></div>';
     else if (d.menu) pop.innerHTML = '<div class="g2-menu"><p class="g2-menu-t">' + esc(d.menu.title) + '</p>' + d.menu.items.map(function (it, i) {
@@ -353,7 +498,7 @@ var FerralithG2 = (function (G) {
     examIntro: 'Use the Ferralith G-2 CAS Calculator app with the angle set to Degree.',
     screenHtml: screenHtml, faceHtml: faceHtml, paint: paint, keydown: keydown,
     faceLabel: function (id) { return KEYS[id] ? KEYS[id][0] : id; },
-    help: 'Keyboard: digits, letters, + − × ÷ ^ ( ) = and commas type into the entry line. Enter works it out, Backspace deletes, the arrow keys move the cursor and ▲ ▼ pick an earlier entry to copy. Answers are exact. A decimal in the entry, or ctrl then enter, gives a decimal answer. menu opens Algebra (solve, factor, expand, zeros), Calculus (derivative, integral, limit) and Number. trig opens sin, cos and tan.',
+    help: 'Keyboard: digits, letters, + − × ÷ ^ ( ) = and commas type into the entry line. Enter works it out, Backspace deletes, the arrow keys move the cursor and ▲ ▼ pick an earlier entry to copy. Answers are exact. A decimal in the entry, or ctrl then enter, gives a decimal answer. menu opens Algebra (solve, factor, expand, zeros), Calculus (derivative, integral, limit) and Number. trig opens sin, cos and tan. The ⌂ on key opens Home, where 1 picks the Calculator page and 2 the Graphs page. On the Graphs page, type a function of x and press Enter to graph it as f1, f2 and so on, in radians. menu there holds Zoom In, Zoom Out, Zoom Standard and Graph Trace. While tracing, ◄ ► step along the graph, ▲ ▼ move to another graph and esc stops.',
     ind: IND, keyboard: KB, shiftLabels: { ctrl: 'ctrl' }
   };
   function hook() {

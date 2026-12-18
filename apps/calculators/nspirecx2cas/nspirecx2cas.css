@@ -18,6 +18,11 @@
 .g2-pair-row.g2-sel { background: #d7ecfa; }
 .g2-in { text-align: left; }
 .g2-out { text-align: right; }
+.g2-plot { display: none; flex: 1; width: 100%; min-height: 0; }
+.g2-lcd.is-graphs .g2-plot { display: block; }
+.g2-lcd.is-graphs .g2-work { display: none; }
+.g2-lcd.is-trace .g2-entry { display: none; }
+.g2-prompt { color: #1f5fb8; font-style: italic; }
 .g2-entry { min-height: 24px; margin: 3px 6px 6px; padding: 2px 6px; border: 1px solid #8a9099; border-radius: 3px; font: 15px/20px "IBM Plex Mono", ui-monospace, monospace; white-space: pre; overflow: hidden; }
 .g2-cur { display: inline-block; width: 2px; height: 16px; margin: 0 -1px; vertical-align: -3px; background: #111316; animation: g2-blink 1s steps(1) infinite; }
 @keyframes g2-blink { 50% { opacity: 0; } }
