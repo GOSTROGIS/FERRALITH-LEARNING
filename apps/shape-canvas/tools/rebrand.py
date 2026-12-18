@@ -346,7 +346,9 @@ def main():
     for m in calc_modules():
         dst = os.path.join(OUT, "calculators", m["id"])
         os.makedirs(dst, exist_ok=True)
-        for f in m["files"]:
+        # "assets" are shipped beside the code but not loaded by the page, such as the licences of vendored code
+        for f in m["files"] + m.get("assets", []):
+            os.makedirs(os.path.dirname(os.path.join(dst, f)), exist_ok=True)
             shutil.copy(os.path.join(CALCS, m["id"], f), os.path.join(dst, f))
     print("wrote", OUT)
 
