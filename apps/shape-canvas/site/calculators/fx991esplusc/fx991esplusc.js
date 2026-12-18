@@ -779,7 +779,7 @@ var FerralithN99 = (function (G) {
       this.stat = null;
       this.editor = null;
       this.eqn = null;
-      this.mats = {}; this.mated = null; this.matSto = false; this.matView = null;
+      this.mats = {}; this.mated = null; this.matSto = false; this.matView = null; this.tbl = null;
     }
     if (what === 'all' || what === 'memory') {
       this.mem = {};
@@ -1514,6 +1514,97 @@ var FerralithN99 = (function (G) {
   };
   C.baseEval = function (row) { return vint(new BP(this, row).all()); };
 
+  /* ---------- TABLE mode ----------
+     f(X)= and, with the f(x),g(x) setup, g(X)= are typed, then Start? End? Step?, then the table.
+     Up to 30 rows for f(x) and 20 for f(x),g(x). AC on the table returns to f(X)=. */
+  var TBLSTAGE = { start: 'Start?', end: 'End?', step: 'Step?' };
+  C.tblClear = function () { if (this.tbl) { this.tbl.f = []; this.tbl.g = []; this.tbl.stage = 'f'; this.tbl.cells = null; } };
+  C.tblEnter = function (stage) {
+    var t = this.tbl;
+    t.stage = stage;
+    this.root = stage === 'f' || stage === 'g' ? JSON.parse(JSON.stringify(t[stage])) : [];
+    this.path = []; this.i = this.root.length; this.res = null; this.editing = true; this.view = null;
+  };
+  C.tblMake = function () {
+    var t = this.tbl, two = this.set.table === 2 && t.g.length > 0, max = this.set.table === 2 ? 20 : 30;
+    if (t.step.v <= 0 || t.end.v < t.start.v) throw new Err(MATH);
+    var n = Math.floor((t.end.v - t.start.v) / t.step.v + 1e-9) + 1;
+    if (n > max) throw new Err('Insufficient MEM');
+    checkInner(t.f, true);
+    if (two) checkInner(t.g, true);
+    var cells = [], self = this;
+    function at(row) { try { return self.evalRow(row); } catch (e) { if (!(e instanceof Err)) throw e; return null; } }
+    for (var k = 0; k < n; k++) {
+      var x = rAdd(t.start, rMul(vint(k), t.step));
+      this.mem.X = x;
+      var r = [x, at(t.f)];
+      if (two) r.push(at(t.g));
+      cells.push(r);
+    }
+    t.cells = cells; t.r = 0; t.c = 0; t.top = 0; t.stage = 'table';
+    this.root = []; this.path = []; this.i = 0;
+  };
+  C.tblKey = function (id, sh, al) {
+    var t = this.tbl, plain = !sh && !al;
+    if (id === 'mode' || id === 'on' || (sh && id === 'mode')) return false;
+    if (t.stage === 'f' || t.stage === 'g') {
+      if (!(plain && id === 'eq')) return false;
+      if (t.stage === 'f') {
+        if (!this.root.length) return true;
+        t.f = JSON.parse(JSON.stringify(this.root));
+        this.tblEnter(this.set.table === 2 ? 'g' : 'start');
+      } else {
+        t.g = JSON.parse(JSON.stringify(this.root));
+        this.tblEnter('start');
+      }
+      return true;
+    }
+    if (TBLSTAGE[t.stage]) {
+      if (plain && id === 'ac') { this.tblEnter('f'); return true; }
+      if (!(plain && id === 'eq')) return false;
+      if (this.root.length) {
+        var v;
+        try { v = this.evalRow(this.root); } catch (x) { if (!(x instanceof Err)) throw x; this.err = x.name; return true; }
+        if (v.iv) { this.err = MATH; return true; }
+        t[t.stage] = V(v.v, v.x);
+      }
+      if (t.stage === 'start') { this.tblEnter('end'); return true; }
+      if (t.stage === 'end') { this.tblEnter('step'); return true; }
+      try { this.tblMake(); } catch (x2) { if (!(x2 instanceof Err)) throw x2; this.tblEnter('step'); this.err = x2.name; }
+      return true;
+    }
+    /* the table: values to look at only */
+    if (!plain) return true;
+    var rows = t.cells.length, cols = t.cells[0].length;
+    if (id === 'ac') { this.tblEnter('f'); return true; }
+    if (id === 'dn') { if (t.r < rows - 1) t.r++; if (t.r > t.top + 2) t.top = t.r - 2; return true; }
+    if (id === 'up') { if (t.r > 0) t.r--; if (t.r < t.top) t.top = t.r; return true; }
+    if (id === 'lt') { if (t.c > 0) t.c--; return true; }
+    if (id === 'rt') { if (t.c < cols - 1) t.c++; return true; }
+    return true;
+  };
+  C.tblDisplay = function (ind) {
+    var t = this.tbl, math = this.set.io === 'math';
+    if (t.stage === 'f' || t.stage === 'g') {
+      var pre = t.stage === 'f' ? 'f(X)=' : 'g(X)=';
+      return { main: '', exp: '', ind: ind, top: pre + this.lineText(this.root), inHtml: '<span class="nk">' + pre + '</span>' + (math ? this.rowHtml(this.root, this.path, 0) : this.lineHtml()), outHtml: '', editing: true };
+    }
+    if (TBLSTAGE[t.stage]) {
+      var head = TBLSTAGE[t.stage], cur = t[t.stage], cr = this.result({ v: cur, shown: 'dec' });
+      return { main: cr.main, exp: cr.exp, ind: ind, top: head, inHtml: '<span class="nk">' + head + '</span>', outHtml: this.root.length ? (math ? this.rowHtml(this.root, this.path, 0) : this.lineHtml()) : cr.html, prompt: true };
+    }
+    var cols = t.cells[0].length, heads = ['X', 'F(X)', 'G(X)'].slice(0, cols);
+    var h = '<div class="n99-ed n99-ed' + cols + '"><span class="n99-edn"></span>';
+    heads.forEach(function (c) { h += '<span class="n99-edh">' + c + '</span>'; });
+    for (var k = t.top; k < Math.min(t.top + 3, t.cells.length); k++) {
+      h += '<span class="n99-edn">' + (k + 1) + '</span>';
+      for (var c = 0; c < cols; c++) { var v = t.cells[k][c]; h += '<span class="n99-edc' + (k === t.r && c === t.c ? ' is-cur' : '') + '">' + esc(v ? matCell(v) : 'ERROR') + '</span>'; }
+    }
+    h += '</div>';
+    var cv = t.cells[t.r][t.c], out = cv ? this.result({ v: cv, shown: 'dec' }) : { main: 'ERROR', exp: '', html: 'ERROR' };
+    return { main: out.main, exp: out.exp, ind: ind, top: 'table', inHtml: h, outHtml: out.html, table: t.cells.map(function (r) { return r.map(function (v) { return v ? matCell(v) : 'ERROR'; }).join(' '); }).join(';'), cell: [t.r, t.c] };
+  };
+
   /* ---------- MATRIX mode ----------
      Matrices of up to 3 rows by 3 columns held as rows of values. A result that is a matrix goes to MatAns. */
   var MATFN = { det: 1, trn: 1, ref: 1, rref: 1 };
@@ -2107,6 +2198,7 @@ var FerralithN99 = (function (G) {
   C.enterMode = function (name) {
     if (this.ioForced) { this.set.io = this.ioForced; this.ioForced = null; }
     this.mode = name;
+    this.tbl = name === 'TABLE' ? { f: [], g: [], stage: 'f', start: vint(1), end: vint(5), step: vint(1), cells: null, r: 0, c: 0, top: 0 } : null;
     this.stat = null; this.editor = null; this.eqn = null; this.mated = null; this.matSto = false; this.matView = null;
     if (name !== 'MATRIX') this.mats = {};
     this.hist = []; this.preV = vint(0); this.clearEntry();
@@ -2210,7 +2302,7 @@ var FerralithN99 = (function (G) {
       case 'setup':
         if (page === 0) {
           if (k === 1) { this.openMenu('mthio'); return; }
-          if (k === 2) { st.io = 'line'; this.hist = []; this.clearEntry(); return; }
+          if (k === 2) { st.io = 'line'; this.hist = []; this.clearEntry(); this.tblClear(); return; }
           if (k <= 5) { st.angle = ['Deg', 'Rad', 'Gra'][k - 3]; if (this.res) this.res.factors = null; return; }
           this.openMenu(['fix', 'sci', 'norm'][k - 6]);
           return;
@@ -2223,7 +2315,7 @@ var FerralithN99 = (function (G) {
         if (k === 6) { this.openMenu('onoff', 'rdec'); return; }
         if (k === 7) { this.openMenu('disp'); return; }
         return;
-      case 'mthio': st.io = 'math'; st.lineOut = k === 2; this.hist = []; this.clearEntry(); return;
+      case 'mthio': st.io = 'math'; st.lineOut = k === 2; this.hist = []; this.clearEntry(); this.tblClear(); return;
       case 'hyp': this.type({ k: 'ch', a: 'fn', f: ['sinh', 'cosh', 'tanh', 'asinh', 'acosh', 'atanh'][k - 1], t: FNT[['sinh', 'cosh', 'tanh', 'asinh', 'acosh', 'atanh'][k - 1]] }); return;
       case 'drg': this.type(ch(['du', 'ru', 'gu'][k - 1], ['°', 'ʳ', 'ᵍ'][k - 1])); return;
       case 'clr': this.openMenu('reset', ['setup', 'memory', 'all'][k - 1]); return;
@@ -2261,6 +2353,7 @@ var FerralithN99 = (function (G) {
     if (this.editor && this.editorKey(id, sh, al)) return;
     if (this.eqn && this.eqnKey(id, sh, al)) return;
     if (this.mated && this.matedKey(id, sh, al)) return;
+    if (this.tbl && this.tblKey(id, sh, al)) return;
     if (this.mode === 'MATRIX' && sh && id === 'd4') { this.openMenu('matmenu'); return; }
     if (this.mode === 'MATRIX' && this.done() && this.res.v.mat && this.matAnsKey(id, sh, al)) return;
     if (sh && id === 'd1' && this.mode === 'STAT') { this.openMenu('statmenu', null); return; }
@@ -2575,6 +2668,7 @@ var FerralithN99 = (function (G) {
     if (this.ask) { var ad = this.askDisplay(ind); if (ad) return ad; }
     if (this.editor && !this.err) return this.editorDisplay(ind);
     if (this.eqn && !this.err) return this.eqnDisplay(ind);
+    if (this.tbl && !this.err) return this.tblDisplay(ind);
     if (this.mated && !this.err) { var me = this.mated; return this.matDisplay(ind, me.n, this.mats[me.n], me.r, me.c, this.root.length > 0); }
     if (this.done() && this.res.v.mat) return this.matDisplay(ind, 'Ans', this.res.v.mat, this.matView.r, this.matView.c, false);
     if (this.recall) {

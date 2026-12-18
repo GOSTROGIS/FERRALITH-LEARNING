@@ -311,6 +311,24 @@ expect('MATRIX copy MatA to MatB label', MX + 'shift d4 d2 d1 shift rcl dms', 'B
 expect('MATRIX undefined matrix', 'mode d6 ac ' + mA + 'eq', 'Dimension ERROR', 'error');
 expect('MATRIX sizes that do not add', MX + mA + 'add ' + mC + 'eq', 'Dimension ERROR', 'error');
 expect('MATRIX det of a 2×3', MX + 'shift d4 d7 ' + mC + 'rp eq', 'Dimension ERROR', 'error');
+/* TABLE, the example on the user's guide page E-40 */
+var TB = 'mode d7 shift mode dn d5 d2 alpha rp sq add frac d1 dn d2 rt eq ';
+var TBG = TB + 'alpha rp sq sub frac d1 dn d2 rt eq neg d1 eq d1 eq d0 dot d5 eq ';
+expect('TABLE f(X) prompt', 'mode d7', 'f(X)=', 'top');
+expect('TABLE g(X) prompt', TB, 'g(X)=', 'top');
+expect('TABLE Start default', TB + 'eq', '1');
+expect('TABLE Start prompt', TB + 'eq', 'Start?', 'top');
+expect('TABLE End default', TB + 'eq eq', '5');
+expect('TABLE Step default', TB + 'eq eq eq', '1');
+expect('TABLE f and g', TBG, '-1 1.5 0.5;-0.5 0.75 -0.25;0 0.5 -0.5;0.5 0.75 -0.25;1 1.5 0.5', 'table');
+expect('TABLE first cell', TBG, '-1');
+expect('TABLE cursor moves', TBG + 'rt dn', '0.75');
+expect('TABLE f only when g is empty', TB + 'eq neg d1 eq d1 eq d0 dot d5 eq', '-1 1.5;-0.5 0.75;0 0.5;0.5 0.75;1 1.5', 'table');
+expect('TABLE AC returns to f(X)', TBG + 'ac', 'f(X)=X²+1⌟2', 'top');
+expect('TABLE X keeps the last value', TBG + 'mode d1 alpha rp eq', '1');
+expect('TABLE 20 rows with f(x),g(x)', TB + 'eq d1 eq d2 d1 eq d1 eq', 'Insufficient MEM', 'error');
+expect('TABLE 30 rows with f(x)', 'mode d7 shift mode dn d5 d1 alpha rp eq d1 eq d3 d0 eq d1 eq', 'table', 'top');
+expect('TABLE 31 rows with f(x)', 'mode d7 shift mode dn d5 d1 alpha rp eq d1 eq d3 d1 eq d1 eq', 'Insufficient MEM', 'error');
 /* ---------- S-30 sequences on the N-99 ---------- */
 /* an exact N-99 form (roots, π, fractions) worked out */
 function exact(s) {
