@@ -14,7 +14,7 @@ apps/cnc-workshop/site and then:
   * points the Hub's CNC tab and full-window link at ../cnc-workshop/.
 Every replacement states how often it must match, and the build stops on any miss.
 """
-import base64, importlib.util, os, re, shutil, subprocess, sys, tempfile
+import base64, importlib.util, json, os, re, shutil, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 APP = os.path.dirname(HERE)
@@ -34,6 +34,9 @@ def sub(text, old, new, count, where):
     if n != count:
         MISSES.append("%s: %r found %d, expected %d" % (where, old[:70], n, count))
     return text.replace(old, new)
+
+
+BRAND_GATE = re.compile(r"IS4S|Skills4Success|ACCESS Indigenous|ACCESS Trades|[A-Z]:[\\/]+Users[\\/]|ostrowidzki", re.I)
 
 
 def edit(path, pairs):
@@ -84,6 +87,37 @@ def badge_png(path):
         subprocess.run(["rsvg-convert", "-w", "512", "-h", "469", "-o", path, os.path.join(d, "b.svg")], check=True)
 
 
+LATHE_TOOL_COLOURS = {"#e8742c": "#c4602b", "#16a2a8": "#8c9a5a", "#8d5bd6": "#8d989c", "#2f74d0": "#c98d3a"}
+
+
+def projects(out):
+    """Clean the original 40 projects, generate the library and load it after them."""
+    path = os.path.join(out, "training-projects.js")
+    head, sep, rest = open(path, encoding="utf8").read().partition("window.CNC_PROJECTS = ")
+    if not sep or not rest.rstrip().endswith(";"):
+        sys.exit("training-projects.js: unexpected layout")
+    data = json.loads(rest.rstrip()[:-1])
+    if len(data) != 40:
+        sys.exit("training-projects.js: expected 40 projects, found %d" % len(data))
+    dropped = 0
+    for p in data:
+        # a source entry that records a file path on a personal computer is not published
+        keep = [s for s in p.get("sources", []) if "path" not in s]
+        dropped += len(p.get("sources", [])) - len(keep)
+        p["sources"] = keep
+        for t in p.get("tools", {}).values():
+            if t.get("color") in LATHE_TOOL_COLOURS:
+                t["color"] = LATHE_TOOL_COLOURS[t["color"]]
+    open(path, "w", encoding="utf8").write(head + sep + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
+    print("training-projects.js: 40 projects, %d personal source entries removed" % dropped)
+    gen = os.path.join(HERE, "gen_projects.js")
+    lib = os.path.join(out, "training-projects-library.js")
+    subprocess.run(["node", gen, lib], check=True)
+    edit(os.path.join(out, "index.html"), [
+        ('<script src="training-projects.js"></script>',
+         '<script src="training-projects.js"></script>\n<script src="training-projects-library.js"></script>', 1)])
+
+
 def main():
     occt = os.path.join(sys.argv[1], "dist")
     if not os.path.isdir(SRC):
@@ -110,6 +144,17 @@ def main():
     ])
     edit(os.path.join(OUT, "training-studio.js"), [
         ("src=\"../brand/ferralith-learning-badge.svg\"", "src=\"brand/ferralith-learning-badge.svg\"", 1)])
+    # ---- project library: the original 40 cleaned, CNC-041 to CNC-500 generated ----
+    projects(OUT)
+
+    # The recorded teaching frame carried its own embedded badge image: it becomes the Ferralith Learning badge.
+    studio = os.path.join(OUT, "training-studio.js")
+    s = open(studio, encoding="utf8").read()
+    s, n = re.subn(r"videoBrand\.src='data:image/svg\+xml;base64,[A-Za-z0-9+/=]+'",
+                   "videoBrand.src='brand/ferralith-learning-badge.svg'", s)
+    if n != 1:
+        sys.exit("training-studio.js: expected one embedded video badge, found %d" % n)
+    open(studio, "w", encoding="utf8").write(s)
 
     # ---- STEP/IGES reader bundled ----
     vend = os.path.join(OUT, "vendor", "occt-import-js")
@@ -323,6 +368,12 @@ def main():
                 hits = sorted(set(m.group(0) for m in old.finditer(t)))
                 if hits and f != "index.html":
                     MISSES.append("%s still has old colours %s" % (rel, hits))
+                # Brand and privacy gate: the text itself and every embedded base64 image.
+                blobs = [t] + [base64.b64decode(m.group(1) + "=" * (-len(m.group(1)) % 4)).decode("utf8", "ignore")
+                               for m in re.finditer(r"base64,([A-Za-z0-9+/]{40,})=*", t)]
+                for blob in blobs:
+                    for bad in BRAND_GATE.findall(blob):
+                        MISSES.append("%s carries %r" % (rel, bad))
     if MISSES:
         sys.exit("build stopped:\n  " + "\n  ".join(MISSES))
     print("built %s and pointed the Hub at it" % OUT)
