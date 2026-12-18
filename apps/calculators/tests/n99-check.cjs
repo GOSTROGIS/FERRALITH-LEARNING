@@ -329,6 +329,23 @@ expect('TABLE X keeps the last value', TBG + 'mode d1 alpha rp eq', '1');
 expect('TABLE 20 rows with f(x),g(x)', TB + 'eq d1 eq d2 d1 eq d1 eq', 'Insufficient MEM', 'error');
 expect('TABLE 30 rows with f(x)', 'mode d7 shift mode dn d5 d1 alpha rp eq d1 eq d3 d0 eq d1 eq', 'table', 'top');
 expect('TABLE 31 rows with f(x)', 'mode d7 shift mode dn d5 d1 alpha rp eq d1 eq d3 d1 eq d1 eq', 'Insufficient MEM', 'error');
+/* VECTOR, examples 1 to 7 from the user's guide pages E-41 to E-43 */
+var VC = 'mode d8 d1 d2 d1 eq d2 eq shift d5 d2 d2 d2 d3 eq d4 eq shift d5 d1 d3 d1 d2 eq neg d1 eq d2 eq ac ';
+var vA = 'shift d5 d3 ', vB = 'shift d5 d4 ', vC = 'shift d5 d5 ';
+expect('VECTOR editor VctC', VC.replace(/ac $/, ''), '2 -1 2', 'matrix');
+expect('VECTOR editor label', VC.replace(/ac $/, ''), 'C', 'top');
+expect('VECTOR VctA+VctB', VC + vA + 'add ' + vB + 'eq', '4 6', 'matrix');
+expect('VECTOR VctAns label', VC + vA + 'add ' + vB + 'eq', 'Ans', 'top');
+expect('VECTOR 3×VctA', VC + 'd3 mul ' + vA + 'eq', '3 6', 'matrix');
+expect('VECTOR VctAns−VctB', VC + 'd3 mul ' + vA + 'eq sub ' + vB + 'eq', '0 2', 'matrix');
+expect('VECTOR dot product', VC + vA + 'shift d5 d7 ' + vB + 'eq', '11');
+expect('VECTOR dot product entry', VC + vA + 'shift d5 d7 ' + vB + 'eq', 'VctA·VctB', 'top');
+expect('VECTOR cross product', VC + vA + 'mul ' + vB + 'eq', '0 0 -2', 'matrix');
+expect('VECTOR Abs', VC + 'shift hyp ' + vC + 'rp eq', '3');
+var ANG = VC + 'shift mode d6 d3 ac lp ' + vA + 'shift d5 d7 ' + vB + 'rp div lp shift hyp ' + vA + 'rp shift hyp ' + vB + 'rp rp eq ';
+expect('VECTOR angle cosine (Fix 3)', ANG, '0.984');
+expect('VECTOR angle (Fix 3)', ANG + 'shift cos ans rp eq', '10.305');
+expect('VECTOR sizes that do not add', VC + vA + 'add ' + vC + 'eq', 'Dimension ERROR', 'error');
 /* ---------- S-30 sequences on the N-99 ---------- */
 /* an exact N-99 form (roots, π, fractions) worked out */
 function exact(s) {
