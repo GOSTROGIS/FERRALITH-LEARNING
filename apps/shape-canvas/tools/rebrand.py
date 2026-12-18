@@ -150,12 +150,33 @@ def main():
     if s.count(esc) != 1:
         sys.exit("presenter Escape handling changed: check it by hand")
     s = s.replace(esc, "    if (e.key === 'Escape' && S.presenter && !typing(e.target)) { SC.A.presenter(false); return; }\n" + esc)
+    # inverse trig (sin⁻¹, cos⁻¹, tan⁻¹ of a bracket) in the calculator key builder, so every angle row in the
+    # Formulas tab can be run on the calculator. The calculators already have these keys (2nd SIN, COS, TAN).
+    INV = [
+        ("      if (m) { toks.push({ t: 'trig', f: m[1], v: parseFloat(m[2]), s: m[2] }); i += m[0].length; continue; }\n",
+         "      m = s.slice(i).match(/^(sin|cos|tan)⁻¹/);\n"
+         "      if (m) { toks.push({ t: 'inv', f: 'a' + m[1] }); i += m[0].length; continue; }\n"),
+        ("      if (t.t === 'trig') return { trig: t.f, n: t.v, s: t.s };\n",
+         "      if (t.t === 'inv') { if (peek() !== '(') throw new Error('Missing ('); p++; var ie = expr(); if (peek() !== ')') throw new Error('Missing )'); p++; return { inv: t.f, a: { paren: ie } }; }\n"),
+        ("    if (n.trig) return Math[n.trig](n.n * D2R);\n",
+         "    if (n.inv) return Math[n.inv](ev(n.a)) / D2R;\n"),
+        ("    if (n.trig) return n.s + ' ' + TRK[n.trig];\n",
+         "    if (n.inv) return infix(n.a) + ' ' + INVK[n.inv];\n"),
+        ("    if (leaf(n) || n.trig) return infix(n);\n",
+         "    if (n.inv) return mem(n.a, slot) + ' ' + INVK[n.inv];\n"),
+        ("  var TRK = { sin: 'SIN', cos: 'COS', tan: 'TAN' };\n",
+         "  var INVK = { asin: '2nd SIN', acos: '2nd COS', atan: '2nd TAN' };\n"),
+    ]
+    for old, add in INV:
+        if s.count(old) != 1:
+            sys.exit("calculator key builder changed: check the inverse trig patch by hand")
+        s = s.replace(old, old + add)
     # the mobile layer, after the page's own styles and scripts so it takes precedence
     tail = "<!-- /solid3d -->\n</body></html>"
     if not s.rstrip().endswith(tail):
         sys.exit("page end changed: check it by hand")
     s = s.rstrip()[:-len(tail)] + ('<!-- /solid3d -->\n<link rel="stylesheet" href="mobile.css"><link rel="stylesheet" href="ferralith-theme.css">'
-                                   '<script src="mobile.js"></script>\n</body></html>\n')
+                                   '<script src="mobile.js"></script><script src="laws.js"></script>\n</body></html>\n')
     js = open(os.path.join(src, "solid3d.js"), encoding="utf8").read()
     for old, new in RECOLOUR.items():
         js = re.sub(re.escape(old), new, js, flags=re.I)
@@ -165,7 +186,7 @@ def main():
     os.makedirs(os.path.join(OUT, "vendor", "three", "addons", "environments"))
     open(os.path.join(OUT, "index.html"), "w", encoding="utf8").write(s)
     open(os.path.join(OUT, "solid3d.js"), "w", encoding="utf8").write(js)
-    for f in ("mobile.css", "mobile.js", "ferralith-theme.css"):
+    for f in ("mobile.css", "mobile.js", "laws.js", "ferralith-theme.css"):
         shutil.copy(os.path.join(APP, "src", f), os.path.join(OUT, f))
     print("wrote", OUT)
 

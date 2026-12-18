@@ -1,0 +1,91 @@
+# Shape Canvas: gap analysis
+
+Audit of the build in this repo (`apps/shape-canvas/site`), 18 December 2026. All 52 shapes were placed on a sheet in the running app, and their size fields, Formulas sections and labels were read back. The Page panel and the Menu were checked the same way.
+
+Each gap is ranked by value to a learner in the fabrication and pipe trades (**High**, **Medium**, **Low**) and by effort (**S**, **M**, **L**). **Building now** marks what this round of work delivers.
+
+## 1. What the app has
+
+- **52 shapes** in four groups:
+  - Flat shapes (19): square, rectangle, right, equilateral, isosceles and scalene triangles, parallelogram, rhombus, trapezoid, kite, circle, semicircle, quarter circle, sector, ring (washer), ellipse, regular pentagon, hexagon and octagon.
+  - 3D solids (12): cube, rectangular, triangular and hexagonal prisms, cylinder, pipe, cone, cone frustum, square pyramid, square pyramid frustum, sphere, hemisphere.
+  - Unusual flat shapes (5): stadium, Reuleaux triangle, ring sector, star, lune.
+  - Unusual 3D shapes (16): torus, pipe elbow, mitred cylinder, tool tray, J-hook, spherical cap, capsule, I-beam, channel, angle iron, rectangular tube (HSS), regular polygon prism, tetrahedron, octahedron, dodecahedron, icosahedron.
+- For every shape: editable sizes, worked-out sizes that can be edited to work back to the size that gives them, worked formulas (formula, numbers put in, answer) with a calculator key sequence for each line, 3D views and flat patterns for solids.
+- Page settings: inch sizes as decimals, to the nearest 1/16 or 1/32, or in feet and inches, snapping, grid, groups, layers, linked sizes, and a practice mode where hidden values become blanks to fill in.
+- Pen, highlighter, text, text boxes and callouts, pages, presenter mode, export to PNG and SVG, save and open as a file.
+- Three calculator emulators with on-screen key sequences.
+
+## 2. Law of sines and law of cosines
+
+Today 3 of 52 shapes use either law: scalene triangle (angles by the law of cosines and the law of sines ratio), star (edge length and tip angle) and lune (overlap and tip angles). Everywhere else a triangle is solved with right-triangle trigonometry only, so a learner rarely sees the general laws on the shapes where they apply.
+
+**Done, 18 December 2026:** 25 shapes now carry 50 law rows at their starting sizes, checked against the engine's own values for those sizes and 200 random sizes each (10,007 rows, no differences, `tests/laws-check.js`), and every row runs on the calculator.
+
+**What was added (High, M):** a "Law of sines and cosines" group in the Formulas tab of every shape below. Each line shows the law, the numbers put in, the answer and a calculator key sequence, and every answer is checked numerically against the shape's own sizes before release.
+
+| Shape | Triangle used | Added |
+| --- | --- | --- |
+| Right, isosceles, equilateral triangle | the triangle itself | law of cosines for a side, law of sines for an angle, the common ratio a ÷ sin A |
+| Parallelogram, rhombus | two sides and the angle between them | both diagonals by the law of cosines |
+| Trapezoid | slanted side, bottom side, base angle | diagonal by the law of cosines |
+| Kite | short side, long side, diagonal | corner angles by the law of cosines |
+| Sector, quarter circle, ring sector | two radii and the angle between them | chord by the law of cosines, base angle by the law of sines |
+| Regular pentagon, hexagon, octagon, hexagonal prism, polygon prism | centre and two corners | side from the corner radius by the law of cosines, corner radius from the side by the law of sines |
+| Triangular prism | its end triangle | the end triangle by both laws |
+| Square pyramid, pyramid frustum | a sloped face | face angle by the law of cosines |
+| Cone, cone frustum | the side profile through the axis | slant by the law of cosines, apex angle by the law of sines |
+| Tetrahedron, octahedron, dodecahedron, icosahedron | one face | face angles and edges by both laws |
+
+## 3. Missing shapes
+
+| Shape | Why it matters | Value | Effort | |
+| --- | --- | --- | --- | --- |
+| Circle segment (chord and rise) | Layout of arcs, tank heads and cut plates. Chord, rise and area are everyday trade math | High | S | **Building now** |
+| Regular polygon, any number of sides | Flat polygons exist only with 5, 6 and 8 sides | High | S | **Building now** |
+| Pipe offset (set, travel, run, angle) | The most used calculation in pipe fitting, rolling offsets included | High | M | **Building now** |
+| General triangle from any three facts (SSS, SAS, ASA, AAS, SSA with the ambiguous case) | The full law of sines and cosines tool | High | M | **Building now** |
+| Rounded rectangle (plate with corner radii) | Base plates, gaskets, cover plates | Medium | S | Next round |
+| Triangular and hexagonal pyramids | Completes the pyramid family | Medium | M | Next round |
+| Square-to-round transition (flat pattern) | Core sheet metal layout piece | High | L | Later: needs a triangulated net |
+| Pipe branch (tee) saddle template | Core pipe layout piece | High | L | Later |
+
+## 4. Labels
+
+Seen on a desktop at 222% zoom with a trapezoid and a scalene triangle on one page:
+
+1. **Labels grow with zoom.** The type is sized in drawing units, so zooming in to read a small shape makes every label large (about 30 px) and they cover the drawing.
+2. **Labels overlap.** Angle labels sit on dimension labels.
+3. **No size control.** The Page panel has no label size setting.
+4. **Hard to work through.** With ten or more labels on one shape there is no way to show only the main sizes.
+
+**Building now (High, M):**
+
+- Labels keep a steady size on screen as you zoom, a little smaller than today.
+- A Label size setting (Small, Medium, Large) on the Page tab.
+- A "Main sizes only" switch that hides the worked-out labels and keeps the sizes you type.
+- Labels that would cover each other are moved apart.
+
+## 5. Quality of life
+
+| Gap | Value | Effort | |
+| --- | --- | --- | --- |
+| "Run on calculator" had no key sequence for any angle worked out with sin⁻¹, cos⁻¹ or tan⁻¹, because the key builder could not read inverse trig | High | S | **Done**: the key builder now reads them (2nd SIN, 2nd COS, 2nd TAN on all three calculators). 73 of the 87 angle rows across the 52 shapes now run on the calculator |
+| Two shapes placed with Enter land on top of each other | High | S | **Building now**: the next one goes beside the last |
+| No list of keyboard shortcuts in the app | Medium | S | **Building now**: a Help panel with short explanations of each function and the shortcuts |
+
+## 6. Calculators
+
+The three emulators carry other companies' names and model numbers.
+
+**Building now:** the same layouts and colours, renamed:
+
+| Was | Now |
+| --- | --- |
+| TI-30Xa | Ferralith S-30 |
+| Sharp EL-531XT | Ferralith S-50 |
+| HP-15C | Ferralith R-15 RPN |
+
+## 7. Demo and video
+
+**Building now:** a watch-only demo for ferralith.com/learning that runs through every shape: it places the shape, changes its sizes, shows its formulas and its 3D view or flat pattern, and runs a calculation on the calculator, with captions explaining each function. A new video is recorded from it.

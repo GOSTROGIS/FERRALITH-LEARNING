@@ -8775,6 +8775,8 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
       if (m) { toks.push({ t: 'n', v: parseFloat(m[1]), s: m[1] }); i += m[1].length; continue; }
       m = s.slice(i).match(/^(sin|cos|tan)\s*(\d+\.?\d*)\s*°/);
       if (m) { toks.push({ t: 'trig', f: m[1], v: parseFloat(m[2]), s: m[2] }); i += m[0].length; continue; }
+      m = s.slice(i).match(/^(sin|cos|tan)⁻¹/);
+      if (m) { toks.push({ t: 'inv', f: 'a' + m[1] }); i += m[0].length; continue; }
       if (c === '½') { toks.push({ t: 'n', v: 0.5, s: '.5' }); i++; continue; }
       if (c === '¼') { toks.push({ t: 'n', v: 0.25, s: '.25' }); i++; continue; }
       if ('×÷+−-()²³π√'.indexOf(c) >= 0) { toks.push({ t: c === '-' ? '−' : c }); i++; continue; }
@@ -8810,6 +8812,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
       if (t.t === 'n') return { n: t.v, s: t.s };
       if (t.t === 'π') return { pi: true };
       if (t.t === 'trig') return { trig: t.f, n: t.v, s: t.s };
+      if (t.t === 'inv') { if (peek() !== '(') throw new Error('Missing ('); p++; var ie = expr(); if (peek() !== ')') throw new Error('Missing )'); p++; return { inv: t.f, a: { paren: ie } }; }
       if (t.t === '(') { var e = expr(); if (peek() !== ')') throw new Error('Missing )'); p++; return { paren: e }; }
       throw new Error('Unexpected ' + t.t);
     }
@@ -8821,6 +8824,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
   function ev(n) {
     if (n.pi) return T.PI12;
     if (n.trig) return Math[n.trig](n.n * D2R);
+    if (n.inv) return Math[n.inv](ev(n.a)) / D2R;
     if (n.paren) return ev(n.paren);
     if (n.u === '²') { var a = ev(n.a); return a * a; }
     if (n.u === '³') { var c = ev(n.a); return c * c * c; }
@@ -8833,10 +8837,12 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
   }
   var OPK = { '+': '+', '−': '−', '×': '×', '÷': '÷' };
   var TRK = { sin: 'SIN', cos: 'COS', tan: 'TAN' };
+  var INVK = { asin: '2nd SIN', acos: '2nd COS', atan: '2nd TAN' };
   function num(n) { return String(Number(n.toFixed(10))); }
   function infix(n) {
     if (n.pi) return 'π';
     if (n.trig) return n.s + ' ' + TRK[n.trig];
+    if (n.inv) return infix(n.a) + ' ' + INVK[n.inv];
     if (n.paren) return '( ' + infix(n.paren) + ' )';
     if (n.u === '²') return infix(n.a) + ' x²';
     if (n.u === '³') return infix(n.a) + ' x³';
@@ -8855,6 +8861,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = CalcKit;
     if (n.paren) return mem(n.paren, slot);
     if (works(infix(n) + ' =', ev(n))) return infix(n) + ' =';
     if (leaf(n) || n.trig) return infix(n);
+    if (n.inv) return mem(n.a, slot) + ' ' + INVK[n.inv];
     if (n.u) return mem(n.a, slot) + ' ' + (n.u === '²' ? 'x²' : n.u === '³' ? 'x³' : '√x');
     var r = n.r.paren ? n.r.paren : n.r;
     if (leaf(r) || r.trig) return mem(n.l, slot) + ' ' + OPK[n.b] + ' ' + infix(r) + ' =';
@@ -19477,5 +19484,5 @@ window.SC_BRAND = {"name": "Ferralith Learning"}
 })();
 </script>
 <!-- /solid3d -->
-<link rel="stylesheet" href="mobile.css"><link rel="stylesheet" href="ferralith-theme.css"><script src="mobile.js"></script>
+<link rel="stylesheet" href="mobile.css"><link rel="stylesheet" href="ferralith-theme.css"><script src="mobile.js"></script><script src="laws.js"></script>
 </body></html>
