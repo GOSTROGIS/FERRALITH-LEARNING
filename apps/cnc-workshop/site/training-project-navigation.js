@@ -5,7 +5,7 @@
  const picker=document.getElementById('training-projects');
  if(!picker)throw Error('Native project selector missing');
  const choose=document.createElement('button');choose.type='button';choose.textContent='Projects';
- choose.className='studio-project-picker';choose.setAttribute('aria-label','Return to the 40-project selector');
+ choose.className='studio-project-picker';choose.setAttribute('aria-label','Return to the project selector');
  choose.style.cssText='position:absolute;left:800px;top:16px;pointer-events:auto;background:#ddb15a;color:#15110e;border:1px solid #e8c27a;border-radius:4px;padding:7px 14px;font:600 14px Segoe UI';
  choose.onclick=()=>{C.end();picker.focus();};document.getElementById('studio').append(choose);
  picker.style.cssText='max-width:460px;min-width:260px';

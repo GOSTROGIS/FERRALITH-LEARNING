@@ -139,3 +139,25 @@ body.teaching-view #studio{color:var(--ink);font-family:var(--f-body)}
 .studio-controls button:first-child{background:var(--forge);color:var(--w-paper);border-color:transparent}
 .studio-exit{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:var(--r-pill)}
 .cnc-skip{background:var(--ink);color:var(--basalt);border-radius:var(--r-pill)}
+
+/* project library */
+.plib{width:min(1040px,calc(100vw - 24px))}
+.plib-head{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.plib-zip{text-decoration:none;background:var(--forge);color:var(--w-paper);border-color:transparent}
+.plib-filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px;align-items:end}
+.plib-filters label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted);letter-spacing:.04em}
+.plib-count{margin:12px 0 6px;font-size:13px}
+.plib-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.plib-list li{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 2px;border-bottom:1px solid var(--line)}
+.plib-main{display:grid;grid-template-columns:76px 1fr;column-gap:10px;min-width:0}
+.plib-id{font:600 13px/1.4 "IBM Plex Mono",ui-monospace,monospace;color:var(--goethite);grid-row:span 2}
+.plib-title{color:var(--ink);font-weight:600;overflow-wrap:anywhere}
+.plib-meta{color:var(--muted);font-size:12px}
+.plib-act{display:flex;gap:6px;flex-shrink:0}
+.plib-act [data-run]{background:var(--forge);color:var(--w-paper);border-color:transparent}
+@media(max-width:700px){
+ .plib-filters{grid-template-columns:1fr 1fr}
+ .plib-q{grid-column:1/-1}
+ .plib-list li{flex-direction:column;align-items:stretch}
+ .plib-act{justify-content:flex-end}
+}

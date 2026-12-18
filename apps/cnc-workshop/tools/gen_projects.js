@@ -307,7 +307,8 @@ const LATHE_LIMITS = [
   'External profiles progress from smaller front to larger rear diameters. Recesses use the finite-width parting model.',
   'No tool-nose compensation, bore or thread geometry, turret collision, tolerance certification or chip physics is claimed.',
 ];
-const UP = s => s.toUpperCase().replace(/[()]/g, '');
+// NC comments stay plain ASCII: real controls reject other characters.
+const UP = s => s.replace(/×/g, 'X').replace(/Ø/g, 'D').replace(/[–—−]/g, '-').replace(/[()]/g, '').toUpperCase();
 
 function setupOperation(p) {
   p.open({ id: 'setup', title: 'Establish the stock datum and safe modes', math: [], view: 'iso',
@@ -886,6 +887,7 @@ function build() {
   for (const p of out) {
     for (const o of p.operations) for (const l of o.math || []) if ([...l].length > 46) throw Error(`${p.id} ${o.id}: math line over 46 characters: ${l}`);
     if (p.operations.some(o => (o.math || []).length > 4)) throw Error(p.id + ' math board over 4 lines');
+    if (/[^\x0a\x20-\x7e]/.test(p.text)) throw Error(p.id + ' program text is not plain ASCII');
   }
   return out;
 }

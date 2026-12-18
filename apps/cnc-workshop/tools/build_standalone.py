@@ -14,7 +14,7 @@ apps/cnc-workshop/site and then:
   * points the Hub's CNC tab and full-window link at ../cnc-workshop/.
 Every replacement states how often it must match, and the build stops on any miss.
 """
-import base64, importlib.util, json, os, re, shutil, subprocess, sys, tempfile
+import base64, importlib.util, json, os, re, shutil, subprocess, sys, tempfile, unicodedata, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 APP = os.path.dirname(HERE)
@@ -113,9 +113,44 @@ def projects(out):
     gen = os.path.join(HERE, "gen_projects.js")
     lib = os.path.join(out, "training-projects-library.js")
     subprocess.run(["node", gen, lib], check=True)
+    shutil.copy(os.path.join(APP, "src", "project-library.js"), os.path.join(out, "project-library.js"))
     edit(os.path.join(out, "index.html"), [
         ('<script src="training-projects.js"></script>',
-         '<script src="training-projects.js"></script>\n<script src="training-projects-library.js"></script>', 1)])
+         '<script src="training-projects.js"></script>\n<script src="training-projects-library.js"></script>', 1),
+        ('<script src="training-project-navigation.js"></script>',
+         '<script src="training-project-navigation.js"></script>\n<script src="project-library.js"></script>', 1)])
+    # the picker counts the projects it holds and groups them by machine
+    edit(os.path.join(out, "training-studio.js"), [
+        ("select.innerHTML='<option value=\"\">40 project demonstrations</option>'+CNC_PROJECTS.map(p=>`<option value=\"${esc(p.id)}\">${esc(p.id+' · '+p.title)}</option>`).join('');",
+         "select.innerHTML='<option value=\"\">'+CNC_PROJECTS.length+' projects</option>'+[['mill','Mill'],['lathe','Lathe']].map(([m,l])=>"
+         "`<optgroup label=\"${l}\">`+CNC_PROJECTS.filter(p=>p.machine===m).map(p=>`<option value=\"${esc(p.id)}\">${esc(p.id+' · '+p.title)}</option>`).join('')+'</optgroup>').join('');", 1)])
+    edit(os.path.join(out, "training-project-navigation.js"), [
+        ("'Return to the 40-project selector'", "'Return to the project selector'", 1)])
+
+    # every NC program, one zip, CRLF line ends as most controls and editors expect
+    lib_text = open(lib, encoding="utf8").read()
+    generated = json.loads(lib_text[lib_text.index(".concat(") + 8:lib_text.rindex(");")])
+    every = data + generated
+    if len(every) != 500 or len({p["id"] for p in every}) != 500:
+        sys.exit("project library: expected 500 distinct projects, found %d" % len(every))
+    folder = os.path.join(out, "programs", "projects")
+    os.makedirs(folder, exist_ok=True)
+    with zipfile.ZipFile(os.path.join(folder, "cnc-workshop-projects.zip"), "w", zipfile.ZIP_DEFLATED) as z:
+        for p in every:
+            if re.search(r"[^\n\x20-\x7e]", p["text"]):
+                sys.exit("%s: program text is not plain ASCII" % p["id"])
+            info = zipfile.ZipInfo(nc_name(p), date_time=(2026, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            z.writestr(info, p["text"].replace("\n", "\r\n"))
+    print("programs/projects/cnc-workshop-projects.zip: %d programs" % len(every))
+
+
+def nc_name(p):
+    """The file name the library's Download button uses: the same rule as project-library.js."""
+    s = p["title"].lower().replace("×", "x").replace("ø", "d")
+    s = re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", s)).strip("-")
+    num = p.get("programNumber") or int(re.search(r"^\s*O\s*(\d+)", p["text"], re.M).group(1))
+    return "%s_O%05d_%s.nc" % (p["id"], int(num), s)
 
 
 def main():

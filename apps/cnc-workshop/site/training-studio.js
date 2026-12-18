@@ -67,7 +67,7 @@
  const button=document.createElement('button');button.type='button';button.className='iconbtn studio-toggle';button.textContent='Teaching view';button.onclick=()=>begin(null);document.querySelector('.topbar').append(button);
  if(Array.isArray(window.CNC_PROJECTS)&&CNC_PROJECTS.length){
   const select=document.createElement('select');select.id='training-projects';select.setAttribute('aria-label','Machinist projects');
-  select.innerHTML='<option value="">40 project demonstrations</option>'+CNC_PROJECTS.map(p=>`<option value="${esc(p.id)}">${esc(p.id+' · '+p.title)}</option>`).join('');
+  select.innerHTML='<option value="">'+CNC_PROJECTS.length+' projects</option>'+[['mill','Mill'],['lathe','Lathe']].map(([m,l])=>`<optgroup label="${l}">`+CNC_PROJECTS.filter(p=>p.machine===m).map(p=>`<option value="${esc(p.id)}">${esc(p.id+' · '+p.title)}</option>`).join('')+'</optgroup>').join('');
   select.onchange=()=>{const p=CNC_PROJECTS.find(p=>p.id===select.value);if(p)begin(p);};document.querySelector('.topbar').append(select);
  }
  setInterval(()=>{if(document.body.classList.contains('teaching-view')&&!recording)draw();},100);
