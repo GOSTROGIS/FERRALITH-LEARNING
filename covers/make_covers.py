@@ -45,7 +45,7 @@ _spec.loader.exec_module(BR)
 DEFS = DEFS.replace("</defs>", BR.defs("cv", "dark") + "</defs>")
 
 TN = "url(#forge)"
-SFS = "url(#tide)"
+NINE = "url(#tide)"
 BOOKS = [
     dict(folder="trades-numeracy", name="Ferralith-Trades-Numeracy-Textbook", pdf="Ferralith-Trades-Numeracy-Textbook.pdf",
          series=("Trades ", "Numeracy"), kind="Textbook", accent=TN,
@@ -70,22 +70,22 @@ BOOKS = [
          blurb=["Answers to every Try it set and worksheet in the Trades Numeracy Textbook, and to every exercise in "
                 "the Trades Numeracy Exercise Book, with working for the longer problems."],
          series_list=["Trades Numeracy: Textbook", "Trades Numeracy: Exercise Book", "Trades Numeracy: Answer Key"]),
-    dict(folder="skills-for-success", name="Ferralith-Skills-for-Success-Learner-Textbook",
-         pdf="Ferralith-Skills-for-Success-Learner-Textbook.pdf",
-         series=("Skills for ", "Success"), kind="Learner Textbook", accent=SFS,
+    dict(folder="nine-skills", name="Ferralith-Nine-Skills-Learner-Textbook",
+         pdf="Ferralith-Nine-Skills-Learner-Textbook.pdf",
+         series=("Nine ", "Skills"), kind="Learner Textbook", accent=NINE,
          sub="Nine skills for learning, work and community.",
-         blurb=["Learn the nine Skills for Success through illustrated explanations, complete practice cases, "
+         blurb=["Learn the nine skills through illustrated explanations, complete practice cases, "
                 "individual checks and projects for learning, work and community.",
                 "Reading, writing, numeracy, digital, problem solving, communication, collaboration, adaptability, "
                 "and creativity and innovation."],
-         series_list=["Skills for Success: Learner Textbook", "Skills for Success: Practitioner Guide"]),
-    dict(folder="skills-for-success", name="Ferralith-Skills-for-Success-Practitioner-Guide",
-         pdf="Ferralith-Skills-for-Success-Practitioner-Guide.pdf",
-         series=("Skills for ", "Success"), kind="Practitioner Guide", accent=SFS,
-         sub="Teaching the nine Skills for Success.",
-         blurb=["Teach the nine Skills for Success with complete cases, visual models, learning routes, lesson plans, "
+         series_list=["Nine Skills: Learner Textbook", "Nine Skills: Practitioner Guide"]),
+    dict(folder="nine-skills", name="Ferralith-Nine-Skills-Practitioner-Guide",
+         pdf="Ferralith-Nine-Skills-Practitioner-Guide.pdf",
+         series=("Nine ", "Skills"), kind="Practitioner Guide", accent=NINE,
+         sub="Teaching the nine skills.",
+         blurb=["Teach the nine skills with complete cases, visual models, learning routes, lesson plans, "
                 "observation tools and answer guidance."],
-         series_list=["Skills for Success: Learner Textbook", "Skills for Success: Practitioner Guide"]),
+         series_list=["Nine Skills: Learner Textbook", "Nine Skills: Practitioner Guide"]),
 ]
 
 

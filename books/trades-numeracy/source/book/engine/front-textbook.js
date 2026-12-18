@@ -13,7 +13,7 @@ module.exports = function (B, L, part) {
       '<h1>Trades <span>Numeracy</span><br>Textbook</h1><div class="bar"></div>' +
       '<div class="sub">Whole numbers to trigonometry, with key-by-key calculator steps for the TI-30Xa and the Sharp EL-531XT. For fabrication, pipe trades, millwright and carpentry pre-apprentices.</div></div>' +
       '<div class="art">' + art + '</div>' +
-      '<div class="foot">' + badge + '<div class="ed">Skills for Success: Numeracy<br>Metric and imperial</div></div></section>';
+      '<div class="foot">' + badge + '<div class="ed">Workplace numeracy<br>Metric and imperial</div></div></section>';
     const about = '<section class="front pbp">' +
       '<h1 class="bm" style="font-size:20pt">About this book</h1>' +
       B.p('This textbook covers the mathematics a pre-apprentice uses every day in the shop: whole numbers, fractions and decimals, percent and ratio, measurement and unit conversion, formulas and how to rearrange them, perimeter, area, volume, right triangles and trigonometry.',

@@ -9,8 +9,8 @@ Books and learning tools published by **Ferralith Group Inc.** under the
 
 | Title | Formats |
 |---|---|
-| Skills for Success: Learner Textbook | Paperback, ebook |
-| Skills for Success: Practitioner Guide | Paperback, ebook |
+| Nine Skills: Learner Textbook | Paperback, ebook |
+| Nine Skills: Practitioner Guide | Paperback, ebook |
 | Trades Numeracy: Textbook | Paperback, ebook |
 | Trades Numeracy: Exercise Book (fillable) | Paperback, ebook |
 | Trades Numeracy: Answer Key | Paperback, ebook |
@@ -32,7 +32,7 @@ Books and learning tools published by **Ferralith Group Inc.** under the
 
 ```
 books/trades-numeracy/     source, BCBC plates, editions/, covers/, tools/
-books/skills-for-success/  source, editions/, covers/, tools/
+books/nine-skills/  source, editions/, covers/, tools/
 covers/                    shared cover generator
 ```
 

@@ -11,7 +11,7 @@ module.exports = function (B, L, part) {
     '<h1>Trades <span>Numeracy</span><br>Exercise Book</h1><div class="bar"></div>' +
     '<div class="sub">Practice for every chapter of the Trades Numeracy Textbook: skills, shop problems and Shape Canvas drawings, in metric and imperial. For fabrication, pipe trades, millwright and carpentry pre-apprentices.</div></div>' +
     '<div class="art">' + art + '</div>' +
-    '<div class="foot">' + badge + '<div class="ed">Skills for Success: Numeracy<br>Answers are in the Answer Key</div></div></section>';
+    '<div class="foot">' + badge + '<div class="ed">Workplace numeracy<br>Answers are in the Answer Key</div></div></section>';
   const toc = '<section class="toc pbr"><h1>Contents</h1><!--TOC--></section>';
   const how = '<section class="front howto pbp"><h1 class="bm" style="font-size:20pt">How to use this book</h1>' +
     B.p('Each chapter of this book matches the chapter with the same number in the Trades Numeracy Textbook. Work through the textbook chapter first, then use these exercises for more practice.',

@@ -6,25 +6,25 @@ source, PDF text, PDF metadata, raw PDF bytes and web editions).
 
 ## Books
 
-### 1. Skills for Success: Learner Textbook
+### 1. Nine Skills: Learner Textbook
 - Subtitle: Nine skills for learning, work and community
-- Source: `books/skills-for-success/source/` (chapters in `learner/`, manifest
+- Source: `books/nine-skills/source/` (chapters in `learner/`, manifest
   `book-manifest.json`, builder `tools/build_books.py`, verifier
   `tools/verify_books.py`)
-- Print edition: `books/skills-for-success/editions/Ferralith-Skills-for-Success-Learner-Textbook.pdf`,
+- Print edition: `books/nine-skills/editions/Ferralith-Nine-Skills-Learner-Textbook.pdf`,
   217 pages, 7,217,793 bytes
-- Web edition: `books/skills-for-success/source/learner-textbook.html` (loads
+- Web edition: `books/nine-skills/source/learner-textbook.html` (loads
   `source/assets/`)
-- Covers: `books/skills-for-success/covers/`
+- Covers: `books/nine-skills/covers/`
 
-### 2. Skills for Success: Practitioner Guide
-- Subtitle: Teaching the nine Skills for Success
+### 2. Nine Skills: Practitioner Guide
+- Subtitle: Teaching the nine skills
 - Source: same tree (`practitioner/`, `answers/`)
-- Print edition: `books/skills-for-success/editions/Ferralith-Skills-for-Success-Practitioner-Guide.pdf`,
+- Print edition: `books/nine-skills/editions/Ferralith-Nine-Skills-Practitioner-Guide.pdf`,
   288 pages, 15,968,980 bytes
-- Web edition: `books/skills-for-success/source/practitioner-guide.html` (loads
+- Web edition: `books/nine-skills/source/practitioner-guide.html` (loads
   `source/assets/`)
-- Covers: `books/skills-for-success/covers/`
+- Covers: `books/nine-skills/covers/`
 
 ### 3. Trades Numeracy: Textbook
 - Source: `books/trades-numeracy/source/book/` (`build.js`, `chapters/`,
