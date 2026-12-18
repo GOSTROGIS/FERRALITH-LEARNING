@@ -94,6 +94,9 @@ The app ID is `com.ferralith.shapecanvas` on both stores. It cannot be changed a
 | 2 | Calculator brand names | **One more calculator, renamed.** The Ferralith G-2 CAS joined the other five, with Ferralith as the maker. Its key layout follows the original model, so the IP review in gap 2 covers it too. Its algebra engine is nerdamer-prime (MIT), with the licence texts shipped beside it in the app |
 | 3 | Store listing assets | **One screenshot added.** `android-phone-6-calculator-g2.png` (1080x1920) shows the G-2 factoring x²−4 and working out 14.2 ÷ (2 sin 72.79°). The two videos do not show the G-2 yet |
 | 7, 14 | Native wrapper and Android project | **Rebuilt with the G-2.** `npm run sync` copied it into `www/` and the Android app, and the debug APK rebuilt with no errors. The APK holds the G-2 files and the engine's licence texts |
+| 2 | Calculator brand names | **A seventh calculator, renamed.** The Ferralith P-1 CAS joined the other six, with Ferralith as the maker. Its key layout follows the original model, so the IP review in gap 2 covers it too |
+| 3 | Store listing assets | **One screenshot added.** `android-phone-7-calculator-p1.png` (1080x1920) shows the P-1 working out √320 and turning 5.25 into 5+1/4 |
+| 7, 14 | Native wrapper and Android project | **Rebuilt with the P-1.** `npm run sync` copied it into `www/` and the Android app, and the debug APK rebuilt with no errors |
 
 New since 17 December: the law of sines and cosines on 25 shapes, six new shapes (circle segment, regular polygon, pipe offset, rolling offset, ASA and SSA triangles), inverse trig keyed on all three calculators, labels that keep a steady size at any zoom and move apart when they overlap, a Help panel with every keyboard shortcut, and shapes placed with Enter that no longer land on top of other shapes. The details are in `GAP-ANALYSIS.md`.
 

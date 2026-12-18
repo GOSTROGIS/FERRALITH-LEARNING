@@ -7,7 +7,7 @@
   var SC = window.SC, E = window.Shapes;
   if (!SC || !E || !SC.M || !SC.V) return;
   var M = SC.M, V = SC.V, RM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var MODELS = ['ti30xa', 'el531xt', 'hp15c', 'ti30xiis', 'fx991esplusc', 'nspirecx2cas'];
+  var MODELS = ['ti30xa', 'el531xt', 'hp15c', 'ti30xiis', 'fx991esplusc', 'nspirecx2cas', 'hpprime'];
   document.body.classList.add('sc-demo');
   document.body.setAttribute('inert', '');
   /* labels a little larger, as when presenting, so they read in a small frame */
